@@ -1,5 +1,5 @@
 # Hub claims registry of the media content hub (ADR-0008 D6, standard §12-13).
-# Written by agent:opus:run-media-documents-0701; record_status of every claim is stated (writer, not verifier).
+# Written by agent:opus:run-media-documents-0701; record_status of every claim is stated (writer, not verifier); after the verifier pass of agent:sonnet:run-media-documents-0702 failed claims carry record_status open.
 # kind, documents, strength, counter, links_research, record_status and evidence_level have no field in
 # claims.schema.json; they are carried in notes_en/notes_ru (see hub.md, 'Not expressible').
 standard: asrp-knowledge/1.2
@@ -31,10 +31,6 @@ claims:
     note_ru: Сказано из собственной практики участницы.
   - finding: media-documents:f-hist-ld-laberge-techniques
     relation: same
-  - finding: media-documents:f-banch-alg-ten-actions
-    relation: same
-    note_en: The algorithm's key step pairs ten unreal actions with reality checks.
-    note_ru: Ключевой шаг алгоритма соединяет десять нереальных действий с проверками реальности.
   - finding: media-documents:f-banch-alg-reality-check-pointer
     relation: supports
     note_en: The algorithm article sends the reader to the LaBerge profile for the method.
@@ -50,16 +46,21 @@ claims:
   notes_en: 'kind: recurring-idea | documents (6): d-want-to-control-your-dreams-6-life-hacks, d-stephen-laberge-leading-researcher,
     d-its-as-if-you-become-a-superhuman-anna-budanova, d-the-history-of-lucid-dreaming-research-from-ancient-cultures, d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea,
     d-training-athletes-in-their-sleep-erlacher | strength: 5 documents, direct quotes; no document cites a study of the effect
-    | counter: f-anna-barrier-hard, f-erlacher-no-100pct | links_research: none | record_status: stated | evidence_level:
-    E0 | theme: A'
+    | counter: f-anna-barrier-hard, f-erlacher-no-100pct | links_research: none | record_status: open | evidence_level: E0
+    | theme: A'
   notes_ru: 'вид: повторяющаяся идея | документов (6): d-want-to-control-your-dreams-6-life-hacks, d-stephen-laberge-leading-researcher,
     d-its-as-if-you-become-a-superhuman-anna-budanova, d-the-history-of-lucid-dreaming-research-from-ancient-cultures, d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea,
     d-training-athletes-in-their-sleep-erlacher | сила: см. notes_en | против: f-anna-barrier-hard, f-erlacher-no-100pct |
-    связи с исследованиями: нет | статус записи: stated | уровень доказательности: E0 | тема: A'
+    связи с исследованиями: нет | статус записи: open | уровень доказательности: E0 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Fails as worded. Four documents (life-hacks guide, LaBerge profile, course participant, history piece) say regular
+      reality checks carry over into dreams; only the first two use the pierce-the-palm wording, so ''wording nearly identical''
+      does not hold for five. The algorithm article pairs ten unreal actions with checks (a different step; member f-banch-alg-ten-actions
+      removed) and only points to the LaBerge profile. Narrower wording that would hold: four documents state the carry-over,
+      two of them in near-identical words.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-mild-taught-the-same-way-without-source
@@ -87,9 +88,11 @@ claims:
     | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
     E0 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds. Both documents give the MILD phrase and say it helps; the LaBerge profile names LaBerge, the life-hacks
+      guide names no origin (checked in the text); neither cites a study.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-accessible-to-anyone-vs-hard-and-rare
@@ -143,9 +146,12 @@ claims:
     f-dorokhov-single-participant, f-erlacher-no-100pct, f-art-ordinary-person-cannot, f-anna-barrier-hard | связи с исследованиями:
     нет | статус записи: stated | уровень доказательности: E0 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds as a difference of stance, which the claim itself says. 'ASRP practice texts' means the algorithm article
+      and Banshenko's ASRP.art interview; the researchers' statements are about lab induction and cue devices, not the algorithm,
+      so no contradiction is asserted.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-induction-devices-promised-vs-not-reliable
@@ -182,9 +188,11 @@ claims:
     f-erlacher-no-100pct, f-rad-market-niche-until-device | связи с исследованиями: нет | статус записи: stated | уровень
     доказательности: E0 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds. Survey statements (research-based, expected to become everyday, footnotes [1] [2] with no reference list)
+      are in the findings; Erlacher's intensity and recognition problems and Raduga's niche remark are carried.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-laberge-is-the-reference-figure
@@ -220,15 +228,22 @@ claims:
     d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness, d-training-athletes-in-their-sleep-erlacher, d-dreams-prescribed-as-medicine-chinese-scientists,
     d-this-is-augmented-reality-ilya-blokhin, d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea | strength: 6
     documents name him, 2 more point to the profile; one names a work | counter: none in the corpus | links_research: none
-    | record_status: stated | evidence_level: E1 | theme: A'
+    | record_status: open | evidence_level: E1 | theme: A'
   notes_ru: 'вид: общий источник | документов (7): d-stephen-laberge-leading-researcher, d-the-history-of-lucid-dreaming-research-from-ancient-cultures,
     d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness, d-training-athletes-in-their-sleep-erlacher, d-dreams-prescribed-as-medicine-chinese-scientists,
     d-this-is-augmented-reality-ilya-blokhin, d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea | сила: см. notes_en
-    | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности: E1 | тема: A'
+    | против: в корпусе нет | связи с исследованиями: нет | статус записи: open | уровень доказательности: E1 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Counts wrong. Seven documents mention LaBerge (profile, history piece, gadget survey, Erlacher, Fan and Tan, Blokhin,
+      algorithm article). Four name him as source of methods, devices or proof (profile, history piece, gadget survey, Erlacher);
+      Fan and Tan only cite his view that effort is needed and Blokhin only his book. ''Six ... and two more'' double counts
+      the history piece, which is both named and a pointer to the profile; only the algorithm article is an extra pointer.
+      ''Leans on most'' compares LaBerge with other outside researchers, which no finding measures. Book and profile statements
+      checked in the text and hold. Narrower wording that would hold: seven documents mention LaBerge; four name him source
+      of methods, devices or proof; only Blokhin names a book.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-competing-firsts-in-lucid-dream-history
@@ -255,16 +270,20 @@ claims:
     relation: same
   notes_en: 'kind: recurring-idea | documents (5): d-aristotle-dreams-perspective, d-ibn-al-haytham-book-of-experiments-lucid-dreams,
     d-the-history-of-lucid-dreaming-research-from-ancient-cultures, d-this-is-augmented-reality-ilya-blokhin, d-a-chance-shared-dream-led-to-a-unique-study-of-lucid-dream
-    | strength: 5 documents, direct | counter: none in the corpus | links_research: none | record_status: stated | evidence_level:
+    | strength: 5 documents, direct | counter: none in the corpus | links_research: none | record_status: open | evidence_level:
     E0 | theme: A'
   notes_ru: 'вид: повторяющаяся идея | документов (5): d-aristotle-dreams-perspective, d-ibn-al-haytham-book-of-experiments-lucid-dreams,
     d-the-history-of-lucid-dreaming-research-from-ancient-cultures, d-this-is-augmented-reality-ilya-blokhin, d-a-chance-shared-dream-led-to-a-unique-study-of-lucid-dream
-    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: open | уровень доказательности:
     E0 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Fails as worded. The Aristotle article is not framed as a ''first'' (no ''first'' in its text) and Blokhin''s
+      Augustine letter is a 415 letter quoted by LaBerge, not a first; the history pieces do not ''each name a different first''.
+      Narrower wording that would hold: three documents name hedged ''firsts'' (Al-Hazen, LaBerge as one of the first systematic
+      researchers, Dorokhov''s dissertation as first official recognition in his country), none citing a passage.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-communication-from-the-dream-makes-study-objective
@@ -298,15 +317,20 @@ claims:
   notes_en: 'kind: recurring-idea | documents (4): d-stephen-laberge-leading-researcher, d-this-is-a-real-experience-professor-michael-schredl,
     d-a-chance-shared-dream-led-to-a-unique-study-of-lucid-dream, d-training-athletes-in-their-sleep-erlacher | strength:
     3 documents + 1 that lists it as open; one cited paper | counter: f-dorokhov-single-participant, f-erlacher-research-questions
-    | links_research: none | record_status: stated | evidence_level: E1 | theme: A'
+    | links_research: none | record_status: open | evidence_level: E1 | theme: A'
   notes_ru: 'вид: повторяющаяся идея | документов (4): d-stephen-laberge-leading-researcher, d-this-is-a-real-experience-professor-michael-schredl,
     d-a-chance-shared-dream-led-to-a-unique-study-of-lucid-dream, d-training-athletes-in-their-sleep-erlacher | сила: см.
     notes_en | против: f-dorokhov-single-participant, f-erlacher-research-questions | связи с исследованиями: нет | статус
-    записи: stated | уровень доказательности: E1 | тема: A'
+    записи: open | уровень доказательности: E1 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'The findings carry different ideas, not one. LaBerge profile: communication proves lucid dreams are real; Schredl:
+      a key work giving a new understanding of dreaming; Dorokhov: dialogue is a powerful research tool. No finding says dialogue
+      replaces reports after waking (''objective instead of reports'') or that Schredl or Dorokhov take it as proof of reality.
+      Narrower wording that would hold: three documents value two-way dialogue with dreamers as a research tool; Erlacher
+      lists it as an open question; Dorokhov''s work rests on one participant.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-dream-reports-are-subjective
@@ -341,22 +365,27 @@ claims:
     d-gorelik-cybernetics-space-microflora, d-this-is-a-real-experience-professor-michael-schredl, d-its-as-if-you-become-a-superhuman-anna-budanova,
     d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea | strength: 4 documents state the limit, 2 ASRP documents
     rest on reports | counter: f-anna-first-ld, f-banch-alg-participants-experience | links_research: research-hub:c-lucid-dreams-judged-without-eeg
-    (same) | record_status: stated | evidence_level: E0 | theme: A'
+    (same) | record_status: open | evidence_level: E0 | theme: A'
   notes_ru: 'вид: повторяющаяся идея | документов (6): d-a-chance-shared-dream-led-to-a-unique-study-of-lucid-dream, d-this-is-augmented-reality-ilya-blokhin,
     d-gorelik-cybernetics-space-microflora, d-this-is-a-real-experience-professor-michael-schredl, d-its-as-if-you-become-a-superhuman-anna-budanova,
     d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea | сила: см. notes_en | против: f-anna-first-ld, f-banch-alg-participants-experience
-    | связи с исследованиями: research-hub:c-lucid-dreams-judged-without-eeg (same) | статус записи: stated | уровень доказательности:
+    | связи с исследованиями: research-hub:c-lucid-dreams-judged-without-eeg (same) | статус записи: open | уровень доказательности:
     E0 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Only two interviews say the limit: Dorokhov (dream research relies on subjective accounts) and Blokhin (reports
+      are not scientific data, Popper). Schredl only defines dreams as subjective experience (a definition, not a limit on
+      reports) and Gorelik says no one has studied dreams scientifically (a different point). Narrower wording that would
+      hold: two interviews say dream reports are subjective words and not scientific data; ASRP pieces rest on first-person
+      reports; the research hub records self-report without EEG.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-brain-imaging-confirms-lucidity-unnamed-studies
-  claim_en: Three explainers say that brain-imaging studies (fMRI, fNIRS, ECoG, EEG) confirm lucid dreams as a genuine, wake-like
+  claim_en: Two explainers say that brain-imaging studies (fMRI, fNIRS, ECoG, EEG) confirm lucid dreams as a genuine, wake-like
     state, and every such statement rests on 'studies show' with no study, author or year named.
-  claim_ru: Три объясняющих материала говорят, что исследования мозга (фМРТ, fNIRS, ЭКоГ, ЭЭГ) подтверждают осознанные сны
+  claim_ru: Два объясняющих материала говорят, что исследования мозга (фМРТ, fNIRS, ЭКоГ, ЭЭГ) подтверждают осознанные сны
     как подлинное, подобное бодрствованию состояние, и каждое такое утверждение опирается на «исследования показывают» без
     названия работы, автора или года.
   members:
@@ -370,24 +399,20 @@ claims:
     relation: same
   - finding: media-documents:f-hist-ld-neuro-regions-distinct
     relation: same
-  - finding: media-documents:f-gadgets-eeg-headbands
-    relation: supports
-  - finding: research-hub:c-eeg-states-of-consciousness-measurable
-    relation: qualifies
-    note_en: The EEG-methods literature says EEG alone does not directly measure consciousness.
-    note_ru: Литература по методам ЭЭГ говорит, что одна ЭЭГ не измеряет сознание напрямую.
-  notes_en: 'kind: gap | documents (3): d-lucid-dreams-neurophysiological-research-methods, d-the-history-of-lucid-dreaming-research-from-ancient-cultures,
-    d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness | strength: 3 documents, all implicit sources | counter: none
-    in the corpus | links_research: research-hub:c-eeg-states-of-consciousness-measurable (qualifies) | record_status: stated
+  notes_en: 'kind: gap | documents (2): d-lucid-dreams-neurophysiological-research-methods, d-the-history-of-lucid-dreaming-research-from-ancient-cultures
+    | strength: 2 documents, all implicit sources | counter: none in the corpus | links_research: none | record_status: stated
     | evidence_level: E0 | theme: A'
-  notes_ru: 'вид: пробел | документов (3): d-lucid-dreams-neurophysiological-research-methods, d-the-history-of-lucid-dreaming-research-from-ancient-cultures,
-    d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness | сила: см. notes_en | против: в корпусе нет | связи с исследованиями:
-    research-hub:c-eeg-states-of-consciousness-measurable (qualifies) | статус записи: stated | уровень доказательности: E0
-    | тема: A'
+  notes_ru: 'вид: пробел | документов (2): d-lucid-dreams-neurophysiological-research-methods, d-the-history-of-lucid-dreaming-research-from-ancient-cultures
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
+    E0 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds for two explainers (neurophysiology methods piece and history piece): the imaging claims rest on ''studies
+      show'' with no study named (checked in the text). Removed f-gadgets-eeg-headbands (a device history, not an imaging
+      confirmation of lucid dreams) and research-hub:c-eeg-states-of-consciousness-measurable (about tokenising states, not
+      imaging). Count corrected from three to two.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-clinical-use-nightmares-and-ptsd
@@ -415,9 +440,11 @@ claims:
     d-training-athletes-in-their-sleep-erlacher | сила: см. notes_en | против: f-erlacher-uses-survey | связи с исследованиями:
     нет | статус записи: stated | уровень доказательности: E1 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds. The Lueth, Schmitt and Schredl 2021 paper is cited in full in the Schredl interview; the history piece names
+      PTSD with no study; Erlacher's survey result is correctly stated.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-lucid-rehearsal-improves-skills
@@ -441,9 +468,11 @@ claims:
     | сила: см. notes_en | против: f-erlacher-same-mechanisms-language | связи с исследованиями: нет | статус записи: stated
     | уровень доказательности: E1 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds. Erlacher: finger tapping demonstrated, same mechanisms expected for semantic material that is first learned
+      awake; Fan and Tan: belief, not result.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-dream-diary-as-the-base-tool
@@ -466,24 +495,28 @@ claims:
     relation: supports
   notes_en: 'kind: recurring-idea | documents (3): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea, d-dream-dictionary-21st-century-ai,
     d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness | strength: 3 documents, direct | counter: none in the corpus
-    | links_research: none | record_status: stated | evidence_level: E0 | theme: A'
+    | links_research: none | record_status: open | evidence_level: E0 | theme: A'
   notes_ru: 'вид: повторяющаяся идея | документов (3): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea, d-dream-dictionary-21st-century-ai,
     d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness | сила: см. notes_en | против: в корпусе нет | связи с исследованиями:
-    нет | статус записи: stated | уровень доказательности: E0 | тема: A'
+    нет | статус записи: open | уровень доказательности: E0 | тема: A'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: '''Base tool'' is the writer''s evaluation; no finding makes the diary the base of anything. The diary is one of
+      seven algorithm components, the dream book''s electronic assistant and the bot''s journal function. Narrower wording
+      that would hold: the dream diary appears as a component in the algorithm article and as the journal function of the
+      AI dream book and the bot, which keep statistics of matches.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-banchenko-algorithm-presented-as-working-method
-  claim_en: Seven documents name the Banchenko algorithm and present it as a working lucid-dream method (the leading method,
-    increases duration and depth, benefits health, basis of the bot and the AI model, includes Grivtsova's method), and an
-    eighth retells two months of practice under Banchenko's research; none gives a participant count, a rate or a measure.
+  claim_en: Six documents name the Banchenko algorithm and present it as a working lucid-dream method (the leading method,
+    increases duration and depth, benefits health, basis of the bot and the AI model, includes Grivtsova's method), and a
+    seventh retells two months of practice under Banchenko's research; none gives a participant count, a rate or a measure.
     The research hub records the report behind it as 18 volunteers, 11 dropouts and success judged by self-report, so these
     articles retell the programme's claim, not a shown result.
-  claim_ru: 'Семь документов называют алгоритм Банченко и подают его как работающий метод осознанных снов (ведущий метод,
-    увеличивает длительность и глубину, полезен для здоровья, основа бота и ИИ-модели, включает метод Гривцовой), восьмой
+  claim_ru: 'Шесть документов называют алгоритм Банченко и подают его как работающий метод осознанных снов (ведущий метод,
+    увеличивает длительность и глубину, полезен для здоровья, основа бота и ИИ-модели, включает метод Гривцовой), седьмой
     пересказывает два месяца практик в исследовании Банченко; ни один не даёт числа участников, доли успеха или меры. Хаб
     исследований фиксирует отчёт за ним: 18 добровольцев, 11 выбыли, успех по самоотчёту, — так что статьи пересказывают утверждение
     программы, а не показанный результат.'
@@ -502,8 +535,6 @@ claims:
     relation: explains
   - finding: media-documents:f-stress-banchenko-includes-grivtsova-method
     relation: explains
-  - finding: media-documents:f-mkt-banchenko-algorithm-discussed
-    relation: same
   - finding: media-documents:f-anna-editor-algorithm-framing
     relation: explains
     note_en: Named only in the editor's question.
@@ -516,22 +547,26 @@ claims:
     note_ru: 18 добровольцев, 11 выбыли, 7 завершили, успех по самоотчёту.
   - finding: research-hub:c-lucid-dreams-judged-without-eeg
     relation: qualifies
-  notes_en: 'kind: chain | documents (8): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas,
+  notes_en: 'kind: chain | documents (7): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas,
     d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness, d-dream-dictionary-21st-century-ai, d-stress-kills-how-to-bring-the-brain-back-to-normal-life,
-    d-blockchain-nfts-and-science-banchenko-market, d-its-as-if-you-become-a-superhuman-anna-budanova, d-dreams-prescribed-as-medicine-chinese-scientists
-    | strength: 7 documents name it, 1 retells the practice; 0 give numbers | counter: none in the corpus | links_research:
-    research-hub:c-banchenko-algorithm-induces-lucid-dreams (qualifies); research-hub:c-lucid-dreams-judged-without-eeg (qualifies)
-    | record_status: stated | evidence_level: E0 | theme: B'
-  notes_ru: 'вид: цепочка источник→исследование→статья | документов (8): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea,
+    d-its-as-if-you-become-a-superhuman-anna-budanova, d-dreams-prescribed-as-medicine-chinese-scientists | strength: 6 documents
+    name it, 1 retells the practice; 0 give numbers | counter: none in the corpus | links_research: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    (qualifies); research-hub:c-lucid-dreams-judged-without-eeg (qualifies) | record_status: stated | evidence_level: E0 |
+    theme: B'
+  notes_ru: 'вид: цепочка источник→исследование→статья | документов (7): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea,
     d-asrpart-awakening-of-art-dreams-soul-of-the-canvas, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness, d-dream-dictionary-21st-century-ai,
-    d-stress-kills-how-to-bring-the-brain-back-to-normal-life, d-blockchain-nfts-and-science-banchenko-market, d-its-as-if-you-become-a-superhuman-anna-budanova,
-    d-dreams-prescribed-as-medicine-chinese-scientists | сила: см. notes_en | против: в корпусе нет | связи с исследованиями:
-    research-hub:c-banchenko-algorithm-induces-lucid-dreams (qualifies); research-hub:c-lucid-dreams-judged-without-eeg (qualifies)
-    | статус записи: stated | уровень доказательности: E0 | тема: B'
+    d-stress-kills-how-to-bring-the-brain-back-to-normal-life, d-its-as-if-you-become-a-superhuman-anna-budanova, d-dreams-prescribed-as-medicine-chinese-scientists
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    (qualifies); research-hub:c-lucid-dreams-judged-without-eeg (qualifies) | статус записи: stated | уровень доказательности:
+    E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds after count correction. Removed f-mkt-banchenko-algorithm-discussed (the summary only says the algorithm
+      is 'discussed', it does not present it as working). Now six documents present it as working and a seventh retells two
+      months of practice; no participant count, rate or measure in the algorithm article (checked). Research-hub figures 18
+      volunteers, 11 dropped out, self-report match the catalog.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-algorithm-articles-stronger-than-study
@@ -568,9 +603,11 @@ claims:
     (qualifies); research-hub:c-uncontrolled-pilots-cannot-attribute-effect (qualifies) | статус записи: stated | уровень
     доказательности: E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds. Claim wording matches the findings and the catalog entry (18 volunteers, 11 dropped out, 7 completed, self-report);
+      Fan and Tan's 'not yet in laboratory conditions' is carried.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-algorithm-content-drifts-across-documents
@@ -602,9 +639,12 @@ claims:
     см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
     E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds as a description: September 2023 (algorithm article 2023-09-15, dream dictionary 2023-09-11), December 2024
+      (art interview 2024-12-18, stress interview 2024-12-26). The algorithm article names neither Grivtsova nor an AI model
+      (its only AI mention is the title of a linked article).'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-same-answer-under-two-speakers
@@ -630,17 +670,18 @@ claims:
     | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
     E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds; the editorial finding records the duplicate passages and both speakers' texts are carried.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-arcanum12th-presented-as-research-product
-  claim_en: Three documents present ASRP's AI dream book and Telegram bot (Arcanum12th) as built on research (the Banchenko
+  claim_en: Two documents present ASRP's AI dream book and Telegram bot (Arcanum12th) as built on research (the Banchenko
     study, the 'Kapustin model') that finds common symbols and matches between users' dreams; no accuracy, user data or evaluation
     is given, one feature is admitted not to exist yet, and the research hub records that the matching model's code, data
     and hold-out check are unpublished.
-  claim_ru: Три документа представляют ИИ-сонник и Telegram-бот ASRP (Arcanum12th) как построенные на исследованиях (исследование
+  claim_ru: Два документа представляют ИИ-сонник и Telegram-бот ASRP (Arcanum12th) как построенные на исследованиях (исследование
     Банченко, «модель Капустина»), находящие общие символы и совпадения снов пользователей; точности, данных пользователей
     или оценки нет, одна функция признана ещё не существующей, а хаб исследований фиксирует, что код, данные и отложенная
     проверка модели сопоставления не опубликованы.
@@ -655,36 +696,36 @@ claims:
     relation: same
   - finding: media-documents:f-gadgets-bot-based-on-banchenko
     relation: explains
-  - finding: media-documents:f-lifehacks-promo-arcanum
-    relation: supports
   - finding: media-documents:f-dict-advice-function-not-yet
     relation: qualifies
   - finding: research-hub:c-ai-dream-matching-unpublished
     relation: qualifies
   - finding: research-hub:c-kapustin-matching-algorithm-unverifiable
     relation: qualifies
-  notes_en: 'kind: chain | documents (3): d-dream-dictionary-21st-century-ai, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness,
-    d-want-to-control-your-dreams-6-life-hacks | strength: 3 documents (one only promotes the channel) | counter: f-dict-advice-function-not-yet
-    | links_research: research-hub:c-ai-dream-matching-unpublished (qualifies); research-hub:c-kapustin-matching-algorithm-unverifiable
-    (qualifies) | record_status: stated | evidence_level: E0 | theme: B'
-  notes_ru: 'вид: цепочка источник→исследование→статья | документов (3): d-dream-dictionary-21st-century-ai, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness,
-    d-want-to-control-your-dreams-6-life-hacks | сила: см. notes_en | против: f-dict-advice-function-not-yet | связи с исследованиями:
-    research-hub:c-ai-dream-matching-unpublished (qualifies); research-hub:c-kapustin-matching-algorithm-unverifiable (qualifies)
-    | статус записи: stated | уровень доказательности: E0 | тема: B'
+  notes_en: 'kind: chain | documents (2): d-dream-dictionary-21st-century-ai, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness
+    | strength: 2 documents | counter: f-dict-advice-function-not-yet | links_research: research-hub:c-ai-dream-matching-unpublished
+    (qualifies); research-hub:c-kapustin-matching-algorithm-unverifiable (qualifies) | record_status: stated | evidence_level:
+    E0 | theme: B'
+  notes_ru: 'вид: цепочка источник→исследование→статья | документов (2): d-dream-dictionary-21st-century-ai, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness
+    | сила: см. notes_en | против: f-dict-advice-function-not-yet | связи с исследованиями: research-hub:c-ai-dream-matching-unpublished
+    (qualifies); research-hub:c-kapustin-matching-algorithm-unverifiable (qualifies) | статус записи: stated | уровень доказательности:
+    E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds after count correction. Removed f-lifehacks-promo-arcanum (a channel recommendation, does not present the
+      bot as built on research). Two documents (dream dictionary, gadget survey) present it as research-based. Research links
+      (code, data, hold-out unpublished) hold against the catalog.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-dream-sync-retold-as-aim-not-result
-  claim_en: ASRP's dream-synchronisation research appears in three interviews only as an aim or a method (shared memes, joint
-    films and games, an article Saveliev helped design); none retells its result. The research catalogue records the pilot
-    as 8 people with group-featuring dreams rising from 21 to 55 and lucid dreams falling from 62 to 48, with no control group.
-  claim_ru: 'Исследование синхронизации снов ASRP появляется в трёх интервью только как цель или метод (общие мемы, совместные
-    фильмы и игры, статья, в подготовке которой помогал Савельев); результат не пересказывает ни одно. Каталог исследований
-    фиксирует пилот: 8 человек, сны с участием группы выросли с 21 до 55, осознанные снизились с 62 до 48, контрольной группы
-    нет.'
+  claim_en: ASRP's dream-synchronisation research appears in two interviews only as an aim or a method (shared memes, joint
+    films and games); none retells its result. The research catalogue records the pilot as 8 people with group-featuring dreams
+    rising from 21 to 55 and lucid dreams falling from 62 to 48, with no control group.
+  claim_ru: 'Исследование синхронизации снов ASRP появляется в двух интервью только как цель или метод (общие мемы, совместные
+    фильмы и игры); результат не пересказывает ни одно. Каталог исследований фиксирует пилот: 8 человек, сны с участием группы
+    выросли с 21 до 55, осознанные снизились с 62 до 48, контрольной группы нет.'
   members:
   - finding: media-documents:f-dark-dream-sync-memes
     relation: explains
@@ -692,28 +733,27 @@ claims:
     relation: explains
   - finding: media-documents:f-match-sync-sleep-research
     relation: explains
-  - finding: media-documents:f-saveliev-banchenko-first-dream-article
-    relation: explains
-    note_en: Identity of the article not confirmed.
-    note_ru: Идентичность статьи не подтверждена.
   - finding: research-hub:c-dream-sync-changes-dream-content
     relation: explains
   - finding: research-hub:c-dream-sync-lucid-not-raised
     relation: qualifies
   - finding: banchenko-dream-research:p-pilot-small-uncontrolled
     relation: qualifies
-  notes_en: 'kind: chain | documents (3): d-ot-temnoj-storony-sily-banchenko-interview, d-you-have-match, d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams
-    | strength: 3 documents, direct naming; 0 retell numbers | counter: none in the corpus | links_research: research-hub:c-dream-sync-changes-dream-content
+  notes_en: 'kind: chain | documents (2): d-ot-temnoj-storony-sily-banchenko-interview, d-you-have-match | strength: 2 documents,
+    direct naming; 0 retell numbers | counter: none in the corpus | links_research: research-hub:c-dream-sync-changes-dream-content
     (explains); research-hub:c-dream-sync-lucid-not-raised (qualifies); banchenko-dream-research:p-pilot-small-uncontrolled
     (qualifies) | record_status: stated | evidence_level: E0 | theme: B'
-  notes_ru: 'вид: цепочка источник→исследование→статья | документов (3): d-ot-temnoj-storony-sily-banchenko-interview, d-you-have-match,
-    d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams | сила: см. notes_en | против: в корпусе нет | связи с исследованиями:
-    research-hub:c-dream-sync-changes-dream-content (explains); research-hub:c-dream-sync-lucid-not-raised (qualifies); banchenko-dream-research:p-pilot-small-uncontrolled
+  notes_ru: 'вид: цепочка источник→исследование→статья | документов (2): d-ot-temnoj-storony-sily-banchenko-interview, d-you-have-match
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-dream-sync-changes-dream-content
+    (explains); research-hub:c-dream-sync-lucid-not-raised (qualifies); banchenko-dream-research:p-pilot-small-uncontrolled
     (qualifies) | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds for two interviews (the Banchenko dark-side interview and the 2024-10 interview). Removed f-saveliev-banchenko-first-dream-article:
+      the Saveliev piece does not mention synchronisation, so it is not shown to be about this research. Catalog figures (8
+      people, 21 to 55, lucid 62 to 48, no control) match. Count three to two.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-sync-brain-rhythms-stronger-than-pilot
@@ -739,9 +779,11 @@ claims:
     | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-sync-pilot-measured-no-brain-signal
     (undermines) | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds against the catalog entry (no brain, EM or physiological signal; synchronisation = same activity at the same
+      time) and the quoted interview passages.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-states-of-consciousness-recordable-and-tradable
@@ -794,9 +836,13 @@ claims:
     | связи с исследованиями: axionetic-art:t-main (hypothesis_source); axionetic-art:p-6 (undermines); research-hub:c-eeg-states-of-consciousness-measurable
     (qualifies) | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds. Neurointerface measurement is in the ASRP.art text (portable Neiry interfaces); the large study is 'being
+      prepared'; transfer is called open in 2024-10. Two of the carried statements are by Ovsyannikova, a co-author, not the
+      founder; this narrows 'the founder' slightly and is noted, not fatal. Research links match the catalog (hypothesis not
+      validated; similarity read as correspondence of parameters).
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-asrp-art-framing-escalates-over-time
@@ -830,9 +876,12 @@ claims:
     | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: axionetic-art:t-main (qualifies) | статус записи:
     stated | уровень доказательности: E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds: art interview 2024-12-18 (planned platform, study being prepared) versus dark-side interview 2025-08-10
+      (interstellar economy, inter-civilizational finance); both are speaker statements by the same founder and no measurement
+      is shown.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-state-markets-described-as-existing-and-as-planned
@@ -865,16 +914,21 @@ claims:
     relation: undermines
   notes_en: 'kind: tension | documents (3): d-you-have-match, d-blockchain-nfts-and-science-banchenko-market, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas
     | strength: 3 documents, direct | counter: f-art-price-by-impact-on-consciousness | links_research: research-hub:c-dream-market-not-deployed
-    (qualifies); research-hub:c-gms-design-only-no-code (undermines) | record_status: stated | evidence_level: E0 | theme:
-    B'
+    (qualifies); research-hub:c-gms-design-only-no-code (undermines) | record_status: open | evidence_level: E0 | theme: B'
   notes_ru: 'вид: напряжение | документов (3): d-you-have-match, d-blockchain-nfts-and-science-banchenko-market, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas
     | сила: см. notes_en | против: f-art-price-by-impact-on-consciousness | связи с исследованиями: research-hub:c-dream-market-not-deployed
-    (qualifies); research-hub:c-gms-design-only-no-code (undermines) | статус записи: stated | уровень доказательности: E0
-    | тема: B'
+    (qualifies); research-hub:c-gms-design-only-no-code (undermines) | статус записи: open | уровень доказательности: E0 |
+    тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Conflates two markets. The ''Banchenko Market'' of the blockchain summary (medicines, devices, herbal remedies)
+      and the market for states of consciousness in the 2024-10 interview are different things, as c-banchenko-market-name-two-meanings
+      of this registry says; ''analyses sales'' (a summary of another paper) is therefore not an existing-vs-planned contrast
+      with ''next article about creating a market''. Narrower wording that would hold: in the 2024-10 interview GMS ''allows''
+      storage and sale of states while the same interview says the next article is about creating a market for states; the
+      platform in the ASRP.art interview ''will'' be deployed.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-banchenko-market-name-two-meanings
@@ -901,22 +955,23 @@ claims:
     | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-asrp-names-reused-for-different-things
     (same) | статус записи: stated | уровень доказательности: E1 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds: blockchain summary (market of lucid-dream goods, IP-NFT funding) versus the preprint title in the ASRP.art
+      interview; the research-hub entry c-asrp-names-reused-for-different-things names exactly these two uses. The art interview
+      does not say what the name means; that reading comes from the research hub.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-predictive-dreams-recur-without-accuracy
-  claim_en: 'That dreams can carry information about the future recurs in four documents in different forms: Aristotle''s
-    predictive dreams (retold), Pavlov''s ''possible by the equations but needs experiments'', Saveliev''s ''dreams correlate
-    strongly with reality'' (no study named), employee dreams that reveal intentions in advance, and GFS described as predicting
-    social and economic events. No document gives a hit rate or an example; the research hub records no aggregate forecast
-    accuracy for dream-based forecasting by GFS.'
-  claim_ru: 'Мысль, что сны могут нести сведения о будущем, повторяется в четырёх документах в разных формах: вещие сны у
-    Аристотеля (пересказ), «по уравнениям возможно, но нужны эксперименты» у Павлова, «сны сильно коррелируют с реальностью»
-    у Савельева (без названия исследования), сны сотрудников, заранее выдающие намерения, и GFS, описанная как предсказывающая
-    социальные и экономические события. Ни один документ не даёт доли попаданий или примера; хаб исследований фиксирует, что
-    совокупной точности прогнозов по снам для GFS нет.'
+  claim_en: 'That dreams can carry information about the future recurs in three documents in different forms: Aristotle''s
+    predictive dreams (retold), Pavlov''s ''possible by the equations but needs experiments'', employee dreams that reveal
+    intentions in advance, and GFS described as predicting social and economic events. No document gives a hit rate or an
+    example; the research hub records no aggregate forecast accuracy for dream-based forecasting by GFS.'
+  claim_ru: 'Мысль, что сны могут нести сведения о будущем, повторяется в трёх документах в разных формах: вещие сны у Аристотеля
+    (пересказ), «по уравнениям возможно, но нужны эксперименты» у Павлова, сны сотрудников, заранее выдающие намерения, и
+    GFS, описанная как предсказывающая социальные и экономические события. Ни один документ не даёт доли попаданий или примера;
+    хаб исследований фиксирует, что совокупной точности прогнозов по снам для GFS нет.'
   members:
   - finding: media-documents:f-arist-predictive-dreams-convey-info
     relation: same
@@ -924,8 +979,6 @@ claims:
     relation: same
   - finding: media-documents:f-pavlov-prophetic-dream-open
     relation: qualifies
-  - finding: media-documents:f-saveliev-dreams-correlate-with-reality
-    relation: same
   - finding: media-documents:f-match-intentions-predictable
     relation: same
   - finding: media-documents:f-match-gfs-tooltip-predicts
@@ -938,19 +991,21 @@ claims:
     relation: qualifies
   - finding: research-hub:c-dreams-forecast-events-unproven
     relation: qualifies
-  notes_en: 'kind: recurring-idea | documents (4): d-aristotle-dreams-perspective, d-hyperbolic-fields-and-pyramids-of-giza,
-    d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams, d-you-have-match | strength: 4 documents; stances range from
-    retold to asserted | counter: f-pavlov-prophetic-dream-open, f-pavlov-future-paradox | links_research: research-hub:c-gfs-no-forecast-accuracy-shown
-    (qualifies); research-hub:c-dreams-forecast-events-unproven (qualifies) | record_status: stated | evidence_level: E0 |
-    theme: B'
-  notes_ru: 'вид: повторяющаяся идея | документов (4): d-aristotle-dreams-perspective, d-hyperbolic-fields-and-pyramids-of-giza,
-    d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams, d-you-have-match | сила: см. notes_en | против: f-pavlov-prophetic-dream-open,
-    f-pavlov-future-paradox | связи с исследованиями: research-hub:c-gfs-no-forecast-accuracy-shown (qualifies); research-hub:c-dreams-forecast-events-unproven
-    (qualifies) | статус записи: stated | уровень доказательности: E0 | тема: B'
+  notes_en: 'kind: recurring-idea | documents (3): d-aristotle-dreams-perspective, d-hyperbolic-fields-and-pyramids-of-giza,
+    d-you-have-match | strength: 3 documents; stances range from retold to asserted | counter: f-pavlov-prophetic-dream-open,
+    f-pavlov-future-paradox | links_research: research-hub:c-gfs-no-forecast-accuracy-shown (qualifies); research-hub:c-dreams-forecast-events-unproven
+    (qualifies) | record_status: stated | evidence_level: E0 | theme: B'
+  notes_ru: 'вид: повторяющаяся идея | документов (3): d-aristotle-dreams-perspective, d-hyperbolic-fields-and-pyramids-of-giza,
+    d-you-have-match | сила: см. notes_en | против: f-pavlov-prophetic-dream-open, f-pavlov-future-paradox | связи с исследованиями:
+    research-hub:c-gfs-no-forecast-accuracy-shown (qualifies); research-hub:c-dreams-forecast-events-unproven (qualifies)
+    | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds after narrowing. Removed f-saveliev-dreams-correlate-with-reality: it says dreams correlate with material
+      reality, not that they carry information about the future. Now three documents (Aristotle, Pavlov, 2024-10 interview)
+      in different forms. The research-hub link is scoped to dream-based forecasting by GFS and respects hold A(b).'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-gfs-gms-dataflow-asserted
@@ -969,19 +1024,19 @@ claims:
     relation: explains
   - finding: research-hub:c-ecosystem-dataflows-asserted-not-documented
     relation: same
-  - finding: research-hub:c-gms-gfs-single-shared-whitepaper
-    relation: same
   notes_en: 'kind: chain | documents (2): d-you-have-match, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas | strength:
     2 documents, direct | counter: none in the corpus | links_research: research-hub:c-ecosystem-dataflows-asserted-not-documented
-    (same); research-hub:c-gms-gfs-single-shared-whitepaper (same) | record_status: stated | evidence_level: E0 | theme: B'
+    (same) | record_status: stated | evidence_level: E0 | theme: B'
   notes_ru: 'вид: цепочка источник→исследование→статья | документов (2): d-you-have-match, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas
     | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-ecosystem-dataflows-asserted-not-documented
-    (same); research-hub:c-gms-gfs-single-shared-whitepaper (same) | статус записи: stated | уровень доказательности: E0 |
-    тема: B'
+    (same) | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds after removing research-hub:c-gms-gfs-single-shared-whitepaper: nothing shows that the ResearchGate preprint
+      named in the ASRP.art interview is the whitepaper (DOI) the hub means. The chain statements and the one-sided-assertion
+      link hold.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-grivtsova-method-retold-without-limits
@@ -1010,24 +1065,21 @@ claims:
     relation: explains
   - finding: research-hub:c-grivtsova-alpha-method-weak-design
     relation: qualifies
-  - finding: research-hub:c-stress-correction-prerequisite-for-lucid-dreaming
-    relation: same
-    note_en: 'Same premise as the interview: stress hinders lucid awareness.'
-    note_ru: 'Та же посылка, что в интервью: стресс мешает осознанности.'
   notes_en: 'kind: stronger-than-study | documents (2): d-stress-kills-how-to-bring-the-brain-back-to-normal-life, d-you-have-match
     | strength: 2 documents; research claim direct | counter: f-stress-incons-no-medication-vs-comprehensive | links_research:
-    research-hub:c-alpha-eeg-audio-normalises-stress (explains); research-hub:c-grivtsova-alpha-method-weak-design (qualifies);
-    research-hub:c-stress-correction-prerequisite-for-lucid-dreaming (same) | record_status: stated | evidence_level: E0 |
-    theme: B'
+    research-hub:c-alpha-eeg-audio-normalises-stress (explains); research-hub:c-grivtsova-alpha-method-weak-design (qualifies)
+    | record_status: stated | evidence_level: E0 | theme: B'
   notes_ru: 'вид: статья сильнее исследования | документов (2): d-stress-kills-how-to-bring-the-brain-back-to-normal-life,
     d-you-have-match | сила: см. notes_en | против: f-stress-incons-no-medication-vs-comprehensive | связи с исследованиями:
-    research-hub:c-alpha-eeg-audio-normalises-stress (explains); research-hub:c-grivtsova-alpha-method-weak-design (qualifies);
-    research-hub:c-stress-correction-prerequisite-for-lucid-dreaming (same) | статус записи: stated | уровень доказательности:
-    E0 | тема: B'
+    research-hub:c-alpha-eeg-audio-normalises-stress (explains); research-hub:c-grivtsova-alpha-method-weak-design (qualifies)
+    | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds. Removed research-hub:c-stress-correction-prerequisite-for-lucid-dreaming (about lucid-dream induction, not
+      about how the method is retold). 'Effective' (Grivtsova) and 'contributed to relaxation' (Banchenko) are both without
+      data; catalog design facts (single centre, uncontrolled, 25 patients) match.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-grivtsova-method-attribution-drifts
@@ -1049,15 +1101,19 @@ claims:
   - finding: media-documents:f-match-tomsk-joint-study
     relation: explains
   notes_en: 'kind: drift | documents (2): d-stress-kills-how-to-bring-the-brain-back-to-normal-life, d-you-have-match | strength:
-    2 documents, direct | counter: none in the corpus | links_research: none | record_status: stated | evidence_level: E0
-    | theme: B'
+    2 documents, direct | counter: none in the corpus | links_research: none | record_status: open | evidence_level: E0 |
+    theme: B'
   notes_ru: 'вид: дрейф | документов (2): d-stress-kills-how-to-bring-the-brain-back-to-normal-life, d-you-have-match | сила:
-    см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
-    E0 | тема: B'
+    см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: open | уровень доказательности: E0
+    | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'A difference of emphasis, not a drift: both documents tie the method to the Tomsk centre of Grivtsova; a joint
+      study of Banchenko''s group with the Tomsk researchers and ''the centre''s own version'' are compatible. Narrower wording
+      that would hold: the 2024-10 interview credits a joint study of Banchenko''s group; the 2024-12 interview calls the
+      method the centre''s own version backed by 15 years of work.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-patent-mentions-unverified
@@ -1089,9 +1145,11 @@ claims:
     (same); research-hub:c-ecosystem-patents-applications-not-granted (qualifies) | статус записи: stated | уровень доказательности:
     E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds; Gorelik's passage is about monitoring systems he says were patented; application 327274 is correctly called
+      an application; no granted patent shown.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-asrp-self-presentation-shifts-over-time
@@ -1123,16 +1181,21 @@ claims:
     relation: same
   notes_en: 'kind: presentation-over-time | documents (6): d-dream-dictionary-21st-century-ai, d-you-have-match, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas,
     d-ot-temnoj-storony-sily-banchenko-interview, d-dubna-element-115-jinr-interview, d-innovating-at-blockjam-2025-interview-chang-cao
-    | strength: 6 documents, 2023-09 to 2025-12 | counter: none in the corpus | links_research: none | record_status: stated
+    | strength: 6 documents, 2023-09 to 2025-12 | counter: none in the corpus | links_research: none | record_status: open
     | evidence_level: E0 | theme: B'
   notes_ru: 'вид: подача во времени | документов (6): d-dream-dictionary-21st-century-ai, d-you-have-match, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas,
     d-ot-temnoj-storony-sily-banchenko-interview, d-dubna-element-115-jinr-interview, d-innovating-at-blockjam-2025-interview-chang-cao
-    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: open | уровень доказательности:
     E0 | тема: B'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'The ''shift with dates'' is confounded by genre and speaker: the 2023 pieces are explainers about methods and
+      products, the 2024-25 pieces are interviews and editorial notes; six findings from six documents do not show ASRP changing
+      how it presents itself. Narrower wording that would hold: six documents dated 2023-2025 present ASRP through different
+      things (methods and bot, markets and art, own media and classified archive, a blockchain event host); this is a dated
+      list, not a trend.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-official-science-blocks-topics
@@ -1166,14 +1229,19 @@ claims:
   notes_en: 'kind: recurring-idea | documents (3): d-ot-temnoj-storony-sily-banchenko-interview, d-dubna-element-115-jinr-interview,
     d-hyperbolic-fields-and-pyramids-of-giza | strength: 2 documents assert, 2 documents'' speakers do not confirm | counter:
     f-dub-lazar-question-declined, f-dub-no-practical-application, f-pavlov-ufo-skeptic | links_research: none | record_status:
-    stated | evidence_level: E0 | theme: C'
+    open | evidence_level: E0 | theme: C'
   notes_ru: 'вид: повторяющаяся идея | документов (3): d-ot-temnoj-storony-sily-banchenko-interview, d-dubna-element-115-jinr-interview,
     d-hyperbolic-fields-and-pyramids-of-giza | сила: см. notes_en | против: f-dub-lazar-question-declined, f-dub-no-practical-application,
-    f-pavlov-ufo-skeptic | связи с исследованиями: нет | статус записи: stated | уровень доказательности: E0 | тема: C'
+    f-pavlov-ufo-skeptic | связи с исследованиями: нет | статус записи: open | уровень доказательности: E0 | тема: C'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: '''The physicists ... do not confirm these readings'' is false for Pavlov on the civilization and time-device topics:
+      in his own interview he rates pyramids as devices for turning time, a gift from aliens, as extremely probable (see c-advanced-ancient-civilizations-hedged-vs-asserted).
+      Only the JINR speaker declining Lazar''s element 115 reading and Pavlov declining UFOs as time craft are carried. Narrower
+      wording that would hold: two 2025 pieces assert that official science or secrecy hides topics, on unnamed closed sources
+      or an unpublished ASRP speech examination; the JINR speaker does not confirm the element 115 reading.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-advanced-ancient-civilizations-hedged-vs-asserted
@@ -1206,14 +1274,20 @@ claims:
     relation: qualifies
   notes_en: 'kind: tension | documents (2): d-hyperbolic-fields-and-pyramids-of-giza, d-ot-temnoj-storony-sily-banchenko-interview
     | strength: 2 documents; one cites the other''s author | counter: f-pavlov-theory-incomplete, f-pavlov-ufo-skeptic | links_research:
-    none | record_status: stated | evidence_level: E0 | theme: C'
+    none | record_status: open | evidence_level: E0 | theme: C'
   notes_ru: 'вид: напряжение | документов (2): d-hyperbolic-fields-and-pyramids-of-giza, d-ot-temnoj-storony-sily-banchenko-interview
     | сила: см. notes_en | против: f-pavlov-theory-incomplete, f-pavlov-ufo-skeptic | связи с исследованиями: нет | статус
-    записи: stated | уровень доказательности: E0 | тема: C'
+    записи: open | уровень доказательности: E0 | тема: C'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Conflation. The Banshenko passage that cites geophysical reports (Dmitry Pavlov), Keka institute and Schmidt and
+      Frank says prehistoric civilizations could have existed; the ''established fact'' sentence about extraterrestrial civilizations
+      is a different passage with no cited source, and the corpus does not show that the Dmitry Pavlov of the passage is the
+      interviewee. Pavlov himself assumes the pyramids are alien devices, so ''hedged'' rests only on his unfinished-theory
+      and UFO remarks. Narrower wording that would hold: Pavlov calls his theory unfinished while Banshenko calls extraterrestrial
+      civilizations an established fact; two passages, no link between them is shown.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-hyperbolic-fields-from-one-author
@@ -1248,14 +1322,18 @@ claims:
     note_ru: Здесь единственный голос теории — её автор, а не независимый источник.
   notes_en: 'kind: basis | documents (2): d-hyperbolic-fields-and-pyramids-of-giza, d-ot-temnoj-storony-sily-banchenko-interview
     | strength: 2 documents; single originating source | counter: f-pavlov-lab-data-inconsistency | links_research: research-hub:c-hyperbolic-field-theory-supports-biological-effect
-    (undermines) | record_status: stated | evidence_level: E0 | theme: C'
+    (undermines) | record_status: open | evidence_level: E0 | theme: C'
   notes_ru: 'вид: опора | документов (2): d-hyperbolic-fields-and-pyramids-of-giza, d-ot-temnoj-storony-sily-banchenko-interview
     | сила: см. notes_en | против: f-pavlov-lab-data-inconsistency | связи с исследованиями: research-hub:c-hyperbolic-field-theory-supports-biological-effect
-    (undermines) | статус записи: stated | уровень доказательности: E0 | тема: C'
+    (undermines) | статус записи: open | уровень доказательности: E0 | тема: C'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: '''Everything the corpus says about hyperbolic fields'' generalises beyond the two documents named; other findings
+      tie dreams and ASRP.art finance to hyperbolic fields, and ''unpublished'' is not shown by any finding (Pavlov says only
+      that the theory is unfinished). Narrower wording that would hold: in the two documents that discuss hyperbolic fields
+      the theory rests on Pavlov''s work alone, and his interview says empirical data are still lacking.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-lazar-element-115-shared-frame
@@ -1290,9 +1368,12 @@ claims:
     | сила: см. notes_en | против: f-dub-single-atoms, f-dub-no-practical-application | связи с исследованиями: uap-reverse-engineering:p-archives-record-not-validate
     (qualifies) | статус записи: stated | уровень доказательности: E1 | тема: C'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds. The dark-side interview cites the Lazar interview for EG&G programmes; the Dubna note reads a speech shift
+      (pauses, lower intonation) after the Lazar question as indirect evidence, which the claim calls a restrained reply;
+      the JINR speaker's statements are carried; the UAP premise matches the catalog.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-electromagnetic-route-to-sleep-and-dreams
@@ -1326,15 +1407,20 @@ claims:
   notes_en: 'kind: recurring-idea | documents (4): d-gorelik-cybernetics-space-microflora, d-this-is-augmented-reality-ilya-blokhin,
     d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams, d-hyperbolic-fields-and-pyramids-of-giza | strength: 4 documents;
     counter inside one of them | counter: f-blokhin-ar-no-em-telepathy | links_research: research-hub:c-em-schumann-mechanism-is-hypothesis
-    (qualifies) | record_status: stated | evidence_level: E0 | theme: C'
+    (qualifies) | record_status: open | evidence_level: E0 | theme: C'
   notes_ru: 'вид: повторяющаяся идея | документов (4): d-gorelik-cybernetics-space-microflora, d-this-is-augmented-reality-ilya-blokhin,
     d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams, d-hyperbolic-fields-and-pyramids-of-giza | сила: см. notes_en
     | против: f-blokhin-ar-no-em-telepathy | связи с исследованиями: research-hub:c-em-schumann-mechanism-is-hypothesis (qualifies)
-    | статус записи: stated | уровень доказательности: E0 | тема: C'
+    | статус записи: open | уровень доказательности: E0 | тема: C'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: '''All as the speakers'' hypotheses'' is false for Gorelik, who calls the effect of external rhythms ''not a raw
+      hypothesis but a scientific conclusion''; Pavlov''s link of dreams to hyperbolic fields and Gorelik''s rhythm desynchronisation
+      are not ''physical resonance''. Narrower wording that would hold: Blokhin (geomagnetic influence, cellular glow) and
+      Saveliev (resonance in DNA) propose electromagnetic or resonance routes as hypotheses; Blokhin limits it; the research
+      hub calls the proposed channel for dream synchronisation untested.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-shared-dreams-reported-but-not-accepted
@@ -1368,9 +1454,11 @@ claims:
     f-gor-shared-dreams-not-understood, f-gor-stance-test-hypothesis-first, f-blokhin-ar-cell-model-not-testable-yet | связи
     с исследованиями: нет | статус записи: stated | уровень доказательности: E0 | тема: C'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds: four documents; Gorelik''s doubt and request for tests, Blokhin''s untestable model and the synchronisation
+      aim are all carried.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-what-a-dream-is-differs
@@ -1408,9 +1496,12 @@ claims:
     | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
     E0 | тема: C'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds as a list of different characterisations, which the claim says are not contradictions. Weak point: the speakers
+      answer different questions (status of the experience, organ, structure, personal lucid-dream world, an ethnographic
+      ontology reported by Karkotis), so ''one question'' is loose.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-castaneda-as-vocabulary
@@ -1434,9 +1525,11 @@ claims:
     | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
     E0 | тема: C'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds: the participant''s text names Castaneda for the assemblage point and the Emissary; the interviewer names
+      ''double position''; neither presents the books as evidence.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-guests-decline-the-questions-premises
@@ -1478,9 +1571,11 @@ claims:
     | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
     E0 | тема: D'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds: premises checked in the questions (e.g. the Raduga question says participants lost their abilities; he
+      answers about lost research years); eight documents.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-speakers-label-own-ideas-as-untested
@@ -1514,15 +1609,19 @@ claims:
   notes_en: 'kind: recurring-idea | documents (5): d-gorelik-cybernetics-space-microflora, d-this-is-augmented-reality-ilya-blokhin,
     d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams, d-hyperbolic-fields-and-pyramids-of-giza, d-ot-temnoj-storony-sily-banchenko-interview
     | strength: 4 documents hedge, 1 asserts | counter: f-dark-et-established-fact | links_research: none | record_status:
-    stated | evidence_level: E0 | theme: D'
+    open | evidence_level: E0 | theme: D'
   notes_ru: 'вид: повторяющаяся идея | документов (5): d-gorelik-cybernetics-space-microflora, d-this-is-augmented-reality-ilya-blokhin,
     d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams, d-hyperbolic-fields-and-pyramids-of-giza, d-ot-temnoj-storony-sily-banchenko-interview
-    | сила: см. notes_en | против: f-dark-et-established-fact | связи с исследованиями: нет | статус записи: stated | уровень
+    | сила: см. notes_en | против: f-dark-et-established-fact | связи с исследованиями: нет | статус записи: open | уровень
     доказательности: E0 | тема: D'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Gorelik''s two findings are a general call to test facts and hypotheses (about shared dreams), not marks on his
+      own claims; elsewhere he states the rhythm effect as proven. Holds for Blokhin, Saveliev and Pavlov. Narrower wording
+      that would hold: Blokhin, Saveliev and Pavlov mark limits of their own ideas; the 2025 Banshenko interview states an
+      unsourced claim as established fact.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-results-announced-not-shown
@@ -1551,16 +1650,19 @@ claims:
     relation: supports
   notes_en: 'kind: gap | documents (6): d-raduga-connect-dreams-and-reality, d-this-is-augmented-reality-ilya-blokhin, d-hyperbolic-fields-and-pyramids-of-giza,
     d-asrpart-awakening-of-art-dreams-soul-of-the-canvas, d-gorelik-cybernetics-space-microflora, d-you-have-match | strength:
-    6 documents, direct | counter: none in the corpus | links_research: none | record_status: stated | evidence_level: E0
-    | theme: D'
+    6 documents, direct | counter: none in the corpus | links_research: none | record_status: open | evidence_level: E0 |
+    theme: D'
   notes_ru: 'вид: пробел | документов (6): d-raduga-connect-dreams-and-reality, d-this-is-augmented-reality-ilya-blokhin,
     d-hyperbolic-fields-and-pyramids-of-giza, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas, d-gorelik-cybernetics-space-microflora,
-    d-you-have-match | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated |
-    уровень доказательности: E0 | тема: D'
+    d-you-have-match | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: open | уровень
+    доказательности: E0 | тема: D'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'The clock results are not carried: f-pavlov-quartz-clocks is not a member (the text gives about 800 impact observations,
+      which is not shown to lack a protocol by any listed finding). Other parts hold. Narrower wording that would hold: drop
+      the clock results, or add f-pavlov-quartz-clocks as a member.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-studies-show-without-naming-the-study
@@ -1594,16 +1696,20 @@ claims:
   notes_en: 'kind: gap | documents (7): d-lucid-dreams-neurophysiological-research-methods, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness,
     d-stress-kills-how-to-bring-the-brain-back-to-normal-life, d-raduga-connect-dreams-and-reality, d-ibn-al-haytham-book-of-experiments-lucid-dreams,
     d-gorelik-cybernetics-space-microflora, d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams | strength: 7+ documents;
-    counted from sources with attribution implicit | counter: none in the corpus | links_research: none | record_status: stated
+    counted from sources with attribution implicit | counter: none in the corpus | links_research: none | record_status: open
     | evidence_level: E0 | theme: D'
   notes_ru: 'вид: пробел | документов (7): d-lucid-dreams-neurophysiological-research-methods, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness,
     d-stress-kills-how-to-bring-the-brain-back-to-normal-life, d-raduga-connect-dreams-and-reality, d-ibn-al-haytham-book-of-experiments-lucid-dreams,
     d-gorelik-cybernetics-space-microflora, d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams | сила: см. notes_en
-    | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности: E0 | тема: D'
+    | против: в корпусе нет | связи с исследованиями: нет | статус записи: open | уровень доказательности: E0 | тема: D'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Only five documents appeal to unnamed studies (neurophysiology explainer, gadget survey, Grivtsova''s EEG studies,
+      Gorelik, Saveliev). The alpha ''it is known'', the doubling of papers and 88% figure, and Al-Hazen as a starting point
+      are bare assertions, not ''studies show''. Narrower wording that would hold: five documents rest key statements on unnamed
+      studies; further documents give figures with no source.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-explainer-cluster-cites-itself
@@ -1627,21 +1733,18 @@ claims:
     relation: same
   - finding: media-documents:f-arist-refers-ai-dream-article
     relation: same
-  - finding: media-documents:f-gor-editor-dorokhov-interview
-    relation: supports
-    note_en: An interview also cites an earlier ASRP.media interview.
-    note_ru: Интервью тоже ссылается на более раннее интервью ASRP.media.
-  notes_en: 'kind: basis | documents (4): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea, d-the-history-of-lucid-dreaming-research-from-ancient-cultures,
-    d-aristotle-dreams-perspective, d-gorelik-cybernetics-space-microflora | strength: 5 documents carry the pointers; 16
-    media-article source records | counter: none in the corpus | links_research: none | record_status: stated | evidence_level:
-    E0 | theme: D'
-  notes_ru: 'вид: опора | документов (4): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea, d-the-history-of-lucid-dreaming-research-from-ancient-cultures,
-    d-aristotle-dreams-perspective, d-gorelik-cybernetics-space-microflora | сила: см. notes_en | против: в корпусе нет |
-    связи с исследованиями: нет | статус записи: stated | уровень доказательности: E0 | тема: D'
+  notes_en: 'kind: basis | documents (3): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea, d-the-history-of-lucid-dreaming-research-from-ancient-cultures,
+    d-aristotle-dreams-perspective | strength: 3 documents carry the pointers; 16 media-article source records | counter:
+    none in the corpus | links_research: none | record_status: stated | evidence_level: E0 | theme: D'
+  notes_ru: 'вид: опора | документов (3): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea, d-the-history-of-lucid-dreaming-research-from-ancient-cultures,
+    d-aristotle-dreams-perspective | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи:
+    stated | уровень доказательности: E0 | тема: D'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds after removing f-gor-editor-dorokhov-interview (a Gorelik interview, not an explainer); pointer sentences
+      checked in the text; explainer dates 2023-09-11 to 2023-09-27 are correct. Count 4 to 3 documents.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-history-pieces-name-figures-not-passages
@@ -1669,9 +1772,10 @@ claims:
     d-the-history-of-lucid-dreaming-research-from-ancient-cultures, d-stephen-laberge-leading-researcher | сила: см. notes_en
     | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности: E1 | тема: D'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds: no block quotation, edition or historian cited in the four texts (checked).'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-texts-contradict-themselves
@@ -1711,9 +1815,11 @@ claims:
     | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
     E0 | тема: D'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: 'Holds: internal inconsistencies are recorded with both quotes in six documents; the Dubna case is a ''155th''
+      slip, an inconsistency, not a stance.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-blockjam-pair-same-pitch
@@ -1737,15 +1843,19 @@ claims:
   - finding: media-documents:f-chang-real-problems
     relation: same
   notes_en: 'kind: recurring-idea | documents (2): d-innovating-at-blockjam-2025-interview-chang-cao, d-innovating-at-blockjam-2025-interview-siamon-piazolo
-    | strength: 2 documents (a series), direct | counter: none in the corpus | links_research: none | record_status: stated
+    | strength: 2 documents (a series), direct | counter: none in the corpus | links_research: none | record_status: open
     | evidence_level: E0 | theme: D'
   notes_ru: 'вид: повторяющаяся идея | документов (2): d-innovating-at-blockjam-2025-interview-chang-cao, d-innovating-at-blockjam-2025-interview-siamon-piazolo
-    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: stated | уровень доказательности:
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: нет | статус записи: open | уровень доказательности:
     E0 | тема: D'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: '''The only pieces outside dreams and consciousness'' is false: the Dubna element 115 interview and the hyperbolic-fields
+      interview are also outside; ''nearly the same words'' is not shown (five days is ''2 or 3 days'' versus ''24 or 48 hours'');
+      ''networking'' is carried by no finding. Narrower wording that would hold: both BlockJam interviews say the event lasts
+      five days and exists to bring users to the Theta ecosystem; one names a post-event incubator, the other real-life problems.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-health-claims-without-evidence
@@ -1777,8 +1887,11 @@ claims:
     см. notes_en | против: f-schredl-substances-food-inconclusive | связи с исследованиями: нет | статус записи: stated |
     уровень доказательности: E0 | тема: D'
   verification:
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0702
+    verified_at: '2026-12-09'
+    notes: Holds. The anonymous case examples are in the stress interview (Examples 1-6) and are recorded in separate findings
+      (f-stress-example-*) that are not listed as members; the writer should add them. Schredl's inconclusive-data statement
+      is carried.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
