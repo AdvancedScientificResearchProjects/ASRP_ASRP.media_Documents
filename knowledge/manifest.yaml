@@ -1,0 +1,23 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+type: content-hub
+counts:
+  documents: 29
+  findings: 1109
+  sources: 226
+  sources_before_dedup: 228
+  sources_identified: 171
+  core: 231
+  runs: 26
+  record_status_proven: 657
+  record_status_stated: 378
+  record_status_open: 74
+  record_status_refuted: 0
+assembled:
+  at: '2026-12-09'
+  by: agent:2026-12-09:assemble
+  tool: run/assemble.py
+not_extracted: []
+source_aliases: {}
+notes_en: null
+notes_ru: null

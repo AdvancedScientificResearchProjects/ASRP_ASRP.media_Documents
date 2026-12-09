@@ -1,0 +1,1236 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-dorokhov-shared-dream-observed
+  claim_en: Vladimir Dorokhov says that while building a store in the Kirov region he heard two sleeping workmates talk to
+    each other in their sleep about carrying a stretcher, and concluded they were having a shared dream.
+  claim_ru: Владимир Дорохов говорит, что во время строительства магазина в Кировской области слышал, как двое спящих товарищей
+    разговаривали друг с другом во сне о переноске носилок, и заключил, что у них был общий сон.
+  type: personal-account
+  polarity: null
+  scope_en: One uncontrolled observation by the speaker in his youth; content of the dreams was not verified, and the interviewer's
+    question says it could not be checked whether the dreams were the same.
+  scope_ru: Одно неконтролируемое наблюдение говорящего в молодости; содержание снов не проверялось, а вопрос интервьюера
+    признаёт, что нельзя проверить, был ли сон одним и тем же.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
+    quote: It was clear that they were having a shared dream related to this work. I saw it with my own eyes and realized
+      that they were actually talking to each other in their dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-sleep-talk-lines
+  claim_en: Dorokhov says that one sleeper said 'Raise the stretcher higher' and the other answered that he would do it in
+    a moment and the first could lower it.
+  claim_ru: Дорохов говорит, что один спящий сказал «Подними носилки выше», а другой ответил, что сейчас сделает и первый
+    сможет опускать.
+  type: personal-account
+  polarity: null
+  scope_en: Recalled from memory of an event from the speaker's youth; no recording.
+  scope_ru: Воспроизведено по памяти о событии из молодости говорящего; записи нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
+    quote: One said, 'Raise the stretcher higher,' and the other replied, 'Just wait, I'll do it in a moment, and you can
+      lower it.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-interviewer-unverified-same-dream
+  claim_en: The interviewer's question states that it could not be verified whether the two workers had the same dream or
+    different ones.
+  claim_ru: В вопросе интервьюера сказано, что нельзя было проверить, видели ли двое рабочих один сон или разные.
+  type: opinion
+  polarity: negative
+  scope_en: Statement in the interviewer's question, an editor's framing that limits the shared-dream story.
+  scope_ru: Утверждение в вопросе интервьюера, редакторская рамка, ограничивающая рассказ об общем сне.
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:3
+    quote: You couldn't verify if they were having the same dream or different ones
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-story-shaped-topic
+  claim_en: Dorokhov says that he remembered the shared dream vividly and, when a graduate student wanted to study lucid dreams,
+    proposed a topic on dialogue during lucid dreams.
+  claim_ru: Дорохов говорит, что ярко запомнил общий сон и, когда аспирант заинтересовался осознанными снами, предложил тему
+    о диалоге во время осознанных снов.
+  type: personal-account
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
+    quote: I suggested a topic related to dialogue during lucid dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-replication-intent
+  claim_en: Dorokhov says that when the graduate student came, he suggested trying to replicate the engineer's experiments.
+  claim_ru: Дорохов говорит, что когда пришёл аспирант, он предложил попробовать повторить опыты инженера.
+  type: personal-account
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
+    quote: When Alexander Mironov came, I suggested trying to replicate this.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-lucid-dreams-dubious
+  claim_en: Dorokhov says that lucid dreaming was in a dubious state in Russian science at the time, many did not believe
+    the phenomenon exists, and the academic council saw it as pseudoscience.
+  claim_ru: Дорохов говорит, что осознанные сны тогда считались в российской науке сомнительными, многие не верили в существование
+    явления, а учёный совет видел в них псевдонауку.
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
+    quote: the topic of lucid dreams was still in a dubious state back then; many did not believe in the existence of this
+      phenomenon.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-attitude-changing
+  claim_en: Dorokhov says that the situation is changing now, but that seven years earlier his academic council did not want
+    to support the topic.
+  claim_ru: Дорохов говорит, что ситуация сейчас меняется, но семь лет назад его учёный совет не хотел поддерживать тему.
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
+    quote: The situation is changing now, but seven years ago, our academic council did not want to support it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-balaban-witness
+  claim_en: Dorokhov says that the institute director and council chairman, Pavel Balaban, had witnessed the same shared dream,
+    and that after Dorokhov told him the council voted in favour.
+  claim_ru: Дорохов говорит, что директор института и председатель совета Павел Балабан был свидетелем того же общего сна,
+    и после обращения Дорохова совет проголосовал «за».
+  type: personal-account
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: open
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
+    quote: He happened to witness the shared dream I told you about.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Quote only says the director witnessed the shared dream; the claim also asserts that after being told the council
+      voted in favour, which the quote does not state (merged claim).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-first-official-recognition
+  claim_en: Dorokhov says that in his belief this was the first official recognition of the phenomenon of lucid dreams in
+    his country, and that a dissertation on them was officially approved at the academic level for the first time.
+  claim_ru: Дорохов говорит, что, по его убеждению, это было первое официальное признание феномена осознанных снов в его стране,
+    а диссертационная тема об их исследовании впервые утверждена на академическом уровне.
+  type: opinion
+  polarity: null
+  scope_en: Speaker's belief ('I believe'); no document of the decision is shown.
+  scope_ru: Убеждение говорящего («я считаю»); документа о решении не приведено.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
+    quote: In fact, in our country, I believe it was the first official recognition of the phenomenon of lucid dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative or opinion; the record would be wrong only if the article text did not attribute this
+    statement to the speaker.
+  falsifiable_by_ru: Нет - оценочное суждение; запись была бы неверна, только если бы текст статьи не приписывал это высказывание
+    говорящему.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-dissertation-approved
+  claim_en: Dorokhov says that the dissertation topic on lucid dream research was officially approved at the academic level.
+  claim_ru: Дорохов говорит, что тема диссертации об исследовании осознанных снов была официально утверждена на академическом
+    уровне.
+  type: personal-account
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
+    quote: the topic of the dissertation on their research was officially approved at the academic level for the first time
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-experienced-dreamer-found
+  claim_en: Dorokhov says that the team found one highly experienced dreamer with exceptional skills who designed devices
+    for recording eye movements, sounds and EEG and helped build the equipment for dialogue experiments.
+  claim_ru: Дорохов говорит, что команда нашла одного очень опытного сновидца с исключительными навыками, который сконструировал
+    устройства для записи движений глаз, звуков и ЭЭГ и помог создать оборудование для экспериментов с диалогом.
+  type: personal-account
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
+    quote: We faced the challenge of finding experienced dreamers who could quickly enter a state of lucid dreaming. Fortunately,
+      we found such a person – a highly experienced dreamer with exceptional skills.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-lab-then-internet
+  claim_en: Dorokhov says that part of the research was done in the institute's laboratory, after which the subject and experimenter
+    established a connection over the internet and most experiments ran at home.
+  claim_ru: Дорохов говорит, что часть исследования проводилась в лаборатории института, затем испытуемый и экспериментатор
+    установили связь через интернет, и большинство опытов шло в домашних условиях.
+  type: observation
+  polarity: null
+  scope_en: Description of the speaker's own study set-up; no protocol, counts or data shown.
+  scope_ru: Описание организации собственного исследования; протокола, чисел и данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
+    quote: Part of the research was conducted in laboratory conditions at our institute. Subsequently, the test subject and
+      the experimenter successfully established a connection over the internet.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-home-easier-lucid
+  claim_en: Dorokhov says that home settings greatly facilitated the experiments and made entering lucid dreams easier.
+  claim_ru: Дорохов говорит, что домашние условия сильно облегчили эксперименты и вход в осознанные сны.
+  type: observation
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
+    quote: Most of the experiments were then carried out in home settings, which greatly facilitated their execution and allowed
+      for easier entry into lucid dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-single-participant
+  claim_en: Dorokhov says that the team ran a considerable number of experiments with one experienced dreamer and could not
+    find another person of similar expertise, so the results come from a single participant.
+  claim_ru: Дорохов говорит, что команда провела немало экспериментов с одним опытным сновидцем и не нашла другого человека
+    такого уровня, поэтому результаты получены на одном участнике.
+  type: observation
+  polarity: negative
+  scope_en: 'Self-stated limit: a single participant across many sessions; number of sessions not given.'
+  scope_ru: 'Самоограничение: один участник во многих сеансах; число сеансов не названо.'
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
+    quote: Unfortunately, we were unable to find another individual with a similar level of expertise.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-russian-journal-article
+  claim_en: Dorokhov says that the team wrote and published a Russian-journal article based on results from this single participant
+    across numerous experiments.
+  claim_ru: Дорохов говорит, что команда написала и опубликовала статью в российском журнале по результатам, полученным на
+    этом одном участнике в многочисленных экспериментах.
+  type: observation
+  polarity: null
+  scope_en: The article reports a publication but names neither journal nor year here; the interviewer's question cites it
+    by footnote [7].
+  scope_ru: Статья сообщает о публикации, не называя журнал и год; вопрос интервьюера ссылается на неё сноской [7].
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: dorokhov-russian-article
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
+    quote: Based on the results obtained from this single participant across numerous experiments, we wrote and published
+      an article in a Russian journal.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-joint-article-invitation
+  claim_en: Dorokhov says that after an English-language article was submitted to a Western journal, the editor invited the
+    team to join a large joint publication with four laboratories from several countries running similar experiments.
+  claim_ru: Дорохов говорит, что после подачи англоязычной статьи в западный журнал редактор предложил команде участвовать
+    в большой совместной публикации четырёх лабораторий из разных стран, проводивших похожие эксперименты.
+  type: observation
+  polarity: null
+  scope_en: Speaker's account of an editorial proposal; the joint paper is not cited by reference.
+  scope_ru: Рассказ говорящего о редакторском предложении; совместная статья не приведена по ссылке.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: joint-four-lab-publication
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
+    quote: The editor proposed that we participate in a large joint publication involving four laboratories from different
+      countries, including the United States, France, and Germany, which were conducting similar experiments.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-portion-removed
+  claim_en: Dorokhov says that his team's portion was removed and the joint article was published without them, though a preliminary
+    version with their results [7] still exists.
+  claim_ru: Дорохов говорит, что часть его команды была удалена и совместная статья вышла без них, но предварительная версия
+    с их результатами [7] сохранилась.
+  type: personal-account
+  polarity: negative
+  scope_en: Speaker's account; the editorial side is not heard and the reason is given as failure to provide original materials.
+  scope_ru: Рассказ говорящего; позиция редакции не приведена, причина названа как непредставление исходных материалов.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
+    quote: Unfortunately, our portion was removed from the article, and it was published without our participation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-original-materials-required
+  claim_en: Dorokhov says that during editing the team was required to provide original materials, and that this was not accomplished.
+  claim_ru: Дорохов говорит, что при редактировании у команды потребовали исходные материалы и это не было выполнено.
+  type: personal-account
+  polarity: negative
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
+    quote: During the editing process, we were required to provide original materials, but due to health problems on our end,
+      this was not accomplished.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-most-comprehensive
+  claim_en: Dorokhov says that in his opinion his team's results were the most comprehensive among those in the planned joint
+    publication.
+  claim_ru: Дорохов говорит, что, по его мнению, результаты его команды были наиболее полными среди результатов планировавшейся
+    совместной публикации.
+  type: opinion
+  polarity: null
+  scope_en: Self-assessment, no comparison shown; the other labs' results are not reported in the text.
+  scope_ru: Самооценка без сравнения; результаты других лабораторий в тексте не приведены.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
+    quote: which, in my opinion, were the most comprehensive
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Quote says only that the results were "the most comprehensive" in his opinion; "among those in the planned joint
+      publication" (the comparison set) is inferred, the text does not name it.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-interviewer-world-news
+  claim_en: The interviewer's question states that the world recently buzzed with news that scientists established a connection
+    with a sleeping subject in lucid dreaming and exchanged data with them, and that the Russian publication [7] appeared
+    only as a separate article in Russia.
+  claim_ru: В вопросе интервьюера сказано, что недавно мир обсуждал новость об установлении связи учёных со спящим в осознанном
+    сне и обмене данными, а российская публикация [7] вышла только отдельной статьёй в России.
+  type: review-statement
+  polarity: null
+  scope_en: Editor's framing; the news item is not named or cited in the text.
+  scope_ru: Редакторская рамка; сообщение не названо и не процитировано в тексте.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: joint-four-lab-publication
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:17
+    quote: the world was buzzing with news that scientists managed to establish a connection with a sleeping subject in a
+      state of lucid dreaming and exchange data with them.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-dialogue-objective-study
+  claim_en: Dorokhov says that research on dialogue during dreams gives an opportunity to study objectively what happens in
+    a dream, which dream research otherwise cannot do because it relies on subjective accounts given after waking.
+  claim_ru: Дорохов говорит, что исследования диалога во сне дают возможность объективно изучать происходящее во сне, чего
+    иначе нельзя из-за опоры на субъективные отчёты после пробуждения.
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
+    quote: I believe that research involving dialogue during dreams actually provides the opportunity to objectively study
+      what happens in a dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim adds that dream research otherwise cannot study dreams objectively; the quote says only that dialogue gives
+      a chance to study objectively and that reports are subjective - "otherwise cannot" is inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-dream-reports-subjective
+  claim_en: 'Dorokhov says that dream research is complicated because it relies on subjective accounts: after waking a person
+    describes what they saw, so everything is based on words.'
+  claim_ru: 'Дорохов говорит, что исследование снов сложно тем, что опирается на субъективные отчёты: проснувшись, человек
+    описывает увиденное, и всё строится на словах.'
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
+    quote: The complexity of dream research lies in the fact that it relies on subjective accounts.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-enter-dream-influence
+  claim_en: Dorokhov says that through dialogue with a sleeper one can enter the dream, receive responses from the dreamer
+    and even influence them, which he calls an entirely different level of dream research.
+  claim_ru: Дорохов говорит, что через диалог со спящим можно войти в сон, получать ответы сновидца и даже влиять на него,
+    и называет это совсем другим уровнем исследования снов.
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
+    quote: With dialogue with a sleeping person, one can enter the dream and receive responses from the dreamer, even influence
+      them.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative or opinion; the record would be wrong only if the article text did not attribute this
+    statement to the speaker.
+  falsifiable_by_ru: Нет - оценочное суждение; запись была бы неверна, только если бы текст статьи не приписывал это высказывание
+    говорящему.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-dreams-altered-states
+  claim_en: Dorokhov says that his laboratory considers dreams to be altered states of consciousness.
+  claim_ru: Дорохов говорит, что его лаборатория считает сны изменёнными состояниями сознания.
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
+    quote: We consider dreams to be altered states of consciousness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-lab-consciousness-mechanisms
+  claim_en: Dorokhov says that his laboratory studies the neurophysiological mechanisms of consciousness, with a model of
+    consciousness on awakening and in the transition from sleep to wakefulness.
+  claim_ru: Дорохов говорит, что его лаборатория изучает нейрофизиологические механизмы сознания и имеет модель изучения сознания
+    при пробуждении и переходе от сна к бодрствованию.
+  type: personal-account
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
+    quote: Our laboratory is focused on researching the neurophysiological mechanisms of consciousness, and we have a model
+      for studying consciousness upon awakening
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-dialogue-powerful-tool
+  claim_en: Dorokhov says that the possibility of dialogue with a dreamer is a powerful tool for investigating the neurophysiological
+    mechanisms of consciousness.
+  claim_ru: Дорохов говорит, что возможность диалога со сновидцем это мощный инструмент для исследования нейрофизиологических
+    механизмов сознания.
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
+    quote: The possibility of such dialogue is indeed a powerful tool for investigating the neurophysiological mechanisms
+      of consciousness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative or opinion; the record would be wrong only if the article text did not attribute this
+    statement to the speaker.
+  falsifiable_by_ru: Нет - оценочное суждение; запись была бы неверна, только если бы текст статьи не приписывал это высказывание
+    говорящему.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-no-experienced-dreamers
+  claim_en: Dorokhov says that the main obstacle is finding experienced dreamers and experimenters with psychological or physiological
+    training who can work with equipment and are highly motivated, and that his lab currently has no such people.
+  claim_ru: Дорохов говорит, что главная трудность это поиск опытных сновидцев и экспериментаторов с психологическим или физиологическим
+    образованием, умеющих работать с аппаратурой и мотивированных, и что в его лаборатории сейчас таких людей нет.
+  type: opinion
+  polarity: negative
+  scope_en: Self-stated limit of the speaker's laboratory capacity.
+  scope_ru: Самоограничение возможностей лаборатории говорящего.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: dorokhov-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
+    quote: Currently, we do not have such individuals. We are actively looking for people interested in pursuing research
+      in this direction.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative or opinion; the record would be wrong only if the article text did not attribute this
+    statement to the speaker.
+  falsifiable_by_ru: Нет - оценочное суждение; запись была бы неверна, только если бы текст статьи не приписывал это высказывание
+    говорящему.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-dorokhov-question-greatest-achievement-answer
+  claim_en: Asked for the greatest achievement and the groundbreaking primary work in the field, Dorokhov names no specific
+    publication or result and instead describes the potential of dialogue with sleepers.
+  claim_ru: На вопрос о главном достижении и прорывной первичной работе в области Дорохов не называет конкретной публикации
+    или результата и вместо этого описывает возможности диалога со спящими.
+  type: observation
+  polarity: negative
+  scope_en: 'Observation about the structure of the interview: no work is named in answer to the question at line 31.'
+  scope_ru: 'Наблюдение о структуре интервью: на вопрос из строки 31 работа не названа.'
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
+    quote: I believe that research involving dialogue during dreams actually provides the opportunity to objectively study
+      what happens in a dream.
+    relation: supports
+  - source: self
+    locator: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:31
+    quote: Which primary scientific work would you highlight as groundbreaking in this area?
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim is an absence (no publication named) that no quote states; it is inferred by the writer, and the voice
+      is mixed (question by editor, answer by speaker).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301

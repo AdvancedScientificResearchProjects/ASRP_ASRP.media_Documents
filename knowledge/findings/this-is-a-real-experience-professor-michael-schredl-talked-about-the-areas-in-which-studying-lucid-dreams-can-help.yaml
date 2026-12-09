@@ -1,0 +1,772 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-schredl-dream-definition
+  claim_en: Michael Schredl says that he defines dreams as a subjective experience that occurs during sleep.
+  claim_ru: Михаэль Шредль говорит, что определяет сны как субъективный опыт, возникающий во время сна.
+  type: definition
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:7
+    quote: I define dreams as a subjective experience that occurs during sleep.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+- id: f-schredl-consciousness-never-stops
+  claim_en: Schredl says that consciousness, which is based on the brain, never ceases its activity, just as the brain does
+    not.
+  claim_ru: Шредль говорит, что сознание, основанное на мозге, никогда не прекращает активности, как и сам мозг.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:7
+    quote: Consciousness, which is based on the brain, never ceases its activity - just like the brain.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+- id: f-schredl-dreams-mix-waking-life
+  claim_en: Schredl says that dreams are filled with a creative mix of things that happened in waking life.
+  claim_ru: Шредль говорит, что сны наполнены творческой смесью событий бодрствования.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: schredl-literature-implicit
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:7
+    quote: Dreams are filled with a creative mix of things that have happened in our waking life.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+- id: f-schredl-rare-waking-activities-absent
+  claim_en: Schredl says that some waking activities, such as reading a book or sitting for hours in a waiting room, are very
+    rare in dreams, and that dreams are more action-packed.
+  claim_ru: Шредль говорит, что некоторые занятия бодрствования, например чтение книги или многочасовое ожидание в приёмной,
+    во сне встречаются очень редко, а сны насыщеннее действием.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: schredl-literature-implicit
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:7
+    quote: Some things, however, are very rare, such as reading a book or sitting for hours in a waiting room. Dreams are
+      more action-packed.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+- id: f-schredl-dreams-creative-flying
+  claim_en: 'Schredl says that dreams are highly creative: the dreamer can dream of things never experienced, such as flying.'
+  claim_ru: 'Шредль говорит, что сны очень творческие: можно видеть то, чего никогда не переживал, например полёт.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:7
+    quote: Moreover, dreams are highly creative; we can dream of things we have never experienced, like flying.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+- id: f-schredl-not-separate-reality
+  claim_en: Schredl says that, as a psychologist, he does not think dreaming is a separate reality.
+  claim_ru: Шредль говорит, что как психолог он не считает сон отдельной реальностью.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:7
+    quote: As a psychologist, I don't think it's a separate reality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    opinion itself is not an empirical claim.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемого; само мнение не является
+    эмпирическим утверждением.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-schredl-dream-is-real-experience
+  claim_en: Schredl says that a dream must still be regarded as a real experience, because the dreamer almost always believes
+    they are awake and experiences the dream actions as in waking life.
+  claim_ru: 'Шредль говорит, что сон нужно считать реальным переживанием: сновидец почти всегда думает, что бодрствует, и
+    переживает действия во сне как наяву.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:7
+    quote: But we must not forget that it is a real experience, as the dreamer almost always thinks they are awake, and the
+      actions in the dream are experienced just like in waking life, even if strange things happen.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    opinion itself is not an empirical claim.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемого; само мнение не является
+    эмпирическим утверждением.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-schredl-lucid-definition
+  claim_en: Schredl says that a lucid dream is a special form of dreaming in which the dreamer is aware that they are dreaming.
+  claim_ru: Шредль говорит, что осознанный сон это особая форма сновидения, в которой сновидец осознаёт, что спит и видит
+    сон.
+  type: definition
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:15
+    quote: A lucid dream is a special form of dreaming in which the dreamer is aware that they are dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+- id: f-schredl-lucid-rare-people-try
+  claim_en: Schredl says that lucid dreams are very rare and that many people therefore try to increase their number.
+  claim_ru: Шредль говорит, что осознанные сны очень редки, поэтому многие стараются увеличить их число.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: schredl-literature-implicit
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:15
+    quote: Many people try to increase the number of lucid dreams they have because they are very rare.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+- id: f-schredl-substances-food-inconclusive
+  claim_en: Schredl says that scientific data on the influence of substances and types of food on lucid dreaming is inconclusive,
+    so he makes no recommendations; he does not endorse the interviewer's premise of a pharmacology or food market for lucid
+    dreaming.
+  claim_ru: Шредль говорит, что научные данные о влиянии веществ и видов пищи на осознанные сны неубедительны, поэтому рекомендаций
+    у него нет; он не поддерживает предпосылку интервьюера о фармакологии или меню для осознанных снов.
+  type: review-statement
+  polarity: negative
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  evidence:
+  - source: schredl-literature-implicit
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:15
+    quote: However, scientific data on the influence of substances and types of food on lucid dreaming is inconclusive, so
+      I have no recommendations in that regard.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    opinion itself is not an empirical claim.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемого; само мнение не является
+    эмпирическим утверждением.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-schredl-dream-study-consciousness
+  claim_en: Schredl says that studying dreams can help to understand how consciousness works and that this is fundamental
+    science.
+  claim_ru: Шредль говорит, что изучение снов помогает понять, как работает сознание, и что это фундаментальная наука.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:25
+    quote: Studying dreams can help us understand how consciousness works - it is a fundamental science.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    opinion itself is not an empirical claim.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемого; само мнение не является
+    эмпирическим утверждением.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-schredl-dream-study-clinical
+  claim_en: Schredl says that, as clinical science, studying dreams helps to understand how intensely waking life affects
+    a person, especially when dreams have become bad with frequent nightmares.
+  claim_ru: Шредль говорит, что в клинической науке изучение снов помогает понять, насколько сильно бодрствование влияет на
+    человека, особенно при частых кошмарах.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:25
+    quote: As part of clinical science, studying dreams helps us understand how intensely waking life affects a person, especially
+      if dreams have become 'bad' with frequent nightmares.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    opinion itself is not an empirical claim.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемого; само мнение не является
+    эмпирическим утверждением.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-schredl-nightmare-methods-effective
+  claim_en: 'Schredl says that very effective methods against bad dreams and nightmares have been developed, which likely
+    have a positive impact on wakefulness (hedged: ''likely''; no data given).'
+  claim_ru: Шредль говорит, что созданы очень эффективные методы борьбы с плохими снами и кошмарами, которые, вероятно, положительно
+    влияют на бодрствование (осторожная формулировка, данных нет).
+  type: review-statement
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: literature-review
+  evidence:
+  - source: self
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:25
+    quote: We have developed very effective methods to combat bad dreams and nightmares, which likely have a positive impact
+      on wakefulness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+- id: f-schredl-realtime-dialogue-significance
+  claim_en: Schredl names 'Real-time dialogue between experimenters and dreamers during REM sleep' as a key work in fundamental
+    dream research and says it shows the possibilities of dream consciousness and the dreaming brain and gives a completely
+    new understanding of dreaming.
+  claim_ru: Шредль называет «Real-time dialogue between experimenters and dreamers during REM sleep» ключевой работой фундаментальных
+    исследований снов и говорит, что она показывает возможности сознания во сне и работы мозга и даёт совершенно новое понимание
+    сновидения.
+  type: review-statement
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: konkoly-2021-realtime-dialogue
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:26
+    quote: This is a completely new understanding of the state of dreaming.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: schredl-interview-2023
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    opinion itself is not an empirical claim.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемого; само мнение не является
+    эмпирическим утверждением.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+- id: f-schredl-realtime-dialogue-method
+  claim_en: The article retells that in the real-time dialogue study scientists established a two-way connection with people
+    during lucid dreaming; participants solved simple maths problems and yes-no questions and answered in real time with voluntary
+    eye movements or facial muscle signals. (Whether this retelling is Schredl's or the editor's is not marked in the text.)
+  claim_ru: 'Статья пересказывает, что в исследовании диалога в реальном времени учёные установили двустороннюю связь с людьми
+    во время осознанного сна; участники решали простые математические задачи и отвечали на да-нет вопросы, отвечая в реальном
+    времени произвольными движениями глаз или сигналами лицевых мышц. (В тексте не отмечено, кому принадлежит пересказ: Шредлю
+    или редактору.)'
+  type: method
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: konkoly-2021-realtime-dialogue
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:28
+    quote: At the same time, dreamers provided real-time responses using voluntary eye movements or facial muscle signals.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: editor
+- id: f-schredl-lueth-key-clinical-work
+  claim_en: Schredl names the study by Lüth, Schmitt and Schredl on one-session telephone counselling with image rehearsal
+    therapy (Somnologie 25(3), 2021) as the second key work, a clinical one; he is a co-author of it.
+  claim_ru: Шредль называет исследование Лют, Шмитт и Шредль об односеансовом телефонном консультировании с репетицией образов
+    (Somnologie 25(3), 2021) вторым ключевым трудом, клиническим; он его соавтор.
+  type: review-statement
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lueth-2021-nightmares-phone
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:30
+    quote: 'The second key work is the clinical study by Lüth, K., Schmitt, J., & Schredl, M. "Victory over nightmares over
+      the phone: counseling in one session using image rehearsal therapy" Somnologie, 25(3), 197-204 (2021).'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Line 30 is outside the interviewee's quoted answer, so the text does not show that Schredl (rather than the editor)
+      names the study as the second key work; the claim also merges this with the inference that the interviewee is the co-author
+      Schredl, M., which the text does not state.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: editor
+- id: f-schredl-lueth-30-minutes-relief
+  claim_en: The article retells that researchers found a 30-minute intervention session may be sufficient for significant
+    relief from nightmares (stated as 'may be sufficient'; no sample or effect size given).
+  claim_ru: 'Статья пересказывает, что исследователи нашли: 30-минутной сессии может быть достаточно для значительного облегчения
+    кошмаров (формулировка «может быть достаточно»; выборка и размер эффекта не приведены).'
+  type: causal
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lueth-2021-nightmares-phone
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:32
+    quote: Researchers have found that a 30-minute intervention session may be sufficient to achieve significant relief from
+      nightmares.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: editor
+  falsifiable_by_en: A controlled trial of one 30-minute imagery rehearsal session that shows no meaningful reduction of nightmare
+    frequency against a waiting-list or no-treatment control.
+  falsifiable_by_ru: Контролируемое испытание одного 30-минутного сеанса терапии репетиции образов, не показывающее заметного
+    снижения частоты кошмаров по сравнению с контролем.
+  alternatives_en:
+  - Spontaneous remission or regression to the mean of nightmare frequency
+  - Expectation and attention effects of the call
+  - Self-selected motivated participants
+  alternatives_ru:
+  - Спонтанное улучшение или регрессия к среднему частоты кошмаров
+  - Эффекты ожидания и внимания во время звонка
+  - Самоотбор мотивированных участников
+  assumptions_en:
+  - The article's retelling matches what the Lüth et al. paper reports
+  - Nightmare frequency was measured the same way before and after
+  assumptions_ru:
+  - Пересказ статьи соответствует тому, что сообщают Lüth и соавторы
+  - Частота кошмаров измерялась одинаково до и после
+- id: f-schredl-irt-method-of-choice
+  claim_en: The article retells that Imagery Rehearsal Therapy (IRT) is a method of choice for nightmares and that the authors
+    tested whether it is effective in such a brief format.
+  claim_ru: Статья пересказывает, что терапия репетицией образов (IRT) это метод выбора при кошмарах и что авторы проверяли,
+    эффективна ли она в таком коротком формате.
+  type: review-statement
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: lueth-2021-nightmares-phone
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:32
+    quote: Imagery Rehearsal Therapy (IRT) is a method of choice. In this study, the authors examined whether IRT is effective
+      in such a brief format.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: editor
+- id: f-schredl-nightmares-underdiagnosed
+  claim_en: The article states that nightmares are often underdiagnosed and inadequately treated, and that the brief approach
+    may help these patients and reduce nightmare frequency.
+  claim_ru: Статья утверждает, что кошмары часто не диагностируют и плохо лечат, а краткий подход может помочь таким пациентам
+    и снизить частоту кошмаров.
+  type: review-statement
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  evidence:
+  - source: lueth-2021-nightmares-phone
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:32
+    quote: Since nightmares are often underdiagnosed and inadequately treated, this approach may help this group of patients
+      and reduce the frequency of nightmares.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: editor

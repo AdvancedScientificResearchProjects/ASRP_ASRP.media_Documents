@@ -1,0 +1,4581 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: The editors say that hyperbolic fields are a fundamental object of study connecting geometry, analysis and the
+    theory of dynamic systems, and cite a Pavlov seminar page for the term.
+  claim_ru: Редакция говорит, что гиперболические поля — фундаментальный объект изучения, связывающий геометрию, анализ и
+    теорию динамических систем, и ссылается на страницу семинара Павлова.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:1
+    quote: represent a fundamental object of study that connects geometry, analysis, and the theory of dynamic systems
+    relation: supports
+    source: pavlov-chronos-seminar
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ed-hf-fundamental
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement in the ASRP.media editorial voice; no data shown.
+  scope_ru: Одно утверждение в голосе редакции ASRP.media; данных нет.
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: editor
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: The editors describe Pavlov as a candidate of technical sciences whose work has become a bridge between abstract
+    theory and practical applications.
+  claim_ru: Редакция описывает Павлова как кандидата технических наук, чьи работы стали мостом между абстрактной теорией и
+    практическими применениями.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:3
+    quote: a candidate of technical sciences whose work has become a bridge between abstract theory and practical applications
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ed-bridge
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement in the ASRP.media editorial voice; no data shown.
+  scope_ru: Одно утверждение в голосе редакции ASRP.media; данных нет.
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: editor
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: The editors state that Pavlov organizes research aimed at creating a unified field theory by replacing Einstein's
+    geometry with Finsler geometry of spacetime.
+  claim_ru: Редакция сообщает, что Павлов организует исследования, нацеленные на создание единой теории поля заменой геометрии
+    Эйнштейна финслеровой геометрией пространства-времени.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:3
+    quote: organizes research aimed at creating a unified field theory by replacing
+    relation: supports
+    source: pavlov-lah-persona
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ed-unified-field
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement in the ASRP.media editorial voice; no data shown.
+  scope_ru: Одно утверждение в голосе редакции ASRP.media; данных нет.
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: editor
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: 'The piece gives the speaker''s degree two ways: ''candidate of technical sciences'' in the introduction and ''PhD
+    in Technical Sciences'' in a later tooltip; the speaker also says he has ''a PhD in rocket engines''.'
+  claim_ru: 'Материал называет степень собеседника по-разному: «кандидат технических наук» во введении и «PhD in Technical
+    Sciences» в подсказке ниже; сам собеседник говорит о «PhD in rocket engines».'
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:3
+    quote: a candidate of technical sciences whose work has become a bridge
+    relation: qualifies
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:159
+    quote: PhD in Technical Sciences, Director of the Research Institute of Hypercomplex Systems
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ed-credential-inconsistency
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: open
+  scope_en: Translation or tooltip variants of one title; no substantive error shown.
+  scope_ru: Варианты перевода или подсказки одного звания; существенной ошибки не показано.
+  tier: raw
+  type: internal-inconsistency
+  verification:
+    mechanical: pass
+    notes: The claim merges a third item ('a PhD in rocket engines', line 149) that is not among its quotes, and 'candidate
+      of technical sciences' and 'PhD in Technical Sciences' are two English renderings of the same degree, so the quotes
+      do not show two different statements.
+    semantic: fail
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: editor
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: The interviewer says that Pavlov has mentioned more than once, in speeches and interviews, that the pyramids are
+    part of a complex high-tech system whose purpose is unknown, and hypothetically could be lenses or focusing devices for
+    hyperbolic fields.
+  claim_ru: Интервьюер говорит, что Павлов не раз упоминал в выступлениях и интервью, что пирамиды — часть сложной высокотехнологичной
+    системы с неизвестным назначением и гипотетически могут быть линзами или фокусирующими устройствами для гиперболических
+    полей.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:21
+    quote: you have mentioned more than once that the pyramids are part of a complex high-tech system, the purpose of which
+      is unknown to us
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ed-pyramids-premise
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement in the ASRP.media editorial voice; no data shown.
+  scope_ru: Одно утверждение в голосе редакции ASRP.media; данных нет.
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: editor
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: The editors say ASRP published an article on the predictive power of dreams that put forward various hypotheses
+    about how future events could be seen in dreams.
+  claim_ru: Редакция говорит, что ASRP опубликовала статью о предсказательной силе снов, где выдвинуты разные гипотезы о том,
+    как возможно видеть будущие события во сне.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:37
+    quote: published an article in which we explored the question of the predictive power of dreams and put forward various
+      hypotheses about how it is even possible to see future events in any IIS, including dreams.
+    relation: supports
+    source: asrp-dream-forecast-article
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ed-asrp-dream-article
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement in the ASRP.media editorial voice; no data shown.
+  scope_ru: Одно утверждение в голосе редакции ASRP.media; данных нет.
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: editor
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: The editors say that brain sand exists in various forms, from pyramidal to polyhedral.
+  claim_ru: Редакция говорит, что мозговой песок существует в разных формах — от пирамидальных до многогранников.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:37
+    quote: 'which, by the way, exists in various forms: from pyramidal to polyhedra'
+    relation: supports
+    source: pavlov-literature-implicit
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ed-brain-sand-form
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement in the ASRP.media editorial voice; no data shown.
+  scope_ru: Одно утверждение в голосе редакции ASRP.media; данных нет.
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: editor
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: The editors ask whether brain sand could be, or be part of, a system of hyperbolic lenses tied to the nervous
+    system and a natural mechanism for analysing the future.
+  claim_ru: Редакция спрашивает, может ли мозговой песок быть системой гиперболических линз, связанной с нервной системой,
+    и естественным механизмом анализа будущего.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:37
+    quote: Can this sand be or be part of a system of hyperbolic lenses related to the nervous system, the brain, and be some
+      natural mechanism for analyzing the future?
+    relation: supports
+    source: asrp-dream-forecast-article
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ed-brain-sand-lenses
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement in the ASRP.media editorial voice; no data shown.
+  scope_ru: Одно утверждение в голосе редакции ASRP.media; данных нет.
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: editor
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: The editors suggest, leaning on Vadim Chernobrov, that unidentified aerial craft may be devices that move along
+    an additional temporal coordinate and come from the distant future or past, and ask whether they could use hyperbolic
+    fields.
+  claim_ru: Редакция, опираясь на Вадима Черноброва, предполагает, что неопознанные летательные аппараты могут быть устройствами,
+    движущимися по дополнительной временной координате и прибывающими из далёкого будущего или прошлого, и спрашивает, могут
+    ли они использовать гиперболические поля.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:57
+    quote: are devices capable of moving along an additional temporal coordinate, mastering time as such, just as our civilization
+      first mastered land, then oceans, air, and ultimately cosmic space.
+    relation: supports
+    source: chernobrov-cosmopoisk
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ed-chernobrov-vehicles
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement in the ASRP.media editorial voice; no data shown.
+  scope_ru: Одно утверждение в голосе редакции ASRP.media; данных нет.
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: editor
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: The editors say that studies of LAI show that history does not develop linearly.
+  claim_ru: Редакция говорит, что исследования LAI показывают нелинейность развития истории.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:57
+    quote: because we see, including from the studies of LAI, that history does not develop linearly at all.
+    relation: supports
+    source: lai-studies
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ed-lai-nonlinear
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement in the ASRP.media editorial voice; no data shown.
+  scope_ru: Одно утверждение в голосе редакции ASRP.media; данных нет.
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: editor
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says his group is trying to develop a theory that promises to go further than Einstein's in many respects.
+  claim_ru: Павлов говорит, что его группа пытается развить теорию, которая обещает пойти во многом дальше теории Эйнштейна.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:15
+    quote: we are trying to develop a theory that promises to go further in many aspects than what has been constructed
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-theory-beyond-einstein
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says his theory uses a four-dimensional geometry 'in fourth degrees' instead of Minkowski's quadratic interval.
+  claim_ru: Павлов говорит, что его теория использует четырёхмерную геометрию «в четвёртых степенях» вместо квадратичного
+    интервала Минковского.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:15
+    quote: We have geometry in fourth degrees.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-fourth-degree-geometry
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: definition
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says Finsler spaces have new quantities, 'tringles' and 'quadrangles', measures of figures based on three
+    and four directions, absent in Riemannian geometry.
+  claim_ru: Павлов говорит, что в финслеровых пространствах есть новые величины — «тринглы» и «квадрангли», меры фигур по
+    трём и четырём направлениям, которых нет в римановой геометрии.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:17
+    quote: there are unusual new quantities that we call tringles and quadrangles
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-tringles
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: definition
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the symmetry group of his geometry is infinite, while the group in pseudo-Riemannian geometry is fifteen-parameter
+    and finite; he calls this the main difference.
+  claim_ru: Павлов говорит, что группа симметрий его геометрии бесконечна, тогда как в псевдоримановой геометрии она пятнадцатипараметрическая
+    и конечна; это он называет главным отличием.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:17
+    quote: There is a fifteen-parameter group there, and here it is infinite.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:91
+    quote: Therefore, we work with infinite symmetry groups.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-infinite-symmetry
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov believes that arbitrary transformations should have no fundamental meaning in physics, because a world
+    distorted in any way would be chaos.
+  claim_ru: Павлов считает, что произвольные преобразования не должны иметь фундаментального смысла в физике, поскольку мир,
+    искажённый как угодно, был бы хаосом.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:91
+    quote: And we believe that arbitrary transformations should not have any fundamental meaning in physics.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-arbitrary-transformations
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says modern physicists do not know how to move simply from uniform linear motion to curvilinear arbitrary
+    motion, even in two dimensions, because it requires nonlinear transformations of space-time.
+  claim_ru: Павлов говорит, что современные физики не умеют просто перейти от равномерного прямолинейного движения к криволинейному
+    произвольному даже в двух измерениях, так как для этого нужны нелинейные преобразования пространства-времени.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:89
+    quote: Modern physicists do not know how to simply transition from uniform linear motion
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-modern-physics-nonlinear-gap
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says Minkowski geometry turns out to be a special case of his more complex geometry, so nothing from achieved
+    physics is thrown out.
+  claim_ru: Павлов говорит, что геометрия Минковского оказывается частным случаем его более сложной геометрии, так что ничего
+    из достигнутого не отбрасывается.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:27
+    quote: Minkowski turns out to be a special case of this more complex geometry, which is also good.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-minkowski-special-case
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says that in Minkowski space-time sections of the light cone by three-dimensional planes are spheres, paraboloids
+    and hyperboloids, and that all three are used in focusing devices such as lenses, radio-telescope mirrors and X-ray telescopes.
+  claim_ru: 'Павлов говорит, что в пространстве-времени Минковского сечения светового конуса трёхмерными плоскостями — сферы,
+    параболоиды и гиперболоиды, и все три используются в фокусирующих устройствах: линзах, зеркалах радиотелескопов, рентгеновских
+    телескопах.'
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:25
+    quote: In Minkowski geometry, sections with three-dimensional planes (three-dimensional planes - the space of the light
+      cone) are spheres, paraboloids, and hyperboloids.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-cone-sections
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the light cone of Finsler geometry is a faceted four-faced pyramid, and a three-dimensional cut of
+    it gives pyramids that exactly repeat the pyramids of Egypt.
+  claim_ru: Павлов говорит, что световой конус финслеровой геометрии — гранёная четырёхгранная пирамида, а её трёхмерное сечение
+    даёт пирамиды, точно повторяющие египетские.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:27
+    quote: The cut of this four-dimensional pyramid gives us pyramids that exactly repeat the pyramids of Egypt.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-pyramid-section
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says Egypt has two variants of pyramids, with face angles of about 52 and 43 degrees to the horizon.
+  claim_ru: Павлов говорит, что в Египте два типа пирамид — с углами граней к горизонту около 52 и 43 градусов.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:27
+    quote: 'In Egypt, there are two variants of pyramids: with an angle of inclination of 52 degrees plus or minus and with
+      an angle of inclination of 43 degrees of the faces to the horizon.'
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-two-angles
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says no other pyramids show a high-tech engineering level; primitive ones, which pharaohs could have built,
+    are set aside, so the match is claimed only for the pyramids he counts as high-tech.
+  claim_ru: Павлов говорит, что других пирамид с высокотехнологичным уровнем исполнения нет; примитивные, которые могли построить
+    фараоны, он отбрасывает, так что совпадение заявлено лишь для пирамид, которые он считает высокотехнологичными.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:27
+    quote: There are simply no other pyramids among those that demonstrate a high-tech engineering level of execution. There
+      are primitive ones, but we do not look at them.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-select-high-tech-only
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the pharaohs did not have technology of that level and that we do not have such technology now to
+    replicate these structures.
+  claim_ru: Павлов говорит, что у фараонов не было технологий такого уровня и что у нас сейчас нет таких технологий, чтобы
+    их повторить.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29
+    quote: The pharaohs did not have technologies of that level, and we do not have, by the way, such technologies now to
+      replicate these products.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-pharaohs-lacked-tech
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en:
+  - The pyramids are monumental tombs and temples built by Egyptians with the techniques of their time, as mainstream Egyptology
+    holds.
+  alternatives_ru:
+  - Пирамиды — монументальные гробницы и храмы, построенные египтянами техникой своего времени, как считает общепринятая египтология.
+  as_of: '2026-12-09'
+  assumptions_en:
+  - The pyramids counted as high-tech are chosen by that criterion; primitive ones are set aside.
+  - The Finsler light cone of the speaker's geometry is a physically meaningful model of a focusing device.
+  assumptions_ru:
+  - Пирамиды, считающиеся высокотехнологичными, отобраны по этому признаку; примитивные отложены в сторону.
+  - Финслеров световой конус геометрии собеседника — физически осмысленная модель фокусирующего устройства.
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the probability that the pyramids are an engineering device is extremely high.
+  claim_ru: Павлов говорит, что вероятность того, что пирамиды — инженерное устройство, чрезвычайно высока.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29
+    quote: the probability that we are dealing with an engineering device is extremely high
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: A showing that the two Egyptian slope families (about 52 and 43 degrees) follow from ordinary building
+    practice of the period, or that the pyramids are not sections of the Finsler light cone as the theory defines it.
+  falsifiable_by_ru: Показ того, что два семейства наклонов египетских пирамид (около 52 и 43 градусов) следуют из обычной
+    строительной практики эпохи, или что пирамиды не являются сечениями финслерова светового конуса в том виде, как его определяет
+    теория.
+  id: f-pavlov-pyramid-device-probability
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: core
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the designers of the pyramids may have intended them not for burial but for working with surrounding
+    space and time, and marks this as an assumption.
+  claim_ru: Павлов говорит, что создатели пирамид могли предназначать их не для погребения, а для работы с окружающим пространством
+    и временем, и помечает это как предположение.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31
+    quote: 'think about another type of interactions: not for burial, but for working with the surrounding space and time'
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-pyramid-purpose
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says his theory is not yet fully created, that only separate bricks are built, and that it does not reach
+    the level of Maxwell's equations for the electromagnetic field.
+  claim_ru: Павлов говорит, что его теория ещё не создана полностью, построены лишь отдельные кирпичики, и она не достигает
+    уровня уравнений Максвелла для электромагнитного поля.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31
+    quote: Our theory, which we have not yet fully created (this process will take a long time, we have only built separate
+      bricks)
+    relation: qualifies
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:33
+    quote: We cannot boast that we have an equivalent level of Maxwell's equation for the electromagnetic field
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-theory-incomplete
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the theory leads, in some distant perspective, to devices in which pyramid structures working on a
+    new hyperbolic principle will play the role of parabolic radio telescopes and optical telescopes.
+  claim_ru: Павлов говорит, что теория в отдалённой перспективе ведёт к устройствам, где роль параболических радиотелескопов
+    и оптических телескопов сыграют пирамидальные структуры, работающие на новом гиперболическом принципе.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31
+    quote: will be played by pyramid structures that do not operate on the electromagnetic principle, but on a new hyperbolic
+      one.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-pyramid-devices-future
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: prediction
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the equation of the hyperbolic field has been obtained in general terms at a fundamental level, and
+    that his group is basically ready to start designing new laboratory devices with pyramid lenses and mirrors.
+  claim_ru: Павлов говорит, что уравнение гиперболического поля получено в общем виде на фундаментальном уровне и что группа
+    в основном готова приступить к проектированию новых лабораторных устройств с пирамидальными линзами и зеркалами.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:33
+    quote: has already been obtained by us in general terms at a fundamental level.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:33
+    quote: are basically ready to start designing new devices
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-equation-obtained
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: 'Asked whether brain sand or faceted microcrystals could be hyperbolic lenses, Pavlov does not confirm it: he
+    says he does not know and that the theory is not developed enough to suspect any connection.'
+  claim_ru: 'На вопрос, могут ли мозговой песок или огранённые микрокристаллы быть гиперболическими линзами, Павлов этого
+    не подтверждает: он говорит, что не знает и что теория недостаточно развита, чтобы подозревать здесь связь.'
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:43
+    quote: I do not know; our theory is not developed enough to suspect any connections here.
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-brain-sand-unknown
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says his answer on the brain can only be probabilistic because the research has not reached a level for
+    unambiguous conclusions.
+  claim_ru: Павлов говорит, что его ответ о мозге может быть лишь вероятностным, так как исследования не достигли уровня однозначных
+    выводов.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:41
+    quote: The answer here can only be probabilistic. We have not reached a level in our research to make such unambiguous
+      conclusions
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-answer-probabilistic
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov hypothesises that the work of the human brain, and perhaps animal brains, is to some extent related to
+    fields that science has only begun to study, which may be as fundamental as electromagnetic ones.
+  claim_ru: Павлов выдвигает гипотезу, что работа человеческого мозга, а возможно и мозга животных, в какой-то мере связана
+    с полями, которые только начали изучать и которые могут быть не менее фундаментальны, чем электромагнитные.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:41
+    quote: The first hypothesis is that the work of the human brain, and perhaps the brains of animals, is to some extent
+      related to the fields that we have only just begun to study.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-brain-related-to-fields
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the hyperbolic field connects not only spatially separated but also temporally separated objects,
+    so that any participant is connected with everything in the past, present and future.
+  claim_ru: Павлов говорит, что гиперболическое поле связывает не только пространственно, но и во времени разделённые объекты,
+    так что любой участник связан со всем, что было, есть и будет.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:41
+    quote: connects not only spatially separated objects but also temporally separated objects
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-field-links-times
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: mechanism
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the past has greater influence than the present and the future a very insignificant one, but in some
+    situations future processes can seriously affect the present and decisions.
+  claim_ru: Павлов говорит, что прошлое влияет сильнее настоящего, а будущее — очень незначительно, но в некоторых ситуациях
+    будущие процессы могут серьёзно влиять на настоящее и решения.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:41
+    quote: The past undoubtedly has a greater influence, the present a lesser one, and the future a very insignificant one.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:41
+    quote: But in some situations, future processes can have a very serious impact on the present and on our decision-making.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-future-weighs-less
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says what people call intuition, insight or prophetic dreams is in fact ordinary physics with unusual field
+    sources.
+  claim_ru: Павлов говорит, что то, что люди называют интуицией, озарением или вещими снами, на самом деле обычная физика,
+    но с необычными источниками полей.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:41
+    quote: A person calls this intuition, insight, prophetic dreams, or something else. In fact, this is ordinary physics,
+      but with unusual sources of fields.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-intuition-ordinary-physics
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the sources of his fields are 'material events' rather than Newton's material points.
+  claim_ru: Павлов говорит, что источники его полей — «материальные события», а не ньютоновские материальные точки.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:41
+    quote: We call them material events instead of Newton's material points.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-material-events
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: definition
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says that in his theory the three-dimensional form itself is not important and that the faceted form of
+    hyperbolic lenses is a somewhat unimportant but sometimes important circumstance; what matters is the four-dimensional
+    boundary.
+  claim_ru: Павлов говорит, что в его теории сама трёхмерная форма не важна, а гранёная форма гиперболических линз — несколько
+    неважное, но иногда важное обстоятельство; важна четырёхмерная граница.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:43
+    quote: the three-dimensional form itself is not important.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:43
+    quote: the faceted form of hyperbolic lenses and mirrors is a somewhat unimportant but sometimes important circumstance.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-form-unimportant
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the four-dimensional boundary refracts rays of the new field so that a three-dimensional image from
+    the past, and possibly the future, can be amplified, enlarged or reduced.
+  claim_ru: Павлов говорит, что четырёхмерная граница преломляет лучи нового поля, так что трёхмерное изображение из прошлого,
+    а возможно и будущего, можно усиливать, увеличивать или уменьшать.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:45
+    quote: This four-dimensional boundary refracts new rays of a new field, and as a result, we can either 'amplify' and 'enlarge'
+      a three-dimensional image from the past, and possibly in some cases from the future, or reduce it.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-boundary-refracts
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: mechanism
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: The interviewee presents the pyramid shape as a result of his geometry (a cut of a four-faced pyramid that repeats
+    Egypt's pyramids), and later says the three-dimensional form is not important in his theory.
+  claim_ru: Собеседник подаёт форму пирамиды как результат своей геометрии (сечение четырёхгранной пирамиды повторяет египетские),
+    а позже говорит, что трёхмерная форма в его теории не важна.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:27
+    quote: The cut of this four-dimensional pyramid gives us pyramids that exactly repeat the pyramids of Egypt.
+    relation: qualifies
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:43
+    quote: the three-dimensional form itself is not important.
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-pyramid-shape-inconsistency
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: open
+  scope_en: Two answers within one interview; they may be reconciled by the 'sometimes important' remark, which is not explained.
+  scope_ru: Два ответа в одном интервью; их может примирить оговорка «иногда важное», которая не объяснена.
+  speaker: pavlov-speaker
+  tier: raw
+  type: internal-inconsistency
+  verification:
+    mechanical: pass
+    notes: 'No inconsistency is shown: the second quote speaks of the form of hyperbolic lenses in general (''faceted form
+      ... somewhat unimportant but sometimes important''), not of the pyramids; the type internal-inconsistency is the writer''s
+      inference.'
+    semantic: fail
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the human brain may be one of the devices for four-dimensional images, developed by evolution or by
+    unknown highly developed civilizations that intervened in the past.
+  claim_ru: Павлов говорит, что человеческий мозг может быть одним из устройств для четырёхмерных изображений, созданным эволюцией
+    или неизвестными высокоразвитыми цивилизациями, вмешивавшимися в прошлом.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:47
+    quote: Assuming that the human brain is one of those devices that either evolution has developed or those very unknown
+      highly developed civilizations that intervened in the history of our planet in the past.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-brain-built-device
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says his colleague Andrey Sklyarov suggested that serious changes were made to human DNA 12,000 years ago.
+  claim_ru: Павлов говорит, что его коллега Андрей Скляров предположил, что 12 000 лет назад в ДНК человека были внесены серьёзные
+    изменения.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:47
+    quote: my friend and colleague Andrey Sklyarov suggested that serious changes were made to human DNA 12,000 years ago
+    relation: supports
+    source: sklyarov-dna-suggestion
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-sklyarov-dna
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says plants with altered genotypes were introduced into agriculture, since many crops acquired qualities
+    that gave high yields regardless of weather and soil, and that wild plants would have left ancestors starving.
+  claim_ru: Павлов говорит, что в земледелие вводились растения с изменённым генотипом, так как многие культуры обрели свойства,
+    дающие высокий урожай независимо от погоды и почвы, а с дикими растениями предки голодали бы.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:47
+    quote: At that time, it seems, plants with altered genotypes were also introduced into agricultural circulation
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-altered-plants
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: open
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    notes: The quote hedges ('At that time, it seems') and sits inside the paragraph that retells Sklyarov's suggestion, so
+      it is unclear whose statement it is; the claim drops the hedge and attributes it flatly to Pavlov.
+    semantic: fail
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says many temples, not only pyramids, were built by a highly developed civilization, that the pharaohs
+    seized tombs, and that the Valley of the Kings rooms were made at a level impossible with the primitive tools of the time.
+  claim_ru: Павлов говорит, что многие храмы, а не только пирамиды, построены высокоразвитой цивилизацией, что фараоны присвоили
+    гробницы и что помещения в Долине царей сделаны на уровне, невозможном для примитивных орудий того времени.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:49
+    quote: Not only the pyramids were made by representatives of a highly developed civilization. Many temples were built
+      by them.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:49
+    quote: the rooms in the Valley of the Kings were made at the highest level, which is impossible using the primitive devices
+      that were available at that time.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-temples-valley
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: 'Pavlov says the Cairo Museum collection and other museums can be split into two groups that practically do not
+    mix: high-tech work made to order by an advanced civilization, and imitations by pharaohs'' hands.'
+  claim_ru: 'Павлов говорит, что собрание Каирского музея и других музеев можно разделить на две практически не смешивающиеся
+    группы: высокотехнологичные вещи, сделанные по заказу развитой цивилизации, и подражания руками фараонов.'
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:51
+    quote: The entire collection of the Cairo Museum and other museums around the world can be divided into two large groups
+      that practically do not mix.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-museum-two-groups
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov dates the influence of a highly developed civilization to about 12,000 years ago until the first pharaonic
+    dynasties about 6,000 years ago, a period he calls the dark ages.
+  claim_ru: Павлов датирует влияние высокоразвитой цивилизации периодом примерно от 12 000 лет назад до первых династий фараонов
+    около 6 000 лет назад и называет его тёмными веками.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:51
+    quote: in a period of about 12,000 years ago and until the emergence of the first dynasties of the pharaohs, about 6,000
+      years ago
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-dark-ages
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says it is very possible that this ancient civilization owned hyperbolic fields.
+  claim_ru: Павлов говорит, что вполне возможно, что эта древняя цивилизация владела гиперболическими полями.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:51
+    quote: but it is very possible that it owned these
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-civ-owned-fields
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says that, from his point of view, dreams, as a product of the brain, are closely related to hyperbolic
+    fields.
+  claim_ru: Павлов говорит, что, с его точки зрения, сны как продукт работы мозга тесно связаны с гиперболическими полями.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:53
+    quote: from my point of view, are closely related to
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-dreams-and-fields
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: 'Asked whether a prophetic dream with information from the future is possible, Pavlov says it is difficult to
+    answer: by the equations it is possible, but as a fact experiments need to be conducted.'
+  claim_ru: 'На вопрос, возможен ли вещий сон с информацией из будущего, Павлов отвечает, что трудно сказать: по уравнениям
+    это возможно, но как факт нужны эксперименты.'
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:53
+    quote: I find it difficult to answer. According to the equations - it is possible, but as a fact - experiments need to
+      be conducted.
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-prophetic-dream-open
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: 'Pavlov names a philosophical contradiction: if we learn the future we will try to avoid it, and the prediction
+    will not come true.'
+  claim_ru: 'Павлов называет философское противоречие: если мы узнаем будущее, то попытаемся его избежать, и предсказание
+    не сбудется.'
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:53
+    quote: if we learn the future, we will try to avoid it. And it turns out that the prediction will not come true.
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-future-paradox
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: 'Asked whether unidentified craft could be time vehicles, Pavlov does not endorse it: he says he is extremely
+    skeptical about reports of observed devices from a highly developed civilization.'
+  claim_ru: 'На вопрос, могут ли НЛО быть машинами времени, Павлов этого не подтверждает: он говорит, что крайне скептически
+    относится к сообщениям о наблюдении устройств высокоразвитой цивилизации.'
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:61
+    quote: I am extremely skeptical about any messages regarding observations of devices from a highly developed civilization.
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-ufo-skeptic
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the most likely logic of the ancient contact is that it was remote.
+  claim_ru: Павлов говорит, что наиболее вероятная логика древнего контакта — что он был дистанционным.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:61
+    quote: the most likely logic of that paleocontact for me is the assertion that this contact was remote
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-contact-remote
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says one of the main conclusions of relativity theory is that accelerating a body or particle to the speed
+    of light or beyond is impossible, and that his theory keeps this ban.
+  claim_ru: Павлов говорит, что один из главных выводов теории относительности — невозможность разгона тела или частицы до
+    скорости света и выше, и что его теория сохраняет этот запрет.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:61
+    quote: accelerating a body or particle to a speed equal to or greater than the speed of light is impossible
+    relation: supports
+    source: einstein-relativity-theory
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-light-speed-limit
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says that, given the light-speed limit, visitors in flying saucers could come from at most 50-100 light
+    years, a sphere likely containing no other advanced civilization.
+  claim_ru: Павлов говорит, что при ограничении скорости света гости на летающих тарелках могли бы прилететь не дальше чем
+    с 50-100 световых лет, а в такой сфере, вероятно, нет другой развитой цивилизации.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:61
+    quote: It is at most 50-100 light years.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-visitor-radius
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the Drake formula implies a radius of at least 1000 light years for one civilization comparable to
+    ours to fall into the sphere.
+  claim_ru: Павлов говорит, что формула Дрейка требует радиуса не менее 1000 световых лет, чтобы в сферу попала хотя бы одна
+    цивилизация, сопоставимая с нашей.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:61
+    quote: There is the Drake formula, which states that at least 1000 light years must be the radius for at least one civilization
+      comparable to ours to fall into this sphere.
+    relation: supports
+    source: drake-equation
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-drake-radius
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en:
+  - Built by local labour with period technology.
+  - Contact by physical travel from nearby stars (the speaker rules this out by the light-speed limit).
+  alternatives_ru:
+  - Построено местным трудом техникой эпохи.
+  - Контакт физическим перелётом с ближних звёзд (собеседник исключает это пределом скорости света).
+  as_of: '2026-12-09'
+  assumptions_en:
+  - Hyperbolic fields exist and can carry information and control across space and time.
+  - An advanced civilization existed roughly 12,000 to 6,000 years ago.
+  assumptions_ru:
+  - Гиперболические поля существуют и могут передавать информацию и управление через пространство и время.
+  - Развитая цивилизация существовала примерно 12 000–6 000 лет назад.
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov assumes the pyramids, temples and sculptures were built remotely, by transmitting information and control
+    through hyperbolic fields.
+  claim_ru: Павлов предполагает, что пирамиды, храмы и скульптуры строились дистанционно — передачей информации и управления
+    через гиперболические поля.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:63
+    quote: And I assume that the construction of pyramids, temples, sculptures was carried out remotely.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:63
+    quote: transmit information, control something on sufficiently distant planets and star systems with them.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: A controlled, blinded repetition of the clock-and-impact trials and the lens experiments that shows none
+    of the effects the theory predicts; or evidence that the structures were built by local labour.
+  falsifiable_by_ru: Контролируемое слепое повторение опытов с часами при ударах и с линзами, не показывающее ни одного из
+    предсказанных теорией эффектов; или свидетельства того, что сооружения построены местным трудом.
+  id: f-pavlov-remote-construction
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: core
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says Vadim Chernobrov of Cosmopoisk seriously studied crop circles.
+  claim_ru: Павлов говорит, что Вадим Чернобров из «Космопоиска» всерьёз изучал кольца на полях.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:63
+    quote: A phenomenon close to this is the crop circles that Vadim Chernobrov from “Cosmopoisk” seriously studied.
+    relation: supports
+    source: chernobrov-cosmopoisk
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-chernobrov-crop-circles
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov interprets crop circles as a remote influence, an echo of activity by an advanced mind that left an involuntary
+    trace, and says glowing spheres are seen on film leaving such patterns.
+  claim_ru: Павлов интерпретирует кольца на полях как дистанционное воздействие, отголосок деятельности развитого разума,
+    оставившего непроизвольный след, и говорит, что на кадрах видны светящиеся сферы, оставляющие такие узоры.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:63
+    quote: I interpret the crop circles as such remote influence.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:63
+    quote: There are even frames where glowing spheres fly, leaving this pattern on the field behind them.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-crop-circles-remote
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says that in four-dimensional pseudo-Finsler geometry there are exactly 16 equal directions of time, ours
+    being one of them.
+  claim_ru: Павлов говорит, что в четырёхмерной псевдофинслеровой геометрии существует ровно 16 равноправных направлений времени,
+    наше — одно из них.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:65
+    quote: This is one arrow of time. And in the other direction, there are another 15 arrows directed.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-sixteen-time-directions
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the other time directions give not parallel worlds but perpendicular viewpoints on the same events,
+    and observers there read the same events differently.
+  claim_ru: Павлов говорит, что другие направления времени дают не параллельные миры, а перпендикулярные точки зрения на те
+    же события, и наблюдатели там читают те же события иначе.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:65
+    quote: these are not parallel worlds and not a parallel universe, but perpendicular viewpoints on the same events.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-perpendicular-viewpoints
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says UFOs, the pyramid builders and influences on us could theoretically be in one of the 16 realisations
+    of our Universe, but admits he cannot propose how to transit between times and calls it quite serious fiction.
+  claim_ru: Павлов говорит, что НЛО, строители пирамид и воздействия на нас теоретически могут находиться в одной из 16 реализаций
+    нашей Вселенной, но признаёт, что не может предложить способ перехода, и называет это вполне серьёзной фантастикой.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:67
+    quote: Then UFOs, effects, the builders of the pyramids themselves, and influences on us could theoretically be in one
+      of the 16 realizations of our Universe.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:67
+    quote: But I emphasize that this is quite serious fiction
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-builders-perpendicular
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says imagination should be allowed to range but kept within fundamental positions, which for him are hypercomplex
+    algebra and pseudo-Finsler geometry; he cannot claim anything outside this foundation.
+  claim_ru: Павлов говорит, что воображению стоит позволять летать, но в рамках фундаментальных положений — гиперкомплексной
+    алгебры и псевдофинслеровой геометрии; вне этого основания он ничего утверждать не может.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:67
+    quote: It is better to overdo it with fantasies, without departing from science.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:67
+    quote: I cannot invent or claim that there is something that exists outside this foundation.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-fantasy-within-science
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: core
+  type: epistemic-stance
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: 'Pavlov says his work reverses the usual order in physics: instead of fitting mathematics to observed phenomena,
+    the algebra and geometry come first and the physics is completed to match them.'
+  claim_ru: 'Павлов говорит, что его работа обращает обычный порядок физики: вместо подгонки математики под наблюдаемые явления
+    сначала идут алгебра и геометрия, а физика достраивается под них.'
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:75
+    quote: In our case, which we have been dealing with for several decades, everything happens exactly the opposite.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-theory-first-method
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: method
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says double numbers are hypercomplex numbers whose imaginary unit squares to plus one, giving the geometry
+    of the two-dimensional space-time plane instead of the Euclidean plane.
+  claim_ru: Павлов говорит, что двойные числа — гиперкомплексные числа, мнимая единица которых в квадрате равна плюс единице,
+    что даёт геометрию двумерной плоскости пространства-времени вместо евклидовой плоскости.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:79
+    quote: In our algebra, the square of the imaginary unit equals plus one.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-double-numbers
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: definition
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the physics behind double numbers is unknown not because nature lacks it but because physicists did
+    not look for it.
+  claim_ru: Павлов говорит, что физика за двойными числами неизвестна не потому, что её нет в природе, а потому, что физики
+    её не искали.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:79
+    quote: it is not a problem of nature, it is a problem of physicists who did not look in relation to the physical phenomena
+      occurring around them.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-physicists-did-not-look
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the source of his knowledge about space-time is a not yet fully constructed trinity of algebra, geometry
+    and physics, with the physics still being completed.
+  claim_ru: Павлов говорит, что источник его знаний о пространстве-времени — ещё не построенная до конца троица алгебры, геометрии
+    и физики; физику ещё достраивают.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:81
+    quote: 'the source of our knowledge is this still not fully constructed trinity: algebra exists, geometry exists.'
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-source-of-knowledge
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: core
+  type: method
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the physical phenomena and fields behind his algebra are not yet known, and that he believes in the
+    completeness of nature's design and discovers phenomena 'at the tip of the pen'.
+  claim_ru: Павлов говорит, что физические явления и поля, стоящие за его алгеброй, пока неизвестны, а он, веря в полноту
+    замысла природы, открывает явления «на кончике пера».
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:81
+    quote: We do not yet know these physical phenomena and physical fields, but believing in the completeness of nature's
+      design, we discover some phenomena at the tip of the pen.
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-phenomena-unknown
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says Friedmann's solution of Einstein's equation gave a non-stationary Universe that arose at a special
+    point, which is the basis of the modern view of the Big Bang.
+  claim_ru: Павлов говорит, что решение Фридмана для уравнения Эйнштейна дало нестационарную Вселенную, возникшую в особой
+    точке, что лежит в основе современного взгляда на Большой взрыв.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:99
+    quote: which was obtained by Alexander Friedmann
+    relation: supports
+    source: friedmann-expanding-universe
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-friedmann-start
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says that within Einstein's theory asking what was before the Big Bang is a faux pas, because the equations
+    contain no information about it, and that all other answers are philosophical constructions.
+  claim_ru: Павлов говорит, что в рамках теории Эйнштейна вопрос о том, что было до Большого взрыва, — моветон, так как уравнения
+    не содержат такой информации, а любые другие ответы — философские построения.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:99
+    quote: The equations do not contain information about what was before this point.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:101
+    quote: Therefore, everything else is philosophical constructions.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-before-bigbang-nonsense
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says Roger Penrose defends a theory of expanding and collapsing universes, and calls it speculation.
+  claim_ru: Павлов говорит, что Роджер Пенроуз отстаивает теорию расширяющихся и схлопывающихся вселенных, и называет это
+    спекуляцией.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:101
+    quote: defends such a theory. There is a theory called the theons, which expand - collapse, expand - collapse.
+    relation: supports
+    source: penrose-cyclic-cosmology
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-penrose-cyclic
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says Sakharov had ideas about mirror symmetry before the Big Bang, and calls it speculation.
+  claim_ru: Павлов говорит, что у Сахарова были идеи о зеркальной симметрии до Большого взрыва, и называет это спекуляцией.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:101
+    quote: For example, Sakharov had ideas about mirror symmetry and so on.
+    relation: supports
+    source: sakharov-mirror-universe
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-sakharov-mirror
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says his group has only approaches, not a full theory; the two-dimensional model already shows some results
+    and the three- and four-dimensional versions are still planned.
+  claim_ru: Павлов говорит, что у его группы пока лишь подходы, а не полная теория; двумерная модель уже даёт некоторые результаты,
+    трёх- и четырёхмерные ещё планируются.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:99
+    quote: What we are trying to do is only the approaches, we have not created a full-fledged theory like that.
+    relation: qualifies
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:103
+    quote: but the two-dimensional ones are already showing some results.
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-toy-model-limit
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says his two-dimensional toy model suggests that before the Big Bang there was a similar expanding object
+    whose time flows in the opposite direction to ours.
+  claim_ru: Павлов говорит, что его двумерная игрушечная модель предполагает, что до Большого взрыва существовал похожий расширяющийся
+    объект, время в котором течёт в обратном направлении.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:103
+    quote: this two-dimensional toy model suggests that before the Big Bang there was a similar expanding object, only expanding
+      not from the point of the Big Bang into the future for us, but from the point of the same Big Bang into the past for
+      us.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-before-bigbang-mirror
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the natural logarithm of a hypercomplex double number contains information about what was before the
+    Big Bang and beyond the spatial boundary of the Universe, in a toy two-dimensional version extendable to four dimensions.
+  claim_ru: Павлов говорит, что натуральный логарифм гиперкомплексного двойного числа содержит информацию о том, что было
+    до Большого взрыва и что лежит за пространственной границей Вселенной, в игрушечном двумерном варианте, расширяемом до
+    четырёх измерений.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:111
+    quote: The natural logarithm of a hypercomplex double number contains information not only about what was before the Big
+      Bang
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-natural-log-info
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says beyond the spatial boundary of our Universe there is an independent Universe in which time flows perpendicularly
+    to ours.
+  claim_ru: Павлов говорит, что за пространственной границей нашей Вселенной есть независимая Вселенная, где время течёт перпендикулярно
+    нашему.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:113
+    quote: beyond the spatial boundary, there is also an independent Universe, only time in it flows not in the opposite direction
+      relative to ours, but perpendicularly.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-beyond-edge
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says knowledge drawn from the simplest algebras and symmetries is more informative and profound than the
+    guesses of scientists or philosophers.
+  claim_ru: Павлов говорит, что знание, источником которого служат простейшие алгебры и симметрии, содержательнее и глубже
+    любых догадок учёных или философов.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:113
+    quote: Knowledge, when the source is the simplest algebras and the simplest symmetries, is much more informative and profound
+      than any guesses of scientists or philosophers.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-simplest-algebra-better
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says astronomers measure the speeds of peripheral stars in spiral galaxies and find them far from zero,
+    contrary to what Newton and Einstein predict.
+  claim_ru: Павлов говорит, что астрономы измеряют скорости периферийных звёзд спиральных галактик и находят их далёкими от
+    нуля, вопреки предсказаниям Ньютона и Эйнштейна.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:123
+    quote: But when astronomers look at such a galaxy through a telescope, calculate or measure the speeds of peripheral stars,
+      they turn out to be far from zero.
+    relation: supports
+    source: pavlov-literature-implicit
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-rotation-curves
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says that his group calculated galaxy rotation from interaction between events inside stars and concludes
+    that dark matter does not exist, calling it an invention to keep gravity theory intact.
+  claim_ru: Павлов говорит, что его группа рассчитала вращение галактик через взаимодействие событий внутри звёзд и заключает,
+    что тёмной материи не существует, называя её выдумкой ради сохранения теории гравитации.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:125
+    quote: the curve observed by astrophysicists is realized when the interaction of events is prioritized over the interaction
+      of particles.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:125
+    quote: Therefore, the conclusion is that dark matter does not exist.
+    relation: supports
+    source: self
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-dark-matter-none
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One claimed calculation described in an interview; no equations, data or publication shown.
+  scope_ru: Один заявленный расчёт, описанный в интервью; уравнений, данных и публикации не показано.
+  speaker: pavlov-speaker
+  tier: raw
+  type: causal
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says there is a new fundamental interaction, named hyperbolic, which connects pairs, triples and billions
+    of events, and the familiar particle interaction law is a consequence of it.
+  claim_ru: Павлов говорит, что существует новое фундаментальное взаимодействие, названное гиперболическим, связывающее пары,
+    тройки и миллиарды событий, а привычный закон взаимодействия частиц — его следствие.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:127
+    quote: There is no dark matter; there is a new fundamental interaction, which we have named hyperbolic, and it connects
+      pairs, triples, millions, billions of events.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-new-interaction
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says his group has already calculated that dark energy is not needed for matter but has not yet got to
+    dark energy itself.
+  claim_ru: Павлов говорит, что его группа уже рассчитала, что тёмная энергия не нужна для материи, но до самой тёмной энергии
+    ещё не добралась.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:127
+    quote: We have already calculated and see that it is not needed for matter, but we have not yet gotten around to dark
+      energy.
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-dark-energy-partial
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Asked how the hypotheses can be tested, Pavlov names two routes, astrophysical observation of distant galaxies
+    and laboratory hyperbolic lenses, and says the theory's predictions differ fundamentally from classical ones.
+  claim_ru: На вопрос, как проверять гипотезы, Павлов называет два пути — астрофизические наблюдения далёких галактик и лабораторные
+    гиперболические линзы — и говорит, что предсказания теории принципиально отличаются от классических.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:135
+    quote: There are different ways, for example, to refer to astrophysical and cosmic observations of distant phenomena,
+      primarily - distant galaxies.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:137
+    quote: Another option is to propose a laboratory method.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-test-by-observation
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: Names testability; does not itself test.
+  scope_ru: Называет проверяемость, но сам ничего не проверяет.
+  speaker: pavlov-speaker
+  tier: core
+  type: epistemic-stance
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says his theory predicts that at distances of 13 billion light years and more the flow of time is a thousand
+    or even a million times faster than here, and spatial scales differ likewise.
+  claim_ru: 'Павлов говорит, что его теория предсказывает: на расстояниях 13 миллиардов лет и более течение времени в тысячи
+    или даже миллионы раз быстрее, чем у нас, и пространственные масштабы тоже отличаются.'
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:135
+    quote: the flow of time there at intervals of 13 billion years and more is a thousand, or maybe even a million times greater
+      than here with us now.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-time-flow-prediction
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: prediction
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says James Webb telescope observations of galaxies that look aged, having lived more than a billion years
+    though they should be younger, confirm his predictions and directly contradict the classical ones.
+  claim_ru: Павлов говорит, что наблюдения телескопа Джеймса Уэбба за галактиками, выглядящими состарившимися — прожившими
+    более миллиарда лет, хотя должны быть моложе, — подтверждают его предсказания и прямо противоречат классическим.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:135
+    quote: sees confirms our predictions that galaxies, which should be young, are seen in the telescope as aged, having lived
+      for more than a billion years.
+    relation: supports
+    source: jwst-high-redshift-galaxies
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-jwst-confirms
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says hyperbolic lenses can focus space and time into anything, even a point, producing wonders as focused
+    electromagnetic fields do.
+  claim_ru: Павлов говорит, что гиперболические линзы могут фокусировать пространство и время во что угодно, даже в точку,
+    давая чудеса, как сфокусированные электромагнитные поля.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:137
+    quote: These new hyperbolic lenses can focus space and time into anything, even into a point.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-lenses-focus-point
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says his group built laboratory hyperbolic lenses and that at the focal point, with a high degree of probability,
+    new matter appears with new atoms and isotopes, and a new zoo of unusual particles absent from the original vacuum setup.
+  claim_ru: Павлов говорит, что его группа построила лабораторные гиперболические линзы и что в фокусе с высокой вероятностью
+    появляется новая материя с новыми атомами и изотопами и «новый зоопарк необычных частиц», которых не было в исходной вакуумной
+    установке.
+  design: case
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:139
+    quote: We conducted such experiments and the results are astonishing; in particular, at this point, with a high degree
+      of probability, new matter appears with a new set of atoms, with new sets of isotopes
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:161
+    quote: And in this point, a new zoo of unusual particles arises, which were not present in the original vacuum laboratory
+      setup.
+    relation: supports
+    source: self
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-lab-lens-new-matter
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: Experiments are reported in an interview; no protocol, instruments, counts or publication shown.
+  scope_ru: Эксперименты описаны в интервью; протокола, приборов, счётов и публикации не показано.
+  speaker: pavlov-speaker
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: In one answer the interviewee says empirical data are still lacking and, a few sentences later, that experiments
+    on hyperbolic lenses have been conducted with astonishing results.
+  claim_ru: В одном ответе собеседник говорит, что эмпирических данных пока не хватает, а через несколько предложений — что
+    эксперименты с гиперболическими линзами проведены с поразительными результатами.
+  design: n/a
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:139
+    quote: we have laws, we have an equation, but we lack some empirical data, but this is a matter of time.
+    relation: qualifies
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:139
+    quote: We conducted such experiments and the results are astonishing
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-lab-data-inconsistency
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: Same paragraph; may mean data lacking for full confirmation versus preliminary experiments.
+  scope_ru: Один абзац; возможно, «не хватает данных» относится к полному подтверждению, а эксперименты — предварительные.
+  speaker: pavlov-speaker
+  tier: core
+  type: internal-inconsistency
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says that in this setting mass, energy and momentum are not always conserved; the familiar conservation
+    laws become a special case, and deeper ones include the properties of space and time as a new kind of matter.
+  claim_ru: Павлов говорит, что в этой постановке масса, энергия и импульс сохраняются не всегда; привычные законы сохранения
+    становятся частным случаем, а более глубокие включают свойства пространства и времени как новый вид материи.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:139
+    quote: And not in all cases are mass, energy, and momentum conserved.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-conservation-special
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says energy can be obtained in unlimited quantities, not from nothing but from other properties of space-time,
+    for example by slowing time or consuming part of space.
+  claim_ru: Павлов говорит, что энергию можно получать в неограниченных количествах — не из ничего, а из других свойств пространства-времени,
+    например замедляя время или расходуя часть пространства.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:139
+    quote: And so, energy can be obtained in unlimited quantities.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-unlimited-energy
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: prediction
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the new attitude to space and time opens a chance of real travel between stars and, under certain
+    conditions, between galaxies, though limits of what is permissible must be reconsidered.
+  claim_ru: Павлов говорит, что новое отношение к пространству и времени открывает возможность реальных путешествий между
+    звёздами и, при определённых условиях, между галактиками, хотя придётся пересмотреть представления о допустимом.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:147
+    quote: such an unusual chance to engage in real travels between stars and, under certain conditions, between galaxies
+      arises.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-interstellar-possible
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says devices drawing energy from space and time would need no external fuel and could create directed thrust
+    without carrying useful mass.
+  claim_ru: Павлов говорит, что устройства, черпающие энергию из пространства и времени, не нуждались бы во внешнем топливе
+    и могли бы создавать направленную тягу без полезной массы на борту.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:147
+    quote: Devices that will draw energy from space and time, that is, operate on a hyperbolic principle of action do not
+      need external fuel, except for space and time themselves.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:149
+    quote: create directed thrust and move payloads without having a gram of useful mass on the device
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-fuelless-thrust
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: prediction
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov, speaking as a rocket scientist, declares that such devices would be a revolution in rocket engineering.
+  claim_ru: Павлов, говоря как специалист по ракетным двигателям, объявляет, что такие устройства стали бы революцией в ракетной
+    технике.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:149
+    quote: declare that this is a revolution in rocket engineering
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-rocket-revolution
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov describes a scenario in which an advanced civilization, via hyperbolic fields, makes directed changes in
+    the brains of Stone Age aborigines on a distant planet, turning Cro-Magnons into Homo sapiens.
+  claim_ru: Павлов описывает сценарий, в котором развитая цивилизация через гиперболические поля вносит направленные изменения
+    в мозг аборигенов каменного века на далёкой планете, превращая кроманьонцев в Homo sapiens.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:151
+    quote: you start moving a joystick, and in the brains of those aborigines, directed changes occur, you carry out mutations
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-remote-mutation
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the Egyptians had no doubt the gods gifted them the pyramids, tombs and temples, while historians
+    believe primitive people did all this.
+  claim_ru: Павлов говорит, что египтяне не сомневались, что пирамиды, гробницы и храмы им подарили боги, тогда как историки
+    считают, что всё это сделали примитивные люди.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:153
+    quote: Our ancestors, the Egyptians, had no doubt that the gods gifted them the pyramids, tombs, and temples.
+    relation: supports
+    source: pavlov-literature-implicit
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:153
+    quote: 'Only historians do not realize this: they believe that all of this was done by primitive people.'
+    relation: supports
+    source: pavlov-literature-implicit
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-egyptians-gods
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov speculates that the main goal of the advanced civilizations may have been to turn a Cro-Magnon into a person
+    able to pass information on and influence other star worlds.
+  claim_ru: Павлов предполагает, что главной целью развитых цивилизаций могло быть превратить кроманьонца в человека, способного
+    передавать информацию и воздействовать на другие звёздные миры.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:153
+    quote: 'Perhaps, in the end, this was the main goal of those advanced civilizations: to turn a Cro-Magnon into a person
+      ready to transfer information, influence other star worlds.'
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-advanced-civ-goal
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says that during about 800 impact observations of a load dropped from 12 metres, nearby quartz clocks showed
+    a brief change of characteristics of enormous amplitude, which he says proved the influence 'primarily to ourselves' and
+    matches the theory's prediction.
+  claim_ru: Павлов говорит, что при примерно 800 наблюдениях ударов груза, сброшенного с 12 метров, ближайшие кварцевые часы
+    показывали кратковременное изменение характеристик огромной амплитуды, что, по его словам, доказало влияние «прежде всего
+    нам самим» и совпало с предсказанием теории.
+  design: case-series
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:161
+    quote: during approximately 800 impact observations proved primarily to ourselves that the influence is recorded, the
+      influence of a completely enormous amplitude.
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:169
+    quote: during approximately 800 impact observations proved primarily to ourselves that the influence is recorded, the
+      influence of a completely enormous amplitude.
+    relation: supports
+    source: self
+  evidence_level: E1
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-quartz-clocks
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: About 800 impacts, clocks placed at several distances; no protocol, clock type, effect size, controls or publication
+    shown.
+  scope_ru: Около 800 ударов, часы на нескольких расстояниях; протокола, типа часов, размера эффекта, контролей и публикации
+    не показано.
+  speaker: pavlov-speaker
+  tier: core
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the theory predicted that, at the moment of a powerful material event such as a blank hitting an anvil,
+    nearby atomic or quartz clocks should briefly change their characteristics.
+  claim_ru: 'Павлов говорит, что теория предсказала: в момент мощного материального события, например удара заготовки по наковальне,
+    ближайшие атомные или кварцевые часы должны кратковременно менять характеристики.'
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:161
+    quote: at the moment of such a material event, nearby high-precision atomic or quartz clocks should experience a brief
+      change in characteristics.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-clock-prediction
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: prediction
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the experiments and observations his group has today can be counted on one hand; the same answer is
+    printed twice under two near-identical questions.
+  claim_ru: Павлов говорит, что экспериментов и наблюдений у его группы на сегодня — по пальцам одной руки; тот же ответ напечатан
+    дважды под двумя почти одинаковыми вопросами.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:161
+    quote: they can be counted on one hand, but they do exist.
+    relation: qualifies
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:169
+    quote: can be counted on one hand, but they do exist.
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-few-experiments
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: Self-limiting statement; duplicated answer is an editing artefact of the source file.
+  scope_ru: Самоограничивающее утверждение; дубль ответа — редакторский артефакт исходного файла.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: study-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says modern researchers project existing propulsion onto future devices and conclude that carrying even
+    a microscopic mass to Alpha Centauri is almost unrealistic.
+  claim_ru: Павлов говорит, что современные исследователи проецируют существующие двигатели на будущие устройства и приходят
+    к выводу, что доставить даже микроскопическую массу к Альфе Центавра почти нереально.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:177
+    quote: building a device that can carry at least a microscopic mass from Earth to the nearest star Alpha Centauri or Centauri
+      is almost unrealistic
+    relation: supports
+    source: pavlov-literature-implicit
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-interstellar-pessimism
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 1
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: stated
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says new unexpected fundamental fields are in reserve and that those who deal with deep space should look
+    in that direction.
+  claim_ru: Павлов говорит, что в запасе есть новые неожиданные фундаментальные поля и что тем, кто отвечает за дальний космос,
+    стоит смотреть в этом направлении.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:179
+    quote: But no, there are new unexpected fundamental fields in reserve.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-new-fields-reserve
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says humanity on Earth is doomed, that global economic collapse is practically inevitable and would cost
+    civilization, and that a colony on an Earth-like planet could save it.
+  claim_ru: Павлов говорит, что человечество на Земле обречено, глобальный экономический коллапс практически неизбежен и приведёт
+    к потере цивилизации, а колония на землеподобной планете могла бы её сохранить.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:181
+    quote: After all, humanity on Earth is doomed.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-humanity-doomed
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says that if multidimensional hypercomplex algebraic fractals with unseen continuous symmetries are constructed,
+    they will very probably resemble the real Universe and let it be studied by mathematical experiment.
+  claim_ru: Павлов говорит, что если построить многомерные гиперкомплексные алгебраические фракталы с невиданными непрерывными
+    симметриями, они, весьма вероятно, будут походить на реальную Вселенную и позволят изучать её математическим экспериментом.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:189
+    quote: then there is a huge probability that these mathematically constructed fractals will suspiciously resemble our
+      real Universe.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-fractal-universe
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says the existence of such nonlinear continuous symmetries 'has already been proven', without a reference.
+  claim_ru: Павлов говорит, что существование таких нелинейных непрерывных симметрий «уже доказано», без ссылки.
+  design: theoretical
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:189
+    quote: (and they are there, this has already been proven)
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-fractal-symmetries-proven
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says nobody, himself included, yet knows how to construct multidimensional algebraic fractals, though he
+    sees that they can be constructed.
+  claim_ru: Павлов говорит, что никто, включая его самого, пока не умеет строить многомерные алгебраические фракталы, хотя
+    он видит, что их можно построить.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:191
+    quote: but we also do not know how to construct, multidimensional algebraic fractals.
+    relation: qualifies
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-fractals-not-built
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: negative
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: observation
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says he is absolutely sure that the real world is closer to pseudo-Finsler geometry than to Minkowski geometry.
+  claim_ru: 'Павлов говорит, что абсолютно уверен: реальный мир ближе к псевдофинслеровой геометрии, чем к геометрии Минковского.'
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:191
+    quote: and I am absolutely sure that our real world is closer to this geometry than to Minkowski geometry
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-real-world-finsler
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: opinion
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov says it is theoretically possible to build a device that turns the observer to one of the 15 other time
+    directions, but he does not know what energy or setup it would need.
+  claim_ru: Павлов говорит, что теоретически возможно построить устройство, поворачивающее наблюдателя в одно из 15 других
+    направлений времени, но не знает, какая энергия или установка для этого нужны.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:191
+    quote: 'Answer: theoretically yes.'
+    relation: supports
+    source: self
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:193
+    quote: We do not know what needs to be done for this, what energy to apply, what setup to make.
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-pavlov-time-direction-device
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: raw
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker
+- alternatives_en:
+  - Tombs and monuments.
+  - The pyramid slope is an engineering choice (stable angle) unrelated to Finsler geometry.
+  alternatives_ru:
+  - Гробницы и памятники.
+  - Наклон пирамид — инженерный выбор (устойчивый угол), не связанный с финслеровой геометрией.
+  as_of: '2026-12-09'
+  assumptions_en:
+  - Sixteen directions of time exist in physical reality, not only in the model geometry.
+  - A device could turn an observer between them (the speaker says he does not know what it would need).
+  assumptions_ru:
+  - Шестнадцать направлений времени существуют в физической реальности, а не только в модельной геометрии.
+  - Устройство могло бы поворачивать наблюдателя между ними (собеседник говорит, что не знает, что для этого нужно).
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Pavlov assumes the pyramids of Egypt are remnants and ruins of devices for turning the direction of time, a gift
+    from aliens.
+  claim_ru: Павлов предполагает, что египетские пирамиды — остатки и руины устройств для поворота направления времени, подарок
+    пришельцев.
+  design: expert-opinion
+  evidence:
+  - locator: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:193
+    quote: and I assume that the pyramids in Egypt are remnants, fragments, ruins of those devices, a gift to us from aliens
+    relation: supports
+    source: self
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: A device built from the theory to the pyramid geometry that fails to turn the direction of time; or archaeological
+    evidence that the pyramids served only as tombs and monuments with no device function.
+  falsifiable_by_ru: Устройство, построенное по теории с геометрией пирамиды, которое не поворачивает направление времени;
+    или археологические свидетельства того, что пирамиды служили только гробницами и памятниками без функции устройства.
+  id: f-pavlov-pyramids-ruins
+  independence:
+    asrp_affiliated: 'yes'
+    circular: 'no'
+    independent_sources: 0
+    shared_authors: 'no'
+  origin: agent:2026-12-09:run-media-documents-0504
+  polarity: null
+  record_status: proven
+  scope_en: One statement by the interviewee in an ASRP.media interview; no data or reference shown.
+  scope_ru: Одно утверждение собеседника в интервью ASRP.media; данных и ссылок нет.
+  speaker: pavlov-speaker
+  tier: core
+  type: hypothesis
+  verification:
+    mechanical: pass
+    semantic: pass
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x
+  voice: speaker

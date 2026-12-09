@@ -1,0 +1,928 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-fantan-two-years
+  claim_en: The interviewees say they have worked with lucid dreaming for about two years.
+  claim_ru: Собеседники говорят, что работают с осознанными сновидениями около двух лет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:7
+    quote: We have been working with lucid dreaming for about two years.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-bad-dream-account
+  claim_en: One interviewee (the answer is labelled to both) recounts a bad dream in which they realised it was a dream, took
+    control of the body step by step and woke up.
+  claim_ru: Один из собеседников (ответ подписан обоими) рассказывает о страшном сне, в котором понял, что это сон, шаг за
+    шагом взял под контроль тело и проснулся.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:15
+    quote: In the dream, I realized it was just a dream and continued talking to myself to find a way out.
+    relation: supports
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:15
+    quote: finally my whole body until I woke up
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-tan-pre-lucid
+  claim_en: Professor Tan says he cannot remember a lucid dream but had several pre-lucid dreams, in which he recognised dream
+    signs such as flying or a person with a goat's face, realised he was dreaming and did not feel the need to control the
+    dream.
+  claim_ru: 'Профессор Тан говорит, что не помнит осознанного сна, но у него было несколько предосознанных снов: он узнавал
+    признаки сна (полёт, человек с козьим лицом), понимал, что спит, и не чувствовал нужды управлять сном.'
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:19
+    quote: I can't remember a lucid dream, but I had several pre-lucid dreams.
+    relation: supports
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:19
+    quote: I didn't feel the need to control the dream, so I just let the story unfold.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-spontaneous-experiences
+  claim_en: Professor Fan says his first experience was spontaneous; Professor Tan says the pre-lucid dreams were spontaneous;
+    neither used a method from the earlier article.
+  claim_ru: Профессор Фан говорит, что его первый опыт был спонтанным; профессор Тан — что предосознанные сны были спонтанными;
+    ни тот, ни другой не применял метод из прежней статьи.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:32
+    quote: This happened spontaneously.
+    relation: supports
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:36
+    quote: Pre-lucid dreams were spontaneous.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-final-phase-practices
+  claim_en: The interviewees say that in the final phase of research under Denis Banchenko their team did practices for two
+    months aimed at stimulating lucid dreaming, with some progress in overcoming the "First Gates".
+  claim_ru: Собеседники говорят, что на заключительном этапе исследования под руководством Дениса Банченко их команда два
+    месяца выполняла практики, стимулирующие осознанные сны, и было заметно некоторое продвижение в преодолении «Первых Врат».
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:23
+    quote: This was the final phase of research under the guidance of Denis Banchenko.
+    relation: supports
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:23
+    quote: some progress in overcoming the 'First Gates' could already be seen
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-practices-raise-vividness
+  claim_en: The interviewees say one effect of the practices is brighter, longer and more realistic dreams, so a vivid experience
+    is possible even without becoming lucid.
+  claim_ru: Собеседники говорят, что одно из действий практик — более яркие, долгие и реалистичные сны, так что яркий опыт
+    возможен и без осознания.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:23
+    quote: One of the characteristics of the influence of these practices is the increase in the brightness and duration of
+      the realism of dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-dreams-realer-than-life
+  claim_en: The interviewees say that near the "gates of the first dream" dreams change completely and become so real in sound,
+    smell, touch and taste that they can seem more real than usual life.
+  claim_ru: Собеседники говорят, что по мере приближения к «вратам первого сна» сны полностью меняются и становятся настолько
+    реальными по звукам, запахам, ощущениям и вкусам, что кажутся реальнее обычной жизни.
+  type: personal-account
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:24
+    quote: The nature of dreams changes completely as the "gates of the first dream" approach.
+    relation: supports
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:24
+    quote: sometimes they seem much more real than our usual life
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-no-food-tried
+  claim_en: Asked about food for inducing lucid dreams, the interviewees say they have not tried any, and call a diet from
+    the earlier article intriguing and something they may try.
+  claim_ru: На вопрос о еде для вызывания осознанных снов собеседники отвечают, что ничего подобного не пробовали, а диету
+    из прежней статьи называют интригующей и возможной для будущей пробы.
+  type: personal-account
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:44
+    quote: We did not attempt to use any food as a method to induce lucid dreams
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-connections-reality
+  claim_en: The interviewees say there are connections between reality and all aspects of lucid dreaming (induction, content,
+    applications) and that they prefer to focus on applications.
+  claim_ru: Собеседники говорят, что есть связи между реальностью и всеми сторонами осознанных снов (вызывание, содержание,
+    применения) и что они предпочитают сосредоточиться на применениях.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:54
+    quote: There are connections between reality and all aspects of lucid dreaming, such as induction, content, and potential
+      applications of lucid dreaming.
+    relation: supports
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:54
+    quote: We prefer to focus more on the application of lucid dreaming
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-no-lab-induction
+  claim_en: The interviewees say they are still trying to induce lucid dreams at home and have not yet managed to induce them
+    in laboratory conditions.
+  claim_ru: Собеседники говорят, что пока пытаются вызывать осознанные сны в домашних условиях и ещё не смогли вызвать их
+    в лаборатории.
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:62
+    quote: We have not yet been able to induce lucid dreaming in laboratory conditions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-combine-four-sections
+  claim_en: The interviewees believe, from earlier research, that a combination of methods from all four sections of the classification
+    system is likely the most effective way to induce lucid dreams.
+  claim_ru: Собеседники считают, опираясь на прежние исследования, что наиболее эффективно сочетание методов из всех четырёх
+    разделов классификации.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: asrp-media-induction-article
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:62
+    quote: we believe that a combination of methods from all four sections of the classification system is likely to be the
+      most effective
+    relation: supports
+  - source: fantan-literature-implicit
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:62
+    quote: Based on the results of previous research
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A comparison in which a combination of methods from all four sections of the classification is no more
+    effective than a single method; or the article not stating this belief.
+  falsifiable_by_ru: Сравнение, в котором комбинация методов из всех четырёх разделов классификации не эффективнее одного
+    метода; либо отсутствие этого убеждения в тексте.
+  alternatives_en:
+  - One well-chosen method works as well; combinations add burden without gain.
+  alternatives_ru:
+  - Один удачно выбранный метод работает не хуже; комбинации добавляют нагрузку без выигрыша.
+  assumptions_en:
+  - The unnamed previous research results are accurately recalled.
+  assumptions_ru:
+  - Результаты неназванных прежних исследований переданы верно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-uncontrolled-content-attention
+  claim_en: The interviewees say that if lucid-dream content is not directed to a purpose, lucid dreams can affect only the
+    duration of attention concentration.
+  claim_ru: Собеседники говорят, что если содержание осознанного сна не направлено на цель, осознанные сны могут влиять лишь
+    на длительность концентрации внимания.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:72
+    quote: If the content of lucid dreams is not controlled with a specific purpose, they can only affect the duration of
+      attention concentration.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-purposeful-ld-memory
+  claim_en: The interviewees believe that lucid dreams induced for a specific purpose, such as test rehearsal, can be a powerful
+    tool for improving memory, and that the key is to keep a clear goal in the dream.
+  claim_ru: Собеседники считают, что осознанные сны, вызванные с определённой целью (например, репетиция экзамена), могут
+    стать мощным инструментом улучшения памяти, а ключ — удерживать ясную цель во сне.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:72
+    quote: such as for test rehearsal, we believe they can be a powerful tool for improving memory
+    relation: supports
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:72
+    quote: the key to lucid dreaming is to have and maintain a clear goal in lucid dreaming
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled study in which goal-directed lucid dreaming (e.g. test rehearsal) gives no memory gain over
+    ordinary rehearsal or sleep, or the article not stating this belief.
+  falsifiable_by_ru: Контролируемое исследование, в котором целенаправленный осознанный сон (например, репетиция экзамена)
+    не даёт выигрыша в памяти по сравнению с обычной репетицией или сном, либо отсутствие этого убеждения в тексте.
+  alternatives_en:
+  - Any memory gain comes from the rehearsal itself or from sleep, not from lucidity.
+  alternatives_ru:
+  - Выигрыш в памяти даёт сама репетиция или сон, а не осознанность.
+  assumptions_en:
+  - Participants can reach and keep lucidity long enough to rehearse.
+  assumptions_ru:
+  - Участники могут достичь осознанности и удерживать её достаточно долго для репетиции.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-researchgate-interests
+  claim_en: The interviewer says the speakers' ResearchGate description lists clinical application of lucid dreaming and brain-computer
+    interaction among their interests.
+  claim_ru: Интервьюер говорит, что в описании интересов собеседников на ResearchGate указаны клиническое применение осознанных
+    снов и взаимодействие мозг–компьютер.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: researchgate-profile-fan-tan
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:76
+    quote: In the description of your interests on the ResearchGate website, you mentioned the clinical application of lucid
+      dreaming and brain-computer interaction.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-ai-fmri-dream-images
+  claim_en: The interviewees say that in recent studies artificial intelligence and fMRI were used to transform participants'
+    dreams into real images or frames.
+  claim_ru: Собеседники говорят, что в недавних исследованиях с помощью ИИ и фМРТ сны участников превращали в реальные изображения
+    или кадры.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: fantan-literature-implicit
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:80
+    quote: artificial intelligence and fMRI have been used to transform participants' dreams into real images or frames
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-bci-lucid-hypothesis
+  claim_en: The interviewees believe that combining AI and fMRI dream decoding, or an imagined-movement brain-computer interface,
+    with lucid dreaming could advance understanding of brain activity, artificial limbs and virtual reality.
+  claim_ru: Собеседники считают, что сочетание расшифровки снов с помощью ИИ и фМРТ или интерфейса мозг–компьютер на воображаемых
+    движениях с осознанными снами может продвинуть понимание работы мозга, протезы конечностей и виртуальную реальность.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:80
+    quote: We believe that such a combination can make a significant contribution to our understanding of human brain activity
+      and advance the development of artificial limbs and virtual reality technologies.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Showing that AI/fMRI decoding or imagined-movement interfaces cannot be run in lucid dreams, or that
+    doing so adds nothing to brain-activity knowledge, prosthetics or VR; or the article not stating this belief.
+  falsifiable_by_ru: Показать, что декодирование ИИ/фМРТ или интерфейсы на воображаемых движениях невозможно использовать
+    в осознанных снах либо это ничего не добавляет к знаниям о мозге, протезам и VR; или отсутствие этого убеждения в тексте.
+  alternatives_en:
+  - Decoding works in ordinary dreams and lucidity adds nothing measurable.
+  alternatives_ru:
+  - Декодирование работает и в обычных снах, а осознанность ничего измеримого не добавляет.
+  assumptions_en:
+  - Lucid dreamers can be reliably induced and scanned in a laboratory (the interviewees say they cannot yet induce lucidity
+    there).
+  assumptions_ru:
+  - Осознанных сновидцев можно надёжно вызывать и сканировать в лаборатории (собеседники говорят, что пока не могут вызвать
+    там осознанность).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-colour-blindness-analogy
+  claim_en: The interviewees say that explaining the sensation of a lucid dream is like describing colours to a colour-blind
+    person, which is how they feel reading dreamers' reports.
+  claim_ru: Собеседники говорят, что объяснять ощущение осознанного сна — всё равно что описывать цвета дальтонику, и так
+    они чувствуют себя, читая отчёты сновидцев.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:88
+    quote: Attempting to explain the sensation of being in a lucid dream is akin to describing colors to someone with color
+      blindness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-laberge-requires-effort
+  claim_en: The interviewees say that, as researchers such as Stephen LaBerge note, lucid dreaming requires effort and may
+    not be easy for many.
+  claim_ru: Собеседники говорят, что, как отмечают исследователи вроде Стивена ЛаБержа, осознанные сны требуют усилий и многим
+    даются нелегко.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: laberge-lucid-effort
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:88
+    quote: As noted by researchers like Stephen LaBerge, lucid dreaming requires effort.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-sample-size-limit
+  claim_en: The interviewees say the biggest challenge is how hard it is to induce lucid dreams and keep lucidity, which limits
+    their sample size and slows their studies; they say a much larger number of participants is needed.
+  claim_ru: Собеседники говорят, что главная трудность — как сложно вызвать осознанный сон и удержать осознанность, из-за
+    чего ограничен размер выборки и замедлены исследования; нужно намного больше участников.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: fan-tan-interviewees
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:88
+    quote: we will need a much larger number of participants in our research than we currently have
+    relation: supports
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:88
+    quote: which limits the size of our sample and hinders progress in our studies
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-fantan-answer-duplicates-budanova
+  claim_en: The answer given to Professors Fan and Tan about the research phase and vivid dreams (lines 23-24) is, apart from
+    small wording, the same text as an answer attributed to Anna Budanova in another ASRP.media piece (lines 25-26 there).
+  claim_ru: Ответ, приписанный профессорам Фан и Тан, об этапе исследования и ярких снах (строки 23-24) почти дословно совпадает
+    с ответом, приписанным Анне Буданове, в другой публикации ASRP.media (строки 25-26).
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:23
+    quote: For two months, our team has been performing a series of practices aimed at stimulating the process of lucid dreaming.
+    relation: qualifies
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25
+    quote: For two months, our team had been daily practicing a series of techniques aimed at stimulating the process of entering
+      the state of lucid dreaming.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306

@@ -1,0 +1,580 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-hist-ld-freud-royal-road
+  claim_en: The article says that Freud, in the early 20th century, developed the theory that dreams are the 'royal road to
+    the unconscious' and proposed methods of dream analysis to uncover hidden desires and conflicts.
+  claim_ru: Статья говорит, что Фрейд в начале XX века разработал теорию, по которой сны это «королевская дорога к бессознательному»,
+    и предложил методы анализа снов для выявления скрытых желаний и конфликтов.
+  type: review-statement
+  polarity: null
+  scope_en: Historical retelling in two sentences; no work, page or date is cited.
+  scope_ru: Историческое изложение в двух предложениях; работа, страница и дата не указаны.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: author
+  evidence:
+  - source: hist-freud-theory
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:3
+    quote: Freud developed the theory that dreams are the 'royal road to the unconscious'
+    relation: supports
+  - source: hist-freud-theory
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:3
+    quote: proposed methods of dream analysis to uncover hidden desires and conflicts in the human mind
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not say this; the article gives no reference, so the underlying
+    claim is untested here.
+  falsifiable_by_ru: Запись неверна, если статья этого не говорит; ссылок нет, поэтому само утверждение здесь не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-freud-emotions
+  claim_en: The article says that Freud identified dreams as a means of expressing and processing emotional experiences.
+  claim_ru: Статья говорит, что Фрейд определил сны как средство выражения и переработки эмоционального опыта.
+  type: review-statement
+  polarity: null
+  scope_en: One statement in the text; no data, references or method shown.
+  scope_ru: Одно утверждение в тексте; данных, ссылок и методики не показано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: author
+  evidence:
+  - source: hist-freud-theory
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:3
+    quote: He also identified dreams as a means of expressing and processing emotional experiences.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-freud-milestone
+  claim_en: The article calls the era of Sigmund Freud the most important milestone in the history of dream research.
+  claim_ru: Статья называет эпоху Зигмунда Фрейда важнейшей вехой в истории исследования снов.
+  type: opinion
+  polarity: null
+  scope_en: Evaluative claim; no criterion for 'most important' is given.
+  scope_ru: Оценочное утверждение; критерий «важнейшей» не указан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:3
+    quote: The most important milestone in the history of dream research was the era of Sigmund Freud
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-laberge-first-systematic
+  claim_en: The article says that Stephen LaBerge, an American psychologist, is considered one of the first researchers to
+    explore lucid dreaming systematically, in the 1980s, and that significant progress in the field came only in the late
+    20th century.
+  claim_ru: Статья говорит, что Стивен Лаберж, американский психолог, считается одним из первых, кто систематически исследовал
+    осознанные сны, в 1980-х, и что заметный прогресс в этой области пришёл лишь в конце XX века.
+  type: review-statement
+  polarity: null
+  scope_en: Historical claim with no citation; 'is considered' names no one who considers so.
+  scope_ru: Историческое утверждение без ссылки; «считается» не говорит, кем.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: author
+  evidence:
+  - source: hist-laberge-work
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:7
+    quote: Significant progress in the study of lucid dreaming was only achieved in the late 20th century.
+    relation: supports
+  - source: hist-laberge-work
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:7
+    quote: is considered one of the first researchers to systematically explore this field in the 1980s
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not say this; the article gives no reference, so the underlying
+    claim is untested here.
+  falsifiable_by_ru: Запись неверна, если статья этого не говорит; ссылок нет, поэтому само утверждение здесь не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-laberge-techniques
+  claim_en: The article says that LaBerge developed methodologies and techniques that let people take an active part in their
+    dreams and even control their content, and that daily reality checks helped people become aware of dreaming.
+  claim_ru: Статья говорит, что Лаберж разработал методики, позволяющие активно участвовать в своих снах и даже управлять
+    их содержанием, и что проверки реальности в течение дня помогали осознавать сновидение.
+  type: causal
+  polarity: null
+  scope_en: Effect of techniques stated without data or citation.
+  scope_ru: Эффект методик заявлен без данных и ссылок.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: author
+  evidence:
+  - source: hist-laberge-work
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:7
+    quote: He developed methodologies and techniques that allow individuals to actively participate in their dreams and even
+      control their content.
+    relation: supports
+  - source: hist-laberge-work
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:7
+    quote: Practices such as reality checks throughout the day helped people become aware of their dreams
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A trial in which people practising LaBerge-style reality checks become aware that they dream no more
+    often than a control group.
+  falsifiable_by_ru: Испытание, в котором практикующие проверки реальности в духе Лаберджа осознают сон не чаще контрольной
+    группы.
+  alternatives_en:
+  - Motivation and attention to dreaming in volunteers
+  - Dream recall improved by keeping a diary rather than by reality checks
+  alternatives_ru:
+  - Мотивация и внимание к снам у добровольцев
+  - Лучшее запоминание снов благодаря дневнику, а не проверкам реальности
+  assumptions_en:
+  - Awareness in dreams can be recorded reliably
+  - The article's account of LaBerge's techniques is accurate
+  assumptions_ru:
+  - Осознание во сне можно надёжно зафиксировать
+  - Изложение методик Лаберджа в статье точно
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-laberge-pointer
+  claim_en: The article refers to an ASRP.media article on LaBerge for more detail.
+  claim_ru: Статья отсылает к статье ASRP.media о Лаберже за подробностями.
+  type: observation
+  polarity: null
+  scope_en: A pointer only.
+  scope_ru: Только отсылка.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: hist-laberge-article
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:7
+    quote: Read more about this in the article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-neuro-methods-mechanisms
+  claim_en: The article says that with fMRI and EEG researchers began to gain a deeper understanding of the biological and
+    neurological mechanisms of lucid dreaming.
+  claim_ru: Статья говорит, что с развитием фМРТ и ЭЭГ исследователи стали глубже понимать биологические и нейрологические
+    механизмы осознанных снов.
+  type: review-statement
+  polarity: null
+  scope_en: General statement; no study named.
+  scope_ru: Общее утверждение; исследование не названо.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: editor
+  evidence:
+  - source: hist-literature-implicit
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:11
+    quote: researchers have begun to gain a deeper understanding of the biological and neurological mechanisms of lucid dreaming
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-neuro-regions-distinct
+  claim_en: The article says that one key finding is that lucid dreaming is characterised by activation of specific brain
+    regions, which it takes to confirm that lucid dreams differ from ordinary dreams and are genuine.
+  claim_ru: Статья говорит, что одно из ключевых открытий состоит в том, что осознанному сновидению свойственна активация
+    определённых областей мозга, что, по статье, подтверждает его отличие от обычных снов и его подлинность.
+  type: observation
+  polarity: null
+  scope_en: A retold result with no study, brain regions, sample or year named; the inference 'genuine nature' goes beyond
+    what a regional activation pattern shows.
+  scope_ru: Пересказанный результат без названия исследования, областей мозга, выборки и года; вывод о «подлинной природе»
+    шире того, что показывает картина активации.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: editor
+  evidence:
+  - source: hist-literature-implicit
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:11
+    quote: One key finding is that lucid dreaming is characterized by the activation of specific brain regions, confirming
+      their distinction from ordinary dreams and their genuine nature.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not say this; the article gives no reference, so the underlying
+    claim is untested here.
+  falsifiable_by_ru: Запись неверна, если статья этого не говорит; ссылок нет, поэтому само утверждение здесь не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-neuro-methods-pointer
+  claim_en: The article refers to an ASRP.media article on neurophysiological methods of studying lucid dreaming.
+  claim_ru: Статья отсылает к статье ASRP.media о нейрофизиологических методах изучения осознанных снов.
+  type: observation
+  polarity: null
+  scope_en: A pointer only.
+  scope_ru: Только отсылка.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: hist-methods-article
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:11
+    quote: More about the methods of studying lucid dreaming is discussed in the article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-modern-range
+  claim_en: The article says that current research on lucid dreaming is developing actively and covers methods of stimulation,
+    practical application and the economic prospects of the lucid dreaming market.
+  claim_ru: Статья говорит, что современные исследования осознанных сновидений активно развиваются и охватывают методы стимуляции,
+    практическое применение и экономические перспективы рынка осознанных снов.
+  type: review-statement
+  polarity: null
+  scope_en: Survey sentence; no work named. 'Economic prospects of the market' echoes ASRP's own market papers but the text
+    does not say so.
+  scope_ru: Обзорное предложение; работ нет. «Экономические перспективы рынка» перекликаются с рыночными работами ASRP, но
+    текст этого не говорит.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: editor
+  evidence:
+  - source: hist-literature-implicit
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:15
+    quote: scientific research in the field of lucid dreaming is actively developing
+    relation: supports
+  - source: hist-literature-implicit
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:15
+    quote: the economic prospects of the lucid dreaming market
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-ptsd-application
+  claim_en: The article says that one example of practical application is the use of lucid dreaming as a tool for treating
+    post-traumatic stress disorder (PTSD) and developing self-improvement skills.
+  claim_ru: Статья говорит, что одним из примеров практического применения является использование осознанных снов как средства
+    лечения посттравматического стрессового расстройства (ПТСР) и развития навыков самосовершенствования.
+  type: review-statement
+  polarity: null
+  scope_en: Treatment claim for a clinical condition; no trial, effect or caveat is given.
+  scope_ru: Утверждение о лечении клинического состояния; испытания, эффекта и оговорок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: editor
+  evidence:
+  - source: hist-literature-implicit
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:15
+    quote: the use of lucid dreaming as a tool for treating post-traumatic stress disorder (PTSD) and developing self-improvement
+      skills
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not say this; the article gives no reference, so the underlying
+    claim is untested here.
+  falsifiable_by_ru: Запись неверна, если статья этого не говорит; ссылок нет, поэтому само утверждение здесь не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-future-more-accessible
+  claim_en: The article says that with modern methods and technologies our ability to be aware of and control our own dreams
+    has become more accessible and understandable, opening new horizons for understanding dreams.
+  claim_ru: Статья говорит, что с современными методами и технологиями наша способность осознавать свои сны и управлять ими
+    стала доступнее и понятнее, что открывает новые горизонты понимания снов.
+  type: opinion
+  polarity: null
+  scope_en: Closing outlook; no data.
+  scope_ru: Заключительный прогноз; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:19
+    quote: our ability to be aware of and control our own dreams has become more accessible and understandable
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not say this; the article gives no reference, so the underlying
+    claim is untested here.
+  falsifiable_by_ru: Запись неверна, если статья этого не говорит; ссылок нет, поэтому само утверждение здесь не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-hist-ld-centuries-interest
+  claim_en: The article says that the history of the field shows that this aspect of human consciousness has interested researchers
+    for many centuries.
+  claim_ru: 'Статья говорит, что история развития науки в этой области показывает: этот аспект человеческого сознания интересует
+    исследователей многие века.'
+  type: review-statement
+  polarity: null
+  scope_en: The text gives no example earlier than Freud, although its title promises ancient cultures.
+  scope_ru: В тексте нет примера старше Фрейда, хотя заголовок обещает древние культуры.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: editor
+  evidence:
+  - source: hist-literature-implicit
+    locator: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:19
+    quote: has been of interest to researchers for many centuries
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308

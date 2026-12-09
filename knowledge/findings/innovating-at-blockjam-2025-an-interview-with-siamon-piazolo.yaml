@@ -1,0 +1,619 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-siamon-event-intro
+  claim_en: The ASRP.media host says the interview was recorded at THETA EuroCon, the European Theta Network Conference and
+    BlockJam Hackathon 2025, in Berlin.
+  claim_ru: Ведущий ASRP.media говорит, что интервью записано на THETA EuroCon, Европейской конференции сети Theta и хакатоне
+    BlockJam 2025, в Берлине.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3
+    quote: European Theta Network Conference & BlockJam Hackathon 2025 in Berlin
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-siamon-guest-role
+  claim_en: The host introduces Siamon Piazolo as one of the co-founders and organizers of the Theta Euro Conference.
+  claim_ru: Ведущий представляет Симона Пьяццоло как одного из сооснователей и организаторов Theta Euro Conference.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3
+    quote: Today we’re here with Siamon Piazolo, one of the co-founders and organizers of the Theta Euro Conference
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-siamon-five-days
+  claim_en: Siamon Piazolo says that the key difference of BlockJam is that it lasts five days instead of 24 or 48 hours.
+  claim_ru: Симон Пьяццоло говорит, что ключевое отличие BlockJam в том, что он длится пять дней вместо 24 или 48 часов.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:7
+    quote: instead of a 24- or 48-hour hackathon, this is a 5-day event.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: siamon-piazolo-speaker
+- id: f-siamon-time-to-build
+  claim_en: Siamon Piazolo says that five days give participants time to build something meaningful with Theta technology
+    and apply it to real-world concepts.
+  claim_ru: Симон Пьяццоло говорит, что пять дней дают участникам время создать что-то значимое на технологии Theta и применить
+    это к реальным идеям.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:7
+    quote: That gives participants the time to really build something meaningful with Theta technology
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: siamon-piazolo-speaker
+- id: f-siamon-incubator-after
+  claim_en: Siamon Piazolo says that an incubator program afterwards is designed to turn projects into actual startups rather
+    than hackathon prototypes.
+  claim_ru: Симон Пьяццоло говорит, что после хакатона действует программа инкубатора, призванная превращать проекты в настоящие
+    стартапы, а не хакатонные прототипы.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:7
+    quote: we also have an incubator program designed to help turn projects into actual startups
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: siamon-piazolo-speaker
+- id: f-siamon-networking-benefit
+  claim_en: 'Siamon Piazolo says that the main benefit for participants is networking: meeting other developers and seeing
+    new ideas grow in the Theta ecosystem.'
+  claim_ru: 'Симон Пьяццоло говорит, что главная польза для участников это нетворкинг: знакомство с другими разработчиками
+    и новыми идеями в экосистеме Theta.'
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:15
+    quote: the main benefit is obviously the networking here at the hackathon
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: siamon-piazolo-speaker
+- id: f-siamon-incubator-prize
+  claim_en: Siamon Piazolo says that winners get six months in the incubator with funding and the organisers' support.
+  claim_ru: Симон Пьяццоло говорит, что победители получают шесть месяцев в инкубаторе с финансированием и поддержкой организаторов.
+  type: observation
+  polarity: null
+  scope_en: One statement by a speaker; the amount of funding and the terms are not given.
+  scope_ru: Одно утверждение собеседника; размер финансирования и условия не названы.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:15
+    quote: If they win, they get six months in the incubator, with funding and our support
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: siamon-piazolo-speaker
+- id: f-siamon-project-to-startup
+  claim_en: Siamon Piazolo says that through the incubator a hackathon project can really turn into a startup.
+  claim_ru: Симон Пьяццоло говорит, что благодаря инкубатору хакатонный проект действительно может стать стартапом.
+  type: prediction
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:15
+    quote: so a hackathon project can really turn into a startup.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A later report that winners of the incubator did not become operating startups, or that the incubator
+    offered no funding or support.
+  falsifiable_by_ru: Более поздний отчёт, что победители инкубатора не стали действующими стартапами или что инкубатор не
+    давал финансирования и поддержки.
+  alternatives_en:
+  - Projects may stay prototypes regardless of the incubator
+  - Funding alone may not make a startup sustainable
+  alternatives_ru:
+  - Проекты могут остаться прототипами независимо от инкубатора
+  - Одного финансирования может быть недостаточно для устойчивого стартапа
+  assumptions_en:
+  - The incubator exists as described and runs after the hackathon
+  - Winning is the entry condition
+  assumptions_ru:
+  - Инкубатор существует как описано и работает после хакатона
+  - Победа это условие входа
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: siamon-piazolo-speaker
+- id: f-siamon-edge-cloud-goal
+  claim_en: Siamon Piazolo says that the goal for Theta Edge Cloud is to keep onboarding more users and to let startups build
+    directly on top of the platform.
+  claim_ru: Симон Пьяццоло говорит, что цель для Theta Edge Cloud продолжать привлекать пользователей и дать стартапам строить
+    прямо на платформе.
+  type: prediction
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:23
+    quote: our goal is to continue onboarding more users and enabling startups to build directly on top of the platform.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Records that onboarding of users to Theta Edge Cloud stopped or that startups did not build on the platform
+    after this statement.
+  falsifiable_by_ru: Данные, что привлечение пользователей в Theta Edge Cloud прекратилось или стартапы не строили на платформе
+    после этого заявления.
+  alternatives_en:
+  - The stated goal may not be pursued in practice
+  - Growth may come from other channels
+  alternatives_ru:
+  - Заявленная цель может не преследоваться на практике
+  - Рост может прийти из других каналов
+  assumptions_en:
+  - The statement reflects the organisers' real plan
+  assumptions_ru:
+  - Заявление отражает реальный план организаторов
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: siamon-piazolo-speaker
+- id: f-siamon-first-hackathon
+  claim_en: Siamon Piazolo says that this year's hackathon was the first one of the conference and that the conference's focus
+    is growth.
+  claim_ru: Симон Пьяццоло говорит, что нынешний хакатон был первым у конференции и что её фокус рост.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:23
+    quote: This year’s hackathon was our very first
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim merges two statements ('first hackathon of the conference' and 'the conference's focus is growth'); the quote
+      covers only 'This year's hackathon was our very first' and does not say 'of the conference'.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: siamon-piazolo-speaker
+- id: f-siamon-double-participants
+  claim_en: Siamon Piazolo says that the ambition for next year is to double the number of participants.
+  claim_ru: Симон Пьяццоло говорит, что цель на следующий год удвоить число участников.
+  type: prediction
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:23
+    quote: our ambition for next year is to double the number of participants.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Next year's participant count not reaching about twice this year's count.
+  falsifiable_by_ru: Число участников в следующем году не достигает примерно удвоенного нынешнего.
+  alternatives_en:
+  - Growth may be lower for reasons outside the organisers' control
+  alternatives_ru:
+  - Рост может оказаться ниже по независящим от организаторов причинам
+  assumptions_en:
+  - This year's participant count is recorded somewhere and can be compared
+  assumptions_ru:
+  - Число участников этого года где-то зафиксировано и сопоставимо
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: siamon-piazolo-speaker
+- id: f-siamon-sustainable-startups
+  claim_en: Siamon Piazolo says that the organisers want teams to evolve beyond the hackathon stage into real, sustainable
+    startups.
+  claim_ru: Симон Пьяццоло говорит, что организаторы хотят, чтобы команды выросли за пределы хакатона и стали реальными устойчивыми
+    стартапами.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:23
+    quote: Ideally, we want to see teams evolve beyond the hackathon stage and turn their projects into real, sustainable
+      startups.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: siamon-piazolo-speaker
+- id: f-siamon-host-closing
+  claim_en: The host says the guest and the conference will be seen on stage kicking off the conference and invites viewers
+    to follow ASRP's official channels.
+  claim_ru: Ведущий говорит, что гостя увидят на сцене при открытии конференции, и призывает следить за официальными каналами
+    ASRP.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:27
+    quote: we’ll see you soon on stage, kicking off the conference.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim is garbled: the host says ''for Theta Edge, and Simon'' he will see them on stage, not ''the guest and the
+      conference''; the invitation to follow ASRP channels is not in the quote. Two statements merged.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-siamon-name-spelling
+  claim_en: The piece spells the guest's name as Siamon in the heading and framing and as Simon in the closing words.
+  claim_ru: Материал пишет имя гостя как Siamon в заголовке и вводной части и как Simon в заключительных словах.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Spelling of one name inside one piece.
+  scope_ru: Написание одного имени внутри одного материала.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3
+    quote: Today we’re here with Siamon Piazolo
+    relation: supports
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:27
+    quote: And for Theta Edge, and Simon
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505

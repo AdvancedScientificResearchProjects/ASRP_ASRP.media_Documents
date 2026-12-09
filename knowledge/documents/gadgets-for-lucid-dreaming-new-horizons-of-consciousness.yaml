@@ -1,0 +1,111 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness
+  path: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness
+  title_en: 'Gadgets for Lucid Dreaming: New Horizons of Consciousness'
+  title_ru: 'Гаджеты для осознанных сновидений: новые горизонты сознания'
+  genre: explainer
+  topic: technology-and-ai
+  author_en: 'Anna Budanova (translation and editing: Mykhailo Kapustin)'
+  series: null
+  thesis_en: The article presents eight classes of lucid-dream gadgets (masks, EEG headbands, audio devices, apps, trackers,
+    smart masks, VR, dream-manipulation devices) as research-based and expected to become everyday tools, and closes with
+    ASRP's own Telegram dream bot built on Banchenko's research.
+  thesis_ru: Статья описывает восемь классов гаджетов для осознанных снов (маски, ЭЭГ-повязки, звуковые устройства, приложения,
+    трекеры, умные маски, VR, устройства манипуляции снами) как основанные на исследованиях и обещающие стать повседневными,
+    и заканчивается Telegram-ботом ASRP на основе исследований Банченко.
+  rests_on:
+  - finding: f-gadgets-based-on-research
+    relation: supports
+  - finding: f-gadgets-expected-accessible
+    relation: supports
+  - finding: f-gadgets-masks-signals
+    relation: supports
+  - finding: f-gadgets-eeg-headbands
+    relation: supports
+  - finding: f-gadgets-bot-functions
+    relation: supports
+  - finding: f-gadgets-bot-based-on-banchenko
+    relation: supports
+  source_base_en: A short survey with no data and no product names. Each device class is said to rest on research, but only
+    through unnumbered-reference footnote markers [1]-[8] (no marker [5], no reference list) or the catch-all 'based on research'.
+    Only LaBerge (as an inspiration for masks) and Denis Banchenko (for the bot) are named. The bot section is ASRP's own
+    product statement. Three dates are internally inconsistent.
+  source_base_ru: Краткий обзор без данных и названий продуктов. Каждый класс устройств якобы опирается на исследования, но
+    только через маркеры сносок [1]-[8] (маркера [5] нет, списка литературы нет) или общую формулу «основано на исследованиях».
+    Названы лишь ЛаБерж (вдохновение для масок) и Денис Банченко (для бота). Раздел о боте это утверждение ASRP о собственном
+    продукте. Три даты внутренне противоречивы.
+  links_internal:
+  - document: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
+    relation: cites
+    note_en: The masks section tells the reader to read about LaBerge's ideas.
+    note_ru: Раздел о масках отсылает читателя к материалу об идеях ЛаБержа.
+    evidence: content.en.md:17
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: cites
+    note_en: The bot section points to the Banchenko Algorithm article as the place to read about the underlying research.
+    note_ru: Раздел о боте отсылает к статье об Алгоритме Банченко как к описанию исследований.
+    evidence: content.en.md:69
+  - document: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea
+    relation: related
+    note_en: Both describe ASRP's AI/bot dream decipherment (the Arcanum12th project); the other article does not name this
+      one.
+    note_ru: Обе описывают расшифровку снов ИИ/ботом ASRP (проект Arcanum12th); другая статья эту не называет.
+    evidence: thematic
+  - document: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla
+    relation: related
+    note_en: Interview on VR and lucid-dream induction, the same topic as the VR gadget class here; no textual link.
+    note_ru: Интервью о VR и индукции осознанных снов, та же тема, что класс VR здесь; текстовой связи нет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: explains
+    strength: direct
+    finding: f-gadgets-bot-based-on-banchenko
+    note_en: The article names the Banchenko Algorithm and its claimed positive health effect; the hub claim records that
+      the algorithm's effect rests on a small self-reported volunteer group.
+    note_ru: Статья называет Алгоритм Банченко и его заявленное влияние на здоровье; утверждение хаба фиксирует, что эффект
+      опирается на малую группу добровольцев с самоотчётом.
+  - target: research-hub:c-ai-dream-matching-unpublished
+    relation: same_topic
+    strength: thematic
+    finding: f-gadgets-bot-functions
+    note_en: The bot is said to find similarities between users' dreams; the hub claim says the matching model's code, data
+      and accuracy are unpublished. The article does not name the model.
+    note_ru: Бот якобы находит сходства между снами пользователей; утверждение хаба говорит, что код, данные и точность модели
+      не опубликованы. Модель в статье не названа.
+  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    relation: same_topic
+    strength: thematic
+    finding: f-gadgets-eeg-headbands
+    note_en: The article says EEG headbands detect REM to trigger lucid dreams; the hub claim says ASRP studies judge lucid
+      dreams by self-report without EEG. Same measurement question, not the same work.
+    note_ru: Статья говорит, что ЭЭГ-повязки определяют REM для вызова осознанных снов; утверждение хаба говорит, что в исследованиях
+      ASRP осознанность оценивается самоотчётом без ЭЭГ. Тот же вопрос измерения, не та же работа.
+  links_other_hubs:
+  - target: 'product: Arcanum12thBot (Telegram bot)'
+    relation: promotes
+    note_en: The last section presents ASRP's bot.
+    note_ru: Последний раздел представляет бота ASRP.
+  - target: 'person: Denis Banchenko (research basis of the bot); Anna Budanova (author); Mykhailo Kapustin (bot developer,
+      translation and editing)'
+    relation: mentions
+    note_en: Public credits as printed in the article.
+    note_ru: Публичные упоминания как напечатаны в статье.
+  open_questions_en:
+  - Identify the works behind footnote markers [1]-[8] (there is no reference list and no marker [5]).
+  - 'Decide which dates are intended: masks 1980s or 2000s, audio devices and trackers 2000s or 2010s.'
+  - Check whether the RU file differs in substance from the EN text (not compared in this run).
+  - Heading 'Gadgets in Decryption Service' (line 1) does not match the content; confirm intended title.
+  open_questions_ru:
+  - Определить работы за маркерами сносок [1]-[8] (списка литературы и маркера [5] нет).
+  - 'Решить, какие даты верны: маски 1980-е или 2000-е, звуковые устройства и трекеры 2000-е или 2010-е.'
+  - Проверить, не отличается ли RU-файл по существу от EN (в этом запуске не сравнивался).
+  - Заголовок «Gadgets in Decryption Service» (строка 1) не соответствует содержанию; уточнить задуманный заголовок.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304

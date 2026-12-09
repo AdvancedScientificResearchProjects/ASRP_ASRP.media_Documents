@@ -1,0 +1,87 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-stephen-laberge-leading-researcher
+  path: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
+  title_en: 'Stephen LaBerge: Leading Researcher in the World of Lucid Dreams'
+  title_ru: 'Стивен Лабердж: ведущий исследователь мира осознанных снов'
+  genre: explainer
+  topic: history-and-philosophy
+  thesis_en: 'The article presents Stephen LaBerge as the leading lucid-dream researcher: he developed MILD, reality checks
+    and cycle adjustment, his communication experiments showed that lucid dreams are real, and his work still shapes the field.'
+  thesis_ru: 'Статья представляет Стивена Лаберджа как ведущего исследователя осознанных снов: он разработал MILD, проверки
+    реальности и корректировку цикла, его эксперименты по общению из сна показали реальность осознанных снов, а его работа
+    и сегодня определяет развитие области.'
+  rests_on:
+  - finding: f-laberge-communication-proof
+    relation: supports
+  - finding: f-laberge-existence-confirmed
+    relation: supports
+  - finding: f-laberge-methods-attributed
+    relation: supports
+  - finding: f-laberge-methods-effective-widespread
+    relation: supports
+  - finding: f-laberge-profound-influence
+    relation: supports
+  - finding: f-laberge-therapy-beliefs
+    relation: qualifies
+  source_base_en: 'A profile of one researcher. The article names LaBerge, MILD, reality checks and the early communication
+    experiments, but gives no publication, year or reference for any of them; the experiments are identified only from background
+    knowledge. Claims about his later findings, beliefs, influence and current work carry no support. Author as printed: Irina
+    Bukach; translation and editing credit: Mykhailo Kapustin.'
+  source_base_ru: 'Профиль одного исследователя. Статья называет Лаберджа, MILD, проверки реальности и ранние эксперименты
+    по общению из сна, но не даёт ни публикации, ни года, ни ссылки; эксперименты определены лишь по общим знаниям. Утверждения
+    о его более поздних результатах, взглядах, влиянии и нынешней работе ничем не подкреплены. Автор по тексту: Ирина Букач;
+    перевод и редактура: Михаил Капустин.'
+  author_en: Irina Bukach
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
+    relation: related
+    note_en: Has its own section on LaBerge and the development of lucid-dreaming techniques; this article does not cite it.
+    note_ru: Содержит отдельный раздел о Лаберже и развитии техник осознанных снов; эта статья на неё не ссылается.
+    evidence: thematic
+  - document: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness
+    relation: related
+    note_en: That article points readers to this one ('Read about LaBerge's ideas', content.en.md:17 of the gadgets article).
+    note_ru: Та статья отсылает читателя к этой («Read about LaBerge's ideas», content.en.md:17 статьи о гаджетах).
+    evidence: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:17
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: Both teach reality checks as a lucid-dream practice; no textual link.
+    note_ru: Обе статьи учат проверкам реальности как практике осознанных снов; текстовой связи нет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim is about a different induction method (the Banchenko algorithm); this article teaches LaBerge's
+      methods, including reality checks, which the algorithm also uses. Same subject only.
+    note_ru: Claim хаба касается другого метода индукции (алгоритма Банченко); эта статья учит методам Лаберджа, включая проверки
+      реальности, которые использует и алгоритм. Только общая тема.
+    finding: f-laberge-reality-checks
+  links_other_hubs:
+  - target: 'person: Irina Bukach (author as printed); Mykhailo Kapustin (translation and editing)'
+    relation: mentions
+    note_en: Credit lines at the end of the article; ASRP.media staff.
+    note_ru: Строки авторства в конце статьи; сотрудники ASRP.media.
+  open_questions_en:
+  - 'Identify the experiments of line 17 (authors, year, journal) and check the wording ''freely communicate'': the article
+    may overstate signal-based communication.'
+  - Line 5 calls MILD the 'Goal Setting Method' and says the intention is to realise that 'you are asleep' while the affirmation
+    says 'dreaming'; check the expansion of MILD in the source.
+  - Line 24 says LaBerge 'continues to actively work' as of 2023; confirm.
+  open_questions_ru:
+  - 'Определить эксперименты из строки 17 (авторы, год, журнал) и проверить формулу «свободно общаться»: статья может преувеличивать
+    общение сигналами.'
+  - Строка 5 называет MILD «методом постановки цели» и говорит о намерении осознать, что «спишь», тогда как утверждение звучит
+    «вижу сон»; проверить расшифровку MILD в источнике.
+  - Строка 24 говорит, что Лабердж «продолжает активно работать» на 2023 год; подтвердить.
+  origin: agent:2026-12-09:run-media-documents-0307
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'

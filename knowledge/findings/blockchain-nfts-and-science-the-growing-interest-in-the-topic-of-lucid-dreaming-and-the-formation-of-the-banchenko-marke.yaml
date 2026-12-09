@@ -1,0 +1,765 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-mkt-nft-new-funding-way
+  claim_en: The summary says the source paper presents non-fungible tokens (NFTs) as a new way of funding academic research
+    projects.
+  claim_ru: Пересказ говорит, что исходная статья представляет невзаимозаменяемые токены (NFT) как новый способ финансирования
+    академических исследовательских проектов.
+  type: review-statement
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:3
+    quote: The article begins by presenting the concept of using non-fungible tokens (NFTs) as a new way of funding academic
+      research projects.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the summary does not say that the paper presents NFTs as a way of funding academic
+    research (the quote at line 3 is absent or says otherwise).
+  falsifiable_by_ru: Запись неверна, если пересказ не говорит, что статья представляет NFT как способ финансирования академических
+    исследований (цитаты в строке 3 нет или она говорит иное).
+  alternatives_en:
+  - The summary may overstate or recast what the paper proposes.
+  alternatives_ru:
+  - Пересказ мог преувеличить или переформулировать то, что предлагает статья.
+  assumptions_en:
+  - The summary follows the paper faithfully; the paper was not opened.
+  assumptions_ru:
+  - Пересказ верно следует статье; сама статья не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-nft-2022-university-project
+  claim_en: The summary says that NFTs were successfully used in 2022 to finance a university biomedical project; the project
+    is not named.
+  claim_ru: Пересказ говорит, что в 2022 году NFT успешно использовали для финансирования университетского биомедицинского
+    проекта; проект не назван.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: mej-nft-literature-implicit
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:3
+    quote: The successful use of NFTs to finance a university biomedical project in 2022 is noted.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the summary does not say a university biomedical project was financed with NFTs
+    in 2022. The underlying fact would be refuted if no such project exists.
+  falsifiable_by_ru: Запись неверна, если пересказ не говорит о финансировании университетского биомедицинского проекта через
+    NFT в 2022 году. Сам факт опровергнут, если такого проекта не было.
+  alternatives_en:
+  - The project may have raised money in a way that only resembles an NFT sale, or the success may be overstated.
+  alternatives_ru:
+  - Проект мог привлечь средства способом, лишь похожим на продажу NFT, либо успех мог быть преувеличен.
+  assumptions_en:
+  - The unnamed project is real and its funding was by NFT.
+  assumptions_ru:
+  - Неназванный проект реален и финансировался через NFT.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-ipnft-revolutionary-tool
+  claim_en: The summary says IP-NFTs are considered a tool able to change the way research is funded.
+  claim_ru: Пересказ говорит, что IP-NFT считаются инструментом, способным изменить способ финансирования исследований.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:7
+    quote: IP-NFTs are considered as a tool capable of changing the way research is funded.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the summary does not say that IP-NFTs are considered able to change how research
+    is funded; the opinion itself would be undercut by evidence that IP-NFT funding stays marginal.
+  falsifiable_by_ru: Запись неверна, если пересказ не говорит, что IP-NFT считаются способными изменить финансирование исследований;
+    само мнение подорвали бы данные о том, что финансирование через IP-NFT остаётся маргинальным.
+  alternatives_en:
+  - IP-NFTs may remain a niche instrument that complements rather than replaces grants.
+  alternatives_ru:
+  - IP-NFT могут остаться нишевым инструментом, дополняющим гранты, а не заменяющим их.
+  assumptions_en:
+  - '"Considered" refers to the paper''s authors or the field, not to a measured consensus.'
+  assumptions_ru:
+  - «Считаются» относится к авторам статьи или области, а не к измеренному консенсусу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-ipnft-mechanism
+  claim_en: The summary says IP-NFTs give rights to intellectual property and control access to data, so researchers and companies
+    can raise funds without grant applications or starting a company.
+  claim_ru: Пересказ говорит, что IP-NFT дают права на интеллектуальную собственность и управляют доступом к данным, поэтому
+    исследователи и компании могут привлекать средства без грантовых заявок и создания стартапа.
+  type: mechanism
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:7
+    quote: These tokens provide rights to intellectual property and control access to data, enabling researchers and companies
+      to raise funds without traditional grant applications and startup creation.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the source paper does not state that IP-NFTs confer IP rights and control
+    data access, or does not say they let researchers raise funds without grant applications or a startup.
+  falsifiable_by_ru: Запись была бы неверна, если бы исходная статья не говорила, что IP-NFT дают права на ИС и контроль доступа
+    к данным, или не говорила, что они позволяют привлекать средства без грантовых заявок и стартапа.
+  alternatives_en:
+  - Funding without grants may still require legal structures, platforms or intermediaries that the summary does not mention.
+  alternatives_ru:
+  - Финансирование без грантов может всё равно требовать юридических структур, платформ или посредников, которые пересказ
+    не упоминает.
+  assumptions_en:
+  - The summary follows the paper faithfully; the paper itself was not opened.
+  assumptions_ru:
+  - Пересказ верно следует статье; сама статья не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-grants-time-effort
+  claim_en: The summary says that grants and other existing funding methods demand much time and effort from researchers.
+  claim_ru: Пересказ говорит, что гранты и другие существующие способы финансирования требуют от исследователей много времени
+    и усилий.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:11
+    quote: Existing methods of research funding, such as grants, require a lot of time and effort from researchers.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-blockchain-modernises-decentralised
+  claim_en: The summary says the source paper analyses business models in the context of blockchain and decentralised platforms
+    and highlights the potential of blockchain for modernising decentralised systems.
+  claim_ru: Пересказ говорит, что исходная статья анализирует бизнес-модели в контексте блокчейна и децентрализованных платформ
+    и подчёркивает потенциал блокчейна для модернизации децентрализованных систем.
+  type: review-statement
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:15
+    quote: It highlights the potential of blockchain for modernizing decentralized systems.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-asset-valuation-costs-revenues
+  claim_en: The summary says the source paper presents methods for evaluating financial assets and discusses how blockchain
+    can affect costs and revenues in research financing; it gives no method, figure or result.
+  claim_ru: Пересказ говорит, что исходная статья представляет методы оценки финансовых активов и обсуждает влияние блокчейна
+    на затраты и доходы в финансировании исследований; метода, цифр и результата он не приводит.
+  type: review-statement
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:19
+    quote: The article presents methods for evaluating financial assets and discusses how blockchain technologies can impact
+      costs and revenues in the field of research financing.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-lucid-review-induction-challenges
+  claim_en: The summary says an important part of the source paper reviews lucid dreaming, its applications and the challenges
+    of inducing it.
+  claim_ru: Пересказ говорит, что важная часть исходной статьи посвящена обзору осознанных сновидений, их применения и трудностей
+    их индукции.
+  type: review-statement
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:23
+    quote: An important part of the article is devoted to the review of lucid dreaming, its applications, and challenges in
+      its induction.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-banchenko-algorithm-discussed
+  claim_en: The summary says technologies and devices connected with lucid dreaming, including the "Banchenko Algorithm",
+    are discussed in the source paper.
+  claim_ru: Пересказ говорит, что в исходной статье обсуждаются технологии и устройства, связанные с осознанными сновидениями,
+    включая «Алгоритм Банченко».
+  type: review-statement
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:23
+    quote: Technologies and devices, including the 'Banchenko Algorithm,' associated with this field, are discussed here.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-market-analysis-products
+  claim_en: The summary says the source paper analyses the "Banchenko Market", including sales of medicines, devices, herbal
+    remedies and related products; no figures are given.
+  claim_ru: Пересказ говорит, что исходная статья анализирует «Рынок Банченко», включая продажи лекарств, устройств, травяных
+    средств и сопутствующих товаров; цифр не приводится.
+  type: review-statement
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:27
+    quote: The article provides an analysis of the market related to "Banchenko Market", including the sales of medicines,
+      devices, herbal remedies, and related products.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the summary does not say the paper analyses the Banchenko Market including sales
+    of medicines, devices and herbal remedies. The paper's analysis would be refuted if no such market sales exist.
+  falsifiable_by_ru: Запись неверна, если пересказ не говорит, что статья анализирует Рынок Банченко, включая продажи лекарств,
+    устройств и трав. Анализ статьи был бы опровергнут, если бы таких продаж не существовало.
+  alternatives_en:
+  - '"Banchenko Market" may be a concept assembled from separate product categories rather than an actual market.'
+  alternatives_ru:
+  - «Рынок Банченко» может быть концепцией, собранной из отдельных категорий товаров, а не реальным рынком.
+  assumptions_en:
+  - The summary's list of products reflects the paper's text.
+  assumptions_ru:
+  - Перечень товаров в пересказе отражает текст статьи.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-herbal-teas-traditional
+  claim_en: The summary says herbal teas and supplements are traditionally associated with promoting lucid dreams and have
+    a role in the market.
+  claim_ru: Пересказ говорит, что травяные чаи и добавки традиционно связывают с содействием осознанным снам и что у них есть
+    роль на рынке.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:31
+    quote: The potential of herbal teas and supplements, which are traditionally associated with promoting lucid dreams, and
+      their role in the market, has been highlighted.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-cocoa-oils-possible-role
+  claim_en: The summary says the source paper discusses a possible role of cocoa and essential oils in inducing lucid dreams;
+    "possible" is the summary's own limit, and no evidence is given.
+  claim_ru: Пересказ говорит, что исходная статья обсуждает возможную роль какао и эфирных масел в индукции осознанных снов;
+    «возможную» это собственная оговорка пересказа, доказательств не приведено.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:35
+    quote: The article discusses the possible role of cocoa and essential oils in inducing lucid dreams and their impact on
+      the market.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-pillow-market-growth
+  claim_en: The summary says the global pillow market is mentioned, with its growth and segmentation; no numbers are given.
+  claim_ru: Пересказ говорит, что упоминается мировой рынок подушек, его рост и сегментация; чисел не приводится.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:39
+    quote: The global pillow market is mentioned, highlighting its growth and segmentation.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-diet-genetics-impact
+  claim_en: The summary says the source paper explores the impact of healthy eating and genetics-based diets on the "Banchenko
+    Market".
+  claim_ru: Пересказ говорит, что исходная статья исследует влияние здорового питания и диет на основе генетики на «Рынок
+    Банченко».
+  type: review-statement
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:43
+    quote: The article explores the impact of healthy eating and genetics-based diets on the 'Banchenko Market'.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-four-nft-models
+  claim_en: 'The summary says the source paper closes with four NFT-based business models: NFT creation, an NFT marketplace,
+    companies offering their own NFTs, and computer games with NFT sales.'
+  claim_ru: 'Пересказ говорит, что исходная статья завершается четырьмя бизнес-моделями на основе NFT: создание NFT, торговая
+    площадка NFT, компании со своими NFT и компьютерные игры с продажей NFT.'
+  type: review-statement
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:47
+    quote: 'Concluding the article, four business models based on NFT are presented: NFT creation, NFT marketplace, companies
+      offering their own NFTs, and computer games with NFT sales.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the summary does not list these four NFT business models. The paper's list would
+    be challenged by showing that the four models are not distinct or not applicable.
+  falsifiable_by_ru: Запись неверна, если пересказ не перечисляет эти четыре бизнес-модели на основе NFT. Перечень статьи
+    оспорило бы доказательство того, что модели не различаются или неприменимы.
+  alternatives_en:
+  - The paper may name more or fewer models and the summary compresses them to four.
+  alternatives_ru:
+  - Статья может называть больше или меньше моделей, а пересказ сжимает их до четырёх.
+  assumptions_en:
+  - The four models are as the summary names them.
+  assumptions_ru:
+  - Четыре модели названы так, как в пересказе.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-conclusion-blockchain-potential
+  claim_en: The summary concludes that blockchain has significant potential for the "Banchenko Market" and for academic research
+    on lucid dreaming; it shows no data for this.
+  claim_ru: Пересказ заключает, что у блокчейна значительный потенциал для «Рынка Банченко» и академических исследований осознанных
+    снов; данных для этого он не показывает.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:49
+    quote: In conclusion, it is important to emphasize the significant potential of blockchain technology for the 'Banchenko
+      Market' and academic research in the field of lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the summary does not conclude that blockchain has significant potential for the
+    Banchenko Market and lucid-dreaming research. The conclusion itself would be refuted by evidence that blockchain gives
+    no cost or revenue advantage there.
+  falsifiable_by_ru: Запись неверна, если пересказ не заключает, что у блокчейна значительный потенциал для Рынка Банченко
+    и исследований осознанных снов. Само заключение опровергли бы данные, что блокчейн не даёт выгоды по затратам и доходам.
+  alternatives_en:
+  - The potential may be marketing optimism and not tied to measured results.
+  alternatives_ru:
+  - Потенциал может быть маркетинговым оптимизмом, не связанным с измеренными результатами.
+  assumptions_en:
+  - The conclusion is the summariser's, with no data shown for it.
+  assumptions_ru:
+  - Заключение принадлежит автору пересказа, данных в его пользу не показано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-other-review-phasetoday
+  claim_en: The article lists a phasetoday item of 22 September 2023, "Goods and services in the market of conscious dreams",
+    as another review of the same paper.
+  claim_ru: Статья указывает материал phasetoday от 22 сентября 2023 г. «Goods and services in the market of conscious dreams»
+    как другой обзор той же работы.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
+  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: phasetoday-goods-services-conscious-dreams
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:57
+    quote: Goods and services in the market of conscious dreams, phasetoday, Sep 22, 2023.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502

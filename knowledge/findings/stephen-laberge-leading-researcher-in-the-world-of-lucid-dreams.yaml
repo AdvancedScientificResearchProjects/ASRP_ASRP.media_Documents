@@ -1,0 +1,701 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-laberge-research-goal
+  claim_en: The article says that the main goal of LaBerge's research was to study lucid dreaming and to develop methods that
+    let people become aware during sleep that they are dreaming.
+  claim_ru: Статья говорит, что главной целью исследований Лаберджа было изучить осознанные сны и разработать методы, позволяющие
+    человеку осознать во сне, что он спит.
+  type: opinion
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-body-of-work
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:3
+    quote: The main goal of Laberge's research was to study the phenomenon of lucid dreaming and develop methods and techniques
+      that would enable people to become aware that they are dreaming during sleep.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-mild-intention
+  claim_en: The article teaches MILD as setting the intention to realise that you are dreaming and repeating an affirmation
+    such as 'I realize that I am dreaming' before falling asleep.
+  claim_ru: Статья описывает MILD как постановку намерения осознать, что видишь сон, и повторение утверждения вроде «Я осознаю,
+    что вижу сон» перед засыпанием.
+  type: teaching
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-mild-technique
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:5
+    quote: This method involves setting the intention to realize that you are asleep and repeating the affirmation, for example,
+      'I realize that I am dreaming' before falling asleep.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-mild-focus-attention
+  claim_en: The article says that MILD helps to focus attention and create a lucid dreaming state.
+  claim_ru: Статья говорит, что MILD помогает сфокусировать внимание и создать состояние осознанного сна.
+  type: hypothesis
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-mild-technique
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:5
+    quote: This helps to focus attention and create a lucid dreaming state.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-reality-checks
+  claim_en: 'The article teaches reality checks: regular checks in everyday life of whether you are awake or asleep, such
+    as trying to pierce the palm with a finger or counting the fingers.'
+  claim_ru: 'Статья описывает проверки реальности: регулярные проверки в быту, бодрствуешь ты или спишь, например попытка
+    проткнуть ладонь пальцем или счёт пальцев руки.'
+  type: teaching
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-body-of-work
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:6
+    quote: This method involves regular reality checks in everyday life to determine whether you are awake or asleep. Such
+      checks may include attempting to pierce your palm with a finger or counting the number of fingers on your hand.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-reality-checks-habit
+  claim_en: The article says that if reality checks become habitual they may be performed in sleep, which helps the sleeper
+    become aware of dreaming.
+  claim_ru: Статья говорит, что если проверки реальности входят в привычку, они могут выполняться во сне, и это помогает осознать
+    сон.
+  type: hypothesis
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-body-of-work
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:6
+    quote: If these checks become habitual, you may perform them in your sleep, which will help you become aware of it.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-cycle-adjustment
+  claim_en: 'The article teaches the cycle adjustment technique: set an alarm for an early morning hour, wake, then go back
+    to sleep to enter REM, when lucid dreaming most commonly occurs.'
+  claim_ru: 'Статья описывает технику корректировки цикла: поставить будильник на раннее утро, проснуться и снова заснуть,
+    чтобы войти в фазу быстрого сна, когда чаще всего возникают осознанные сны.'
+  type: teaching
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-body-of-work
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:7
+    quote: This method involves setting an alarm for an early morning hour. After you wake up, you go back to sleep to enter
+      the rapid eye movement (REM) phase. This is when lucid dreaming most commonly occurs.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-methods-attributed
+  claim_en: The article says that LaBerge developed several key methods (MILD, reality checks, cycle adjustment) that helped
+    reach the goal of becoming aware during sleep.
+  claim_ru: Статья говорит, что Лабердж разработал несколько ключевых методов (MILD, проверки реальности, корректировку цикла),
+    помогающих осознавать сон.
+  type: opinion
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-body-of-work
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:3
+    quote: 'He developed several key methods that helped achieve this goal:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-communication-proof
+  claim_en: The article says that LaBerge and colleagues ran experiments in which participants communicated freely with researchers
+    from a lucid dream.
+  claim_ru: Статья говорит, что Лабердж с коллегами провели эксперименты, где участники свободно общались с исследователями
+    из осознанного сна.
+  type: observation
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-communication-experiments
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:17
+    quote: Laberge and his colleagues conducted experiments in which participants were able to freely communicate with researchers
+      from a state of lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-existence-confirmed
+  claim_en: The article says that these experiments confirmed lucid dreaming as a real phenomenon ('proof of the existence
+    of lucid dreams').
+  claim_ru: Статья говорит, что эти эксперименты подтвердили осознанные сны как реальное явление («доказательство существования
+    осознанных снов»).
+  type: review-statement
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-communication-experiments
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:17
+    quote: These studies confirmed the existence of lucid dreaming as a real phenomenon.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-methods-effective-widespread
+  claim_en: The article says that MILD and reality testing proved effective in helping people learn to become aware of dreams
+    and have become widely used in the lucid dreaming community.
+  claim_ru: Статья говорит, что MILD и проверки реальности оказались эффективными и помогли людям научиться осознавать сны,
+    и что они широко используются в сообществе осознанных снов.
+  type: review-statement
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-mild-technique
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:18
+    quote: LaBerge developed effective methods, such as MILD and reality testing, that helped people learn to become aware
+      of their dreams. These methods have become widely used in the lucid dreaming community.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-self-discovery-creativity
+  claim_en: The article says that LaBerge explored lucid dreaming for self-discovery, creativity and personal development,
+    and found that people can experiment with aspects of their consciousness and learn to control dream narratives.
+  claim_ru: Статья говорит, что Лабердж исследовал осознанные сны для самопознания, творчества и личностного роста и обнаружил,
+    что люди могут экспериментировать с аспектами сознания и учиться управлять сюжетами снов.
+  type: observation
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-literature-implicit
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:19
+    quote: He found that in lucid dreams, people can experiment with various aspects of their consciousness and learn to control
+      dream narratives.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says LaBerge explored lucid dreaming for self-discovery, creativity and personal development; the quote
+      (line 19) only contains 'He found that ... people can experiment with ... aspects of their consciousness and learn to
+      control dream narratives'. The exploration part is not in the quote; two statements merged.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-therapy-beliefs
+  claim_en: The article says that LaBerge believed lucid dreams could be used to solve problems, reduce stress and treat certain
+    types of insomnia.
+  claim_ru: 'Статья говорит, что Лабердж считал: осознанные сны можно использовать для решения проблем, снижения стресса и
+    лечения некоторых видов бессонницы.'
+  type: opinion
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-literature-implicit
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:20
+    quote: He believed that lucid dreams could be used to solve problems, reduce stress, and treat certain types of insomnia.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-profound-influence
+  claim_en: The article says that LaBerge's research has had a profound and long-lasting impact on the study of dreams and
+    the psychology of consciousness.
+  claim_ru: Статья говорит, что исследования Лаберджа оказали глубокое и длительное влияние на изучение снов и психологию
+    сознания.
+  type: opinion
+  polarity: null
+  scope_en: The article's own statement; no data shown.
+  scope_ru: Собственное утверждение статьи; данных не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:24
+    quote: Dr. Stephen LaBerge's research has had a profound and long-lasting impact on the study of dreams and the psychology
+      of consciousness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-spread-understanding
+  claim_en: The article says that LaBerge's methods and findings contributed to spreading the understanding of lucid dreaming.
+  claim_ru: Статья говорит, что методы и результаты Лаберджа способствовали распространению понимания осознанных снов.
+  type: opinion
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-body-of-work
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:24
+    quote: His unique methods and findings have contributed to the spread of understanding lucid dreaming
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-still-active
+  claim_en: The article says that today LaBerge continues to work actively with other researchers, developing new approaches
+    to studying dreams and their practical application (state as of the 2023 publication).
+  claim_ru: Статья говорит, что сегодня Лабердж продолжает активно работать с другими исследователями, развивая новые подходы
+    к изучению снов и их применению (состояние на момент публикации 2023 года).
+  type: observation
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: laberge-literature-implicit
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:24
+    quote: Today, LaBerge continues to actively work with other researchers, developing new approaches to studying dreams
+      and their practical application.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds '(state as of the 2023 publication)'; the text gives no date for 'Today'. The 2023 is inferred from
+      an image path, not stated.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-field-alive
+  claim_en: The article says that this line of research remains alive and evolving, enriching the understanding of dreams
+    and consciousness.
+  claim_ru: Статья говорит, что это направление остаётся живым и развивается, обогащая понимание снов и природы сознания.
+  type: opinion
+  polarity: null
+  scope_en: The article's own statement; no data shown.
+  scope_ru: Собственное утверждение статьи; данных не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:24
+    quote: This line of research remains alive and evolving, enriching our understanding of dreams and the nature of human
+      consciousness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307

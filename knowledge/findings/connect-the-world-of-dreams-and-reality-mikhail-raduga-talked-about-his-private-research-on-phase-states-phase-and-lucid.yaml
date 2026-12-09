@@ -1,0 +1,912 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-rad-editor-research-slowed
+  claim_en: The interviewer says that, according to the speaker's forums, lucid-dreaming research slowed after 24 February
+    and many participants lost their lucid-dreaming ability.
+  claim_ru: Интервьюер говорит, что по форумам собеседника исследования осознанных снов замедлились после 24 февраля, а многие
+    участники потеряли способность к осознанным снам.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:11
+    quote: After February 24th, according to your forums, research on lucid dreaming has slowed down, and many participants
+      have lost their lucid dreaming abilities.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-rad-editor-20-researchers
+  claim_en: The interviewer says that no more than 20 researchers in the world and in Russia seriously work on the field the
+    interview calls "OS".
+  claim_ru: Интервьюер говорит, что не более 20 исследователей в мире и в России серьёзно занимаются областью, которую интервью
+    называет «OS».
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:28
+    quote: There are no more than 20 OS researchers in the world and in Russia.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-rad-editor-interviews-show-discovery
+  claim_en: The interviewer says that the speaker's interviews and articles give a sense of tendencies and a desire for scientific
+    discovery.
+  claim_ru: Интервьюер говорит, что в интервью и статьях собеседника чувствуются тенденции и желание научного открытия.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:44
+    quote: In your interviews and articles, there is a sense of tendencies and a desire for scientific discovery.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-rad-lab-novorossiysk
+  claim_en: Asked whether the location in Crimea was a coincidence, the speaker does not confirm Crimea and says that his
+    laboratory was founded in Novorossiysk.
+  claim_ru: На вопрос, не случайно ли выбрано место в Крыму, собеседник Крым не подтверждает и говорит, что его лаборатория
+    основана в Новороссийске.
+  type: personal-account
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:7
+    quote: My laboratory was founded in Novorossiysk.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-research-lost-years
+  claim_en: Asked how the slowdown will affect research, the speaker says that his research has lost one or two years, a severe
+    blow to the whole field; he does not confirm that participants lost their abilities.
+  claim_ru: На вопрос о последствиях замедления собеседник говорит, что его исследования потеряли один-два года, это тяжёлый
+    удар для всей области; потерю способностей участниками он не подтверждает.
+  type: personal-account
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:15
+    quote: Our research has lost one or two years, which is a severe blow to the entire field, as we are most active in it.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not say that his research lost one or two years. The statement
+    would be refuted by a record showing no break in his group's output or participation.
+  falsifiable_by_ru: Запись неверна, если собеседник не говорил, что его исследования потеряли один-два года. Утверждение
+    опровергнет запись, показывающая отсутствие перерыва в работе или участии его группы.
+  alternatives_en:
+  - The delay may reflect funding or staffing problems unrelated to the events named in the question.
+  alternatives_ru:
+  - Задержка может отражать проблемы финансирования или кадров, не связанные с событиями из вопроса.
+  assumptions_en:
+  - '"Our research" means the laboratory he leads.'
+  assumptions_ru:
+  - «Наши исследования» означает лабораторию, которой он руководит.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-boom-twice-papers
+  claim_en: 'The speaker says there is a real boom in his field: last year almost twice as many scientific papers were published
+    as the year before.'
+  claim_ru: 'Собеседник говорит, что в его области реальный бум: в прошлом году опубликовано почти вдвое больше научных статей,
+    чем годом ранее.'
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: raduga-literature-implicit
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:16
+    quote: However, I can say that there is a real boom in my field. Last year, almost twice as many scientific papers were
+      published compared to the previous year.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not say that almost twice as many papers appeared last year. The
+    claim would be refuted by a bibliometric count of papers on lucid dreaming for the two years showing no near doubling.
+  falsifiable_by_ru: Запись неверна, если собеседник не говорил, что в прошлом году вышло почти вдвое больше работ. Утверждение
+    опровергнет библиометрический подсчёт работ об осознанных снах за два года, не показывающий почти удвоения.
+  alternatives_en:
+  - The count may depend on database and keywords, or reflect general growth in publishing.
+  alternatives_ru:
+  - Подсчёт может зависеть от базы и ключевых слов или отражать общий рост публикаций.
+  assumptions_en:
+  - '"His field" is lucid dreaming and related states; "last year" is 2022.'
+  assumptions_ru:
+  - «Его область» это осознанные сны и близкие состояния; «прошлый год» это 2022.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-88-percent-encountered
+  claim_en: 'The speaker says that lucid dreams and related dissociative phenomena (sleep paralysis, false awakenings, out-of-body
+    experiences) are very common: up to 88% of people have met them at least once.'
+  claim_ru: 'Собеседник говорит, что осознанные сны и связанные диссоциативные явления (сонный паралич, ложные пробуждения,
+    выход из тела) очень распространены: до 88% людей сталкивались с ними хотя бы раз.'
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: raduga-literature-implicit
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:16
+    quote: (up to 88% have encountered them at least once)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not give the figure up to 88%. The figure would be refuted by
+    population surveys showing a much lower share who ever had these experiences.
+  falsifiable_by_ru: Запись неверна, если собеседник не называл цифру до 88%. Цифру опровергли бы опросы населения, показывающие
+    заметно меньшую долю тех, кто когда-либо переживал эти состояния.
+  alternatives_en:
+  - Surveys give widely different shares depending on wording and sample; "up to" may reflect the highest of them.
+  alternatives_ru:
+  - Опросы дают сильно различающиеся доли в зависимости от формулировок и выборки; «до» может отражать максимальную из них.
+  assumptions_en:
+  - The figure comes from unnamed surveys and covers all listed phenomena together.
+  assumptions_ru:
+  - Цифра взята из неназванных опросов и относится ко всем перечисленным явлениям вместе.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-importance-only-now-understood
+  claim_en: The speaker says that only now is there a clear understanding of the importance of studying a phenomenon that
+    billions of people meet and that strongly influences culture, for example religious visions and night "abductions" by
+    aliens.
+  claim_ru: Собеседник говорит, что только сейчас приходит ясное понимание важности изучения явления, с которым сталкиваются
+    миллиарды людей и которое сильно влияет на культуру, например религиозные видения и ночные «похищения» пришельцами.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:16
+    quote: Only now is there a clear understanding of the importance of studying the phenomenon that billions of people encounter
+      and that has a huge influence on culture.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-fantastic-tech-os-communication
+  claim_en: Asked about the most fantastic technology from this research, the speaker names communication between people inside
+    the "operating system" (OS) and access to it through a button; in the Russian text "ОС" is the abbreviation for a lucid
+    dream.
+  claim_ru: На вопрос о самой фантастической технологии собеседник называет общение людей внутри «операционной системы» (OS)
+    и вход в неё по кнопке; в русском тексте «ОС» это сокращение от «осознанный сон».
+  type: prediction
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:24
+    quote: Communication of people in the operating system and access to the operating system through a button.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-dreams-explored-like-space
+  claim_en: The speaker says that modern technologies let people go deeper into the world of dreams, which humanity will eventually
+    explore as passionately as space.
+  claim_ru: Собеседник говорит, что современные технологии позволяют глубже погрузиться в мир снов, который человечество со
+    временем будет исследовать так же страстно, как космос.
+  type: prediction
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:24
+    quote: Modern technologies allow us to delve deeper into the world of dreams, which we will eventually explore as passionately
+      as space.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-dream-full-alternative-reality
+  claim_en: The speaker says that the dream world is a full-fledged alternative reality where, unlike in virtual reality,
+    all sensations exist, including pain, orgasm, smells and tastes.
+  claim_ru: Собеседник говорит, что мир снов это полноценная альтернативная реальность, где, в отличие от виртуальной, есть
+    все ощущения, включая боль, оргазм, запахи и вкусы.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:24
+    quote: Because it is a full-fledged alternative reality, where, unlike virtual reality, there are all sensations, including
+      pain, orgasm, smells, and tastes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-no-union-for-its-own-sake
+  claim_en: Asked whether the few researchers should combine their work, the speaker does not endorse a union and says that
+    serious publishing university researchers are pragmatic, so uniting for its own sake makes no sense.
+  claim_ru: На вопрос, стоит ли немногочисленным исследователям объединиться, собеседник объединение не поддерживает и говорит,
+    что серьёзные исследователи, публикующиеся и работающие в университетах, прагматичны, поэтому объединяться ради объединения
+    бессмысленно.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:32
+    quote: Uniting just for the sake of uniting makes no sense.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-collab-when-mutual-help
+  claim_en: The speaker says collaborations happen when mutual assistance is needed or when the research is overwhelming.
+  claim_ru: Собеседник говорит, что сотрудничество возникает, когда нужна взаимная помощь или когда исследование слишком объёмно.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:32
+    quote: Collaborations occur when mutual assistance is needed or when research is overwhelming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-2023-joint-work-us-brazil
+  claim_en: The speaker says that in 2023 his laboratory is preparing joint work with American and Brazilian universities;
+    the universities are not named.
+  claim_ru: Собеседник говорит, что в 2023 году его лаборатория готовится к совместной работе с американскими и бразильскими
+    университетами; университеты не названы.
+  type: prediction
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:32
+    quote: In 2023, we are preparing for joint work with American and Brazilian universities.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-market-niche-until-device
+  claim_en: The speaker says that until a "magical" device lets anyone enter the OS easily, it will remain a niche topic with
+    a relatively small market.
+  claim_ru: Собеседник говорит, что пока не появится «волшебное» устройство, позволяющее любому легко войти в OS, это останется
+    нишевой темой с относительно небольшим рынком.
+  type: prediction
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:40
+    quote: Until there is a "magical" device that allows anyone to easily enter the OS, it will always be a niche topic with
+      a relatively small market.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the speaker did not say that without an easy-entry device the topic stays
+    niche with a small market. The prediction itself would be refuted by a large market for lucid-dream entry arising without
+    such a device.
+  falsifiable_by_ru: Запись была бы неверна, если бы собеседник не говорил, что без простого устройства входа тема остаётся
+    нишевой с небольшим рынком. Само предсказание опровергло бы появление большого рынка входа в осознанные сны без такого
+    устройства.
+  alternatives_en:
+  - A large market could form around training courses, apps or supplements rather than a single device.
+  alternatives_ru:
+  - Большой рынок мог бы сложиться вокруг курсов, приложений или добавок, а не одного устройства.
+  assumptions_en:
+  - '"OS" in the English text means lucid dream (the Russian abbreviation), not operating system.'
+  - '"Market" means the market for entering lucid dreams, as the question is put.'
+  assumptions_ru:
+  - «OS» в английском тексте означает осознанный сон (русское сокращение), а не операционную систему.
+  - «Рынок» означает рынок входа в осознанные сны, как поставлен вопрос.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-fifty-planned-experiments
+  claim_en: The speaker says the laboratory always runs several research projects and keeps a list of about fifty planned
+    experiments.
+  claim_ru: Собеседник говорит, что в лаборатории всегда идёт несколько исследовательских проектов и есть список примерно
+    из пятидесяти запланированных экспериментов.
+  type: personal-account
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:48
+    quote: In the process, we always have several research projects, and there is always a list of about fifty planned experiments.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-main-task-connect-wake-dream
+  claim_en: The speaker says the main task of these experiments is to connect the realms of wakefulness and dreaming.
+  claim_ru: Собеседник говорит, что главная задача этих экспериментов соединить области бодрствования и сна.
+  type: personal-account
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:48
+    quote: Their main task is to connect the realms of wakefulness and dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not name connecting wakefulness and dreaming as the main task
+    of the planned experiments. The statement is an aim, so no outcome could refute it.
+  falsifiable_by_ru: Запись неверна, если собеседник не называл соединение бодрствования и сна главной задачей запланированных
+    экспериментов. Это заявленная цель, поэтому её не может опровергнуть никакой результат.
+  alternatives_en:
+  - The stated aim may be a framing for a broader programme of lucid-dream studies.
+  alternatives_ru:
+  - Заявленная цель может быть рамкой для более широкой программы исследований осознанных снов.
+  assumptions_en:
+  - '"Their" refers to the planned experiments in the same sentence group.'
+  assumptions_ru:
+  - «Их» относится к запланированным экспериментам из того же абзаца.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-2022-technological-breakthroughs
+  claim_en: The speaker says that in 2022 the laboratory achieved several technological breakthroughs in connecting the dream
+    world and the physical world; no result is described.
+  claim_ru: Собеседник говорит, что в 2022 году лаборатория добилась нескольких технологических прорывов в соединении мира
+    снов и физического мира; ни один результат не описан.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:48
+    quote: In our laboratory in 2022, we have achieved several technological breakthroughs in connecting the dream world and
+      the physical world, as well as its technologies.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not claim several technological breakthroughs in 2022. The claim
+    would be refuted by a failure to produce any described method or result of that kind.
+  falsifiable_by_ru: Запись неверна, если собеседник не заявлял о нескольких технологических прорывах в 2022 году. Заявление
+    опровергло бы отсутствие какого-либо описанного метода или результата такого рода.
+  alternatives_en:
+  - The "breakthroughs" may be incremental technical steps described in strong terms.
+  alternatives_ru:
+  - «Прорывы» могут быть небольшими техническими шагами, описанными громкими словами.
+  assumptions_en:
+  - '"Our laboratory" is the speaker''s own laboratory; no result is described, so this records the claim only.'
+  assumptions_ru:
+  - «Наша лаборатория» это лаборатория самого собеседника; результат не описан, запись фиксирует только заявление.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-works-accepted-awaiting-publication
+  claim_en: The speaker says most of these works are either accepted in international scientific journals and awaiting publication,
+    or under review and revision; no title or journal is given.
+  claim_ru: Собеседник говорит, что большинство этих работ либо приняты в международные научные журналы и ждут публикации,
+    либо находятся на рецензировании и доработке; названий и журналов нет.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:48
+    quote: At the same time, most of these works have either been accepted in international scientific journals and are awaiting
+      publication, or are in the stage of review and revisions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not say most works are accepted or under review. The claim would
+    be refuted by the absence of any such papers in journals after a reasonable time.
+  falsifiable_by_ru: Запись неверна, если собеседник не говорил, что большинство работ принято или на рецензии. Заявление
+    опровергло бы отсутствие таких статей в журналах по истечении разумного срока.
+  alternatives_en:
+  - '"Accepted" may include invited submissions or journals of unclear standing.'
+  alternatives_ru:
+  - «Принято» может включать приглашённые рукописи или журналы неясного статуса.
+  assumptions_en:
+  - '"These works" are those on the breakthroughs of the preceding sentence.'
+  assumptions_ru:
+  - «Эти работы» это работы о прорывах из предыдущего предложения.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker
+- id: f-rad-attention-will-change-role-dreams
+  claim_en: The speaker predicts that growing attention to lucid dreaming will change our perception of the role of dreams
+    in human life.
+  claim_ru: Собеседник предсказывает, что растущее внимание к осознанным снам изменит наше представление о роли снов в жизни
+    человека.
+  type: prediction
+  polarity: null
+  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
+  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:48
+    quote: The increasing attention to lucid dreaming will surely change our perception of the role of dreams in human life.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: raduga-speaker

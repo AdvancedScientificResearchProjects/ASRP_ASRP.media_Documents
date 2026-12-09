@@ -1,0 +1,774 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-dict-breakthrough-thanks-tech
+  claim_en: The article says that the breakthrough in dream interpretation became possible thanks to advanced technologies
+    and scientific research.
+  claim_ru: Статья говорит, что прорыв в толковании снов стал возможен благодаря передовым технологиям и научным исследованиям.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1
+    quote: The entire breakthrough in dream interpretation became possible thanks to advanced technologies and scientific
+      research.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-arcanum-years-international-team
+  claim_en: The article says that Arcanum12th is the result of years of research and work by an international team of scientists.
+  claim_ru: Статья говорит, что Arcanum12th это результат многолетних исследований и работы международной команды учёных.
+  type: observation
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: dict-arcanum12th-product
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1
+    quote: '"**Arcanum12th**" is the result of years of research and work by an international team of scientists.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-model-trained-in-study
+  claim_en: The article says that the ASRP team developed, trained and tested a software model during a scientific study of
+    a method for stimulating the frequency of lucid dreaming, the "Banchenko Algorithm".
+  claim_ru: Статья говорит, что команда ASRP разработала, обучила и проверила программную модель в ходе научного исследования
+    методики стимуляции частоты осознанных снов, «Алгоритма Банченко».
+  type: observation
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: dict-banchenko-lucid-study
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1
+    quote: The ASRP team developed, trained, and tested a software model during a scientific study dedicated to the methodology
+      of stimulating the frequency of lucid dreaming, known as the "Banchenko Algorithm."
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not say the team developed, trained and tested a model in the
+    study. The claim would be refuted if the study paper reports no such model.
+  falsifiable_by_ru: Запись неверна, если статья не говорит, что команда разработала, обучила и проверила модель в исследовании.
+    Утверждение опровергнуто, если в работе нет такой модели.
+  alternatives_en:
+  - The model may have been trained in a separate project and only mentioned in the study.
+  alternatives_ru:
+  - Модель могла быть обучена в отдельном проекте и лишь упомянута в исследовании.
+  assumptions_en:
+  - '"The study" is the ASRP Banchenko Algorithm study; it was not opened.'
+  assumptions_ru:
+  - «Исследование» это исследование ASRP об Алгоритме Банченко; оно не открывалось.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-study-published-brain-nerves
+  claim_en: The article says that the results of that study were published in the "prestigious British scientific journal"
+    "Brain and Nerves" and are open for public review.
+  claim_ru: Статья говорит, что результаты этого исследования опубликованы в «престижном британском научном журнале» «Brain
+    and Nerves» и доступны для публичного ознакомления.
+  type: observation
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: dict-banchenko-lucid-study
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1
+    quote: The results of this study were published in the prestigious British scientific journal "Brain and Nerves" and are
+      now available for public review.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not say the study was published in "Brain and Nerves". The claim
+    would be refuted if no such publication can be found.
+  falsifiable_by_ru: Запись неверна, если статья не говорит, что исследование опубликовано в «Brain and Nerves». Утверждение
+    опровергнуто, если такой публикации найти нельзя.
+  alternatives_en:
+  - The journal name may be a translation of another journal's title.
+  alternatives_ru:
+  - Название журнала может быть переводом названия другого журнала.
+  assumptions_en:
+  - '"Prestigious British journal" is the article''s description, not checked.'
+  assumptions_ru:
+  - «Престижный британский журнал» это описание статьи, не проверенное.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-diary-electronic-assistant
+  claim_en: The article says that with AI the dream diary becomes an electronic assistant that stores dreams, analyses them
+    and keeps statistics.
+  claim_ru: Статья говорит, что с ИИ дневник снов становится электронным помощником, который хранит сны, анализирует их и
+    ведёт статистику.
+  type: observation
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: dict-arcanum12th-product
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:6
+    quote: Now it's an electronic assistant that stores your dreams, analyzes them, and keeps statistics.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not describe the AI dream diary as storing, analysing and keeping
+    statistics of dreams. The claim would be refuted if the product has no such functions.
+  falsifiable_by_ru: Запись неверна, если статья не описывает ИИ-дневник снов как хранящий, анализирующий и ведущий статистику
+    снов. Утверждение опровергнуто, если у продукта нет таких функций.
+  alternatives_en:
+  - The "analysis" may be simple keyword counting that the article presents as AI.
+  alternatives_ru:
+  - «Анализ» может быть простым подсчётом ключевых слов, поданным как ИИ.
+  assumptions_en:
+  - The description is of the Arcanum12th product as promoted.
+  assumptions_ru:
+  - Описание относится к продукту Arcanum12th в том виде, как он рекламируется.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-diary-patterns-psychology
+  claim_en: The article says that users can observe changes in their dreams over time and find patterns and motifs that give
+    insight into their own psychology.
+  claim_ru: Статья говорит, что пользователь может наблюдать изменения своих снов во времени и находить закономерности и мотивы,
+    дающие представление о его психологии.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: dict-arcanum12th-product
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:6
+    quote: You can observe changes in your dreams over time, identify patterns and motifs that can provide insight into your
+      own psychology.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-compare-common-symbols
+  claim_en: The article says that Arcanum12th reveals common symbols and themes in the dreams of different people and gives
+    statistics on such coincidences.
+  claim_ru: Статья говорит, что Arcanum12th выявляет общие символы и темы в снах разных людей и даёт статистику таких совпадений.
+  type: observation
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: dict-arcanum12th-product
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:10
+    quote: It not only provides you with individual dream interpretations but also reveals common symbols and themes in the
+      dreams of different people, providing statistics on such coincidences.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not say the tool reveals common symbols and gives statistics
+    on coincidences. The claim would be refuted if the product cannot compare dreams across users.
+  falsifiable_by_ru: Запись неверна, если статья не говорит, что инструмент выявляет общие символы и даёт статистику совпадений.
+    Утверждение опровергнуто, если продукт не умеет сравнивать сны разных пользователей.
+  alternatives_en:
+  - Reported "coincidences" may reflect common words rather than meaningful shared symbols.
+  alternatives_ru:
+  - Заявленные «совпадения» могут отражать общие слова, а не значимые общие символы.
+  assumptions_en:
+  - The comparison is over the product's user base.
+  assumptions_ru:
+  - Сравнение идёт по базе пользователей продукта.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-coincidences-self-knowledge
+  claim_en: The article says that by tracking coincidences in one's own dreams a person can learn much about oneself and one's
+    emotional state.
+  claim_ru: Статья говорит, что отслеживая совпадения в собственных снах, человек может многое узнать о себе и своём эмоциональном
+    состоянии.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:10
+    quote: By tracking coincidences in your own dreams, you can learn a lot of interesting things about yourself and your
+      emotional state.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-use-shows-stress
+  claim_en: The article says that regular use of Arcanum12th can draw attention to a suppressed emotional state or stress.
+  claim_ru: Статья говорит, что регулярное использование Arcanum12th может обратить внимание на подавленное эмоциональное
+    состояние или стресс.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: dict-arcanum12th-product
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:14
+    quote: Regular use of "**Arcanum12th**" not only helps to understand the meaning of your dreams but can also draw your
+      attention to suppressed emotional state or stress.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the article did not say that regular use of Arcanum12th can draw attention
+    to a suppressed emotional state or stress. The claim itself would be refuted by a user study showing no change in awareness
+    of stress or emotional state with use.
+  falsifiable_by_ru: Запись была бы неверна, если бы статья не говорила, что регулярное использование Arcanum12th может обратить
+    внимание на подавленное эмоциональное состояние или стресс. Само утверждение опровергло бы исследование пользователей,
+    не показавшее изменений в осознании стресса или эмоционального состояния.
+  alternatives_en:
+  - Dream content may reflect stress no more reliably than chance, and noticing it may owe to the user's own reflection rather
+    than to the tool.
+  alternatives_ru:
+  - Содержание снов может отражать стресс не надёжнее случая, а его замечание может быть заслугой собственной рефлексии пользователя,
+    а не инструмента.
+  assumptions_en:
+  - Dream content carries information about emotional state.
+  - Users act on what the tool shows them.
+  assumptions_ru:
+  - Содержание снов несёт информацию об эмоциональном состоянии.
+  - Пользователи действуют на основании того, что им показывает инструмент.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-dream-changes-wellbeing
+  claim_en: The article says that timely noticing of changes in dreams can be the key to steps that maintain emotional well-being.
+  claim_ru: Статья говорит, что своевременное замечание изменений в снах может быть ключом к шагам по поддержанию эмоционального
+    благополучия.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:14
+    quote: Timely noticing changes in dreams can be the key to taking steps to maintain your emotional well-being.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-tool-self-discovery
+  claim_en: The article says that the dream book is a powerful tool for self-discovery that helps a person understand their
+    own emotions and needs.
+  claim_ru: Статья говорит, что сонник это мощный инструмент самопознания, помогающий понять собственные эмоции и потребности.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: dict-arcanum12th-product
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:16
+    quote: It is a powerful tool for self-discovery, helping to understand your own emotions and needs.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not call the dream book a powerful tool for self-discovery. The
+    opinion would be undercut by user studies showing no gain in self-understanding.
+  falsifiable_by_ru: Запись неверна, если статья не называет сонник мощным инструментом самопознания. Мнение подорвали бы
+    исследования пользователей, не показывающие роста самопонимания.
+  alternatives_en:
+  - Self-reflection may come from keeping any dream journal, not from this tool.
+  alternatives_ru:
+  - Саморефлексия может возникать от любого дневника снов, а не от этого инструмента.
+  assumptions_en:
+  - The article's promotional description reflects the product's intended use.
+  assumptions_ru:
+  - Рекламное описание статьи отражает предназначение продукта.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-symbols-influence-life
+  claim_en: The article says that symbols that may appear in dreams can influence a person's life and that the tool helps
+    to decipher them.
+  claim_ru: Статья говорит, что символы, которые могут появляться в снах, способны влиять на жизнь человека, а инструмент
+    помогает их расшифровать.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: dict-arcanum12th-product
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:16
+    quote: It is also an opportunity to decipher symbols that may appear in your dreams and influence your life.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-lucid-practice-helper-now
+  claim_en: The article says that for lucid-dreaming practice the tool can now help create a dream journal, record recurring
+    objects and effective techniques and assess dream detail.
+  claim_ru: Статья говорит, что для практики осознанных снов инструмент уже сейчас помогает вести дневник снов, фиксировать
+    повторяющиеся объекты и эффективные техники и оценивать детальность снов.
+  type: observation
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: dict-arcanum12th-product
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:21
+    quote: Today, it can help create a dream journal, fixate on recurring objects and effective techniques for you, assess
+      dream detail
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not list these functions as available today. The claim would
+    be refuted if the product lacks them.
+  falsifiable_by_ru: Запись неверна, если статья не называет эти функции доступными сегодня. Утверждение опровергнуто, если
+    у продукта их нет.
+  alternatives_en:
+  - Features may be partial or in testing and still described as available.
+  alternatives_ru:
+  - Функции могут быть частичными или в тестировании, но описаны как доступные.
+  assumptions_en:
+  - '"Today" is the publication date of the article (September 2023).'
+  assumptions_ru:
+  - «Сегодня» это дата публикации статьи (сентябрь 2023).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-advice-function-not-yet
+  claim_en: The article admits that the function giving information and advice on lucid-dreaming practice does not exist yet
+    and is only expected "soon".
+  claim_ru: Статья признаёт, что функции с информацией и советами по практике осознанных снов пока нет и она ожидается лишь
+    «скоро».
+  type: observation
+  polarity: negative
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: dict-arcanum12th-product
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:21
+    quote: and soon the program will be able to provide you with information and advice on lucid dreaming practice
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not say the advice function is only expected "soon". The statement
+    would be refuted if the function were shown to be available at publication.
+  falsifiable_by_ru: Запись неверна, если статья не говорит, что функция советов лишь ожидается «скоро». Утверждение опровергнуто,
+    если функция была доступна на момент публикации.
+  alternatives_en:
+  - '"Soon" may mean a function already in development, not planned.'
+  alternatives_ru:
+  - «Скоро» может означать функцию, уже находящуюся в разработке.
+  assumptions_en:
+  - The self-limit is the article's own, so the function is absent at publication.
+  assumptions_ru:
+  - Самоограничение принадлежит статье, значит на момент публикации функции нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-new-era-dream-book
+  claim_en: The article says that the dream book of the 21st century is a new era in understanding and interpreting dreams
+    and that the AI Arcanum12th is the user's guide to symbols and images.
+  claim_ru: Статья говорит, что сонник XXI века это новая эра в понимании и толковании снов, а ИИ Arcanum12th становится проводником
+    по символам и образам.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:25
+    quote: The dream book of the 21st century is a new era in understanding and interpreting dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim merges two statements: the quote states only that the dream book of the 21st century is a new era in
+      interpreting dreams; that the AI Arcanum12th is the reader''s guide to symbols and images is a separate sentence not
+      in the quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-dreams-keys-to-self
+  claim_en: The article says that with the new approach dreams cease to be puzzles and become keys to a deep understanding
+    of ourselves and the world around us.
+  claim_ru: Статья говорит, что при новом подходе сны перестают быть загадками и становятся ключами к глубокому пониманию
+    себя и окружающего мира.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:25
+    quote: With this new approach, dreams cease to be puzzles and become keys to a deep understanding of ourselves and the
+      world around us.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-dict-telegram-bot-kapustin-model
+  claim_en: The article says that the Arcanum12th Telegram bot was created on the basis of the Kapustin model.
+  claim_ru: Статья говорит, что Telegram-бот Arcanum12th создан на основе модели Капустина.
+  type: observation
+  polarity: null
+  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
+  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  evidence:
+  - source: dict-kapustin-model
+    locator: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:25
+    quote: To make it easier for you, a corresponding Telegram bot "Arcanum12th" was created based on the Kapustin model.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502

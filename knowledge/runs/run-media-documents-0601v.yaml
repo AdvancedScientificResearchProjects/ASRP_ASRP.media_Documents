@@ -1,0 +1,110 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0601v
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t
+  sha256: null
+- path: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people
+  sha256: null
+- path: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness
+  sha256: null
+- path: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science
+  sha256: null
+- path: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health
+  sha256: null
+outputs:
+- path: knowledge/findings/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.yaml
+  sha256: null
+- path: knowledge/findings/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people.yaml
+  sha256: null
+- path: knowledge/findings/gadgets-for-lucid-dreaming-new-horizons-of-consciousness.yaml
+  sha256: null
+- path: knowledge/findings/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science.yaml
+  sha256: null
+- path: knowledge/findings/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health.yaml
+  sha256: null
+counts:
+  findings_checked: 116
+  passed: 105
+  failed: 11
+  promoted_core: 35
+  sources_added: 0
+  links_removed: 2
+documents:
+- path: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t
+  findings_checked: 30
+  passed: 26
+  failed: 4
+  failed_ids:
+  - f-dorokhov-balaban-witness
+  - f-dorokhov-dialogue-objective-study
+  - f-dorokhov-most-comprehensive
+  - f-dorokhov-question-greatest-achievement-answer
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Interview; all Dorokhov statements are speaker own-text. 4 findings failed (merged or inferred claims). Core
+    = 8 passing findings the thesis stands on. Removed an unsupported related-link to the path-of-knowledge interview (no
+    shared name or theme found in its text); research link re-pointed to a passing finding and kept as same_topic. Sources:
+    Russian-journal article and joint paper stay unresolved/probable; nothing added.'
+- path: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people
+  findings_checked: 30
+  passed: 28
+  failed: 2
+  failed_ids:
+  - f-karkotis-no-lucid-technique-named
+  - f-karkotis-term-inconsistency
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Interview; speaker own-text. Two findings failed (an inferred absence and an unquoted third term). Core = 9 passing
+    findings the thesis stands on (vivid-dream finding added to rests_on). Removed an unsupported related-link to the Saveliev
+    interview (no shared theme). Sources unchanged: Viveiros de Castro stays unresolved (no title given), no research links
+    applicable.'
+- path: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness
+  findings_checked: 23
+  passed: 19
+  failed: 4
+  failed_ids:
+  - f-gadgets-footnote-5-missing
+  - f-gadgets-inconsistent-audio-date
+  - f-gadgets-inconsistent-masks-date
+  - f-gadgets-inconsistent-trackers-date
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Survey article; the device statements are study-text on unlisted footnotes or an implicit literature. Four findings
+    failed: three typed as internal inconsistency although the dates are compatible, one inferred absence about footnote [5].
+    Core = 6 passing findings; rests_on trimmed to them. All links checked: internal targets exist and name the topic; research
+    links kept (explains for the named Banchenko Algorithm, same_topic for the others). No sources added: footnotes stay unresolved.'
+- path: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science
+  findings_checked: 13
+  passed: 12
+  failed: 1
+  failed_ids:
+  - f-haytham-no-passage-quoted
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: Retelling of a historical claim; the statements are study-text on an implicit history and on a probable (unopened)
+    Book of Experiments. One finding failed (inferred absence). Core = 6 passing. The title inconsistency (Dreams vs Books)
+    is genuine and kept as raw. Internal links verified (both target articles are named at the evidence lines). No research
+    links apply; no sources added.
+- path: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health
+  findings_checked: 20
+  passed: 20
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: Interview of two scientists; all statements are speaker own-text except retold literature. All findings passed
+    semantic. Core = 6 (three are hypotheses with falsifiability fields filled). The near-identical passage in another Banchenko-related
+    interview was confirmed by comparing both texts; the internal link evidence was set to thematic because this text does
+    not name the other article. No sources added; research link kept as same_topic.
+notes: Strict default-reject semantic verifier; not the writer of the records.

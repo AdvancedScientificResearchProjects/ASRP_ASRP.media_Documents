@@ -1,0 +1,1674 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-erlacher-dissertation-origin
+  claim_en: Daniel Erlacher says that his research on lucid dreaming and athletes began with his doctoral dissertation, when
+    he became interested in whether lucid dreaming could be used for motor skill learning.
+  claim_ru: Даниэль Эрлахер говорит, что его исследования осознанных снов у спортсменов начались с докторской диссертации,
+    когда его заинтересовал вопрос, можно ли использовать осознанные сны для обучения двигательным навыкам.
+  type: personal-account
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного участника опубликованного интервью; данных не приведено.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: This research began with my doctoral dissertation.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: I became interested in whether lucid dreaming could be used for motor skill learning.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-dream-practice-method
+  claim_en: Erlacher says that his studies sought out lucid dreamers, gave them a task to practise in their dreams and then
+    assessed whether dream practice affected waking performance.
+  claim_ru: Эрлахер говорит, что в его исследованиях искали осознанных сновидцев, давали им задание для тренировки во сне
+    и затем оценивали, повлияла ли тренировка во сне на результат наяву.
+  type: method
+  polarity: null
+  scope_en: The speaker's description of his own unnamed studies; no sample, design details or reference.
+  scope_ru: Описание собеседником своих неназванных исследований; выборка, детали дизайна и ссылка не приведены.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: we sought out lucid dreamers who practiced lucid dreaming and gave them a task to perform and practice in their
+      dreams, and then assess whether dream practice affected waking state performance.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-finger-tapping
+  claim_en: Erlacher says that his studies showed that for simple movements such as finger tapping, lucid dreaming can be
+    used to make motor learning more efficient.
+  claim_ru: 'Эрлахер говорит, что его исследования показали: для простых движений вроде постукивания пальцами осознанные сны
+    можно использовать для повышения эффективности двигательного обучения.'
+  type: causal
+  polarity: null
+  scope_en: Result of unnamed studies retold by the interviewee; no effect size, sample or reference. Limited to simple movements.
+  scope_ru: Результат неназванных исследований в пересказе интервьюируемого; размер эффекта, выборка и ссылка не приведены.
+    Ограничено простыми движениями.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: were able to demonstrate that for simple movements, such as finger tapping, you can indeed use lucid dreaming to
+      enhance motor learning efficiency.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A replication in which lucid dreamers who rehearse finger tapping in their dreams show no waking gain
+    over a control group that does not rehearse.
+  falsifiable_by_ru: Репликация, в которой осознанные сновидцы, тренирующие постукивание пальцами во сне, не улучшают результат
+    наяву относительно контрольной группы без тренировки.
+  alternatives_en:
+  - The gain may come from mental rehearsal before sleep or from waking practice rather than from rehearsal inside the dream.
+  alternatives_ru:
+  - Выигрыш может давать мысленная репетиция перед сном или практика наяву, а не тренировка внутри сна.
+  assumptions_en:
+  - The task was actually rehearsed during a lucid dream, as the dreamers reported.
+  - The studies are described accurately by the speaker; no paper is named.
+  assumptions_ru:
+  - Задание действительно отрабатывалось во время осознанного сна, как сообщали сновидцы.
+  - Исследования описаны собеседником точно; ни одна работа не названа.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-survey-20pct
+  claim_en: Erlacher says that in the population his team surveyed at least 20% frequently experience lucid dreams, and that
+    among them about 20% also used them for sports performance.
+  claim_ru: Эрлахер говорит, что в опрошенной его командой группе не менее 20% часто видят осознанные сны, и среди них около
+    20% использовали их для спортивных результатов.
+  type: observation
+  polarity: null
+  scope_en: Survey figures stated from memory ('I believe') for an unnamed survey of athletes; no sample size.
+  scope_ru: Цифры опроса названы по памяти («я полагаю») для неназванного опроса спортсменов; объём выборки не указан.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: at least 20% of the population we surveyed frequently experience lucid dreams. And among them, I believe 20% also
+      used them to achieve sports performance.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A published survey of the same athlete population that reports a frequent-lucid-dreamer share well below
+    20% or a sports-use share well below 20%.
+  falsifiable_by_ru: Опубликованный опрос той же группы спортсменов с долей частых осознанных сновидцев или использующих их
+    для спорта заметно ниже 20%.
+  alternatives_en:
+  - The shares may come from a self-selected sample of athletes interested in the topic.
+  alternatives_ru:
+  - Доли могут быть следствием самоотбора спортсменов, интересующихся темой.
+  assumptions_en:
+  - The speaker recalls the survey figures correctly (he says "I believe").
+  assumptions_ru:
+  - Собеседник верно помнит цифры опроса (он говорит «я думаю»).
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-athletes-report-use
+  claim_en: Erlacher says that surveyed athletes reported using lucid dreams for motor skill learning in their everyday activities.
+  claim_ru: Эрлахер говорит, что опрошенные спортсмены сообщали об использовании осознанных снов для обучения двигательным
+    навыкам в повседневной деятельности.
+  type: observation
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного участника опубликованного интервью; данных не приведено.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: They also reported using lucid dreams for motor skill learning in their everyday activities.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-athlete-interviews
+  claim_en: Erlacher says that interviews with athletes who claimed to use lucid dreams for training showed, qualitatively,
+    that people really use lucid dreaming for motor activity in sports, for anxiety and for training.
+  claim_ru: 'Эрлахер говорит, что интервью со спортсменами, заявлявшими об использовании осознанных снов для тренировок, качественно
+    показали: люди действительно используют осознанные сны для двигательной активности в спорте, для работы с тревогой и для
+    тренировок.'
+  type: observation
+  polarity: null
+  scope_en: Qualitative interviews described by the interviewee; participants' own claims; no number of interviewees.
+  scope_ru: Качественные интервью в описании интервьюируемого; утверждения самих участников; число опрошенных не указано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case-series
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: we conducted interviews with athletes who claimed to frequently use their lucid dreams for training.
+    relation: supports
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: from a qualitative perspective, that people really use the state of lucid dreaming for motor activity in sports
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-mechanism-studies
+  claim_en: Erlacher says that his group also ran several studies at a more basic level on the mechanisms of why lucid-dream
+    practice should work and improve performance.
+  claim_ru: Эрлахер говорит, что его группа провела также несколько исследований на более базовом уровне о механизмах, почему
+    практика осознанных снов должна работать и повышать результативность.
+  type: observation
+  polarity: null
+  scope_en: Mentioned in one sentence; no result, title or reference.
+  scope_ru: Упомянуто одним предложением; результата, названия и ссылки нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: we also conducted several studies on a more basic level of the mechanisms of why the practice of lucid dreaming
+      should work and enhance performance.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-athletes-not-expert
+  claim_en: Asked about using lucid dreaming for other kinds of learning, Erlacher says that he studies athletes and is not
+    a psychologist or an expert in this field.
+  claim_ru: На вопрос об использовании осознанных снов для других видов обучения Эрлахер говорит, что изучает спортсменов
+    и не является психологом или экспертом в этой области.
+  type: opinion
+  polarity: negative
+  scope_en: Self-limiting statement about the speaker's competence.
+  scope_ru: Самоограничивающее высказывание о границах компетенции собеседника.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:25
+    quote: I always say that I study athletes. I am not a psychologist or an expert in this field.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:91
+    quote: I always say that I am a scientist in the field of sports.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the quoted words do not stand at the locator; the statement is a self-description
+    and is not tested by data.
+  falsifiable_by_ru: Запись ошибочна, если процитированных слов нет в указанном месте; утверждение это самоописание и данными
+    не проверяется.
+  alternatives_en:
+  - The speaker may be modest about his expertise in order to avoid overreach.
+  alternatives_ru:
+  - Собеседник может скромно оценивать свою компетенцию, чтобы не выходить за рамки.
+  assumptions_en:
+  - The speaker means that his expertise is in sport science, not in psychology of learning.
+  assumptions_ru:
+  - Собеседник имеет в виду, что его компетенция в науке о спорте, а не в психологии обучения.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-same-mechanisms-language
+  claim_en: Erlacher says that, fundamentally, the same mechanisms should work for learning more semantic and narrative material
+    such as languages, but adds that the material must first be studied while awake.
+  claim_ru: Эрлахер говорит, что в принципе те же механизмы должны работать и для более смыслового и повествовательного материала,
+    например языков, но добавляет, что материал сначала нужно изучить наяву.
+  type: hypothesis
+  polarity: null
+  scope_en: Speculation outside the speaker's stated expertise; no study of language learning in dreams named.
+  scope_ru: Предположение вне заявленной компетенции собеседника; исследований изучения языков во сне не названо.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:25
+    quote: fundamentally, the same mechanisms should work for studying more semantic and narrative material.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:25
+    quote: you should first study something during wakefulness during the day.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A trial in which dream rehearsal of previously learned words gives no gain in later recall.
+  falsifiable_by_ru: Испытание, где повторение ранее выученных слов во сне не улучшает последующее воспроизведение.
+  alternatives_en:
+  - Language rehearsal in dreams may not transfer as motor practice does; semantic memory may use different processes.
+  alternatives_ru:
+  - Повторение языка во сне может не переноситься так, как двигательная практика; смысловая память может работать иначе.
+  assumptions_en:
+  - Mechanisms that support motor learning also support semantic learning.
+  assumptions_ru:
+  - Механизмы, поддерживающие моторное обучение, поддерживают и смысловое.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-senoi-claim
+  claim_en: Erlacher says that some scientists and old studies claim that the Senoi people have lucid dreaming naturally as
+    a normal state, and that one woman researcher, whose name he forgot, interviewed people in their village and found this
+    to be true.
+  claim_ru: Эрлахер говорит, что некоторые учёные и старые исследования утверждают, будто у народа сеной осознанные сны естественное
+    состояние, и что одна исследовательница, имя которой он забыл, опросила жителей их деревни и выяснила, что это правда.
+  type: observation
+  polarity: null
+  scope_en: Recalled from memory; no work, author or year; the speaker cannot name the source.
+  scope_ru: Передано по памяти; работы, автора и года нет; собеседник не может назвать источник.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case-series
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: senoi-dream-reports
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:35
+    quote: They assert that there are individuals for whom lucid dreaming occurs naturally.
+    relation: supports
+  - source: senoi-dream-reports
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:35
+    quote: I forgot her name, I read about it a long time ago.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-not-more-lucid-natural
+  claim_en: 'Asked whether lucid dreaming is a natural human ability lost through industrialization, Erlacher does not confirm
+    it: he says that natural-environment people do not seem to have more lucid dreams, though perhaps nobody has looked thoroughly
+    enough, and that it is really difficult to answer.'
+  claim_ru: 'На вопрос, не является ли осознанное сновидение естественной способностью, утраченной из-за индустриализации,
+    Эрлахер не подтверждает это: он говорит, что у людей в естественной среде, по-видимому, нет больше осознанных снов, хотя,
+    возможно, никто не искал достаточно тщательно, и что на вопрос трудно ответить.'
+  type: opinion
+  polarity: negative
+  scope_en: Declines the premise put in the interviewer's question (L31); no data.
+  scope_ru: Не принимает предпосылку вопроса ведущей (стр. 31); данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:35
+    quote: It doesn't seem like it. But maybe we just haven't looked thoroughly enough.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:35
+    quote: It's really difficult to answer this question.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the quoted words do not stand at the locator; the underlying question is
+    open and untested in the text.
+  falsifiable_by_ru: Запись ошибочна, если процитированных слов нет в указанном месте; сам вопрос в тексте открыт и не проверяется.
+  alternatives_en:
+  - Natural-environment people may have more lucid dreams that no study has measured, as the speaker allows.
+  alternatives_ru:
+  - У людей в естественной среде осознанных снов может быть больше, но никто не измерял, как допускает собеседник.
+  assumptions_en:
+  - The speaker answers from general knowledge of the literature, not from his own data.
+  assumptions_ru:
+  - Собеседник отвечает по общему знанию литературы, а не по своим данным.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-literature-no-more-mentions
+  claim_en: Erlacher says that if lucid dreaming had been lost, one could expect many more mentions of it in earlier literary
+    works, but this does not seem to be the case.
+  claim_ru: Эрлахер говорит, что если бы осознанные сны были утрачены, в более ранней литературе следовало бы ожидать гораздо
+    больше упоминаний о них, но этого, по-видимому, нет.
+  type: observation
+  polarity: negative
+  scope_en: Impression of the literature; no survey of texts named.
+  scope_ru: Впечатление о литературе; обзор текстов не назван.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:35
+    quote: one could expect that in earlier literary works there would be much more mentions of lucid dreaming. But, it doesn't
+      seem to be the case.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-japan-fewer
+  claim_en: Erlacher says that in the joint survey with Japanese colleagues, which expected more lucid dreams in traditional,
+    inward-oriented Asian cultures, the Japanese respondents reported fewer lucid dreams than their European counterparts.
+  claim_ru: Эрлахер говорит, что в совместном опросе с японскими коллегами, где ожидали больше осознанных снов в традиционных,
+    обращённых вовнутрь азиатских культурах, японские респонденты сообщали о меньшем числе осознанных снов, чем европейские.
+  type: observation
+  polarity: negative
+  scope_en: Unnamed survey; no numbers, sample or reference; a null/contrary result against the speaker's expectation.
+  scope_ru: Неназванный опрос; цифр, выборки и ссылки нет; результат, противоположный ожиданию собеседника.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:45
+    quote: it turned out not to be the case, at least according to the results of our survey.
+    relation: supports
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:45
+    quote: it was surprising that they had fewer lucid dreams than their European counterparts, anyway.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A published report of the joint survey showing Japanese respondents with the same or more lucid dreams
+    than the European ones.
+  falsifiable_by_ru: Опубликованный отчёт о совместном опросе, где у японских респондентов осознанных снов столько же или
+    больше, чем у европейских.
+  alternatives_en:
+  - The difference may come from translated questions meaning different things, as the speaker himself says.
+  alternatives_ru:
+  - Различие может объясняться переводом вопросов, имеющих разный смысл, как говорит сам собеседник.
+  assumptions_en:
+  - The survey instrument measured the same thing in both countries.
+  assumptions_ru:
+  - Опросник измерял одно и то же в обеих странах.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-japan-translation-caveat
+  claim_en: Erlacher says that the cross-cultural difference may not translate easily, for example because of the meaning
+    of the questions, so the result could be biased, though the team made the translations accurate and cross-checked them
+    with local literature.
+  claim_ru: Эрлахер говорит, что культурные различия могут плохо переводиться, например из-за смысла вопросов, поэтому результат
+    мог быть смещён, хотя команда старалась сделать переводы точными и сверяла их с местной литературой.
+  type: opinion
+  polarity: negative
+  scope_en: Self-limiting caveat on the speaker's own survey.
+  scope_ru: Самоограничивающая оговорка о собственном опросе собеседника.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:45
+    quote: maybe the cultural difference is not easily translatable. For example, the same meaning of questions. It could
+      be biased.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:45
+    quote: we also cross-referenced with local literature
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-japan-inconsistency
+  claim_en: The interviewer's question says that the athlete groups from Asia and Europe showed no significant difference,
+    while Erlacher's answer says that the Japanese reported fewer lucid dreams than the Europeans.
+  claim_ru: Вопрос ведущей говорит, что группы спортсменов из Азии и Европы не показали значимой разницы, тогда как ответ
+    Эрлахера говорит, что японцы сообщали о меньшем числе осознанных снов, чем европейцы.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The two statements may refer to different outcomes; the text does not say which.
+  scope_ru: Утверждения могут относиться к разным показателям; текст не уточняет, к каким.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:41
+    quote: There wasn't a significant difference in the results you obtained.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:45
+    quote: it was surprising that they had fewer lucid dreams than their European counterparts, anyway.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-dreams-common-ground
+  claim_en: Asked whether lucid-dream practice could unite people of different cultures, Erlacher answers 'Not sure' and says
+    instead that talking about dreams is a good common ground for communication because everyone has dreams.
+  claim_ru: На вопрос, может ли практика осознанных снов объединять людей разных культур, Эрлахер отвечает «Не уверен» и говорит,
+    что разговор о снах это хорошая общая почва для общения, потому что сны есть у всех.
+  type: opinion
+  polarity: null
+  scope_en: Declines the premise on lucid dreaming; opinion about dreams in general.
+  scope_ru: Не принимает предпосылку об осознанных снах; мнение о снах вообще.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:45
+    quote: Not sure.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:45
+    quote: talking and discussing our dreams is a good common ground for communication
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-dream-interest-worldwide
+  claim_en: Erlacher says that, judging by researchers' interest, dreams are a topic of great interest for the Chinese, Europeans,
+    Americans and residents of South America.
+  claim_ru: Эрлахер говорит, что, судя по интересу исследователей, сны очень интересны китайцам, европейцам, американцам и
+    жителям Южной Америки.
+  type: observation
+  polarity: null
+  scope_en: Impression; no count of researchers or publications.
+  scope_ru: Впечатление; числа исследователей или публикаций нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:45
+    quote: it seems that dreams are a topic that is very interesting for the Chinese, Europeans, Americans, and residents
+      of South America.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-devices-from-laberge
+  claim_en: Erlacher says that most lucid-dream induction devices were invented 30-40 years ago, when Stephen LaBerge did
+    early experimental work on how to induce lucid dreams.
+  claim_ru: Эрлахер говорит, что большинство устройств для вызывания осознанных снов придумали 30-40 лет назад, когда Стивен
+    Лабердж вёл первые экспериментальные работы по вызыванию осознанных снов.
+  type: observation
+  polarity: null
+  scope_en: Historical statement, no work cited.
+  scope_ru: Историческое утверждение без ссылки на работу.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: laberge-induction-research
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
+    quote: Most devices were invented 30-40 years ago when Stephen LaBerge conducted experimental and initial research in
+      this field
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-cue-idea
+  claim_en: Erlacher says that the induction idea is to give the sleeper a cue during the dream that they are dreaming, with
+    visual cues and auditory cues as the first approaches.
+  claim_ru: Эрлахер говорит, что идея вызывания в том, чтобы подать спящему во сне сигнал о том, что он спит; первыми подходами
+    были зрительные и слуховые сигналы.
+  type: method
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного участника опубликованного интервью; данных не приведено.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: laberge-induction-research
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
+    quote: one idea is that someone should give you a cue during the dream that you are dreaming.
+    relation: supports
+  - source: laberge-induction-research
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
+    quote: So, one idea was visual cues. Another one was auditory cues.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-intensity-problem
+  claim_en: 'Erlacher says that cue-based induction faces a threshold problem: the cue must be strong enough to intrude into
+    the dream but not so strong that the sleeper wakes, so finding the right intensity is very difficult.'
+  claim_ru: 'Эрлахер говорит, что вызывание сигналом сталкивается с проблемой порога: сигнал должен быть достаточно сильным,
+    чтобы проникнуть в сон, но не настолько, чтобы разбудить, поэтому подобрать интенсивность очень трудно.'
+  type: mechanism
+  polarity: null
+  scope_en: Expert's description of an engineering problem; no data.
+  scope_ru: Описание инженерной проблемы экспертом; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
+    quote: you need an intensity that is strong enough to intrude into the dream content, but it should not be too high because
+      then you will wake up.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A cue modality shown to induce lucid dreams over a wide range of intensities without waking the sleeper,
+    or sleep-lab data showing no intensity threshold.
+  falsifiable_by_ru: Модальность сигнала, вызывающая осознанные сны в широком диапазоне интенсивности без пробуждения, или
+    данные лаборатории сна без порога интенсивности.
+  alternatives_en:
+  - Cues may fail because the dreamer does not recognise them, not because of their intensity.
+  alternatives_ru:
+  - Сигналы могут не работать потому, что сновидец их не узнаёт, а не из-за интенсивности.
+  assumptions_en:
+  - A cue that is too strong wakes the sleeper and a cue that is too weak does not enter the dream.
+  assumptions_ru:
+  - Слишком сильный сигнал будит спящего, слишком слабый не попадает в сон.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-no-100pct
+  claim_en: Erlacher says that none of the cue stimuli gives a 100% guarantee of lucid dreaming, and that no perfect lucid-dream
+    induction device exists yet; it will take more time.
+  claim_ru: Эрлахер говорит, что ни один из сигналов не гарантирует осознанный сон на 100%, и что идеального устройства для
+    вызывания осознанных снов пока нет; на это нужно больше времени.
+  type: prediction
+  polarity: negative
+  scope_en: Negative, self-limiting statement about the state of the field; the forecast has no basis shown.
+  scope_ru: Отрицательное, самоограничивающее утверждение о состоянии области; основание прогноза не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
+    quote: none of these stimuli provide a 100% guarantee of lucid dreaming.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
+    quote: it will take more time before we get the perfect device inducing lucid dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A cue method shown in a controlled test to induce lucid dreams in every attempt (a 100% guarantee).
+  falsifiable_by_ru: Метод с сигналами, который в контролируемом испытании вызывает осознанный сон при каждой попытке (гарантия
+    100%).
+  alternatives_en:
+  - A device may already exist that the speaker does not count, or reliability may come from combining several stimuli.
+  alternatives_ru:
+  - Устройство, о котором собеседник не говорит, может уже существовать, а надёжность может дать сочетание нескольких стимулов.
+  assumptions_en:
+  - A 100% guarantee is the standard for a perfect device.
+  assumptions_ru:
+  - Гарантия 100% это мерка идеального устройства.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-other-senses-tested
+  claim_en: Erlacher says that stimulation of more senses, such as smell and bodily sensations, is currently being tested,
+    with the same difficulty of finding the intensity threshold.
+  claim_ru: Эрлахер говорит, что сейчас проверяют воздействие на другие органы чувств, например обоняние и телесные ощущения,
+    с той же трудностью подбора порога интенсивности.
+  type: observation
+  polarity: null
+  scope_en: No study named.
+  scope_ru: Исследования не названы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
+    quote: 'Currently, the impact on more sensory organs is being tested: olfactory senses, bodily sensations, and so on.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-recognition-problem
+  claim_en: Erlacher says that a second problem of cue induction is that the dreamer must recognise the cue once it is integrated
+    into the dream and draw the right conclusion, which still needs cognitive effort.
+  claim_ru: Эрлахер говорит, что вторая проблема вызывания сигналом в том, что спящий должен узнать сигнал, вплетённый в сон,
+    и сделать верный вывод, а для этого всё ещё нужно когнитивное усилие.
+  type: mechanism
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного участника опубликованного интервью; данных не приведено.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
+    quote: if the cue signal is integrated into the dream, the dreamer must recognize it and draw the appropriate conclusion.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
+    quote: you still need to make some cognitive effort to realize.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Sleep-lab data showing that dreamers recognise cues incorporated into the dream automatically, without
+    cognitive effort or prior association training.
+  falsifiable_by_ru: Данные лаборатории сна, показывающие, что сновидцы узнают сигналы, вошедшие в сон, автоматически, без
+    усилия и без предварительной тренировки ассоциации.
+  alternatives_en:
+  - Cue failure may be due to intensity (the first problem) rather than recognition.
+  alternatives_ru:
+  - Неудачи сигналов могут быть связаны с интенсивностью (первая проблема), а не с узнаванием.
+  assumptions_en:
+  - An incorporated cue stays a mere stimulus until the dreamer concludes that it is a dream.
+  assumptions_ru:
+  - Вошедший в сон сигнал остаётся лишь стимулом, пока сновидец не сделает вывод, что это сон.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-own-not-skilled
+  claim_en: Erlacher says that he is not good at recording dreams and not the most skilled lucid dreamer, and that he practised
+    for a long time before his first lucid dream.
+  claim_ru: Эрлахер говорит, что он не очень хорошо записывает сны и не самый умелый осознанный сновидец, и что ему пришлось
+    долго практиковать до первого осознанного сна.
+  type: personal-account
+  polarity: negative
+  scope_en: Personal experience, self-limiting.
+  scope_ru: Личный опыт, самоограничивающее высказывание.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:65
+    quote: I'm not very good at recording dreams, and I'm also not the most skilled lucid dreamer.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:65
+    quote: I had to try and practice for a long time to see my first lucid dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-practice-frequency
+  claim_en: Erlacher says from his own experience that practising reality checks through the day gives more lucid dreams and
+    that stopping practice lowers their frequency.
+  claim_ru: Эрлахер говорит по собственному опыту, что проверки реальности в течение дня дают больше осознанных снов, а прекращение
+    практики снижает их частоту.
+  type: personal-account
+  polarity: null
+  scope_en: One person's experience; no count of dreams or records.
+  scope_ru: Опыт одного человека; числа снов и записей нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E1
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:65
+    quote: you need to practice and perform reality checks throughout the day. If you do it right, you get more lucid dreams.
+      But if you stop practicing, then you also decrease the frequency of your lucid dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says 'from his own experience', but the quoted words are a general rule introduced with 'as you said';
+      the text does not present it as his own experience.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-wants-device
+  claim_en: Erlacher says that he has become lazier and wants a device or technique to have lucid dreams at will, which still
+    motivates him to study induction.
+  claim_ru: Эрлахер говорит, что стал ленивее и хочет устройство или технику для осознанных снов по желанию, и это по-прежнему
+    мотивирует его изучать вызывание.
+  type: personal-account
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного участника опубликованного интервью; данных не приведено.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:65
+    quote: now I'm more lazy and want to have a device or technique that allows me to have lucid dreams at will.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-research-questions
+  claim_en: Erlacher says that his group now studies how the dream environment and the dream body are formed, how body stimulation
+    interferes with dreaming, and whether a dreamer can communicate from within a lucid dream.
+  claim_ru: Эрлахер говорит, что его группа сейчас изучает, как формируются среда сна и тело сновидения, как стимуляция тела
+    влияет на сон и может ли сновидец общаться из осознанного сна.
+  type: observation
+  polarity: null
+  scope_en: Statement of research interests; no results.
+  scope_ru: Описание исследовательских интересов; результатов нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:65
+    quote: we are interested in how the dream environment is formed, especially the dream body.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:65
+    quote: Can we communicate with a dreamer while they are aware of their dream?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-vibration-project
+  claim_en: Erlacher says that his group is currently working on lucid-dream induction by combining body stimulations, using
+    gentle vibration on the hand.
+  claim_ru: Эрлахер говорит, что его группа сейчас работает над вызыванием осознанных снов комбинацией стимуляций тела, используя
+    мягкую вибрацию на руке.
+  type: observation
+  polarity: null
+  scope_en: Ongoing project described in one answer; no results given.
+  scope_ru: Текущий проект, описанный одним ответом; результатов нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:83
+    quote: we are focusing more on combining different body stimulations. We use tactile stimulation in the form of gentle
+      vibration on your hand
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-uses-survey
+  claim_en: Erlacher says that an open-ended survey of lucid dreamers found that in 80% of cases they use lucid dreaming for
+    entertainment, followed by dealing with nightmares and creative inspiration or problem solving, with skill training such
+    as sport or piano in fourth or fifth place.
+  claim_ru: 'Эрлахер говорит, что открытый опрос осознанных сновидцев показал: в 80% случаев они используют осознанные сны
+    для развлечения, затем для работы с кошмарами и творческого вдохновения или решения задач, а тренировка навыков, например
+    спортивных или игры на пианино, на четвёртом-пятом месте.'
+  type: observation
+  polarity: null
+  scope_en: Unnamed open-ended survey; no sample size or reference.
+  scope_ru: Неназванный открытый опрос; объём выборки и ссылка не приведены.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:91
+    quote: it turned out that in 80% of cases they use it for entertainment
+    relation: supports
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:91
+    quote: in fourth or fifth place is training skills, such as sports skills or other skills, for example, playing the piano
+      or something similar.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A published open-ended survey of lucid dreamers whose reported uses give entertainment well below 80%
+    or skill training among the first uses.
+  falsifiable_by_ru: Опубликованный открытый опрос осознанных сновидцев, где развлечение заметно ниже 80% или тренировка навыков
+    среди первых применений.
+  alternatives_en:
+  - Respondents may have been recruited from entertainment-oriented dreaming communities.
+  alternatives_ru:
+  - Респонденты могли быть набраны из сообществ, ориентированных на развлечение.
+  assumptions_en:
+  - The speaker describes the survey results accurately; no paper is named.
+  assumptions_ru:
+  - Собеседник точно описывает результаты опроса; работа не названа.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-playground
+  claim_en: Erlacher says that for lucid dreamers it is always first of all about enjoyment, a playground or matrix where
+    they can do whatever they please.
+  claim_ru: Эрлахер говорит, что для осознанных сновидцев это всегда прежде всего удовольствие, площадка или матрица, где
+    можно делать что угодно.
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного участника опубликованного интервью; данных не приведено.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:91
+    quote: first and foremost, it's always about enjoyment, it's a playground, it's a matrix that they can use to simply do
+      whatever they please.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-vr-easier
+  claim_en: Asked about lucid dreaming as a mood practice, Erlacher says that it is much easier to buy a good VR system and
+    do the same things there, that many people use the metaverse or analogues to escape routine, and that lucid dreams still
+    take time and effort because there is no easy way to access them.
+  claim_ru: На вопрос об осознанных снах как практике для настроения Эрлахер говорит, что гораздо проще купить хорошую VR-систему
+    и делать то же самое там, что многие используют метавселенную или аналоги, чтобы уйти от рутины, а осознанные сны требуют
+    времени и усилий, потому что простого способа их получить нет.
+  type: opinion
+  polarity: null
+  scope_en: 'Expert''s opinion; does not confirm the mood-practice premise; no data. Also names a drawback: VR lacks the sensory-input-free
+    dream experience.'
+  scope_ru: 'Мнение эксперта; не подтверждает предпосылку о практике для настроения; данных нет. Называет и недостаток: VR
+    не даёт опыта сна без сенсорного входа.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:101
+    quote: It's much easier to buy a good VR system, and then you can do the same things in a lucid dream.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:101
+    quote: many people use the metaverse or its analogues to get exactly what you described.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:101
+    quote: We still don't have an easy way to access lucid dreaming. In VR, it's much easier.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-lab-study
+  claim_en: Erlacher says that his group is conducting a sleep-lab study in which they electrically stimulate the sleeper's
+    forearm, move the arm and then ask the dreamer how this shows up in the dream.
+  claim_ru: Эрлахер говорит, что его группа проводит лабораторное исследование сна, в котором электрически стимулируют предплечье
+    спящего, двигают руку и затем спрашивают сновидца, как это проявляется во сне.
+  type: observation
+  polarity: null
+  scope_en: Ongoing study described in one answer; no result.
+  scope_ru: Текущее исследование, описанное одним ответом; результата нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:117
+    quote: when we electrically stimulate the sleeper's forearm and move their arm, and then ask the dreamer, 'How does this
+      activation manifest in your dreams?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-lab-outcome-unknown
+  claim_en: Erlacher says that for the sleep-lab stimulation study the researchers have ideas but no idea what will happen,
+    and that this is what makes it feel like real research.
+  claim_ru: Эрлахер говорит, что для лабораторного исследования со стимуляцией у исследователей есть предположения, но нет
+    представления о том, что произойдёт, и что именно это делает работу настоящей наукой.
+  type: opinion
+  polarity: negative
+  scope_en: 'Self-limiting statement: no outcome expected with confidence.'
+  scope_ru: 'Самоограничивающее высказывание: исход заранее не известен.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:117
+    quote: we have no idea what will happen.
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:117
+    quote: When you don't know what can really happen.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-why-athletes
+  claim_en: Erlacher says that he studied sports and not psychology, that working with athletes was a practical choice for
+    a thesis, and that he saw mental training and lucid dreaming as possibly the same thing.
+  claim_ru: Эрлахер говорит, что изучал спорт, а не психологию, что работа со спортсменами была практическим выбором для диссертации
+    и что он увидел в ментальной тренировке и осознанных снах возможно одно и то же.
+  type: personal-account
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного участника опубликованного интервью; данных не приведено.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  speaker: erlacher-interview-2023
+  evidence:
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:127
+    quote: This was a practical reason. I studied sports, but I didn't study psychology
+    relation: supports
+  - source: self
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:127
+    quote: '''Oh, mental training, lucid dreaming, and practice can be the same thing.'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-editor-happier
+  claim_en: In a question, the interviewer says she remembers one of Erlacher's researchers describing that athletes felt
+    happier when they had a culture of practising lucid dreaming; Erlacher does not confirm or comment on it.
+  claim_ru: В вопросе ведущая говорит, что помнит, как один из исследователей Эрлахера описывал, что спортсмены чувствовали
+    себя счастливее при культуре практики осознанных снов; Эрлахер это не подтверждает и не комментирует.
+  type: observation
+  polarity: null
+  scope_en: Interviewer's recollection of an unnamed study; the interviewee answers about VR instead.
+  scope_ru: Воспоминание ведущей о неназванном исследовании; интервьюируемый отвечает про VR.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:97
+    quote: I remember one of your researchers describing how the culture of sleep affects our emotions, that athletes felt
+      happier when they had a culture of practicing lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309

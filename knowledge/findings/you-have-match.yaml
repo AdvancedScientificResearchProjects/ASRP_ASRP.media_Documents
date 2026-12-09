@@ -1,0 +1,3043 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-match-lead-professions
+  claim_en: The article's lead, attributed to Denis Banshenko, predicts that artificial intelligence and robotics will displace
+    many professions and that attention will shift to the person and his consciousness.
+  claim_ru: Вводная фраза статьи, приписанная Денису Баншенко, предсказывает, что ИИ и робототехника вытеснят многие профессии,
+    а внимание сместится на самого человека и его сознание.
+  type: prediction
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:1
+    quote: With the development of artificial intelligence and robotics, many professions will be displaced, and the focus
+      will shift to the person himself and especially his consciousness and not only.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-attention-capitalization
+  claim_en: Banchenko says that society's attention will shift to the study and management of consciousness and its special
+    states, and that this area will become an object of significant capitalization.
+  claim_ru: Банченко говорит, что внимание общества сместится к изучению и управлению сознанием и его особыми состояниями,
+    и эта область станет объектом значительной капитализации.
+  type: prediction
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:5
+    quote: Society's attention will shift to the study and management of consciousness, especially its special states.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-asrp-focus
+  claim_en: Banchenko says that his group's work focuses on the study of dreams (including lucid ones) and transcendental,
+    metacognitive and, to some extent, metaphysical states of consciousness.
+  claim_ru: Банченко говорит, что работа его группы сосредоточена на изучении снов (включая осознанные) и трансцендентных,
+    метакогнитивных и отчасти метафизических состояний сознания.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:5
+    quote: Our work focuses on**the study of dreams (including lucid ones) and transcendental (metacognitive), and I would
+      even say, to some extent, metaphysical states of consciousness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-states-recordable
+  claim_en: Banchenko says that he and Bernadotte share the idea that special states of consciousness can be recorded, stored
+    and used for commercial purposes.
+  claim_ru: 'Банченко говорит, что он и Бернадотт разделяют идею: особые состояния сознания можно записывать, хранить и использовать
+    в коммерческих целях.'
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:5
+    quote: special states of consciousness can be recorded, stored, and used for**commercial purposes, capitalizing on this
+      area
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A study showing that recordings of special states of consciousness cannot be stored and reused to identify
+    or reproduce the state in the same person.
+  falsifiable_by_ru: Исследование, показывающее, что записи особых состояний сознания нельзя хранить и использовать, чтобы
+    узнать или воспроизвести состояние у того же человека.
+  alternatives_en:
+  - Recordings may capture correlates of what people report, not the states themselves.
+  alternatives_ru:
+  - Записи могут фиксировать корреляты того, о чём сообщают люди, а не сами состояния.
+  assumptions_en:
+  - Special states of consciousness have stable physiological signatures that can be recorded.
+  assumptions_ru:
+  - У особых состояний сознания есть устойчивые физиологические признаки, которые можно записать.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-employee-dreams-pattern
+  claim_en: 'Banchenko says that, in research with several teams where employees'' dreams were processed, a pattern appeared:
+    before a person consciously decides (resignation, leaking confidential information, internal conflict) the subconscious
+    has already formed intentions. No data, team names or method are shown.'
+  claim_ru: 'Банченко говорит, что в исследовании с несколькими командами, где обрабатывали сны сотрудников, обнаружилась
+    закономерность: до сознательного решения (увольнение, передача конфиденциальной информации, внутренний конфликт) подсознание
+    уже сформировало намерения. Данные, названия команд и метод не приведены.'
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; names or reports work or experience, but no data shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; названа работа или опыт, данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: match-employee-dreams-research
+    locator: documents/you-have-match/content.en.md:7
+    quote: Before a person consciously makes a decision — for example, about resignation, transferring confidential information,
+      or internal conflict — their subconscious has already formed certain intentions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A published analysis of the employee-dream data showing that dream content does not differ before resignation,
+    leaks or conflicts compared with other periods.
+  falsifiable_by_ru: Опубликованный анализ данных снов сотрудников, где содержание снов перед увольнением, утечками или конфликтами
+    не отличается от других периодов.
+  alternatives_en:
+  - The pattern may come from reading intentions into dream content after the fact.
+  alternatives_ru:
+  - Закономерность может возникать из-за толкования намерений по содержанию снов постфактум.
+  assumptions_en:
+  - The speaker describes real research with several teams; none is named or published.
+  assumptions_ru:
+  - Собеседник описывает реальное исследование с несколькими командами; ни одно не названо и не опубликовано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-intentions-predictable
+  claim_en: Banchenko says that such intentions can be identified long before the event and predicted in advance, so that
+    measures can be taken. No accuracy figure or test is shown.
+  claim_ru: Банченко говорит, что такие намерения можно выявить задолго до события и предсказать, чтобы принять меры. Показателей
+    точности и проверки нет.
+  type: prediction
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: match-employee-dreams-research
+    locator: documents/you-have-match/content.en.md:7
+    quote: These processes can be identified long before they actually occur, that is, predicted in advance and appropriate
+      measures can be taken to mitigate the situation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-gfs-built-on-data
+  claim_en: Banchenko says that the Global Forecasting System was developed on the basis of the employee-dream observations
+    (the link text names GFS).
+  claim_ru: Банченко говорит, что Global Forecasting System была разработана на основе наблюдений за снами сотрудников (ссылка
+    в тексте называет GFS).
+  type: causal
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: gfs-study
+    locator: documents/you-have-match/content.en.md:7
+    quote: Based on this data, we developed a system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-gfs-tooltip-predicts
+  claim_en: A tooltip attached to the GFS link in the article says that GFS is an advanced solution for predicting social,
+    geopolitical and economic events using biological systems. The text gives no accuracy or example.
+  claim_ru: Подсказка у ссылки на GFS в статье говорит, что GFS это передовое решение для прогнозирования социальных, геополитических
+    и экономических событий с использованием биологических систем. Точности и примеров текст не даёт.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); names or reports work or experience, but no data shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); названа работа или опыт, данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: gfs-study
+    locator: documents/you-have-match/content.en.md:7
+    quote: GFS represents an advanced solution for predicting social, geopolitical, and economic events, based on unique information
+      processing methods using biological systems.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-gms-sale-of-states
+  claim_en: The text says that the Global Mental System, of which GFS became a part, allows the storage, exchange, purchase
+    and sale of transcendental states of consciousness; it is given as an existing capability, with no demonstration.
+  claim_ru: Текст говорит, что Global Mental System, частью которой стала GFS, позволяет хранить, обменивать, покупать и продавать
+    трансцендентные состояния сознания; это подано как существующая возможность, без демонстрации.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: gms-design
+    locator: documents/you-have-match/content.en.md:7
+    quote: This system allows for the storage, exchange, purchase, and sale of various transcendental states of consciousness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence that no storage, exchange, purchase or sale of states of consciousness is possible in the Global
+    Mental System (no code, marketplace or users).
+  falsifiable_by_ru: Свидетельство, что в Global Mental System нельзя хранить, обменивать, покупать и продавать состояния
+    сознания (нет кода, рынка и пользователей).
+  alternatives_en:
+  - The sentence may describe the intended design rather than a working capability.
+  alternatives_ru:
+  - Фраза может описывать задуманный проект, а не работающую возможность.
+  assumptions_en:
+  - The present-tense wording "allows" refers to an existing system.
+  assumptions_ru:
+  - Настоящее время «позволяет» относится к существующей системе.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-gms-economic-model
+  claim_en: The text says that the Global Mental System is based on an economic model focused on special states of consciousness
+    and dream content.
+  claim_ru: Текст говорит, что Global Mental System основана на экономической модели, ориентированной на особые состояния
+    сознания и содержание снов.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: gms-design
+    locator: documents/you-have-match/content.en.md:7
+    quote: It is based on an economic model focused on working with special states of consciousness and dream content.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-no-own-devices
+  claim_en: Banchenko says that his group does not develop neurointerfaces or devices itself and collaborates closely with
+    those who do.
+  claim_ru: Банченко говорит, что его группа сама не разрабатывает нейроинтерфейсы и устройства, а тесно сотрудничает с теми,
+    кто это делает.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:9
+    quote: Although we do not develop neurointerfaces and devices ourselves, we closely collaborate with those who work in
+      this field.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-tomsk-joint-study
+  claim_en: Banchenko says that one of his group's studies was conducted jointly with Tomsk researchers led by the head of
+    the Strategy research centre (Irina Grivtsova), and that it produced a method for diagnosing and correcting stress.
+  claim_ru: Банченко говорит, что одно из исследований его группы проведено совместно с томскими исследователями во главе
+    с руководителем центра Strategy (Ирина Гривцова), и из него возник метод диагностики и коррекции стресса.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; names or reports work or experience, but no data shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; названа работа или опыт, данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: grivtsova-method
+    locator: documents/you-have-match/content.en.md:9
+    quote: For example, as part of one of our studies conducted jointly with Tomsk researchers led by the head and founder
+      of the International Research Center
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-stress-method-binaural
+  claim_en: Banchenko says that the proposed method diagnoses and corrects stress with binaural rhythms, selecting frequencies
+    to the individual brain, and that its undisclosed know-how significantly increases effectiveness against stress.
+  claim_ru: Банченко говорит, что предложенный метод диагностирует и корректирует стресс бинауральными ритмами, подбирая частоты
+    под индивидуальные особенности мозга, а нераскрытое ноу-хау значительно повышает эффективность работы со стрессом.
+  type: method
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; names or reports work or experience, but no data shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; названа работа или опыт, данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: grivtsova-method
+    locator: documents/you-have-match/content.en.md:9
+    quote: diagnosing and correcting stress using binaural rhythms. The method is based on selecting frequencies that correspond
+      to the individual characteristics of the brain, but has a number of unique differences and know-how that significantly
+      increase the effectiveness of working with stress.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-stress-method-eeg-alpha
+  claim_en: Banchenko says that in the method EEG alpha-range (8-13 Hz) activity was measured and converted into sound signals
+    used to stimulate the brain with binaural rhythms.
+  claim_ru: Банченко говорит, что в методе измеряли ЭЭГ-активность в альфа-диапазоне (8-13 Гц) и преобразовывали её в звуковые
+    сигналы для стимуляции мозга бинауральными ритмами.
+  type: method
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; names or reports work or experience, but no data shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; названа работа или опыт, данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: grivtsova-method
+    locator: documents/you-have-match/content.en.md:9
+    quote: Using electroencephalography (EEG), brain activity in the alpha range (8-13 Hz) was measured, and the obtained
+      data was converted into sound signals to stimulate the brain with binaural rhythms.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-stress-method-relaxation
+  claim_en: Banchenko says that the EEG-derived binaural stimulation contributed to relaxation and harmonization of the work
+    of both brain hemispheres. No data, sample size or control are given.
+  claim_ru: Банченко говорит, что стимуляция бинауральными ритмами на основе ЭЭГ способствовала расслаблению и гармонизации
+    работы обоих полушарий мозга. Данных, размера выборки и контроля не приведено.
+  type: causal
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; names or reports work or experience, but no data shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; названа работа или опыт, данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: grivtsova-method
+    locator: documents/you-have-match/content.en.md:9
+    quote: This contributed to relaxation and harmonization of the work of both hemispheres of the brain.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-strategy-tooltip-effectiveness
+  claim_en: A tooltip on the link to the Strategy centre says that the effectiveness of its neurotraining methodology is confirmed
+    by positive changes in EEG parameters and client feedback.
+  claim_ru: Подсказка у ссылки на центр Strategy говорит, что эффективность его методики нейротренинга подтверждена положительными
+    изменениями параметров ЭЭГ и отзывами клиентов.
+  type: review-statement
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: strategy-center
+    locator: documents/you-have-match/content.en.md:9
+    quote: The effectiveness of the methodology is confirmed by positive changes in EEG parameters and client feedback.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-states-manageable-hypothesis
+  claim_en: Banchenko says that on the basis of this research his group suggested that states of consciousness can be preserved,
+    changed and managed.
+  claim_ru: Банченко говорит, что на основе этого исследования его группа предположила, что состояния сознания можно сохранять,
+    менять и ими управлять.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: grivtsova-method
+    locator: documents/you-have-match/content.en.md:11
+    quote: Based on this research, we suggested that it is possible to preserve, change, and manage states of consciousness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-transfer-open
+  claim_en: Banchenko says that the question of transferring states of consciousness from one person to another remains open.
+  claim_ru: Банченко говорит, что вопрос о передаче состояний сознания от одного человека другому остаётся открытым.
+  type: observation
+  polarity: negative
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:11
+    quote: However, the question of transferring these states from one person to another remains open.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the quoted words do not stand at the locator; the open question is not tested
+    in the text.
+  falsifiable_by_ru: Запись ошибочна, если процитированных слов нет в указанном месте; открытый вопрос в тексте не проверяется.
+  alternatives_en:
+  - The speaker may regard transfer as already partly shown by the synchrony work.
+  alternatives_ru:
+  - Собеседник может считать перенос отчасти показанным работами по синхронизации.
+  assumptions_en:
+  - Transfer of states between people is meant literally.
+  assumptions_ru:
+  - Перенос состояний между людьми понимается буквально.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-hr-scheme-game-then-reject
+  claim_en: Banchenko proposes a hiring scheme in which a candidate who passes the hard-skills check plays bIIrёzka with the
+    team and is rejected if no synchronisation appears.
+  claim_ru: 'Банченко предлагает схему найма: кандидат после проверки профессиональных навыков играет в bIIrёzka с командой,
+    и при отсутствии синхронизации ему отказывают.'
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:51
+    quote: If synchronization does not occur, and they do not fit, then they receive a rejection for the offer.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-hr-database-matching
+  claim_en: Banchenko suggests that rhythms recorded in the game could be stored in a database and matched automatically by
+    AI to other teams (he names Google, Apple and Starlink as an illustration), without replaying with each team. He puts
+    it as a question.
+  claim_ru: Банченко предполагает, что ритмы, записанные в игре, можно хранить в базе и автоматически сопоставлять с другими
+    командами с помощью ИИ (в качестве примера он называет Google, Apple и Starlink), без повторной игры с каждой. Он формулирует
+    это как вопрос.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:53
+    quote: And we can automatically, without the need to invite the applicant to play with the team again, match their rhythms
+      with those in the database using artificial intelligence or a neural network.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A test in which rhythms recorded in the game and matched by AI to a database do not predict later team
+    fit better than chance or than interviews.
+  falsifiable_by_ru: Испытание, в котором ритмы, записанные в игре и сопоставленные ИИ с базой, не предсказывают последующую
+    совместимость с командой лучше случайного или лучше собеседований.
+  alternatives_en:
+  - Synchrony may reflect the moment (the jokes, the day) rather than lasting compatibility.
+  - Interviews or hard-skill tests may predict team fit equally well.
+  alternatives_ru:
+  - Синхронность может отражать момент (шутки, день), а не долгую совместимость.
+  - Собеседования или проверка hard skills могут предсказывать совместимость не хуже.
+  assumptions_en:
+  - Brain-rhythm synchrony in a game predicts team fit.
+  - Rhythms recorded with one team transfer to other teams.
+  assumptions_ru:
+  - Синхронность ритмов мозга в игре предсказывает совместимость с командой.
+  - Ритмы, записанные с одной командой, переносятся на другие команды.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-sync-sleep-research
+  claim_en: Banchenko says that his group's current dream-synchronisation research achieves participant synchronisation through
+    joint actions, watching films and games.
+  claim_ru: Банченко говорит, что текущее исследование синхронизации снов в его группе достигает синхронизации участников
+    через совместные действия, просмотр фильмов и игры.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; names or reports work or experience, but no data shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; названа работа или опыт, данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: dream-sync-research
+    locator: documents/you-have-match/content.en.md:97
+    quote: Our current research on dream synchronization, where we achieve synchronization of participants through joint actions,
+      watching movies, and games, resonates with this topic.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-states-market-article
+  claim_en: Banchenko says that the group's next article will be about creating a market for states of consciousness in which
+    a state's value is set by its uniqueness.
+  claim_ru: Банченко говорит, что следующая статья группы будет посвящена созданию рынка состояний сознания, где ценность
+    состояния определяется его уникальностью.
+  type: prediction
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gms-design
+    locator: documents/you-have-match/content.en.md:99
+    quote: The next article we are preparing will be dedicated to creating a market for states of consciousness, where the
+      value of a state is determined by its uniqueness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-perelman-example
+  claim_en: As an illustration Banchenko says that the state of the mathematician Perelman's insight would be highly valued
+    on such a market if it could be 'sold' to someone who wants to experience it; he says a drink's euphoria would be worth
+    less.
+  claim_ru: В качестве иллюстрации Банченко говорит, что состояние озарения математика Перельмана высоко ценилось бы на таком
+    рынке, если бы его удалось «продать» тому, кто хочет его пережить; эйфория от глотка напитка стоила бы меньше.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:99
+    quote: will be highly valued if he manages to 'sell' it to someone who would like to experience the same.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The text says 'the state of enlightenment' (linked to the Poincare hypothesis); the claim substitutes 'insight'
+      and 'the mathematician', which the quote does not state.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-lucid-flight-states-recorded
+  claim_en: Banchenko says that if unique states of a lucid dream (for example flying) can be captured, they could be preserved,
+    studied and collected in a database.
+  claim_ru: Банченко говорит, что если удастся зафиксировать уникальные состояния осознанного сна (например, полёт), их можно
+    сохранить, изучать и собрать в базу.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:135
+    quote: if we can capture such unique states in a lucid dream, they can be preserved, studied, and a database created.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-lucid-reproduce-in-reality
+  claim_en: Banchenko says that, theoretically, with enough time in lucid dreams one can try to reproduce dream states in
+    reality and see how they show physiologically.
+  claim_ru: Банченко говорит, что теоретически, проводя достаточно времени в осознанных снах, можно попробовать воспроизвести
+    эти состояния наяву и посмотреть, как они проявятся физиологически.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:135
+    quote: Theoretically, if we spend enough time in lucid dreams, we can try to reproduce these states in reality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-lucid-states-reproduction-contradiction
+  claim_en: The same speech says that lucid-dream states can be reproduced in reality and also that they cannot be recreated
+    in a waking state.
+  claim_ru: В одной реплике сказано и что состояния осознанного сна можно воспроизвести наяву, и что их нельзя воссоздать
+    в состоянии бодрствования.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:135
+    quote: These states cannot be recreated in a waking state, but their potential is enormous
+    relation: supports
+  - source: self
+    locator: documents/you-have-match/content.en.md:135
+    quote: Theoretically, if we spend enough time in lucid dreams, we can try to reproduce these states in reality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The speaker says 'theoretically ... we can try to reproduce these states in reality'; the claim drops the hedge
+      ('theoretically', 'try') and states reproduction flatly, so the contradiction is overstated.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-rng-states-unclear
+  claim_en: The text reports Banchenko as saying that there are many unique states, for example when a person is able, for
+    reasons not entirely clear, to change the operation of a random number generator. The claim is stated as fact, with no
+    study named.
+  claim_ru: 'Текст передаёт слова Банченко: существует много уникальных состояний, например когда человек по не вполне ясным
+    причинам способен менять работу генератора случайных чисел. Утверждение подано как факт, исследование не названо.'
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:93
+    quote: there are many such unique states. For example, when a person, for reasons not entirely clear, is able to change
+      the operation of a random number generator.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-noetic-rng-deviations
+  claim_en: The text says that at a conference with the Institute of Noetic Sciences, participants tried to influence random
+    number generators and deviations from probability were recorded. No numbers, protocol or reference are given.
+  claim_ru: Текст говорит, что на конференции с Институтом ноэтических наук участники пытались влиять на генераторы случайных
+    чисел и фиксировались отклонения от вероятности. Чисел, протокола и ссылки нет.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); names or reports work or experience, but no data shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); названа работа или опыт, данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: noetic-rng-conference
+    locator: documents/you-have-match/content.en.md:91
+    quote: Participants tried to influence the generators, deviations from probability were recorded
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-noetic-states-not-considered
+  claim_en: The text says that in those random-number-generator experiments the subjects' unique states of consciousness during
+    the experiment were not taken into account.
+  claim_ru: Текст говорит, что в этих экспериментах с генераторами случайных чисел уникальные состояния сознания испытуемых
+    в момент опыта не учитывались.
+  type: null-result
+  polarity: negative
+  scope_en: One statement in an ASRP.media interview (editor's voice); names or reports work or experience, but no data shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); названа работа или опыт, данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: noetic-rng-conference
+    locator: documents/you-have-match/content.en.md:91
+    quote: but unique states of consciousness of the subjects at the moment of the experiment were not taken into account.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-insight-fleeting
+  claim_en: Bernadotte, as reported by the editor, calls the state of insight fleeting and compares it to the first sip of
+    quality beer.
+  claim_ru: Бернадотт, по пересказу редактора, называет состояние озарения мимолётным и сравнивает его с первым глотком хорошего
+    пива.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:85
+    quote: mentions the state of insight as fleeting. She compares it to the first sip of quality beer, which differs from
+      the subsequent ones in its sensations.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-desire-to-prolong-states
+  claim_en: The editor says that each person may want to manage unusual states, for example to prolong and repeat unique ones.
+  claim_ru: Редактор говорит, что каждый человек может хотеть управлять необычными состояниями, например продлевать и повторять
+    уникальные.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:101
+    quote: Each person may have a desire to manage unusual states, for example, to prolong and repeat unique states.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-flow-math
+  claim_en: Bernadotte says that, as a mathematician by second education, she enters a special flow state when she immerses
+    herself in mathematics.
+  claim_ru: Бернадотт говорит, что она, будучи математиком по второму образованию, входит в особое состояние потока, погружаясь
+    в математику.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; names or reports work or experience, but no data shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; названа работа или опыт, данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:105
+    quote: I am a mathematician by second education, and when you delve into mathematics, you enter a special flow state.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-states-valuable-rng-verifiable
+  claim_en: Bernadotte says that unique valuable states include insight, flow and 'verifiable' states such as influencing
+    a random number generator. She treats influence on a random number generator as an existing, verifiable state; no study
+    is cited.
+  claim_ru: Бернадотт говорит, что к уникальным ценным состояниям относятся озарение, поток и «проверяемые» состояния, например
+    влияние на генератор случайных чисел. Влияние на генератор случайных чисел она считает существующим проверяемым состоянием;
+    исследование не названо.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:105
+    quote: This includes the state of insight, the flow state, as well as verifiable states, for example, the influence on
+      a random number generator.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-love-bus-mirror-neurons
+  claim_en: Bernadotte recounts that on a bus, seeing a mother look tenderly at a child, her mirror neurons 'caught' the feeling
+    of love and she felt happiness from observing it.
+  claim_ru: Бернадотт рассказывает, что в автобусе, видя нежный взгляд матери на ребёнка, её зеркальные нейроны «поймали»
+    чувство любви, и она испытала счастье от наблюдения.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: match-literature-implicit
+    locator: documents/you-have-match/content.en.md:115
+    quote: my mirror neurons caught this feeling of love. I felt happiness not from my own feeling, but from observing her
+      interaction with the child.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-sunset-share
+  claim_en: Bernadotte says that she cannot fully enjoy a beautiful sunset alone and reaches catharsis only when someone shares
+    the state with her; she suggests that love and communion are similar states.
+  claim_ru: Бернадотт говорит, что не может полностью наслаждаться красивым закатом в одиночестве и испытывает катарсис, только
+    когда кто-то разделяет состояние; она считает любовь и сопричастность похожими состояниями.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:117
+    quote: Personally, I can never fully enjoy contemplating a beautiful sunset alone.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-love-to-mothers
+  claim_en: The editor reports that Banchenko proposes porting the state of love to help mothers with postpartum depression
+    and says this could be a potential solution. The idea is not tested or supported by a source.
+  claim_ru: Редактор сообщает, что Банченко предлагает перенос состояния любви для помощи матерям с послеродовой депрессией
+    и считает это возможным решением. Идея не проверена и источником не подкреплена.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: postpartum-article
+    locator: documents/you-have-match/content.en.md:121
+    quote: and proposes the idea of porting the state of love to help mothers in depression. This could become a potential
+      solution to the problem.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-postpartum-neuron-loss
+  claim_en: The editor reports Bernadotte saying that an assumption, which 'already has confirmations', ties postpartum depression
+    to a real loss of neurons in a specific brain area. The studies are not named.
+  claim_ru: 'Редактор передаёт слова Бернадотт: гипотеза, которая «уже имеет подтверждения», связывает послеродовую депрессию
+    с реальной потерей нейронов в определённой области мозга. Исследования не названы.'
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: match-literature-implicit
+    locator: documents/you-have-match/content.en.md:123
+    quote: it is assumed that the state of postpartum depression arises due to the real loss of neurons in a specific area
+      of the brain.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-irreversibility-doubted
+  claim_en: Bernadotte says that she is not sure the neuron loss is irreversible, because of the HyperCortex project; she
+    adds that one theory points to irreversible loss, which would make the condition potentially incurable.
+  claim_ru: Бернадотт говорит, что не уверена в необратимости потери нейронов из-за проекта HyperCortex; она добавляет, что
+    одна из теорий указывает на необратимую потерю, что делало бы состояние потенциально неизлечимым.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:127
+    quote: However, I am not sure about the irreversibility, as the project
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-hypercortex-neurogenesis
+  claim_en: Bernadotte says that HyperCortex can induce new synapses or even neurons in specific brain areas (neurogenesis)
+    and that it is a long process. No data or study is cited.
+  claim_ru: Бернадотт говорит, что HyperCortex может вызывать появление новых синапсов и даже нейронов в определённых областях
+    мозга (нейрогенез) и что это долгий процесс. Данных и исследований не приведено.
+  type: causal
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: hypercortex-project
+    locator: documents/you-have-match/content.en.md:127
+    quote: The essence is that we can induce the appearance of new synapses or even neurons in specific areas of the brain,
+      which is essentially neurogenesis. Of course, this is a long process.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-hypercortex-patent-mention
+  claim_en: Bernadotte says that a patent exists for the HyperCortex approach under a different name, which she informally
+    calls directed neuroplasticity. No number, applicant or status is given.
+  claim_ru: Бернадотт говорит, что на подход HyperCortex существует патент под другим названием, который она неформально называет
+    направленной нейропластичностью. Номер, заявитель и статус не указаны.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: hypercortex-project
+    locator: documents/you-have-match/content.en.md:127
+    quote: The patent is called differently, but in the corridors, I call it directed neuroplasticity.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-hypercortex-tooltip-neurodegeneration
+  claim_en: A tooltip on the HyperCortex link says that the method allows halting or reversing neurodegeneration using a training
+    game app and the Hermes neurointerface. No evidence is shown.
+  claim_ru: Подсказка у ссылки на HyperCortex говорит, что метод позволяет остановить или обратить нейродегенерацию с помощью
+    обучающего игрового приложения и нейроинтерфейса Hermes. Доказательств не приведено.
+  type: causal
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: hypercortex-project
+    locator: documents/you-have-match/content.en.md:35
+    quote: which allows to halt or reverse neurodegeneration using a training gaming app and the Hermes neurointerface.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-bir-hr-need
+  claim_en: Bernadotte says that a failed hire leads to onboarding costs of up to 2 million rubles per employee and to further
+    integration difficulties. The figure has no source.
+  claim_ru: Бернадотт говорит, что неудачный наём ведёт к затратам на онбординг до 2 млн рублей на сотрудника и к дальнейшим
+    трудностям интеграции. Источник цифры не указан.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: birezka-project
+    locator: documents/you-have-match/content.en.md:21
+    quote: This leads to onboarding costs, which can amount to up to 2 million rubles per employee
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-bir-goal-no-social-adaptation
+  claim_en: Bernadotte says that the aim is to move past the social-adaptation reaction to a level where a person stops controlling
+    himself so much, which she says benefits both team and person.
+  claim_ru: Бернадотт говорит, что цель преодолеть реакцию социальной адаптации и перейти на уровень, где человек перестаёт
+    так сильно себя контролировать, что, по её словам, полезно и команде, и человеку.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:21
+    quote: And we would like to overcome the reaction of social adaptation and move to a level of absence of social adaptation,
+      to a level where a person stops controlling themselves so much.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-bir-implemented-sync
+  claim_en: Banchenko says that bIIrёzka already implements technologies for synchronising brain rhythms that help assess
+    whether a person suits a team.
+  claim_ru: Банченко говорит, что в bIIrёзке уже реализованы технологии синхронизации ритмов мозга, помогающие оценить, подходит
+    ли человек для работы в команде.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: birezka-project
+    locator: documents/you-have-match/content.en.md:11
+    quote: In it, technologies for synchronizing brain rhythms have already been implemented, which help assess whether a
+      person is suitable for working in a team.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A demonstration or product description showing that bIIrёzka does not implement any brain-rhythm synchronisation.
+  falsifiable_by_ru: Демонстрация или описание продукта, показывающие, что bIIrёzka не реализует синхронизацию ритмов мозга.
+  alternatives_en:
+  - The wording may describe a prototype or plan, not a released tool.
+  alternatives_ru:
+  - Формулировка может описывать прототип или план, а не выпущенный инструмент.
+  assumptions_en:
+  - The speaker describes a project of another company accurately; its page was not opened.
+  assumptions_ru:
+  - Собеседник точно описывает проект другой компании; страница не открывалась.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-bir-editor-reduces-costs
+  claim_en: The editor states that bIIrёzka reduces costs of adapting new employees, improves social adaptation and natural
+    interaction and reduces team conflicts. No data is shown.
+  claim_ru: Редактор утверждает, что bIIrёзка снижает затраты на адаптацию новых сотрудников, улучшает социальную адаптацию
+    и естественное взаимодействие и уменьшает конфликты в команде. Данных нет.
+  type: causal
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: birezka-project
+    locator: documents/you-have-match/content.en.md:15
+    quote: At the same time, it reduces costs in this area, as well as contributes to improving social adaptation and more
+      natural interaction among employees and reducing conflicts within the team.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-bir-editor-description
+  claim_en: The editor describes bIIrёzka as a tool built on non-invasive neurointerfaces and a special switch that assesses
+    the synchrony of different people's brain signals and shows it as colour.
+  claim_ru: Редактор описывает bIIrёзку как инструмент на неинвазивных нейроинтерфейсах и специальном переключателе, оценивающий
+    синхронность сигналов мозга разных людей и показывающий её цветом.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: birezka-project
+    locator: documents/you-have-match/content.en.md:25
+    quote: A new tool based on non-invasive neurointerfaces and a special switch allows assessing the synchrony of brain signals
+      of different people.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-bir-editor-objective
+  claim_en: The editor says the colour indication helps determine quickly and objectively whether a new employee is compatible
+    with the team. No validation of the compatibility measure is shown.
+  claim_ru: Редактор говорит, что цветовая индикация помогает быстро и объективно определить совместимость нового сотрудника
+    с командой. Валидации меры совместимости не показано.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: birezka-project
+    locator: documents/you-have-match/content.en.md:25
+    quote: which helps quickly and objectively determine the compatibility of the new employee with the team.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A validation study in which the colour indication of bIIrёzka does not predict team compatibility.
+  falsifiable_by_ru: Валидационное исследование, где цветовая индикация bIIrёzka не предсказывает совместимость с командой.
+  alternatives_en:
+  - '"Objective" may describe only that the signal is measured, not that compatibility is validated.'
+  alternatives_ru:
+  - «Объективно» может означать лишь, что сигнал измеряется, а не что совместимость подтверждена.
+  assumptions_en:
+  - Compatibility is a well-defined property that brain-signal synchrony can capture.
+  assumptions_ru:
+  - Совместимость это чётко определённое свойство, которое синхронность сигналов мозга способна уловить.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-bir-game-instead-of-meeting
+  claim_en: The editor says that the new employee can take part in computer games with a neurointerface instead of traditional
+    team meetings, so that brain-reaction synchrony can be analysed and selection errors minimised.
+  claim_ru: Редактор говорит, что новый сотрудник может участвовать в компьютерных играх с нейроинтерфейсом вместо обычных
+    встреч, чтобы анализировать синхронность реакций мозга и минимизировать ошибки отбора.
+  type: method
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: birezka-project
+    locator: documents/you-have-match/content.en.md:27
+    quote: As a result, instead of traditional meetings over pizza, the new employee can participate in computer games using
+      a neurointerface.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-bir-game-compatibility
+  claim_en: Bernadotte says that during the game bIIrёzka analyses whether participants suit each other, for example by whether
+    their brains react synchronously to the same jokes.
+  claim_ru: Бернадотт говорит, что во время игры bIIrёзка анализирует, подходят ли участники друг другу, например реагируют
+    ли их мозги синхронно на одни и те же шутки.
+  type: method
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: birezka-project
+    locator: documents/you-have-match/content.en.md:31
+    quote: analyzes whether you are suitable for each other. Does your brain react synchronously to the same jokes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A test in which participants' brain reactions to the same jokes in the game do not differ between suitable
+    and unsuitable team members.
+  falsifiable_by_ru: Испытание, где реакции мозга участников на одни и те же шутки в игре не различаются у подходящих и неподходящих
+    членов команды.
+  alternatives_en:
+  - Similar reactions to jokes may reflect the situation, not a lasting match between people.
+  alternatives_ru:
+  - Сходные реакции на шутки могут отражать ситуацию, а не устойчивое соответствие людей.
+  assumptions_en:
+  - Synchronous reactions to the same jokes indicate that people suit each other.
+  assumptions_ru:
+  - Синхронные реакции на одни и те же шутки показывают, что люди подходят друг другу.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-sync-definition-invariant
+  claim_en: Bernadotte defines synchrony as the presence of common invariant states characteristic of a group of people.
+  claim_ru: Бернадотт определяет синхронность как наличие общих инвариантных состояний, характерных для группы людей.
+  type: definition
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:31
+    quote: When we talk about synchrony, we mean the presence of common invariant states characteristic of a group of people.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-sync-implies-transferable
+  claim_en: Bernadotte says that if brain states are similar, this indicates that they are transferable between people. Earlier
+    Banchenko says that transfer 'remains open'.
+  claim_ru: Бернадотт говорит, что если состояния мозга схожи, это указывает на их переносимость между людьми. Ранее Банченко
+    говорит, что перенос «остаётся открытым вопросом».
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:31
+    quote: If these brain states are similar, it indicates that they are transferable between people
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim merges statements of two speakers; the 'transfer remains open' part is Banchenko's and does not stand
+      at the quoted locator.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-sync-without-empathy
+  claim_en: Bernadotte says that mirror neurons are responsible for empathy but synchronisation with a group does not always
+    need empathy; she gives marching people as an example. No source is named.
+  claim_ru: Бернадотт говорит, что за эмпатию отвечают зеркальные нейроны, но для синхронизации с группой эмпатия не всегда
+    нужна; в пример она приводит марширующих людей. Источник не назван.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: match-literature-implicit
+    locator: documents/you-have-match/content.en.md:39
+    quote: Mirror neurons are responsible for empathy, but for synchronization with a group of people, empathy is not always
+      necessary.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-hr-editor-future
+  claim_en: The editor says that Banchenko shared an idea of how synchronisation can radically change the future of HR agencies.
+  claim_ru: Редактор говорит, что Банченко поделился идеей о том, как синхронизация может радикально изменить будущее HR-агентств.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:45
+    quote: shared the idea of how synchronization can radically change the future of HR agencies.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-hr-labeled-data-needed
+  claim_en: Bernadotte says that storing data on brain reactions to stimuli needs precisely labelled reactions to specific
+    stimuli, under conditions as precise and identical as possible.
+  claim_ru: Бернадотт говорит, что для хранения данных о реакциях мозга на стимулы нужны точно размеченные реакции на конкретные
+    стимулы при как можно более точных и одинаковых условиях.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:63
+    quote: First, to preserve data on brain reactions to stimuli, we need labeled data.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A model that stores and reuses brain reactions to stimuli reliably without labelled data or controlled
+    conditions.
+  falsifiable_by_ru: Модель, надёжно хранящая и использующая реакции мозга на стимулы без размеченных данных и контролируемых
+    условий.
+  alternatives_en:
+  - Unsupervised methods might find structure without precise labels.
+  alternatives_ru:
+  - Методы без учителя могут находить структуру без точной разметки.
+  assumptions_en:
+  - Labelling means exactly matching reactions to specific stimuli under identical conditions.
+  assumptions_ru:
+  - Разметка означает точное соответствие реакций конкретным стимулам при одинаковых условиях.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-hr-test-learnable-cheating
+  claim_en: Bernadotte says that with labelled data the test loses spontaneity and candidates can learn the correct reactions,
+    which is a limit of the proposal.
+  claim_ru: Бернадотт говорит, что при размеченных данных тест теряет спонтанность и кандидаты могут выучить правильные реакции,
+    что является ограничением предложения.
+  type: observation
+  polarity: negative
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:65
+    quote: As a result, testing loses spontaneity and a moment of cheating arises — candidates can learn the correct reactions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence that candidates cannot learn the reactions of a repeated, labelled test.
+  falsifiable_by_ru: Свидетельство, что кандидаты не могут выучить реакции повторяемого размеченного теста.
+  alternatives_en:
+  - Involuntary brain reactions may be hard to fake even when the test is known.
+  alternatives_ru:
+  - Непроизвольные реакции мозга могут быть трудно подделать, даже если тест известен.
+  assumptions_en:
+  - Repeating the same jokes in every interview is required for labelling.
+  assumptions_ru:
+  - Повторение одних и тех же шуток в каждом собеседовании необходимо для разметки.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-hr-patterns-learnable
+  claim_en: Bernadotte says that the HyperCortex methodology allows learning certain brain patterns, so with labelled data
+    these patterns can be learned.
+  claim_ru: Бернадотт говорит, что методология HyperCortex позволяет обучаться определённым паттернам мозга, поэтому при размеченных
+    данных эти паттерны можно выучить.
+  type: causal
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: hypercortex-project
+    locator: documents/you-have-match/content.en.md:67
+    quote: aimed at neuroplasticity, allows learning certain brain patterns.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-hr-full-labeling-conditions
+  claim_en: Bernadotte says that verifiable and falsifiable information about a person requires the most complete labelling,
+    including external conditions such as sunny or cloudy weather, because group reactions to a joke vary with conditions.
+  claim_ru: Бернадотт говорит, что проверяемая и опровергаемая информация о человеке требует максимально полной разметки,
+    включая внешние условия вроде солнечной или облачной погоды, так как реакция группы на шутку зависит от условий.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:69
+    quote: to create verifiable and falsifiable information about a person, the most complete labeling is necessary, including
+      external conditions, such as whether it is a sunny day or cloudy.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-hr-possible-with-caveats
+  claim_en: The editor says that Bernadotte considers a database matching of candidates' rhythms possible, with caveats. Asked
+    about the premise, she names labelled data, learnability and full labelling as conditions rather than confirming it outright.
+  claim_ru: Редактор говорит, что Бернадотт считает сопоставление ритмов кандидатов с базой возможным, с оговорками. На вопрос
+    она называет условиями размеченные данные, обучаемость и полную разметку, а не подтверждает идею безоговорочно.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:59
+    quote: its implementation is possible with certain caveats.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-hr-automation-inconsistent-framing
+  claim_en: The editor says Banchenko points out the impossibility of fully automating testing, while in his own quoted question
+    he asks whether such a system is possible, and the editor next says Bernadotte 'agrees that automation is possible'.
+  claim_ru: Редактор говорит, что Банченко указывает на невозможность полной автоматизации тестирования, тогда как в его собственном
+    приведённом вопросе он спрашивает, возможна ли такая система, а далее редактор пишет, что Бернадотт «соглашается, что
+    автоматизация возможна».
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:73
+    quote: raises the question of the necessity for candidates to undergo testing, pointing out the impossibility of fully
+      automating this process.
+    relation: supports
+  - source: self
+    locator: documents/you-have-match/content.en.md:55
+    quote: So is it possible to implement such a system, or will we still have to physically include the candidate in the
+      game for testing each time?
+    relation: supports
+  - source: self
+    locator: documents/you-have-match/content.en.md:75
+    quote: agrees that automation is possible, but it is limited by expert conclusions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: banchenko-speaker
+- id: f-match-hr-automation-expert-opinions
+  claim_en: Bernadotte says that automation is possible but remains in the category of expert opinions, since expert psychologists'
+    labelling of reactions to jokes may be incomplete.
+  claim_ru: Бернадотт говорит, что автоматизация возможна, но остаётся в категории экспертных мнений, так как разметка реакций
+    на шутки психологами-экспертами может быть неполной.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:79
+    quote: Automation is possible, but it still falls into the category of expert opinions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-laugh-same-things
+  claim_en: Bernadotte says that it is important for a team to laugh at the same things and calls it a key factor in a team;
+    different reactions to black humour can lead to discord.
+  claim_ru: Бернадотт говорит, что для команды важно смеяться над одним и тем же, и называет это ключевым фактором; разные
+    реакции на чёрный юмор могут привести к разладу.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:81
+    quote: At the same time, it is important for the team to laugh at the same things — this is a key factor in a team.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-hypercortex-complements-bir
+  claim_en: The editor says that HyperCortex complements bIIrёzka by allowing the loading of desired states to activate certain
+    brain areas, which may help synchronise team members' states.
+  claim_ru: Редактор говорит, что HyperCortex дополняет bIIrёzka, позволяя загружать желаемые состояния для активации определённых
+    областей мозга, что может помогать синхронизировать состояния членов команды.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: hypercortex-project
+    locator: documents/you-have-match/content.en.md:35
+    quote: allowing the loading of desired states to activate certain areas of the brain. This can be useful for synchronizing
+      states among team members.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: null
+- id: f-match-physics-testing-natural-stage
+  claim_en: Bernadotte says that every thinking person goes through a phase of testing whether the laws of physics are true
+    (telekinesis, teleportation, flight by thought), and that this is a normal, healthy stage of development.
+  claim_ru: Бернадотт говорит, что каждый думающий человек проходит фазу проверки истинности законов физики (телекинез, телепортация,
+    полёт силой мысли), и это нормальный, здоровый этап развития.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:145
+    quote: Every thinking person goes through a phase of testing the truthfulness of the laws of physics. This is a normal
+      and healthy part of development
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-flies-jar-analogy
+  claim_en: The editor says that Bernadotte compares the study of physical laws to an experiment with flies in a jar that
+    keep limiting themselves after the lid is removed. The experiment is not identified.
+  claim_ru: Редактор говорит, что Бернадотт сравнивает изучение законов физики с опытом с мухами в банке, которые продолжают
+    себя ограничивать после снятия крышки. Опыт не определён.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: flies-jar-experiment
+    locator: documents/you-have-match/content.en.md:139
+    quote: She compares it to the experiment with flies in a jar, where they continue to limit themselves even after the lid
+      is removed.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-stuck-in-phase
+  claim_en: Bernadotte says that the problem is getting stuck in the phase of testing physics, and that a person who skips
+    it is unlikely to become a scientist.
+  claim_ru: Бернадотт говорит, что проблема в том, чтобы застрять в фазе проверки физики, и что человек, не прошедший её,
+    вряд ли станет учёным.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:153
+    quote: The problem arises if a person gets stuck in this phase. I believe that if one does not go through it, it is unlikely
+      that such a person will become a scientist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-rng-fits-science
+  claim_en: Bernadotte says that trying to move a random number generator by thought becomes natural after that phase and
+    absolutely fits into the paradigm of modern science.
+  claim_ru: Бернадотт говорит, что желание попытаться сдвинуть генератор случайных чисел силой мысли после этой фазы становится
+    естественным и полностью укладывается в парадигму современной науки.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:153
+    quote: the desire to try to move the random number generator by the power of thought becomes natural. And this absolutely
+      fits into the paradigm of modern science.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-repeatability-stance
+  claim_en: Bernadotte says that science does not restrict the nature of an experiment and requires only that it be repeatable
+    with a proper description. This sets repeatability as the test, not shielding the claims from testing.
+  claim_ru: Бернадотт говорит, что наука не ограничивает характер эксперимента и требует лишь воспроизводимости при надлежащем
+    описании. Тем самым проверкой названа воспроизводимость, а не защита утверждений от проверки.
+  type: epistemic-stance
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:153
+    quote: Science does not define the nature of the experiment; it merely asserts that the experiment must be repeatable
+      with proper description.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The last sentence of the claim ('sets repeatability as the test, not shielding the claims from testing') is the
+      writer's interpretation, not stated by the speaker.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker
+- id: f-match-synesthesia-neurointerface
+  claim_en: Bernadotte says that her group's neurointerface can invoke new sensations such as synesthesia, and that this arose
+    by chance and opens possibilities for new experiments. No data or device name is given.
+  claim_ru: Бернадотт говорит, что нейроинтерфейс её группы может вызывать новые ощущения, например синестезию, что это возникло
+    случайно и открывает возможности для новых экспериментов. Данных и названия устройства нет.
+  type: causal
+  polarity: null
+  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
+  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/you-have-match/content.en.md:155
+    quote: With our neurointerface, we can invoke new sensations, for example, synesthesia — the ability to see sound in color
+      or to feel one sensation through another.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310
+  speaker: bernadotte-speaker

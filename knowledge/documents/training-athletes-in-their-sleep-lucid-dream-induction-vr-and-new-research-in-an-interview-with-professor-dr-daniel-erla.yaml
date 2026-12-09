@@ -1,0 +1,106 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-training-athletes-in-their-sleep-erlacher
+  path: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla
+  title_en: Training Athletes in Their Sleep, Lucid Dream Induction, VR, and New Research in an Interview with Professor Dr.
+    Daniel Erlacher.
+  title_ru: 'Тренировка спортсменов во сне, вызывание осознанных снов, VR и новые исследования: интервью с профессором доктором
+    Даниэлем Эрлахером.'
+  genre: interview
+  topic: technology-and-ai
+  author_en: 'Anna Budanova (translation and editing: Mykhailo Kapustin)'
+  series: null
+  thesis_en: Daniel Erlacher says that lucid dreamers can improve simple motor skills by practising in dreams, that lucid
+    dreaming is common among athletes and used mainly for pleasure, and that reliable induction devices do not yet exist because
+    cue strength and cue recognition are unsolved; he does not confirm that lucid dreaming is a lost natural ability.
+  thesis_ru: Даниэль Эрлахер говорит, что осознанные сновидцы могут улучшать простые двигательные навыки тренировкой во сне,
+    что осознанные сны распространены среди спортсменов и используются в основном ради удовольствия, а надёжных устройств
+    для вызывания пока нет, так как сила и узнавание сигнала не решены; он не подтверждает, что осознанные сны это утраченная
+    естественная способность.
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-erlacher-finger-tapping
+    relation: supports
+  - finding: f-erlacher-survey-20pct
+    relation: supports
+  - finding: f-erlacher-uses-survey
+    relation: supports
+  - finding: f-erlacher-no-100pct
+    relation: supports
+  - finding: f-erlacher-intensity-problem
+    relation: supports
+  - finding: f-erlacher-recognition-problem
+    relation: supports
+  - finding: f-erlacher-not-more-lucid-natural
+    relation: qualifies
+  - finding: f-erlacher-japan-fewer
+    relation: qualifies
+  - finding: f-erlacher-athletes-not-expert
+    relation: qualifies
+  source_base_en: An expert interview with a sport scientist. Nearly every claim is the interviewee's report of his own research
+    (dissertation studies, athlete surveys, a Japanese survey, an open-ended survey of lucid-dream uses) with no title, year,
+    sample size or reference. Only people and traditions are named (Stephen LaBerge, the Senoi, an unnamed woman researcher),
+    without works. The speaker repeatedly limits himself (not a psychologist; hard to say; not sure). The interviewer's questions
+    carry several premises the speaker does not endorse.
+  source_base_ru: Экспертное интервью со спортивным учёным. Почти каждое утверждение это рассказ интервьюируемого о собственных
+    исследованиях (диссертационные работы, опросы спортсменов, японский опрос, открытый опрос об использовании осознанных
+    снов) без названия, года, объёма выборки и ссылки. Названы только люди и традиции (Стивен Лабердж, сеной, неназванная
+    исследовательница), без работ. Собеседник неоднократно ограничивает себя (не психолог; трудно сказать; не уверен). В вопросах
+    ведущей есть предпосылки, которые собеседник не поддерживает.
+  links_internal:
+  - document: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
+    relation: related
+    note_en: The interview credits Stephen LaBerge with the first induction devices; the other article profiles him.
+    note_ru: Интервью приписывает Стивену Лабержу первые устройства для вызывания; другая статья посвящена ему.
+    evidence: content.en.md:55
+  - document: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness
+    relation: related
+    note_en: 'Same theme: lucid-dream gadgets; the interview gives the limits of cue-based devices.'
+    note_ru: 'Та же тема: гаджеты для осознанных снов; интервью называет пределы устройств-подсказок.'
+    evidence: thematic
+  - document: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help
+    relation: related
+    note_en: Another ASRP.media expert interview; both touch communication with a dreamer from inside a lucid dream.
+    note_ru: Другое экспертное интервью ASRP.media; оба затрагивают общение со сновидцем изнутри осознанного сна.
+    evidence: thematic
+  - document: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people
+    relation: related
+    note_en: Both discuss lucid dreaming in non-industrial communities (the Senoi here, the Ngobe there); no textual link.
+    note_ru: Оба обсуждают осознанные сны в неиндустриальных сообществах (сеной здесь, нгобе там); текстуальной связи нет.
+    evidence: thematic
+  - document: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming
+    relation: related
+    note_en: Both say that lucid-dream frequency depends on practice such as reality checks.
+    note_ru: Оба говорят, что частота осознанных снов зависит от практики, например проверок реальности.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says an ASRP algorithm induces lucid dreams with high probability; the interviewee says that no
+      cue-based method guarantees lucid dreaming. Different methods, same topic; the interviewee does not discuss the algorithm.
+    note_ru: Утверждение хаба говорит, что алгоритм ASRP с высокой вероятностью вызывает осознанные сны; интервьюируемый говорит,
+      что ни один метод на сигналах не гарантирует осознанный сон. Разные методы, одна тема; алгоритм интервьюируемый не обсуждает.
+    finding: f-erlacher-no-100pct
+  links_other_hubs: []
+  open_questions_en:
+  - Line 35 begins with the stray words 'You have a piece of text that needs translations. For instance:' and says 'ethics'
+    where ethnology is probably meant; check the translation against content.ru.md and the recording.
+  - The interviewee's studies (dissertation studies, athlete surveys, Japanese survey, open-ended survey) are not named; a
+    later run should identify the papers.
+  - Resolve the conflict between the interviewer's 'no significant difference' and the answer 'fewer lucid dreams' (lines
+    41 and 45).
+  open_questions_ru:
+  - Строка 35 начинается с посторонних слов «You have a piece of text that needs translations. For instance:», и там сказано
+    «этики», вероятно вместо «этнологии»; сверить перевод с content.ru.md и записью.
+  - Исследования интервьюируемого (диссертационные, опросы спортсменов, японский, открытый опрос) не названы; позднее нужно
+    определить работы.
+  - Снять расхождение между словами ведущей «значимой разницы не было» и ответом «меньше осознанных снов» (строки 41 и 45).
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309

@@ -1,0 +1,111 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea
+  path: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+  title_en: 'The Banchenko Algorithm: A method for stimulating lucid dreaming that has a positive impact on health.'
+  title_ru: 'Алгоритм Банченко: метод стимуляции осознанных сновидений с положительным влиянием на здоровье.'
+  genre: practice-guide
+  topic: health-and-sleep
+  author_en: 'Anna Budanova (translation and editing: Mykhailo Kapustin)'
+  series: null
+  thesis_en: The Banchenko Algorithm is a set of seven practices (diet, day mode, breathing, motor activity, hand and visual
+    exercises, dream diary, 10 unreal actions with reality checks) that the article says increases the duration and depth
+    of lucid dreams, needs no prior inclination or training and benefits health; no data support these claims in the text.
+  thesis_ru: Алгоритм Банченко это набор из семи практик (диета, режим дня, дыхание, двигательная активность, упражнения для
+    рук и зрительные, дневник снов, 10 нереальных действий с проверкой реальности), которые, по словам статьи, увеличивают
+    продолжительность и глубину осознанных снов, не требуют склонности или подготовки и полезны для здоровья; данных в тексте
+    нет.
+  rests_on:
+  - finding: f-banch-alg-seven-components
+    relation: supports
+  - finding: f-banch-alg-effect-duration-depth
+    relation: supports
+  - finding: f-banch-alg-ten-actions
+    relation: supports
+  - finding: f-banch-alg-quick-prep-no-inclination
+    relation: supports
+  - finding: f-banch-alg-participants-experience
+    relation: supports
+  - finding: f-banch-alg-health-benefits
+    relation: supports
+  - finding: f-banch-alg-unique-approach
+    relation: supports
+  source_base_en: 'A short ASRP description of ASRP''s own method. It rests on no cited work: the only references are pointers
+    to other ASRP.media articles (diary, reality check, history, one participant''s story), one named co-developer, and an
+    unnamed ''study'' and ''study participants''. No numbers, no participant counts, no measures; the article gives no content
+    of the diet, routine or exercises.'
+  source_base_ru: 'Краткое описание собственного метода ASRP. Ссылок на работы нет: только отсылки к другим статьям ASRP.media
+    (дневник, проверка реальности, история, рассказ одной участницы), один названный соразработчик и безымянные «исследование»
+    и «участники». Чисел, числа участников и мер нет; содержание диеты, режима и упражнений не раскрыто.'
+  links_internal:
+  - document: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea
+    relation: cites
+    note_en: Pointed to for the dream diary and dream statistics.
+    note_ru: Указана для дневника снов и статистики снов.
+    evidence: content.en.md:8
+  - document: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
+    relation: cites
+    note_en: Pointed to for the reality-check method.
+    note_ru: Указана для метода проверки реальности.
+    evidence: content.en.md:9
+  - document: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
+    relation: cites
+    note_en: Pointed to for the history of lucid dreaming research (this piece is itself the companion text by the same author).
+    note_ru: Указана для истории исследований осознанных снов (это парный текст того же автора).
+    evidence: content.en.md:13
+  - document: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research
+    relation: cites
+    note_en: Pointed to for one participant's experience.
+    note_ru: Указана для опыта одной участницы.
+    evidence: content.en.md:15
+  - document: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life
+    relation: related
+    note_en: That interview presents the algorithm as combined with the interviewee's alpha-rhythm method; this article does
+      not name it.
+    note_ru: В том интервью алгоритм представлен как сочетающийся с альфа-методом собеседницы; эта статья его не называет.
+    evidence: thematic
+  - document: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness
+    relation: related
+    note_en: That article cites this one as the place to read about the Banchenko research.
+    note_ru: Та статья указывает эту как место, где описаны исследования Банченко.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: thematic
+    finding: f-banch-alg-quick-prep-no-inclination
+    note_en: The article states a similar universal-applicability claim for the algorithm; the hub claim records that the
+      report behind it rests on 18 volunteers, 11 of whom dropped out, with self-reported success. The article does not name
+      that report or its numbers.
+    note_ru: Статья повторяет то же утверждение об универсальной применимости алгоритма; утверждение хаба фиксирует, что отчёт
+      за ним опирается на 18 добровольцев, 11 из которых выбыли, с успехом по самоотчёту. Статья этот отчёт и его цифры не
+      называет.
+  links_other_hubs:
+  - target: 'person: Denis Banchenko (author of the algorithm, named in the title); Lev Konstantinovich Shishkin (co-developer);
+      Anna Budanova (author); Mykhailo Kapustin (translation and editing)'
+    relation: mentions
+    note_en: Public credits as printed in the article.
+    note_ru: Публичные упоминания как напечатаны в статье.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - The text says 'Banchenko Algorithm' in the title but never names Banchenko in the body; confirm that the algorithm is
+    Denis Banchenko's (the corner's other articles say so).
+  - Which study and which participants does 'the study participants' refer to? No count or result is given.
+  - Contents of the diet, the daily routine, the breathing, motor, hand and visual exercises and the interval between the
+    10 unreal actions are not stated.
+  - The RU file was not compared in substance with the EN text beyond the first lines.
+  open_questions_ru:
+  - В заголовке стоит «Алгоритм Банченко», но в теле имя Банченко не названо; подтвердить, что это алгоритм Дениса Банченко
+    (так говорят другие статьи уголка).
+  - О каком исследовании и каких участниках идёт речь? Числа и результата нет.
+  - Содержание диеты, режима дня, дыхательных, двигательных упражнений, упражнений для рук и зрительных и интервал между 10
+    нереальными действиями не указаны.
+  - RU-файл по существу с EN не сверялся, кроме первых строк.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308

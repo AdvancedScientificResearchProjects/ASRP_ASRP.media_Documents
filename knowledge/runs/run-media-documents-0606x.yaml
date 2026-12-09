@@ -1,0 +1,43 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0606x
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+  sha256: null
+outputs:
+- path: knowledge/findings/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko.yaml
+  sha256: null
+counts:
+  findings_checked: 108
+  passed: 105
+  failed: 3
+  promoted_core: 12
+  sources_added: 0
+  links_removed: 2
+documents:
+- path: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+  findings_checked: 108
+  passed: 105
+  failed: 3
+  failed_ids:
+  - f-dark-paradigms-losing-power
+  - f-dark-lazar-eg-g
+  - f-dark-silence-is-suppression
+  promoted_core: 12
+  sources_added: 0
+  links_removed: 2
+  notes_en: 'Interview; all findings are the speaker or editor own words and mean only that the text says this, not that it
+    is true. 3 failed (inferred second half, wrong attribution to the Lazar interview, inferred generalisation). Core = 12
+    passing findings the thesis stands on, replacing the failed silence/Lazar items in rests_on; thesis rewritten so ASRP.art
+    is not called an answer to the dark side. Filled falsifiability, alternatives and assumptions for the one core hypothesis.
+    Removed the blockchain-NFT internal link (the other article never names Banchenko or ASRP.art) and the dream-market research
+    link (interview speaks of art as currency, not the dream-state exchange); dream-sync link downgraded from explains to
+    same_topic (aim retold, no result). Redacted a private Facebook account handle from a source record. The account of witnessing
+    Nazism and genocide is kept as a personal account and already routed to the owner in open questions; sensitive-topic findings
+    deleted: none.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

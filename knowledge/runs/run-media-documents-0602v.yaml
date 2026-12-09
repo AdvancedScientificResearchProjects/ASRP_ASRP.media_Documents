@@ -1,0 +1,75 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0602v
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/lucid-dreams-neurophysiological-research-methods
+  sha256: null
+- path: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams
+  sha256: null
+- path: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
+  sha256: null
+outputs:
+- path: knowledge/findings/lucid-dreams-neurophysiological-research-methods.yaml
+  sha256: null
+- path: knowledge/findings/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams.yaml
+  sha256: null
+- path: knowledge/findings/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams.yaml
+  sha256: null
+counts:
+  findings_checked: 89
+  passed: 84
+  failed: 5
+  promoted_core: 19
+  sources_added: 0
+  links_removed: 2
+documents:
+- path: documents/lucid-dreams-neurophysiological-research-methods
+  findings_checked: 18
+  passed: 17
+  failed: 1
+  failed_ids:
+  - f-neurophys-dreams-as-medicine
+  promoted_core: 5
+  sources_added: 0
+  links_removed: 1
+  notes_en: '18 findings checked: 17 pass, 1 fail (dreams-as-medicine: prediction merged with a pointer to another article).
+    All quotes verbatim. Five core findings promoted. Removed the EEG-consciousness research link: the article names no EEG.
+    No sources added; the implicit-literature source is correct (no study is named anywhere).'
+- path: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams
+  findings_checked: 55
+  passed: 53
+  failed: 2
+  failed_ids:
+  - f-saveliev-lead-information-forms
+  - f-saveliev-return-2016-2018-rempel
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 1
+  notes_en: '57 findings in the record; 2 deleted as sensitive (family and religious upbringing, years of Christian and Asian
+    practice of a named person), 55 checked: 53 pass, 2 fail (lead: quote not attributed to Saveliev and claim wider than
+    quote; return-2016-2018-rempel: merged claim with an inferred date discrepancy). Own-text findings resting on a recorded
+    source converted to study-text; all findings of the interviewee carry voice speaker and speaker saveliev-interview-2025.
+    Nine core findings promoted; hypotheses carry falsifiability fields. Research links: removed c-em-schumann-mechanism-is-hypothesis
+    (article does not concern a shared EM channel for dream synchronisation); c-dreams-forecast-events-unproven downgraded
+    from qualifies to same_topic. Internal links downgraded to related (no text names the other article). Source saveliev-interview-2025
+    attribution set to speaker.'
+- path: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
+  findings_checked: 16
+  passed: 14
+  failed: 2
+  failed_ids:
+  - f-laberge-self-discovery-creativity
+  - f-laberge-still-active
+  promoted_core: 5
+  sources_added: 0
+  links_removed: 0
+  notes_en: '16 findings checked: 14 pass, 2 fail (self-discovery-creativity: claim wider than quote; still-active: date inferred).
+    Type of existence-confirmed corrected from causal to review-statement. Five core findings promoted. No sources added;
+    the communication experiments stay probable, unresolved to a work. Links kept (all targets exist; research link stays
+    same_topic).'
+notes: Strict default-reject semantic verifier; not the writer of the records.

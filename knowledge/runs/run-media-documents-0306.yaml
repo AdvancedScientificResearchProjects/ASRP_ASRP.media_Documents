@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0306
+date: '2026-12-09'
+corner: media-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science
+  sha256: null
+- path: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health
+  sha256: null
+outputs:
+- path: knowledge/findings/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science.yaml
+  sha256: null
+- path: knowledge/findings/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health.yaml
+  sha256: null
+counts:
+  findings: 33
+notes: Writer run; the model is not recorded in `origin`.

@@ -1,0 +1,588 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-haytham-multifield
+  claim_en: The article says Al-Hazen was known for multifaceted scientific work covering optics, astronomy, mathematics and
+    physics.
+  claim_ru: 'Статья говорит, что Аль-Хазен был известен многосторонней научной деятельностью: оптика, астрономия, математика
+    и физика.'
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: haytham-history-implicit
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:3
+    quote: His interests spanned various fields of knowledge, including optics, astronomy, mathematics, and physics.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-book-first-described
+  claim_en: The article says his experiments and research were first described in his work "Book of Experiments", which it
+    calls one of the most important works in the history of science.
+  claim_ru: Статья говорит, что его опыты и исследования впервые описаны в труде «Книга опытов», который она называет одним
+    из важнейших трудов в истории науки.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: alhazen-book-of-experiments
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:3
+    quote: He conducted experiments and research that were first described in his work
+    relation: supports
+  - source: alhazen-book-of-experiments
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:3
+    quote: This book became one of the most important works in the history of science.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-alias-kitab-al-manazir
+  claim_en: The article says the Book of Experiments is also known as Kitab al-Manazir, a multi-volume work whose optics and
+    lucid-dreaming sections drew the most attention.
+  claim_ru: Статья говорит, что «Книга опытов» известна также как Китаб аль-Маназир — многотомный труд, чьи разделы об оптике
+    и осознанных сновидениях привлекли больше всего внимания.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: alhazen-book-of-experiments
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:15
+    quote: also known as Kitab al-Manazir in Arabic, is a multi-volume work
+    relation: supports
+  - source: alhazen-book-of-experiments
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:15
+    quote: the sections dedicated to optics and lucid dreaming have attracted the most attention
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-optics-reflection
+  claim_en: The article says he explored the nature of light and developed the laws of light reflection, which became the
+    foundation of modern optics.
+  claim_ru: Статья говорит, что он исследовал природу света и разработал законы отражения света, ставшие основой современной
+    оптики.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: haytham-history-implicit
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:4
+    quote: he explored the nature of light and developed the laws of light reflection, which became the foundation for modern
+      optics
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-optics-refraction-lenses
+  claim_en: The article says he also studied light refraction and the properties of lenses, important for later lens and optical-device
+    development.
+  claim_ru: Статья говорит, что он изучал также преломление света и свойства линз, важные для последующего создания линз и
+    оптических приборов.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: haytham-history-implicit
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:4
+    quote: He also studied the phenomena of light refraction and the properties of lenses
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-latin-renaissance
+  claim_en: The article says his laws of reflection and lens studies were translated into Latin, widely spread among European
+    scientists, and significantly influenced science in Renaissance Europe.
+  claim_ru: Статья говорит, что его законы отражения и изучение линз были переведены на латынь, широко распространились среди
+    европейских учёных и заметно повлияли на науку Европы эпохи Возрождения.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: haytham-history-implicit
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:19
+    quote: translated into Latin and widely disseminated among European scientists
+    relation: supports
+  - source: haytham-history-implicit
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:19
+    quote: had a significant impact on the development of science in Europe during the Renaissance
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-own-lucid-dream-described
+  claim_en: The article says Al-Hazen described his own lucid-dream experience in the Book of Experiments, and that this is
+    considered one of the first such descriptions in history.
+  claim_ru: Статья говорит, что Аль-Хазен описал собственный опыт осознанного сна в «Книге опытов» и что это считается одним
+    из первых таких описаний в истории.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: alhazen-book-of-experiments
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:8
+    quote: he described his own experience of lucid dreaming, which is considered one of the first such descriptions in history
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-dream-control-fly-teleport
+  claim_en: The article retells that in the dream he realised he was dreaming, controlled its course, interacted with dream
+    elements, and could fly and teleport while fully aware.
+  claim_ru: Статья пересказывает, что во сне он осознал, что спит, управлял ходом сна, взаимодействовал с элементами сна и
+    мог летать и перемещаться между местами, полностью осознавая происходящее.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: alhazen-book-of-experiments
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:9
+    quote: he was able to realize that he was dreaming during his sleep
+    relation: supports
+  - source: alhazen-book-of-experiments
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:9
+    quote: He describes how he could fly and teleport from one location to another in his dreams
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-first-scientific-description
+  claim_en: The article concludes that this experience made him one of the first researchers to give a scientific description
+    of lucid dreaming.
+  claim_ru: Статья заключает, что этот опыт сделал его одним из первых исследователей, давших научное описание осознанного
+    сновидения.
+  type: review-statement
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: alhazen-book-of-experiments
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:9
+    quote: one of the first researchers to provide a scientific description of lucid dreaming
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-starting-point-for-research
+  claim_en: The article says his descriptions became a starting point for later lucid-dreaming research and the development
+    of induction methods, and that his expertise still influences the study of the phenomenon.
+  claim_ru: Статья говорит, что его описания стали отправной точкой для дальнейших исследований осознанных сновидений и разработки
+    методов их вызывания, а его знания до сих пор влияют на изучение явления.
+  type: causal
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  voice: author
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: haytham-history-implicit
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:23
+    quote: became a starting point for further research on lucid dreaming and the development of methods for inducing them
+    relation: supports
+  - source: haytham-history-implicit
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:24
+    quote: His expertise in the field of lucid dreaming continues to influence the study of this phenomenon.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A history of lucid-dream research showing no continuity from Al-Hazen (later researchers neither knew
+    nor used his account), or the article not making this claim.
+  falsifiable_by_ru: История исследований осознанных снов, показывающая отсутствие преемственности от Аль-Хазена (позднейшие
+    исследователи не знали и не использовали его описание), либо отсутствие этого утверждения в статье.
+  alternatives_en:
+  - Modern lucid-dream research arose independently (e.g. from 20th-century laboratory work) and Al-Hazen is only a retrospective
+    precedent.
+  alternatives_ru:
+  - Современные исследования осознанных снов возникли независимо (например, из лабораторных работ XX века), а Аль-Хазен лишь
+    ретроспективный предшественник.
+  assumptions_en:
+  - Al-Hazen really described a lucid dream in a work later readers could access.
+  assumptions_ru:
+  - Аль-Хазен действительно описал осознанный сон в труде, доступном позднейшим читателям.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-openness-lesson
+  claim_en: The article draws the lesson that Al-Hazen showed the importance of openness to new ideas and how scientific research
+    can widen our understanding of the world.
+  claim_ru: Статья делает вывод, что Аль-Хазен показал важность открытости новым идеям и то, как научное исследование расширяет
+    понимание мира.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:24
+    quote: Al-Hazen demonstrated the importance of being open to new ideas
+    relation: supports
+  - source: self
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:24
+    quote: how scientific research can expand our understanding of the world around us
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-section-title-inconsistency
+  claim_en: 'The piece names the lucid-dreaming section of the book two ways: "Experiments with Dreams" (caption, line 13)
+    and "Experiments with Books" (line 23).'
+  claim_ru: 'В тексте раздел книги об осознанных сновидениях назван двумя способами: «Эксперименты со снами» (подпись, строка
+    13) и «Эксперименты с книгами» (строка 23).'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:13
+    quote: Section "Experiments with Dreams", dedicated to lucid dreaming.
+    relation: qualifies
+  - source: self
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:23
+    quote: The section 'Experiments with Books', dedicated to lucid dreaming
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306
+- id: f-haytham-no-passage-quoted
+  claim_en: The article retells the lucid-dream account but quotes no passage of the book and gives no volume, edition or
+    translation, so the retelling cannot be checked from the text.
+  claim_ru: Статья пересказывает описание осознанного сна, но не цитирует ни одного отрывка книги и не указывает том, издание
+    или перевод, поэтому пересказ нельзя проверить по тексту.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:9
+    quote: In this experiment, Al-Hazen recounts how he was able to realize that he was dreaming during his sleep.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim is an absence (no passage quoted, no volume or edition given) that the single quote does not state; it
+      is the writer's inference from the whole text.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306

@@ -1,0 +1,102 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0602x
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke
+  sha256: null
+- path: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid
+  sha256: null
+- path: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models
+  sha256: null
+- path: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea
+  sha256: null
+outputs:
+- path: knowledge/findings/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke.yaml
+  sha256: null
+- path: knowledge/findings/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid.yaml
+  sha256: null
+- path: knowledge/findings/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models.yaml
+  sha256: null
+- path: knowledge/findings/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea.yaml
+  sha256: null
+counts:
+  findings_checked: 131
+  passed: 111
+  failed: 20
+  promoted_core: 32
+  sources_added: 0
+  links_removed: 3
+documents:
+- path: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke
+  findings_checked: 17
+  passed: 17
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'All 17 quotes stand at their locators and state the retold claims as a summary of one journal paper. The conclusion
+    is the summariser voice (own-text, proven = the document says so). Cocoa/oils finding dropped from rests_on (peripheral).
+    Links checked: both internal folders exist; three research claims exist in the catalog and the relations are same_topic.'
+- path: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid
+  findings_checked: 20
+  passed: 20
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 2
+  notes_en: 'All 20 quotes stand at their locators and are the interviewee or interviewer as attributed; declined premises
+    are stated correctly. Both research links removed: the article does not mention EEG or judging of lucid dreams, and its
+    small market for entering lucid dreams is not the dream-state exchange of the hub claim. Internal links checked (folders
+    exist; same interviewer; another interview). Type of the main-task finding changed definition -> personal-account.'
+- path: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models
+  findings_checked: 77
+  passed: 58
+  failed: 19
+  failed_ids:
+  - f-gor-editor-astrology-premise
+  - f-gor-not-studying-since-1960s
+  - f-gor-teacher-tsukkerman-book
+  - f-gor-any-science-begins-with-math
+  - f-gor-dorokhov-renowned-psychophysiology
+  - f-gor-academic-vote-not-proof
+  - f-gor-bermuda-whole-body-panic
+  - f-gor-biorhythm-range
+  - f-gor-other-senses-support-rhythms
+  - f-gor-microflora-synchronised
+  - f-gor-25h-experiment-reported
+  - f-gor-25h-conclusion-disputed
+  - f-gor-perelman-proved-poincare-hypothesis
+  - f-gor-informational-entropy-image
+  - f-gor-bio-it-analogy
+  - f-gor-same-laws-all-systems
+  - f-gor-aging-slowed-by-external-work
+  - f-gor-prenosological-to-disease
+  - f-gor-predict-risks-monitoring
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 1
+  notes_en: '77 findings read in context. 19 failed because the claim joins a second statement (adjacent sentence) that the
+    quote does not contain, or because the attribution is inferred; 58 pass. Thesis-level statements: math as the language
+    of science, sleep study not yet scientific, the two epistemic stances, hypotheses labelled as such. Removed internal link
+    to the stress-kills article (no real theme overlap); downgraded the dream-sync research link from qualifies to same_topic
+    (the article does not touch the pilot). Patent and co-investor statements are only recorded as said (no data).'
+- path: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea
+  findings_checked: 17
+  passed: 16
+  failed: 1
+  failed_ids:
+  - f-dict-new-era-dream-book
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 0
+  notes_en: Promotional piece for an ASRP product. 17 quotes stand at their locators; one finding failed for merging two statements.
+    Own-text findings proven only as "the document says this". Internal link verified (the Banchenko Algorithm article cites
+    this one by title); all three research links exist in the catalog and hold.
+notes: Strict default-reject semantic verifier; not the writer of the records.
