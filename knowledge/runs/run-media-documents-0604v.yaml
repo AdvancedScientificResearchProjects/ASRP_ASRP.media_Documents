@@ -41,6 +41,10 @@ documents:
     words are a general rule. Second research link (judged-without-eeg) removed as not concerning the article; two internal
     evidence lines downgraded to thematic. Nine core promoted; four causal/mechanism/prediction core findings got falsifiability,
     alternatives and assumptions.'
+  notes_ru: '34 из 35 прошли. f-erlacher-practice-frequency не прошёл: «from his own experience» нет в тексте, цитируемые
+    слова — общее правило. Вторая связь с исследованием (judged-without-eeg) убрана как не относящаяся к статье; две строки
+    внутренних доказательств понижены до thematic. Повышено до ядра девять; четыре ядерных вывода (причинный, механизм, прогноз)
+    получили фальсифицируемость, альтернативы и допущения.'
 - path: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming
   findings_checked: 11
   passed: 11
@@ -52,6 +56,9 @@ documents:
   notes_en: All 11 findings pass; none changed claims. Locators moved from section headings to the text lines, source cited_in
     fixed, metadata title added as evidence to the six-vs-five finding. Five core findings promoted; two core teachings carry
     'none - normative' falsifiability.
+  notes_ru: Все 11 выводов прошли; утверждения не менялись. Локаторы перенесены с заголовков разделов на строки текста, cited_in
+    источника исправлен, заглавие из метаданных добавлено как доказательство к выводу «шесть против пяти». Повышено до ядра
+    пять выводов; два ядерных учения несут фальсифицируемость «none - normative».
 - path: documents/you-have-match
   findings_checked: 68
   passed: 64
@@ -68,4 +75,8 @@ documents:
     dropped), sync-implies-transferable (two speakers merged), repeatability-stance (writer interpretation in claim). Two
     research links downgraded to same_topic; one internal note corrected; bir-game-compatibility added to rests_on. Money
     (2 million rubles) and patent mention recorded only as speaker statements.'
+  notes_ru: '64 из 68 прошли. Не прошли: perelman-example (просветление против озарения), lucid-states-reproduction-contradiction
+    (опущена оговорка), sync-implies-transferable (объединены два говорящих), repeatability-stance (в утверждении интерпретация
+    автора записи). Две связи с исследованиями понижены до same_topic; одна внутренняя заметка исправлена; bir-game-compatibility
+    добавлен в rests_on. Деньги (2 миллиона рублей) и упоминание патента записаны только как высказывания говорящего.'
 notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,25 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0901
+date: '2026-12-11'
+corner: media-documents
+step: sources
+models: {}
+prompt_version: knowledge-improve/1.2
+inputs:
+- path: knowledge/findings/kvantovyy-intellekt-life-before-birth-and-life-after-death.yaml
+  sha256: null
+- path: knowledge/findings/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations.yaml
+  sha256: null
+- path: knowledge/sources.yaml
+  sha256: null
+outputs:
+- path: knowledge/findings/kvantovyy-intellekt-life-before-birth-and-life-after-death.yaml
+  sha256: null
+- path: knowledge/findings/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations.yaml
+  sha256: null
+- path: knowledge/sources.yaml
+  sha256: null
+counts:
+  sources: 47
+  findings: 51
+notes: Writer run (model not recorded). 51 single-statement replacement findings (supersedes the rejected open ones, which stay), 47 source appraisals filled from the corner records only, 29 run-file Russian twins. All new findings are raw, stated, verification pending; nothing verified by this run.

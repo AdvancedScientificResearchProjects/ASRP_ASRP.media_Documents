@@ -40,6 +40,9 @@ documents:
   notes_en: '18 findings checked: 17 pass, 1 fail (dreams-as-medicine: prediction merged with a pointer to another article).
     All quotes verbatim. Five core findings promoted. Removed the EEG-consciousness research link: the article names no EEG.
     No sources added; the implicit-literature source is correct (no study is named anywhere).'
+  notes_ru: 'Проверено 18 выводов: 17 прошли, 1 не прошёл (dreams-as-medicine: прогноз объединён с указанием на другую статью).
+    Все цитаты дословны. Повышено до ядра пять выводов. Убрана связь с исследованием об ЭЭГ-сознании: статья не называет ЭЭГ.
+    Источники не добавлены; источник неявной литературы верен (ни одно исследование нигде не названо).'
 - path: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams
   findings_checked: 55
   passed: 53
@@ -58,6 +61,14 @@ documents:
     (article does not concern a shared EM channel for dream synchronisation); c-dreams-forecast-events-unproven downgraded
     from qualifies to same_topic. Internal links downgraded to related (no text names the other article). Source saveliev-interview-2025
     attribution set to speaker.'
+  notes_ru: 'В записи 57 выводов; 2 удалены как чувствительные (семья и религиозное воспитание, годы христианской и азиатской
+    практики названного человека), проверено 55: 53 прошли, 2 не прошли (lead: цитата не приписана Савельеву, утверждение
+    шире цитаты; return-2016-2018-rempel: объединённое утверждение с домысленным расхождением дат). Own-text выводы, опирающиеся
+    на записанный источник, преобразованы в study-text; все выводы собеседника имеют voice speaker и speaker saveliev-interview-2025.
+    Повышено до ядра девять выводов; гипотезы несут поля фальсифицируемости. Связи с исследованиями: убрана c-em-schumann-mechanism-is-hypothesis
+    (статья не касается общего ЭМ-канала для синхронизации снов); c-dreams-forecast-events-unproven понижена с qualifies до
+    same_topic. Внутренние связи понижены до related (ни один текст не называет другую статью). Атрибуция источника saveliev-interview-2025
+    установлена как speaker.'
 - path: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
   findings_checked: 16
   passed: 14
@@ -72,4 +83,8 @@ documents:
     Type of existence-confirmed corrected from causal to review-statement. Five core findings promoted. No sources added;
     the communication experiments stay probable, unresolved to a work. Links kept (all targets exist; research link stays
     same_topic).'
+  notes_ru: 'Проверено 16 выводов: 14 прошли, 2 не прошли (self-discovery-creativity: утверждение шире цитаты; still-active:
+    дата домыслена). Тип existence-confirmed исправлен с causal на review-statement. Повышено до ядра пять выводов. Источники
+    не добавлены; эксперименты по коммуникации остаются probable, не опознаны до работы. Связи сохранены (все цели существуют;
+    связь с исследованием остаётся same_topic).'
 notes: Strict default-reject semantic verifier; not the writer of the records.

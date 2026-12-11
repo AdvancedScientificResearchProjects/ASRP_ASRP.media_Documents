@@ -38,4 +38,9 @@ documents:
     corrected to research-hub; one source added (Rarible tokens); the dream-market research link downgraded from disputed_by
     to same_topic. 12 core findings promoted; 13th rests_on item (two-level analysis) left raw. The piece shows no experiment
     or data; 'proven' means only that the document says it.
+  notes_ru: 5 выводов не прошли проверку (1 домысленная причина, 1 неверный тип, 1 смешение голосов, 2 выведенных противоречия);
+    proven поставлен на прошедших own-text выводах. 2 own-text вывода, опирающихся на записанный источник, стали study-text;
+    asrp_ref у banchenko-algorithm исправлен на research-hub; добавлен один источник (токены Rarible); связь с исследованием
+    рынка снов понижена с disputed_by до same_topic. Повышено до ядра 12 выводов; 13-й пункт rests_on (двухуровневый анализ)
+    оставлен в raw. Текст не показывает ни эксперимента, ни данных; «proven» означает лишь, что документ так говорит.
 notes: Strict default-reject semantic verifier; not the writer of the records.

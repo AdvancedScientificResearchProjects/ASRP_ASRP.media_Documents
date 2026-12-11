@@ -38,4 +38,8 @@ documents:
     with the catch-all implicit source. Source blokhin-2015-schumann lost its inferred authors. Research link to the dream-sync
     pilot removed (article does not name or concern it); Schumann link downgraded to same_topic. Rests_on lost the three failed
     findings and gained cell-model-works-in-practice and sleep-cube-device.
+  notes_ru: Шесть выводов не прошли из-за домысленных формулировок (см. verification.notes). Вывод о росте публикаций переведён
+    в study-text с общим неявным источником. Источник blokhin-2015-schumann лишился домысленных авторов. Связь с исследованием
+    пилота dream-sync убрана (статья его не называет и не касается); связь Schumann понижена до same_topic. Rests_on лишился
+    трёх непрошедших выводов и получил cell-model-works-in-practice и sleep-cube-device.
 notes: Strict default-reject semantic verifier; not the writer of the records.

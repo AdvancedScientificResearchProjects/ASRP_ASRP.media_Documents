@@ -46,6 +46,11 @@ documents:
     findings corrected to review-statement. Five core (physiology, four types, enypnion awareness, prophetic dreams, predictive
     dreams). Open: the Greek title and the enypnion reading look wrong against Aristotle; recorded only as what the article
     says.'
+  notes_ru: 'Девятнадцать из двадцати двух прошли. Не прошли: health-dreams (утверждение шире цитаты), enypnion-controllable-state
+    (собственная подпись внесена как study-text Аристотеля), enypnion-gloss-inconsistent (объединено, противоречие не показано).
+    Типы двух выводов исправлены на review-statement. Пять в ядре (физиология, четыре типа, осознанность энюпниона, пророческие
+    сны, предсказательные сны). Открыто: греческое заглавие и прочтение энюпниона выглядят неверными относительно Аристотеля;
+    записано только как то, что говорит статья.'
 - path: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e
   findings_checked: 40
   passed: 36
@@ -64,6 +69,11 @@ documents:
     (inferred). Two ASRP-source findings set to asrp_affiliated yes. Two research links downgraded from qualifies to same_topic.
     Seven core, falsifiability filled for the prediction and the hypothesis. Several facts printed in the article (2010, 155th
     element) are wrong against the literature; recorded as what is said.'
+  notes_ru: 'Интервью с неназванным докладчиком ОИЯИ и редакционная заметка. Четыре не прошли: names-ununpentium (в цитате
+    нет названий), atoms-per-gram (числа нет в цитате, искажено), exam-epistemic-stance (интерпретация автора записи), application-conflict
+    (домыслено). Два вывода об источниках ASRP получили asrp_affiliated yes. Две связи с исследованиями понижены с qualifies
+    до same_topic. Семь в ядре, фальсифицируемость заполнена для прогноза и гипотезы. Ряд фактов, напечатанных в статье (2010,
+    155-й элемент), неверны по сравнению с литературой; записано как сказанное.'
 - path: documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel
   findings_checked: 34
   passed: 33
@@ -78,4 +88,8 @@ documents:
     so speaker findings are kept with that attribution flagged in the document. One finding failed (title not in the quotes).
     Seven core; the causal reason-for-staying finding got falsifiability fields. Visited-locations dropped from rests_on (not
     what the thesis stands on).
+  notes_ru: Интервью; ответы подписаны неверным именем, но вопросы обращены к Дмитрию, а заглавие называет Нелина, поэтому
+    высказывания говорящего сохранены с пометкой об этой атрибуции в документе. Один вывод не прошёл (заглавия нет в цитатах).
+    Семь в ядре; причинному выводу о причине остаться добавлены поля фальсифицируемости. Visited-locations исключён из rests_on
+    (не то, на чём держится тезис).
 notes: Strict default-reject semantic verifier; not the writer of the records.

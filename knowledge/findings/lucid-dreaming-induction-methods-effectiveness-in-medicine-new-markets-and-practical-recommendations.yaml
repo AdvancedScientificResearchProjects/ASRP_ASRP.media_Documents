@@ -317,3 +317,135 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-11'
   origin: agent:2026-12-09:run-media-documents-0801
+- id: f-induct-video-interview-caption--heading
+  claim_en: 'The page body opens with the heading "Video interview: Lucid dreams and their possibilities".'
+  claim_ru: 'Тело страницы открывается заголовком «Видео-интервью: Осознанные сны и их возможности».'
+  type: observation
+  polarity: null
+  scope_en: The English page body is only a link card; the Russian text is a two-sentence caption. The video was not transcribed.
+    Single-statement replacement of f-induct-video-interview-caption, which failed verification.
+  scope_ru: 'Английское тело страницы лишь карточка-ссылка; русский текст это подпись из двух предложений. Видео не расшифровывалось.
+    Замена f-induct-video-interview-caption одним утверждением: старый вывод не прошёл проверку.'
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.ru.md:8
+    quote: 'Видео-интервью: Осознанные сны и их возможности'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-0901
+  supersedes: f-induct-video-interview-caption
+- id: f-induct-developed-method-izvestia--developed
+  claim_en: The page description says Denis Banchenko developed a method for inducing lucid dreams.
+  claim_ru: Описание страницы говорит, что Денис Банченко разработал методику индукции осознанных сновидений.
+  type: observation
+  polarity: null
+  scope_en: The page names an Izvestia interviewer; no link to an Izvestia publication is printed, and the page itself calls
+    the video an ASRP.media item. Single-statement replacement of f-induct-developed-method-izvestia, which failed verification.
+  scope_ru: 'Страница называет интервьюера из «Известий»; ссылка на публикацию «Известий» не напечатана, а сама страница относит
+    видео к ASRP.media. Замена f-induct-developed-method-izvestia одним утверждением: старый вывод не прошёл проверку.'
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: izvestia-gritsenko-banchenko-video
+    locator: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.en.md:4
+    quote: how Denis Banchenko developed a method for inducing lucid dreams
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-0901
+  supersedes: f-induct-developed-method-izvestia
+- id: f-induct-developed-method-izvestia--interview
+  claim_en: The page description says this is told in an interview with Denis Gritsenko from "Izvestia".
+  claim_ru: Описание страницы говорит, что об этом рассказано в интервью с Денисом Гриценко из «Известий».
+  type: observation
+  polarity: null
+  scope_en: The page names an Izvestia interviewer; no link to an Izvestia publication is printed, and the page itself calls
+    the video an ASRP.media item. Single-statement replacement of f-induct-developed-method-izvestia, which failed verification.
+  scope_ru: 'Страница называет интервьюера из «Известий»; ссылка на публикацию «Известий» не напечатана, а сама страница относит
+    видео к ASRP.media. Замена f-induct-developed-method-izvestia одним утверждением: старый вывод не прошёл проверку.'
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: izvestia-gritsenko-banchenko-video
+    locator: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.en.md:4
+    quote: in an interview with Denis Gritsenko from 'Izvestia'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0902
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-0901
+  supersedes: f-induct-developed-method-izvestia

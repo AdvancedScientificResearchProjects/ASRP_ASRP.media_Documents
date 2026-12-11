@@ -117,6 +117,23 @@ sources:
       in the article not verified
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Book or classical work named in the text. Only probably identified (openlibrary); not opened here, so the match
+      to the exact work is unconfirmed. Independence from ASRP not recorded. Retraction status not recorded. Level E0 here
+      means not assessed, not a judgement of quality.
+    notes_ru: Книга или классический труд, названные в тексте. Опознан лишь вероятно (openlibrary); здесь не открывался, точное
+      соответствие работе не подтверждено. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0 здесь означает
+      «не оценивалось», а не оценку качества.
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: anna-budanova-speaker
   kind: interview
   title: Anna Budanova, speaker in the ASRP.media interview 'It's as if you become a superhuman'
@@ -317,6 +334,23 @@ sources:
       in the article not verified
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Book or classical work named in the text. Only probably identified (openlibrary); not opened here, so the match
+      to the exact work is unconfirmed. Independence from ASRP not recorded. Retraction status not recorded. Level E0 here
+      means not assessed, not a judgement of quality.
+    notes_ru: Книга или классический труд, названные в тексте. Опознан лишь вероятно (openlibrary); здесь не открывался, точное
+      соответствие работе не подтверждено. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0 здесь означает
+      «не оценивалось», а не оценку качества.
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: aristotle-on-predictions-in-dreams
   kind: book
   title: 'Aristotle, ''On Predictions in Dreams'' (Greek title as printed: Περὶ τῶν ἐνυπνίων)'
@@ -357,6 +391,23 @@ sources:
       (1996, Aristotle: On Sleep and Dreams) doi:10.3828/liverpool/9780856686740.003.0001 sim=0.25'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Book or classical work named in the text. Only probably identified (crossref-search); not opened here, so the
+      match to the exact work is unconfirmed. Independence from ASRP not recorded. Retraction status not recorded. Level E0
+      here means not assessed, not a judgement of quality.
+    notes_ru: Книга или классический труд, названные в тексте. Опознан лишь вероятно (crossref-search); здесь не открывался,
+      точное соответствие работе не подтверждено. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0
+      здесь означает «не оценивалось», а не оценку качества.
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: aristotle-sleep-writings
   kind: unspecified
   title: Aristotle's writings on the physiology of sleep (no work named)
@@ -395,6 +446,23 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: army-digest-rbc-2019
   kind: media-article
   title: '''Super Soldier for the Warrior of the Future'' (RBC, April 2019, citing the magazine ''Army Digest'')'
@@ -877,6 +945,23 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'ASRP.media article named in the text (the publisher of the corner itself). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. ASRP-affiliated; not independent of ASRP.
+      Retraction status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Статья ASRP.media, названная в тексте (издатель самого уголка). Не опознан: оценка невозможна — не опознан.
+      Сверх упоминания в статье ничего не известно. Связан с ASRP; не независим от ASRP. Статус отзыва не записан. Уровень
+      E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: asrp-media-laberge-article
   kind: media-article
   title: 'Stephen LaBerge: The Leading Researcher in the World of Lucid Dreaming (ASRP.media)'
@@ -953,6 +1038,23 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'An examination commissioned by the ASRP alliance, summarised in the editorial note; not a published study. Not identified:
+      appraisal is not assessable — not identified. Nothing is known beyond the article''s mention. ASRP-affiliated; not independent
+      of ASRP. Retraction status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Экспертиза, заказанная альянсом ASRP и пересказанная в редакционной заметке; не опубликованное исследование. Не
+      опознан: оценка невозможна — не опознан. Сверх упоминания в статье ничего не известно. Связан с ASRP; не независим от
+      ASRP. Статус отзыва не записан. Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: astral-reconnaissance-lore
   kind: tradition
   title: '''Astral reconnaissance'' attributed to military services (no source)'
@@ -1063,6 +1165,23 @@ sources:
       carried over from input: resolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'ASRP.media article named in the text (the publisher of the corner itself). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. ASRP-affiliated; not independent of ASRP.
+      Retraction status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Статья ASRP.media, названная в тексте (издатель самого уголка). Не опознан: оценка невозможна — не опознан.
+      Сверх упоминания в статье ничего не известно. Связан с ASRP; не независим от ASRP. Статус отзыва не записан. Уровень
+      E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: banch-dream-dictionary-article
   kind: media-article
   title: '''Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation. How AI reveals the meaning
@@ -1230,6 +1349,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0308
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed ASRP research behind ''study participants''; no title, sample or report. Not identified: appraisal
+      is not assessable — not identified. Nothing is known beyond the article''s mention. ASRP-affiliated; not independent
+      of ASRP. Retraction status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянное исследование ASRP за словами об «участниках»; без названия, выборки и отчёта. Не опознан: оценка
+      невозможна — не опознан. Сверх упоминания в статье ничего не известно. Связан с ASRP; не независим от ASRP. Статус отзыва
+      не записан. Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: banchenko-algorithm
   kind: asrp-study
   title: Banshenko's (Banchenko) Algorithm for stimulating lucid dreaming (ASRP)
@@ -1657,6 +1793,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0506
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: bernadotte-speaker
   kind: interview
   title: Alexandra Bernadotte, speaker in the ASRP.media interview 'You have - match!'
@@ -1730,6 +1883,23 @@ sources:
     note: 'page title: Ребис — Барбос и Кокос: время и внутренний ресурс предпринимателя'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Web page named or linked in the text. Identified by script (http-get); not opened here (only the corner's records
+      and the resolution files were used), so the content was not read. Independence from ASRP not recorded. Retraction status
+      not recorded. Level E0 here means not assessed, not a judgement of quality.
+    notes_ru: Веб-страница, названная или данная ссылкой в тексте. Опознан скриптом (http-get); здесь не открывался (использованы
+      только записи уголка и файлы разрешения), содержание не читалось. Независимость от ASRP не записана. Статус отзыва не
+      записан. Уровень E0 здесь означает «не оценивалось», а не оценку качества.
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: blokhin-2015-schumann
   kind: article
   title: The influence of electromagnetic Schumann resonances on the brain rhythms during sleep
@@ -2113,6 +2283,23 @@ sources:
     note: Open Library work record (catalogue match by title/author; edition not identified)
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Book or classical work named in the text. Identified by script (openlibrary); not opened here (only the corner's
+      records and the resolution files were used), so the content was not read. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.
+    notes_ru: Книга или классический труд, названные в тексте. Опознан скриптом (openlibrary); здесь не открывался (использованы
+      только записи уголка и файлы разрешения), содержание не читалось. Независимость от ASRP не записана. Статус отзыва не
+      записан. Уровень E0 здесь означает «не оценивалось», а не оценку качества.
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: castaneda-books-double-position
   kind: book
   title: Carlos Castaneda's books (the 'double position' technique; no title given)
@@ -2448,6 +2635,23 @@ sources:
       carried over from input: probable'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'ASRP''s own product (dream diary and interpretation bot); not a study. Not identified: appraisal is not assessable
+      — not identified. Nothing is known beyond the article''s mention. ASRP-affiliated; not independent of ASRP. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Собственный продукт ASRP (дневник снов и бот толкования); не исследование. Не опознан: оценка невозможна —
+      не опознан. Сверх упоминания в статье ничего не известно. Связан с ASRP; не независим от ASRP. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: dict-banchenko-lucid-study
   kind: asrp-study
   title: ASRP study of the methodology for stimulating lucid-dream frequency (the "Banchenko Algorithm"), journal named in
@@ -2826,6 +3030,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0503
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: erlacher-interview-2023
   kind: interview
   title: Interview with Daniel Erlacher by ASRP.media (published 2023-11-06)
@@ -2891,6 +3112,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0309
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: facebook-scientist-outflow-post
   kind: web
   title: Social-media post by a private account (handle not recorded) cited for the outflow of scientists from the USA
@@ -2998,6 +3236,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0306
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: flies-jar-experiment
   kind: other
   title: Experiment with flies in a jar (analogy named by the editor)
@@ -3111,6 +3366,23 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: gadgets-literature-implicit
   kind: unspecified
   title: Unnamed research on dreams, psychology, brain activity and sleep physiology behind the gadget descriptions
@@ -3142,6 +3414,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0304
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: game-x-unnamed-developer
   kind: other
   title: A game called 'X' (developer not named)
@@ -3512,6 +3801,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0502
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: gorelik-own-driver-studies
   kind: article
   title: Speaker's recent published studies of fatigue-related issues in drivers of motor vehicles
@@ -3769,6 +4075,23 @@ sources:
       carried over from input: resolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'ASRP.media article named in the text (the publisher of the corner itself). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. ASRP-affiliated; not independent of ASRP.
+      Retraction status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Статья ASRP.media, названная в тексте (издатель самого уголка). Не опознан: оценка невозможна — не опознан.
+      Сверх упоминания в статье ничего не известно. Связан с ASRP; не независим от ASRP. Статус отзыва не записан. Уровень
+      E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: gorelik-speaker
   kind: interview
   title: Samuil Leibovich Gorelik, speaker in the ASRP.media interview "Cybernetics, space, and microflora"
@@ -3939,6 +4262,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0308
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'The interviewee''s own practice and research as described by the interviewee; not a document. Not identified:
+      appraisal is not assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP
+      not recorded. Retraction status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Собственная практика и исследования собеседницы в её описании; не документ. Не опознан: оценка невозможна —
+      не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: gravity-probe-b
   kind: other
   title: NASA Gravity Probe B mission, named by the speaker as confirming frame dragging
@@ -4149,6 +4489,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0306
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: hearne-worsley-1972
   kind: other
   title: 'Hearne and Worsley, 1972: eye-movement tracking of a lucid dreamer'
@@ -4223,11 +4580,31 @@ sources:
     via:
     - crossref-search
     - openlibrary
-    note: |-
-      No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not accepted): Freud on Dreams
-                                 1 (2023, Sigmund Freud) doi:10.4324/9781003394402-9 sim=0.34; CONTEXT: THE DREAM OF MODERNITY (2005, The Lure of Dreams) doi:10.4324/9780203991312-6 sim=0.30; TEXT: HERMENEUTICS OF THE DREAM-LIFE (2005, The Lure of Dreams) doi:10.4324/9780203991312-8 sim=0.31 | OpenLibrary candidates: Die Traumdeutung / Sigmund Freud / 1899 /works/OL1069300W; Collected papers / Sigmund Freud / 1906 /works/OL1069221W | no public record found automatically; carried over from input: probable
+    note: "No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not\
+      \ accepted): Freud on Dreams\n                           1 (2023, Sigmund Freud) doi:10.4324/9781003394402-9 sim=0.34;\
+      \ CONTEXT: THE DREAM OF MODERNITY (2005, The Lure of Dreams) doi:10.4324/9780203991312-6 sim=0.30; TEXT: HERMENEUTICS\
+      \ OF THE DREAM-LIFE (2005, The Lure of Dreams) doi:10.4324/9780203991312-8 sim=0.31 | OpenLibrary candidates: Die Traumdeutung\
+      \ / Sigmund Freud / 1899 /works/OL1069300W; Collected papers / Sigmund Freud / 1906 /works/OL1069221W | no public record\
+      \ found automatically; carried over from input: probable"
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Book or classical work named in the text. Not identified: appraisal is not assessable — not identified. Nothing
+      is known beyond the article''s mention. Independence from ASRP not recorded. Retraction status not recorded. Level E0
+      here means not assessed, not a judgement of quality.'
+    notes_ru: 'Книга или классический труд, названные в тексте. Не опознан: оценка невозможна — не опознан. Сверх упоминания
+      в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0 здесь означает
+      «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: hist-laberge-article
   kind: media-article
   title: '''Stephen LaBerge: Leading Researcher in the World of Lucid Dreaming'' (ASRP.media article)'
@@ -4300,6 +4677,23 @@ sources:
       carried over from input: probable'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Research and techniques of one named researcher, no specific work. Not identified: appraisal is not assessable
+      — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction status
+      not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Исследования и методики названного исследователя, конкретная работа не названа. Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: hist-literature-implicit
   kind: unspecified
   title: Unnamed fMRI/EEG studies of lucid dreaming, studies of stimulation methods and of PTSD treatment, and market assessments
@@ -4328,6 +4722,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0308
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: hist-methods-article
   kind: media-article
   title: '''Lucid Dreaming: Neurophysiological Research Methods'' (ASRP.media article)'
@@ -4427,6 +4838,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0801
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: izvestia-gritsenko-banchenko-video
   kind: video
   title: Video interview of Denis Banchenko by Denis Gritsenko (as described on the page)
@@ -4770,6 +5198,23 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Report or body of work named in the text without a title. Not identified: appraisal is not assessable — not
+      identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction status not
+      recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Отчёт или цикл работ, названные в тексте без заглавия. Не опознан: оценка невозможна — не опознан. Сверх упоминания
+      в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0 здесь означает
+      «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: konkoly-2021-realtime-dialogue
   kind: article
   title: Real-time dialogue between experimenters and dreamers during REM sleep
@@ -4809,6 +5254,24 @@ sources:
       DOI — выбрана журнальная версия.
     checked: '2026-12-09'
     record: run/resolved/b2-sources.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Journal article (Current Biology, 2021). Identified manually (Crossref, OpenAlex); not opened here (only the
+      corner''s records and the resolution files were used), so the content was not read. Independence from ASRP not recorded.
+      Retraction status as recorded: not retracted (from the resolution lookup). Level E0 here means not assessed, not a judgement
+      of quality.'
+    notes_ru: 'Журнальная статья (Current Biology, 2021). Опознан вручную (Crossref, OpenAlex); здесь не открывался (использованы
+      только записи уголка и файлы разрешения), содержание не читалось. Независимость от ASRP не записана. Статус отзыва по
+      записи: не отозвана (по результату поиска при разрешении). Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: kp-elimination-carriers
   kind: web
   title: Komsomolskaya Pravda daily article 26690.7/3713929, cited for physical elimination of carriers of information
@@ -5031,6 +5494,23 @@ sources:
       | no public record found automatically; carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: laberge-communication-experiments
   kind: article
   title: 'LaBerge and colleagues: experiments with communication from a lucid dream to researchers'
@@ -5073,6 +5553,23 @@ sources:
       automatically; carried over from input: probable'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Article named in the text. Not identified: appraisal is not assessable — not identified. Nothing is known beyond
+      the article''s mention. Independence from ASRP not recorded. Retraction status not recorded. Level E0 here means not
+      assessed, not a judgement of quality.'
+    notes_ru: 'Статья, названная в тексте. Не опознан: оценка невозможна — не опознан. Сверх упоминания в статье ничего не
+      известно. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0 здесь означает «не оценивалось», а
+      не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: laberge-induction-research
   kind: unspecified
   title: Stephen LaBerge's early experimental research on inducing lucid dreams with cues
@@ -5256,6 +5753,23 @@ sources:
     note: bundle/approximate mention; only one page checked
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Named technique (MILD), credited to a researcher; not a single work. Only probably identified (wikipedia-opensearch,
+      http-get); not opened here, so the match to the exact work is unconfirmed. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.
+    notes_ru: Названная методика (MILD) с указанием автора; не отдельная работа. Опознан лишь вероятно (wikipedia-opensearch,
+      http-get); здесь не открывался, точное соответствие работе не подтверждено. Независимость от ASRP не записана. Статус
+      отзыва не записан. Уровень E0 здесь означает «не оценивалось», а не оценку качества.
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: laberge-works
   kind: other
   title: Works of Stephen LaBerge on lucid dreaming (no specific work named)
@@ -5362,6 +5876,23 @@ sources:
     note: 'URL did not open (HTTP 202 ) | no public record found automatically; carried over from input: probable'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Web page named or linked in the text. Not identified: appraisal is not assessable — not identified. Nothing
+      is known beyond the article''s mention. Independence from ASRP not recorded. Retraction status not recorded. Level E0
+      here means not assessed, not a judgement of quality.'
+    notes_ru: 'Веб-страница, названная или данная ссылкой в тексте. Не опознан: оценка невозможна — не опознан. Сверх упоминания
+      в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0 здесь означает
+      «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: lazar-howstuffworks-element-115
   kind: web
   title: HowStuffWorks page on element 115
@@ -5532,6 +6063,25 @@ sources:
       Schredl. Совпадает с Somnologie 25(3).
     checked: '2026-12-09'
     record: run/resolved/b2-sources.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Journal article (Somnologie, 2021); the text prints the full citation. Identified manually (Crossref, OpenAlex);
+      not opened here (only the corner''s records and the resolution files were used), so the content was not read. Independence
+      from ASRP not recorded. Retraction status as recorded: not retracted (from the resolution lookup). Level E0 here means
+      not assessed, not a judgement of quality.'
+    notes_ru: 'Журнальная статья (Somnologie, 2021); текст приводит полную ссылку. Опознан вручную (Crossref, OpenAlex); здесь
+      не открывался (использованы только записи уголка и файлы разрешения), содержание не читалось. Независимость от ASRP
+      не записана. Статус отзыва по записи: не отозвана (по результату поиска при разрешении). Уровень E0 здесь означает «не
+      оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: mandala-tradition
   kind: tradition
   title: Tibetan practice of contemplating a mandala for years, as described by the speaker
@@ -5636,6 +6186,23 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed research described by the speaker; no title or report. Not identified: appraisal is not assessable
+      — not identified. Nothing is known beyond the article''s mention. ASRP-affiliated; not independent of ASRP. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянное исследование со слов говорящего; без названия и отчёта. Не опознан: оценка невозможна — не опознан.
+      Сверх упоминания в статье ничего не известно. Связан с ASRP; не независим от ASRP. Статус отзыва не записан. Уровень
+      E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: match-literature-implicit
   kind: unspecified
   title: Unnamed neuroscience background (mirror neurons, empathy, postpartum neuron loss)
@@ -5757,6 +6324,25 @@ sources:
     note: 'URL did not open (HTTP 404 ) | link dead (HTTP 404); Wayback copy: http://web.archive.org/web/20231213154554/https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Journal article (Moscow Economic Journal, 2023); the text prints title, journal and DOI. Identified by script
+      (crossref, openalex, http-get); not opened here (only the corner''s records and the resolution files were used), so
+      the content was not read. Independence from ASRP not recorded. Retraction status as recorded: not retracted (from the
+      resolution lookup). Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Журнальная статья (Московский экономический журнал, 2023); текст приводит заглавие, журнал и DOI. Опознан скриптом
+      (crossref, openalex, http-get); здесь не открывался (использованы только записи уголка и файлы разрешения), содержание
+      не читалось. Независимость от ASRP не записана. Статус отзыва по записи: не отозвана (по результату поиска при разрешении).
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: mej-nft-literature-implicit
   kind: unspecified
   title: Unnamed background on NFT-funded research (a 2022 university biomedical project)
@@ -5785,6 +6371,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0502
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: mild-technique
   kind: other
   title: MILD (Mnemonic Induction of Lucid Dreams) technique
@@ -5821,6 +6424,23 @@ sources:
     note: bundle/approximate mention; only one page checked
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Named technique (MILD); not a single work. Only probably identified (wikipedia-opensearch, http-get); not opened
+      here, so the match to the exact work is unconfirmed. Independence from ASRP not recorded. Retraction status not recorded.
+      Level E0 here means not assessed, not a judgement of quality.
+    notes_ru: Названная методика (MILD); не отдельная работа. Опознан лишь вероятно (wikipedia-opensearch, http-get); здесь
+      не открывался, точное соответствие работе не подтверждено. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: neiry-neurointerfaces
   kind: web
   title: Neiry, maker of portable neurointerfaces (brand WaveRox in the US)
@@ -5926,6 +6546,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0307
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: noetic-rng-conference
   kind: other
   title: Conference with the Institute of Noetic Sciences on consciousness and random number generators
@@ -6070,6 +6707,23 @@ sources:
       sim=0.34 | no public record found automatically; carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Report or body of work named in the text without a title. Not identified: appraisal is not assessable — not
+      identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction status not
+      recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Отчёт или цикл работ, названные в тексте без заглавия. Не опознан: оценка невозможна — не опознан. Сверх упоминания
+      в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0 здесь означает
+      «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - access: unknown
   as_of: '2026-12-09'
   asrp_ref: null
@@ -6388,6 +7042,23 @@ sources:
     note: bundle/approximate mention; only one page checked
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: A named philosophical criterion (falsifiability); not a single work. Only probably identified (wikipedia-opensearch,
+      http-get); not opened here, so the match to the exact work is unconfirmed. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.
+    notes_ru: Названный философский критерий (фальсифицируемость); не отдельная работа. Опознан лишь вероятно (wikipedia-opensearch,
+      http-get); здесь не открывался, точное соответствие работе не подтверждено. Независимость от ASRP не записана. Статус
+      отзыва не записан. Уровень E0 здесь означает «не оценивалось», а не оценку качества.
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: portal-video-game
   kind: video
   title: The video game 'Portal' (portal gun)
@@ -6565,6 +7236,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0801
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: raduga-2021-ufo-rem
   kind: article
   title: Emulating alien and UFO encounters in REM sleep
@@ -6631,6 +7319,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0502
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: raduga-speaker
   kind: interview
   title: Mikhail Raduga, speaker in the ASRP.media interview "Connect the world of dreams and reality"
@@ -6766,6 +7471,23 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Web page named or linked in the text. Not identified: appraisal is not assessable — not identified. Nothing
+      is known beyond the article''s mention. Independence from ASRP not recorded. Retraction status not recorded. Level E0
+      here means not assessed, not a judgement of quality.'
+    notes_ru: 'Веб-страница, названная или данная ссылкой в тексте. Не опознан: оценка невозможна — не опознан. Сверх упоминания
+      в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0 здесь означает
+      «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: rempel-saveliev-dna-resonance-articles
   kind: article
   title: DNA-resonance articles by Rempel and Saveliev (collection on dnaresonance.org)
@@ -6805,6 +7527,23 @@ sources:
       на сайте не сверялись; коллекция, а не одна работа.
     checked: '2026-12-09'
     record: run/resolved/b2-sources.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Collection of articles on a website, as pointed to by the text. Only probably identified (by the site address the text prints); not opened
+      here, so the match to the exact work is unconfirmed. Independence from ASRP not recorded. Retraction status not recorded.
+      Level E0 here means not assessed, not a judgement of quality.
+    notes_ru: Сборник статей на сайте, на который указывает текст. Опознан лишь вероятно (по напечатанному в тексте адресу сайта); здесь не открывался, точное
+      соответствие работе не подтверждено. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0 здесь означает
+      «не оценивалось», а не оценку качества.
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: researchgate-electrogravity-2024
   kind: preprint
   title: 'Electrogravity Theory: Gravity as an Electromagnetic Phenomenon (ResearchGate record 378909379)'
@@ -7149,6 +7888,24 @@ sources:
       no reuse licence found'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Journal article on the Silurian hypothesis (2018). Identified by script (crossref, openalex); not opened here
+      (only the corner''s records and the resolution files were used), so the content was not read. Independence from ASRP
+      not recorded. Retraction status as recorded: not retracted (from the resolution lookup). Level E0 here means not assessed,
+      not a judgement of quality.'
+    notes_ru: 'Журнальная статья о гипотезе силура (2018). Опознан скриптом (crossref, openalex); здесь не открывался (использованы
+      только записи уголка и файлы разрешения), содержание не читалось. Независимость от ASRP не записана. Статус отзыва по
+      записи: не отозвана (по результату поиска при разрешении). Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: schmidt-human-physiology
   kind: book
   title: Human Physiology (three volumes)
@@ -7246,6 +8003,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0101
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: senoi-dream-reports
   kind: unspecified
   title: Reports that the Senoi people have lucid dreaming as a normal state, and an unnamed woman researcher's interviews
@@ -7394,6 +8168,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0801
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Article named in the text. Not identified: appraisal is not assessable — not identified. Nothing is known beyond
+      the article''s mention. Independence from ASRP not recorded. Retraction status not recorded. Level E0 here means not
+      assessed, not a judgement of quality.'
+    notes_ru: 'Статья, названная в тексте. Не опознан: оценка невозможна — не опознан. Сверх упоминания в статье ничего не
+      известно. Независимость от ASRP не записана. Статус отзыва не записан. Уровень E0 здесь означает «не оценивалось», а
+      не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: shatseva-illustrators
   kind: web
   title: Profile of the artist Tanya Shatseva on illustrators.ru
@@ -7787,6 +8578,23 @@ sources:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0308
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'Unnamed literature the text leans on without citing it (catch-all record). Not identified: appraisal is not
+      assessable — not identified. Nothing is known beyond the article''s mention. Independence from ASRP not recorded. Retraction
+      status not recorded. Level E0 here means not assessed, not a judgement of quality.'
+    notes_ru: 'Безымянная литература, на которую опирается текст без ссылки (сводная запись). Не опознан: оценка невозможна
+      — не опознан. Сверх упоминания в статье ничего не известно. Независимость от ASRP не записана. Статус отзыва не записан.
+      Уровень E0 здесь означает «не оценивалось», а не оценку качества.'
+    appraised_by: agent:sonnet:run-media-documents-0901
+    appraised_at: '2026-12-11'
 - id: stress-monroe-1975
   kind: other
   title: R. A. Monroe, 1975, method of brain stimulation using binaural rhythms, as given in the text

@@ -52,6 +52,11 @@ documents:
     = 8 passing findings the thesis stands on. Removed an unsupported related-link to the path-of-knowledge interview (no
     shared name or theme found in its text); research link re-pointed to a passing finding and kept as same_topic. Sources:
     Russian-journal article and joint paper stay unresolved/probable; nothing added.'
+  notes_ru: 'Интервью; все высказывания Дорохова — own-text говорящего. 4 вывода не прошли проверку (объединённые или домысленные
+    утверждения). Ядро — 8 прошедших выводов, на которых держится тезис. Убрана неподтверждённая связь related с интервью
+    path-of-knowledge (в его тексте нет общего имени или темы); связь с исследованием перенаправлена на прошедший вывод и
+    оставлена как same_topic. Источники: статья в российском журнале и совместная работа остаются unresolved/probable; ничего
+    не добавлено.'
 - path: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people
   findings_checked: 30
   passed: 28
@@ -66,6 +71,10 @@ documents:
     findings the thesis stands on (vivid-dream finding added to rests_on). Removed an unsupported related-link to the Saveliev
     interview (no shared theme). Sources unchanged: Viveiros de Castro stays unresolved (no title given), no research links
     applicable.'
+  notes_ru: 'Интервью; own-text говорящего. Два вывода не прошли проверку (домысленное отсутствие и нецитированный третий
+    термин). Ядро — 9 прошедших выводов, на которых держится тезис (вывод о ярком сне добавлен в rests_on). Убрана неподтверждённая
+    связь related с интервью Савельева (нет общей темы). Источники без изменений: Viveiros de Castro остаётся unresolved (заглавие
+    не указано), связей с исследованиями нет.'
 - path: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness
   findings_checked: 23
   passed: 19
@@ -82,6 +91,11 @@ documents:
     failed: three typed as internal inconsistency although the dates are compatible, one inferred absence about footnote [5].
     Core = 6 passing findings; rests_on trimmed to them. All links checked: internal targets exist and name the topic; research
     links kept (explains for the named Banchenko Algorithm, same_topic for the others). No sources added: footnotes stay unresolved.'
+  notes_ru: 'Обзорная статья; утверждения об устройствах — study-text на неперечисленные сноски или неявную литературу. Четыре
+    вывода не прошли проверку: три типизированы как внутреннее противоречие, хотя даты совместимы, один — домысленное отсутствие
+    о сноске [5]. Ядро — 6 прошедших выводов; rests_on сокращён до них. Все связи проверены: внутренние цели существуют и
+    называют тему; связи с исследованиями сохранены (explains для названного Banchenko Algorithm, same_topic для остальных).
+    Источники не добавлены: сноски остаются unresolved.'
 - path: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science
   findings_checked: 13
   passed: 12
@@ -95,6 +109,10 @@ documents:
     Book of Experiments. One finding failed (inferred absence). Core = 6 passing. The title inconsistency (Dreams vs Books)
     is genuine and kept as raw. Internal links verified (both target articles are named at the evidence lines). No research
     links apply; no sources added.
+  notes_ru: Пересказ исторического утверждения; утверждения — study-text на неявную историю и на вероятную (неоткрытую) Книгу
+    опытов. Один вывод не прошёл проверку (домысленное отсутствие). Ядро — 6 прошедших. Несоответствие в заглавии (Dreams
+    против Books) подлинное и оставлено в raw. Внутренние связи проверены (обе целевые статьи названы в строках-доказательствах).
+    Связей с исследованиями нет; источники не добавлены.
 - path: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health
   findings_checked: 20
   passed: 20
@@ -107,4 +125,9 @@ documents:
     semantic. Core = 6 (three are hypotheses with falsifiability fields filled). The near-identical passage in another Banchenko-related
     interview was confirmed by comparing both texts; the internal link evidence was set to thematic because this text does
     not name the other article. No sources added; research link kept as same_topic.
+  notes_ru: Интервью двух учёных; все высказывания — own-text говорящего, кроме пересказанной литературы. Все выводы прошли
+    семантическую проверку. Ядро — 6 (три из них гипотезы с заполненными полями фальсифицируемости). Почти совпадающий фрагмент
+    в другом интервью, связанном с Banchenko, подтверждён сравнением обоих текстов; доказательство внутренней связи заменено
+    на thematic, потому что этот текст не называет другую статью. Источники не добавлены; связь с исследованием оставлена
+    как same_topic.
 notes: Strict default-reject semantic verifier; not the writer of the records.

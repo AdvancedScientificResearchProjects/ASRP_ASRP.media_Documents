@@ -40,4 +40,13 @@ documents:
     same_topic (aim retold, no result). Redacted a private Facebook account handle from a source record. The account of witnessing
     Nazism and genocide is kept as a personal account and already routed to the owner in open questions; sensitive-topic findings
     deleted: none.'
+  notes_ru: 'Интервью; все выводы — собственные слова говорящего или редактора и означают лишь, что текст так говорит, а не
+    что это верно. 3 не прошли (домысленная вторая половина, неверная атрибуция интервью Lazar, домысленное обобщение). Ядро
+    — 12 прошедших выводов, на которых держится тезис, они заменили непрошедшие пункты о молчании/Lazar в rests_on; тезис
+    переписан так, чтобы ASRP.art не назывался ответом на тёмную сторону. Заполнены фальсифицируемость, альтернативы и допущения
+    для единственной ядерной гипотезы. Убраны внутренняя связь blockchain-NFT (другая статья нигде не называет Banchenko или
+    ASRP.art) и связь с исследованием рынка снов (интервью говорит об искусстве как валюте, а не об обмене состояниями сна);
+    связь dream-sync понижена с explains до same_topic (пересказана цель, результата нет). Из записи источника вычеркнут идентификатор
+    приватного аккаунта Facebook. Рассказ о свидетельстве нацизма и геноцида сохранён как личный рассказ и уже передан владельцу
+    в открытых вопросах; выводов на чувствительные темы не удалялось: нет.'
 notes: Strict default-reject semantic verifier; not the writer of the records.

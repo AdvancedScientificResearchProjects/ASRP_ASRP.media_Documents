@@ -42,6 +42,11 @@ documents:
     Siamon interview downgraded to related (the evidence line does not name that document, the claim is hedged). Core promoted
     for the five supporting statements the thesis names; the Edge Cloud non-answer stays in rests_on as raw qualifier. No
     sources added.'
+  notes_ru: 'Интервью: все содержательные высказывания принадлежат гостю (own-text, voice speaker); реплики ведущего — голос
+    редактора. 19 из 20 прошли; вывод о противоречии не прошёл из-за домысленной второй цифры. Связь «contradicts» с интервью
+    Siamon понижена до related (строка-доказательство не называет тот документ, утверждение осторожное). В ядро повышены пять
+    подтверждающих высказываний, которые называет тезис; неответ про Edge Cloud остаётся в rests_on как raw-оговорка. Источники
+    не добавлены.'
 - path: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo
   findings_checked: 14
   passed: 12
@@ -56,6 +61,10 @@ documents:
     garbled). Link "contradicts" to the Chang Cao interview downgraded to related. Core: five-days, incubator-after, incubator-prize,
     project-to-startup, edge-cloud-goal, double-participants; falsifiability fields filled for the three predictions. No sources
     added.'
+  notes_ru: 'Интервью: высказывания принадлежат гостю (own-text, voice speaker). Два вывода не прошли (объединённые утверждения,
+    одно искажено). Связь «contradicts» с интервью Chang Cao понижена до related. Ядро: five-days, incubator-after, incubator-prize,
+    project-to-startup, edge-cloud-goal, double-participants; поля фальсифицируемости заполнены для трёх прогнозов. Источники
+    не добавлены.'
 - path: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research
   findings_checked: 52
   passed: 52
@@ -69,4 +78,9 @@ documents:
     an editor finding; voice of one speaker finding corrected. Research link to the dream-sync pilot removed (the article
     does not concern group synchronisation). Internal links checked: all targets exist and the stated relations hold. Core:
     10, all in rests_on; falsifiability filled for the two causal findings and the Castaneda teaching. No sources added.'
+  notes_ru: 'Интервью-личный рассказ; 52 вывода, все проходят семантически. Исправления: вывод голоса редактора f-anna-editor-algorithm-framing
+    опирается на записанный источник Banchenko Algorithm, поэтому стал study-text с id этого источника; поле speaker убрано
+    у вывода редактора; voice одного вывода говорящего исправлен. Связь с пилотом dream-sync убрана (статья не касается групповой
+    синхронизации). Внутренние связи проверены: все цели существуют, указанные отношения верны. Ядро: 10, все в rests_on;
+    фальсифицируемость заполнена для двух причинных выводов и учения Castaneda. Источники не добавлены.'
 notes: Strict default-reject semantic verifier; not the writer of the records.

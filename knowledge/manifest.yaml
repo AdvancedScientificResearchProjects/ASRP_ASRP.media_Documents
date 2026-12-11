@@ -3,14 +3,14 @@ corner: media-documents
 type: content-hub
 counts:
   documents: 31
-  findings: 1153
+  findings: 1204
   sources: 235
   sources_before_dedup: 237
   sources_identified: 171
   core: 239
-  runs: 28
-  record_status_proven: 665
-  record_status_stated: 388
+  runs: 29
+  record_status_proven: 688
+  record_status_stated: 416
   record_status_open: 100
   record_status_refuted: 0
 assembled:

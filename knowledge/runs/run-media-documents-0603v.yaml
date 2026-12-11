@@ -52,6 +52,14 @@ documents:
     neurotraining in it), reworded the neurophysiological-methods link, downgraded one research link from direct to thematic
     (the quote names no study). Case examples of unnamed minors with diagnoses are sensitive; the interviewee''s own health
     disclosure at line 190 was not recorded as a finding.'
+  notes_ru: 'Не прошли 5 из 87: каждое утверждение объединяет отдельные высказывания из разных абзацев (стратегия общества
+    плюс оздоровление общества; расслабление плюс творчество с нецитированным причинным оборотом; команды плюс психогигиена
+    плюс вывод из отсутствия; спрос плюс план обучения плюс пожелание о нейроофисе; нейронные пути плюс применения). Остальные
+    проходят как «собеседник говорит»; ни один не показывает данных, поэтому уровень доказательности не выше E1. Убрана внутренняя
+    связь с историей участника (в ней нет нейротренинга альфа-ритма), переформулирована связь с нейрофизиологическими методами,
+    одна связь с исследованием понижена с direct до thematic (цитата не называет исследования). Примеры случаев неназванных
+    несовершеннолетних с диагнозами — чувствительные данные; собственное раскрытие собеседницей состояния здоровья в строке
+    190 не записано как вывод.'
 - path: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
   findings_checked: 19
   passed: 19
@@ -64,6 +72,11 @@ documents:
     to the EEG hub claim (article says nothing about how lucidity is measured); the Banchenko-claim link downgraded from direct
     to thematic because the article names no study or numbers. Merged-clause claims (motor activity, expands-research, participants-experience)
     passed because the quoted line states all clauses in context.
+  notes_ru: Все 19 проходят как записи «статья говорит»; ни одна не устанавливает эффективность (в тексте нет данных). Убрана
+    связь с исследованием на утверждение хаба об ЭЭГ (статья ничего не говорит о том, как измеряют осознанность); связь с
+    утверждением Banchenko понижена с direct до thematic, потому что статья не называет ни исследования, ни чисел. Утверждения
+    с объединёнными оборотами (motor activity, expands-research, participants-experience) прошли, потому что цитируемая строка
+    в контексте содержит все обороты.
 - path: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
   findings_checked: 13
   passed: 13
@@ -74,6 +87,8 @@ documents:
   links_removed: 0
   notes_en: All 13 pass. Title promises ancient cultures but the text has none (recorded as open question by the writer).
     No research links; internal links checked and hold.
+  notes_ru: Все 13 проходят. Заглавие обещает древние культуры, но в тексте их нет (записано автором как открытый вопрос).
+    Связей с исследованиями нет; внутренние связи проверены и выдерживают проверку.
 - path: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help
   findings_checked: 19
   passed: 18
@@ -87,4 +102,9 @@ documents:
     and the claim merges in an unstated co-author identity. Rewrote basis for 6 findings (own-text leaning on a recorded source
     became study-text; speaker statements got voice speaker). Removed the research link (article never discusses self-report
     or EEG judgement); internal link downgraded expands to related. Interview source attribution set to speaker.'
+  notes_ru: 'Не прошёл 1: строка 30 вне цитируемого ответа, поэтому текст не показывает, что Шредль называет исследование
+    Lueth, а утверждение подмешивает неназванную личность соавтора. Переписан basis у 6 выводов (own-text, опирающийся на
+    записанный источник, стал study-text; высказываниям говорящего присвоен voice speaker). Убрана связь с исследованием (статья
+    нигде не обсуждает самоотчёт или оценку по ЭЭГ); внутренняя связь понижена с expands до related. Атрибуция источника-интервью
+    установлена как speaker.'
 notes: Strict default-reject semantic verifier; not the writer of the records.
