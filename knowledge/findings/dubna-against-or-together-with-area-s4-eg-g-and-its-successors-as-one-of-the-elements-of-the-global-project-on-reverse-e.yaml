@@ -1,0 +1,1888 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-dub-lazar-1989-claim
+  claim_en: The article says that in 1989 Bob Lazar claimed the existence of element 115 (a stable isotope) with unique properties
+    used in top-secret government projects.
+  claim_ru: Статья говорит, что в 1989 году Боб Лазар заявил о существовании элемента 115 (его стабильного изотопа) с уникальными
+    свойствами, использовавшегося в секретных государственных проектах.
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: lazar-howstuffworks-bob-lazar
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
+    quote: Bob Lazar shocked the scientific world by claiming the existence of an element with atomic number 115
+    relation: supports
+  - source: lazar-howstuffworks-bob-lazar
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
+    quote: had unique properties and was used in top-secret government projects.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The recording, the Russian text or the examination report differing from the printed English would show
+    the record wrong about what the piece says.
+  falsifiable_by_ru: Запись, русский текст или отчёт экспертизы, отличающиеся от напечатанного английского, показали бы, что
+    запись неверно передаёт сказанное.
+  alternatives_en:
+  - The English text was cut or edited, so the reply does not follow the question as printed.
+  alternatives_ru:
+  - Английский текст сокращён или отредактирован, и ответ не следует за вопросом так, как напечатано.
+  assumptions_en:
+  - The speaker is a JINR representative as the article says; the audio exists.
+  assumptions_ru:
+  - Собеседник — представитель ОИЯИ, как говорит статья; аудиозапись существует.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-lazar-antigravity-claim
+  claim_en: The article says that, per Lazar's claims, element 115 could generate antigravitational effects.
+  claim_ru: Статья говорит, что по заявлениям Лазара элемент 115 мог создавать антигравитационные эффекты.
+  type: review-statement
+  polarity: null
+  scope_en: A claim of Lazar's, reported by the article; the article does not say it is true.
+  scope_ru: Заявление Лазара в пересказе статьи; статья не утверждает, что оно верно.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: lazar-howstuffworks-element-115
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
+    quote: to generate antigravitational effects
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-names-ununpentium-unaptanium
+  claim_en: The article says the element was then called 'Ununpentium' and, in scientific circles, 'Unaptanium', a hypothetical
+    superheavy metal.
+  claim_ru: Статья говорит, что тогда элемент назывался «Ununpentium», а в научных кругах — «Unaptanium», гипотетический сверхтяжёлый
+    металл.
+  type: observation
+  polarity: null
+  scope_en: No source for the naming in 'scientific circles'.
+  scope_ru: Источника для названия в «научных кругах» нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: bob-lazar-1989-claims
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
+    quote: in scientific circles it was called
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote ("in scientific circles it was called") does not contain either name or the phrase "hypothetical superheavy
+      metal"; the names stand elsewhere in line 5, and the source bob-lazar-1989-claims does not carry the naming statement.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-lazar-debate
+  claim_en: 'The article says Lazar''s statements became the subject of heated debate: some saw fantasy, others a prophecy
+    ahead of its time.'
+  claim_ru: 'Статья говорит, что заявления Лазара вызвали жаркие споры: одни считали их фантазией, другие — пророчеством,
+    опередившим время.'
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
+    quote: some considered them fantasy, others — a prophecy ahead of its time.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-popular-culture
+  claim_en: The article says element 115 appears in the games Half-Life 2 (as a key component of alien technology) and 'X'.
+  claim_ru: Статья говорит, что элемент 115 встречается в играх Half-Life 2 (ключевой компонент технологий пришельцев) и «X».
+  type: observation
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: half-life-2-game
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:7
+    quote: it was mentioned in the legendary computer game
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-2010-synthesis
+  claim_en: The article says that in 2010 an international team at JINR Dubna synthesised element 115 and officially confirmed
+    its existence; it was named Moscovium (Mc) after the Moscow region.
+  claim_ru: Статья говорит, что в 2010 году международная команда в ОИЯИ (Дубна) синтезировала элемент 115 и официально подтвердила
+    его существование; он назван московием (Mc) в честь Московской области.
+  type: observation
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: element-115-synthesis-literature-implicit
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9
+    quote: an international team of scientists indeed synthesized element 115, officially confirming its existence.
+    relation: supports
+  - source: element-115-synthesis-literature-implicit
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9
+    quote: It was named
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The recording, the Russian text or the examination report differing from the printed English would show
+    the record wrong about what the piece says.
+  falsifiable_by_ru: Запись, русский текст или отчёт экспертизы, отличающиеся от напечатанного английского, показали бы, что
+    запись неверно передаёт сказанное.
+  alternatives_en:
+  - The English text was cut or edited, so the reply does not follow the question as printed.
+  alternatives_ru:
+  - Английский текст сокращён или отредактирован, и ответ не следует за вопросом так, как напечатано.
+  assumptions_en:
+  - The speaker is a JINR representative as the article says; the audio exists.
+  assumptions_ru:
+  - Собеседник — представитель ОИЯИ, как говорит статья; аудиозапись существует.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-investigation-claim
+  claim_en: The article says its editorial team began a large-scale journalistic investigation into what in Lazar's claims
+    was true and what was not.
+  claim_ru: Статья говорит, что редакция начала масштабное журналистское расследование того, что в заявлениях Лазара правда,
+    а что нет.
+  type: personal-account
+  polarity: null
+  scope_en: No result of such an investigation is shown in the article.
+  scope_ru: Результатов такого расследования в статье нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:11
+    quote: What of Lazar's claims was true, and what was not?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-recording-2021
+  claim_en: The article says the interview was recorded on 28 September 2021 and stayed in ASRP's classified archive for many
+    years before publication.
+  claim_ru: Статья говорит, что интервью записано 28 сентября 2021 года и много лет хранилось в закрытом архиве ASRP до публикации.
+  type: observation
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: asrp-interview-recording-2021
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:13
+    quote: September 28, 2021
+    relation: supports
+  - source: asrp-interview-recording-2021
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:13
+    quote: For many years we did not dare to publish it
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-publication-reason
+  claim_en: The article says it decided to publish, concealing the participants' names, after recent US Congress hearings
+    on UAP and a wave of declassification, because the topic is politically, defensively, technologically and scientifically
+    sensitive.
+  claim_ru: Статья говорит, что решила опубликовать интервью, скрыв имена участников, после недавних слушаний в Конгрессе
+    США по UAP и волны рассекречивания; тема чувствительна в политическом, оборонном, технологическом и научном отношении.
+  type: observation
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: us-congress-uap-hearings
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:13
+    quote: after recent hearings in the US Congress on issues of
+    relation: supports
+  - source: us-congress-uap-hearings
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:13
+    quote: politically, defensively, technologically, and scientifically sensitive
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-oganesson-named-oganessian
+  claim_en: The JINR speaker says that oganesson is named after Academician Yuri Oganessian, under whose leadership these
+    studies were conducted.
+  claim_ru: Представитель ОИЯИ говорит, что оганесон назван в честь академика Юрия Оганесяна, под руководством которого велись
+    эти исследования.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21
+    quote: oganesson is named after Academician Yuri Oganessian, under whose leadership these studies were conducted.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-discovery-timeline
+  claim_en: The JINR speaker says the elements were discovered at the very beginning of the 2000s, that attempts had been
+    made since the 1970s in various countries, and that Dubna completed this path in the 1990s with experiments from the late
+    1990s yielding elements 114 to 118.
+  claim_ru: Представитель ОИЯИ говорит, что элементы открыты в самом начале 2000-х, попытки велись с 1970-х в разных странах,
+    а в Дубне этот путь был завершён в 1990-х; опыты с конца 1990-х дали элементы со 114-го по 118-й.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21
+    quote: 'namely: at the very beginning of the 2000s.'
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21
+    quote: From the late 1990s, a series of experiments began, resulting in the discovery of the five heaviest elements
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-single-atoms
+  claim_en: The JINR speaker says the heaviest elements were obtained in very small quantities, single atoms, one per week
+    or even per month, which was enough to prove they can be made and to study basic properties.
+  claim_ru: Представитель ОИЯИ говорит, что самые тяжёлые элементы получены в очень малых количествах — единичные атомы, один
+    в неделю или даже в месяц, — чего хватило, чтобы доказать возможность их получения и изучить основные свойства.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:23
+    quote: 'literally single atoms: one per week or even per month'
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:23
+    quote: But this was enough to prove that they can be obtained and their basic properties studied.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The recording, the Russian text or the examination report differing from the printed English would show
+    the record wrong about what the piece says.
+  falsifiable_by_ru: Запись, русский текст или отчёт экспертизы, отличающиеся от напечатанного английского, показали бы, что
+    запись неверно передаёт сказанное.
+  alternatives_en:
+  - The English text was cut or edited, so the reply does not follow the question as printed.
+  alternatives_ru:
+  - Английский текст сокращён или отредактирован, и ответ не следует за вопросом так, как напечатано.
+  assumptions_en:
+  - The speaker is a JINR representative as the article says; the audio exists.
+  assumptions_ru:
+  - Собеседник — представитель ОИЯИ, как говорит статья; аудиозапись существует.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-gagarin-comparison
+  claim_en: The JINR speaker compares the discovery to Gagarin's 108-minute flight, which opened an entire era, and calls
+    it a key event for humanity.
+  claim_ru: Представитель ОИЯИ сравнивает открытие с 108-минутным полётом Гагарина, открывшим целую эпоху, и называет его
+    ключевым событием для человечества.
+  type: opinion
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:25
+    quote: Gagarin's flight lasted only 108 minutes, but it opened up an entire era.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-research-tasks
+  claim_en: The JINR speaker says the most fundamental task is to study the chemical and nuclear properties, shape and mass
+    of the nuclei, and that another is to continue the periodic table, where elements such as 119 and 120 may still be found.
+  claim_ru: Представитель ОИЯИ говорит, что главная задача — изучать химические и ядерные свойства, форму и массу ядер, а
+    ещё одна — продолжить таблицу Менделеева, где ещё можно открыть, например, 119-й и 120-й элементы.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:33
+    quote: The most fundamental, of course, is to study their chemical and nuclear properties
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:33
+    quote: it is believed that at least a few more elements can still be discovered, for example, 119 and 120.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-factory-first-experiment
+  claim_en: The JINR speaker says the new 'Factory of Superheavy Elements' ran its first experiment in November 2020, synthesising
+    'the 155th element, Moscovium', and obtained about 70 atoms in 40 days with interruptions.
+  claim_ru: Представитель ОИЯИ говорит, что новый «Завод сверхтяжёлых элементов» провёл первый опыт в ноябре 2020 года — синтез
+    «155-го элемента, московия» — и получил около 70 атомов за 40 дней с перерывами.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:33
+    quote: The first experiment was conducted on it in November 2020
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:33
+    quote: in 40 days, with interruptions, about 70 atoms were already obtained!
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-factory-tens-times-better
+  claim_en: The JINR speaker says the new complex needs radically new technology, tens of times more advanced than previously
+    used in Russia and in the world.
+  claim_ru: Представитель ОИЯИ говорит, что для задач нужна радикально новая техника, во много раз совершеннее применявшейся
+    в России и в мире.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:33
+    quote: These tasks require radically new technology, which is tens of times more advanced than what has been used in our
+      country and in the world so far.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-isotope-lifetime
+  claim_en: The JINR speaker says the longest-lived known isotopes exist for about a second or a little less, and that quantity
+    (tens, hundreds, thousands of atoms) is what matters for a qualitatively new level of experiments.
+  claim_ru: Представитель ОИЯИ говорит, что самые долгоживущие известные изотопы существуют около секунды или чуть меньше,
+    а решающее значение имеет количество атомов (десятки, сотни, тысячи).
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:41
+    quote: The longest-lived of the known isotopes exist for about a second, even a little less.
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:41
+    quote: One, two, or three atoms cannot be studied, but when we are talking about tens, hundreds, and thousands
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-flerovium-experiment
+  claim_en: The JINR speaker says the second experiment, synthesis of element 114 (flerovium), gave about 100 atoms, confirming
+    the technology is approaching design parameters, and cites a saying of Rutherford that a new installation that works at
+    once hides a mistake.
+  claim_ru: 'Представитель ОИЯИ говорит, что второй опыт — синтез 114-го элемента (флеровия) — дал около 100 атомов, что подтверждает
+    выход техники на проектные параметры, и приводит высказывание Резерфорда: установка, заработавшая сразу, значит, где-то
+    ошибка.'
+  type: observation
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: rutherford-saying
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:49
+    quote: About 100 atoms were obtained there.
+    relation: supports
+  - source: rutherford-saying
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:49
+    quote: 'As Rutherford said: if a new installation worked immediately, then a mistake was made somewhere.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-naming-procedure
+  claim_en: 'The JINR speaker says it is too early to name elements 119 and 120 and describes the procedure: an article, then
+    an application to the international commission, which verifies the results, preferably with a repeat in another laboratory,
+    and only then the discoverers may propose a name.'
+  claim_ru: 'Представитель ОИЯИ говорит, что называть 119-й и 120-й элементы рано, и описывает процедуру: статья, затем заявка
+    в международную комиссию, которая проверяет результаты, желательно повтором в другой лаборатории, и лишь потом первооткрыватели
+    вправе предложить имя.'
+  type: method
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:57
+    quote: the publication of an article, then an application to the international commission on chemistry and physics.
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:57
+    quote: preferably with a repeat of the experiment in another laboratory.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-elements-114-118-dubna
+  claim_en: The JINR speaker says elements from the 114th to the 118th were discovered at JINR in Dubna.
+  claim_ru: Представитель ОИЯИ говорит, что элементы со 114-го по 118-й открыты в ОИЯИ в Дубне.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:65
+    quote: Elements from the 114th to the 118th were discovered right here
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-no-reactor-use
+  claim_en: Asked about fast neutron reactors, the JINR speaker says using isotopes of these elements is impossible, and that
+    practical applications are a byproduct of fundamental knowledge (electricity, the internet, tomography).
+  claim_ru: На вопрос о реакторах на быстрых нейтронах представитель ОИЯИ отвечает, что использовать изотопы этих элементов
+    невозможно, а практические применения — побочный продукт фундаментального знания (электричество, интернет, томография).
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:73
+    quote: No, that's impossible.
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:73
+    quote: All practical applications are a byproduct of knowledge.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-no-practical-application
+  claim_en: 'The JINR speaker says there will be no practical application for the superheavy elements themselves: only single
+    atoms living fractions of a second are obtained, and even stable isotopes would exist in negligible quantity.'
+  claim_ru: 'Представитель ОИЯИ говорит, что у самих сверхтяжёлых элементов практического применения не будет: получают единичные
+    атомы с временем жизни доли секунды, а даже стабильных изотопов было бы ничтожно мало.'
+  type: prediction
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:75
+    quote: there will be no practical application for the superheavy elements themselves.
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:75
+    quote: Even if stable isotopes existed, their quantity would be negligibly small.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A later practical use of an isotope of elements 114-118 itself (for example in reactors or materials)
+    would show the speaker wrong.
+  falsifiable_by_ru: Практическое применение самих изотопов элементов 114-118 (например, в реакторах или материалах) показало
+    бы, что собеседник неправ.
+  alternatives_en:
+  - Practical uses may appear later with longer-lived isotopes, as the speaker's own "not yet possible" suggests.
+  alternatives_ru:
+  - Практическое применение может появиться позже с более долгоживущими изотопами, как намекает и сам ответ «пока невозможно».
+  assumptions_en:
+  - Only single short-lived atoms are obtainable.
+  - No stable isotope exists or can be made.
+  assumptions_ru:
+  - Получаются только единичные короткоживущие атомы.
+  - Стабильный изотоп не существует и не может быть получен.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-not-in-nature-now
+  claim_en: The JINR speaker says elements heavier than uranium once existed on Earth but disappeared, and are still born
+    elsewhere in the Universe in neutron star mergers and supernovae, too far to observe.
+  claim_ru: Представитель ОИЯИ говорит, что элементы тяжелее урана когда-то были на Земле, но исчезли, а в других местах Вселенной
+    всё ещё рождаются при слиянии нейтронных звёзд и сверхновых, слишком далеко для наблюдения.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:83
+    quote: Elements heavier than uranium do not live long, so they are no longer present under Earth's conditions.
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:83
+    quote: in neutron star mergers, in supernovae — they are still being born.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-replicate-natural-processes
+  claim_en: The JINR speaker says the work replicates natural processes by other means, to answer what elements are possible,
+    where the periodic table ends and whether the periodic law holds for superheavy elements.
+  claim_ru: Представитель ОИЯИ говорит, что работа воспроизводит природные процессы другими средствами, чтобы ответить, какие
+    элементы возможны, где кончается таблица и выполняется ли периодический закон для сверхтяжёлых элементов.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:91
+    quote: we replicate natural processes by other means.
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:91
+    quote: does the periodic law hold for superheavy elements.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-lazar-question-declined
+  claim_en: Asked about Bob Lazar's theory that element 115 could be spacecraft fuel, the JINR speaker does not confirm or
+    discuss it; the reply printed after the question says only that quantities are far too small for practical application.
+  claim_ru: На вопрос о теории Боба Лазара, что элемент 115 мог бы быть топливом для космических аппаратов, представитель
+    ОИЯИ её не подтверждает и не обсуждает; напечатанный после вопроса ответ говорит лишь, что количества слишком малы для
+    практического применения.
+  type: observation
+  polarity: negative
+  scope_en: The answer sits after the editorial note that interrupts the exchange; the article does not say whether the answer
+    was given directly after the question.
+  scope_ru: Ответ стоит после редакционной заметки, прервавшей диалог; статья не говорит, был ли ответ дан сразу после вопроса.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:115
+    quote: So, practical application is not yet possible.
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:95
+    quote: Bob Lazar's theory that the 115th element could be fuel for spacecraft?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The recording, the Russian text or the examination report differing from the printed English would show
+    the record wrong about what the piece says.
+  falsifiable_by_ru: Запись, русский текст или отчёт экспертизы, отличающиеся от напечатанного английского, показали бы, что
+    запись неверно передаёт сказанное.
+  alternatives_en:
+  - The English text was cut or edited, so the reply does not follow the question as printed.
+  alternatives_ru:
+  - Английский текст сокращён или отредактирован, и ответ не следует за вопросом так, как напечатано.
+  assumptions_en:
+  - The speaker is a JINR representative as the article says; the audio exists.
+  assumptions_ru:
+  - Собеседник — представитель ОИЯИ, как говорит статья; аудиозапись существует.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-atoms-per-gram
+  claim_en: The JINR speaker says one gram of substance contains about 10^23 atoms, that only units of atoms are obtained,
+    and that not even micrograms of such elements exist in nature.
+  claim_ru: Представитель ОИЯИ говорит, что в грамме вещества около 10^23 атомов, получают лишь единицы атомов, а даже микрограммов
+    таких элементов в природе нет.
+  type: observation
+  polarity: null
+  scope_en: The printed exponent is garbled in the source text ('102310^{23}1023').
+  scope_ru: Показатель степени в исходном тексте искажён («102310^{23}1023»).
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:115
+    quote: One gram of the substance contains about
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:115
+    quote: We only obtain units. Even micrograms of such elements do not exist in nature.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The number is not in the quote: the quote stops before it, and the printed figure is garbled (102310^{23}1023),
+      so reading it as 10^23 is an inference.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-side-technologies
+  claim_en: 'The JINR speaker says technologies created for these experiments already have uses: the laboratory is the only
+    one in Russia that tests electronics radiation resistance for Roscosmos, accelerators make medical radioisotopes, and
+    track membranes serve in filters, diagnostics and burn dressings.'
+  claim_ru: 'Представитель ОИЯИ говорит, что технологии, созданные для этих опытов, уже применяются: лаборатория единственная
+    в России проверяет радиационную стойкость электроники для Роскосмоса, на ускорителях делают медицинские радиоизотопы,
+    трековые мембраны идут в фильтры, диагностику и повязки при ожогах.'
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:124
+    quote: our laboratory is the only one in Russia where radiation resistance of electronics can be tested for Roscosmos
+      needs.
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:126
+    quote: Also, based on the same accelerators, radioisotopes for medicine are created.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-space-through-microworld
+  claim_en: The JINR speaker says the theme of space is again coming to the forefront and that the institute studies space
+    through the micro-world, where the elemental composition of the Universe is born.
+  claim_ru: Представитель ОИЯИ говорит, что тема космоса снова выходит на первый план, а институт изучает космос через микромир,
+    где рождается элементный состав Вселенной.
+  type: opinion
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:142
+    quote: we, in essence, are also studying space, only through the micro-world
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-international-institute
+  claim_en: The JINR speaker says the institute is an international organisation with representatives from 18 countries, in
+    which Russia plays a decisive role.
+  claim_ru: Представитель ОИЯИ говорит, что институт — международная организация, где работают представители 18 стран, а решающую
+    роль играет Россия.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:150
+    quote: Representatives from 18 countries work here, but Russia plays a decisive role.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-element-names
+  claim_en: The JINR speaker says flerovium is named after Academician Flerov, founder of the laboratory, moscovium after
+    the Moscow region and oganesson after Academician Oganessian.
+  claim_ru: Представитель ОИЯИ говорит, что флеровий назван в честь академика Флёрова, основателя лаборатории, московий —
+    в честь Московской области, оганесон — в честь академика Оганесяна.
+  type: observation
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:152
+    quote: in honor of Academician Flerov, the founder of the laboratory
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-russia-best
+  claim_en: The JINR speaker says that in the physics of superheavy elements Russia is not just among the best but is the
+    best.
+  claim_ru: Представитель ОИЯИ говорит, что в физике сверхтяжёлых элементов Россия не просто среди лучших, а лучшая.
+  type: opinion
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:160
+    quote: we are not just among the best — we are the best.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-exam-conducted
+  claim_en: The editorial note says the ASRP alliance commissioned a comprehensive psychological-linguistic examination of
+    the interview audio.
+  claim_ru: Редакционная заметка говорит, что альянс ASRP заказал комплексную психолого-лингвистическую экспертизу аудиозаписи
+    интервью.
+  type: observation
+  polarity: null
+  scope_en: No examiner, method, report or data is named or shown.
+  scope_ru: Эксперт, метод, отчёт и данные не названы и не показаны.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: asrp-psycholinguistic-examination
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:101
+    quote: a comprehensive psychological-linguistic examination of the audio recording of this interview was conducted
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-exam-speech-shift
+  claim_en: The editorial note reports that after the Lazar/element-115 question the interviewee's average sound power and
+    intonation variability decreased and pauses and fillers increased, with fewer extended answers and more formal formulations.
+  claim_ru: Редакционная заметка сообщает, что после вопроса о Лазаре и 115-м элементе средняя звуковая мощность и вариативность
+    интонации у собеседника снизились, паузы и слова-паразиты участились, развёрнутых ответов стало меньше, формулировки стали
+    формальными.
+  type: observation
+  polarity: null
+  scope_en: Reported without numbers, a baseline or the method; the recording is not published.
+  scope_ru: Сообщено без чисел, базового уровня и метода; запись не опубликована.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: asrp-psycholinguistic-examination
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:103
+    quote: there was a clearly expressed speech shift
+    relation: supports
+  - source: asrp-psycholinguistic-examination
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:103
+    quote: the average sound power and intonation variability noticeably decreased, the duration of pauses and the frequency
+      of fillers increased
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The recording, the Russian text or the examination report differing from the printed English would show
+    the record wrong about what the piece says.
+  falsifiable_by_ru: Запись, русский текст или отчёт экспертизы, отличающиеся от напечатанного английского, показали бы, что
+    запись неверно передаёт сказанное.
+  alternatives_en:
+  - The English text was cut or edited, so the reply does not follow the question as printed.
+  alternatives_ru:
+  - Английский текст сокращён или отредактирован, и ответ не следует за вопросом так, как напечатано.
+  assumptions_en:
+  - The speaker is a JINR representative as the article says; the audio exists.
+  assumptions_ru:
+  - Собеседник — представитель ОИЯИ, как говорит статья; аудиозапись существует.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-exam-typical-restricted
+  claim_en: The editorial note says the sudden drop in expressiveness, increased speech control and avoidance of extended
+    answers is typical for a question touching restricted or classified information.
+  claim_ru: Редакционная заметка говорит, что резкое снижение выразительности, усиление контроля речи и уход от развёрнутых
+    ответов типичны для вопроса о закрытой или секретной информации.
+  type: hypothesis
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: asrp-psycholinguistic-examination
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:105
+    quote: is typical for situations when the interlocutor faces a question concerning restricted or classified information.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-exam-confirmation-reading
+  claim_en: The editorial note interprets the speech shift as non-verbal confirmation of the interviewee's professional or
+    research involvement in reverse engineering of unknown materials and the properties of element 115.
+  claim_ru: Редакционная заметка трактует сдвиг речи как невербальное подтверждение профессиональной или исследовательской
+    причастности собеседника к обратному инжинирингу неизвестных материалов и свойств 115-го элемента.
+  type: hypothesis
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: asrp-psycholinguistic-examination
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:107
+    quote: non-verbal confirmation of the presence of professional or research involvement
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-exam-indirect-evidence
+  claim_en: The editorial note concludes that the speech break is indirect but indicative evidence of current research or
+    classified directions related to element 115 and its supposed energy or technological properties, and calls this likely
+    rather than certain.
+  claim_ru: Редакционная заметка заключает, что сбой речи — косвенное, но показательное свидетельство текущих исследований
+    или закрытых направлений, связанных с элементом 115 и его предполагаемыми энергетическими или технологическими свойствами,
+    и называет это вероятным, а не достоверным.
+  type: hypothesis
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: asrp-psycholinguistic-examination
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:109
+    quote: the recorded speech break can be considered as indirect but indicative evidence
+    relation: supports
+  - source: asrp-psycholinguistic-examination
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:109
+    quote: which suggests the presence of current research or classified directions
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Recording and the examination report with method and data showing that the same speech shift occurs after
+    unrelated questions, or after questions the interviewee knows no secrets about, would show the reading wrong.
+  falsifiable_by_ru: Запись и отчёт экспертизы с методом и данными, показывающие такой же сдвиг речи после посторонних вопросов
+    или вопросов, о которых собеседник не знает ничего секретного, показали бы, что прочтение неверно.
+  alternatives_en:
+  - The interviewee was uncomfortable, tired or surprised by an off-topic question.
+  - The recording was edited so the reply does not follow the question.
+  - The restrained reply reflects a normal reluctance to discuss fringe topics.
+  alternatives_ru:
+  - Собеседник почувствовал неловкость, усталость или удивился неожиданному вопросу.
+  - Запись смонтирована, и ответ не следует за вопросом.
+  - Сдержанный ответ — обычная нежелательность обсуждать маргинальные темы.
+  assumptions_en:
+  - The examination exists and reports what the note says.
+  - A drop in expressiveness is specific to restricted topics.
+  - The reply printed after the question is the direct reply.
+  assumptions_ru:
+  - Экспертиза существует и сообщает то, что говорит заметка.
+  - Снижение выразительности специфично для закрытых тем.
+  - Ответ, напечатанный после вопроса, является прямым ответом.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-exam-epistemic-stance
+  claim_en: The editorial note reads the interviewee's changed manner of answering as support for the editors' thesis, so
+    a restrained or non-committal reply counts as evidence of classified involvement; the note does not name any alternative
+    explanation of the shift.
+  claim_ru: 'Редакционная заметка читает изменение манеры ответа как поддержку тезиса редакции: сдержанный или уклончивый
+    ответ засчитывается как свидетельство причастности к закрытым работам; альтернативных объяснений сдвига заметка не называет.'
+  type: epistemic-stance
+  polarity: null
+  scope_en: Record of how the note says the evidence should be read; the speaker's own words do not confirm any involvement.
+  scope_ru: Запись того, как заметка предлагает читать свидетельство; слова самого собеседника причастность не подтверждают.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:107
+    quote: non-verbal confirmation of the presence of professional or research involvement
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:105
+    quote: likely, confidentiality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim is the writer's reading of the note's logic, not something the note states; the quotes do not say that
+      a restrained reply counts as evidence for any answer, and "does not name any alternative" is an absence, not a quoted
+      statement.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-element-115-date-conflict
+  claim_en: 'The piece gives two different times for the discovery: the framing text says element 115 was synthesised in 2010,
+    while the interviewee says the elements were discovered at the turn of the centuries, at the very beginning of the 2000s.'
+  claim_ru: 'Материал называет два разных времени открытия: вводный текст говорит о синтезе элемента 115 в 2010 году, а собеседник
+    — об открытии на рубеже веков, в самом начале 2000-х.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Two places in the same piece.
+  scope_ru: Два места в одном материале.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9
+    quote: in 2010
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21
+    quote: The elements were discovered at the turn of the 20th
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-moscovium-number-conflict
+  claim_en: The piece calls moscovium element 115 in the framing text but, in the interviewee's first-experiment answer, 'the
+    155th element, Moscovium'.
+  claim_ru: Материал называет московий элементом 115 во вводном тексте, но в ответе о первом опыте — «155-м элементом, московием».
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Likely a typing error for 115; two places in the same piece.
+  scope_ru: Вероятно, опечатка вместо 115; два места в одном материале.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9
+    quote: element 115, officially confirming its existence.
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:33
+    quote: the synthesis of the 155th element, Moscovium.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-application-conflict
+  claim_en: The interviewee says twice there will be no practical application of the superheavy elements themselves (line
+    75) and then that practical application is 'not yet possible' (line 115), which leaves open a later one.
+  claim_ru: Собеседник дважды говорит, что у самих сверхтяжёлых элементов практического применения не будет (строка 75), а
+    затем — что применение «пока невозможно» (строка 115), что оставляет возможность позднее.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Two answers of the same speaker; the second follows the editorial note.
+  scope_ru: Два ответа одного собеседника; второй стоит после редакционной заметки.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: jinr-dubna-representative
+  evidence:
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:75
+    quote: there will be no practical application for the superheavy elements themselves.
+    relation: supports
+  - source: self
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:115
+    quote: So, practical application is not yet possible.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says the interviewee says it "twice" (line 75 holds one statement) and the tension between "will be no
+      practical application for the elements themselves" and "not yet possible" is inferred; the two can be read as consistent.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503

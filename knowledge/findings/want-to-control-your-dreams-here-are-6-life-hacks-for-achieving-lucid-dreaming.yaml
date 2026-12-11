@@ -1,0 +1,512 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-lifehacks-reality-check-method
+  claim_en: 'The article teaches the reality check: constantly check whether you are dreaming, for example by switching the
+    light on and off or trying to pierce your palm with a finger to see whether you feel pain.'
+  claim_ru: 'Статья учит проверке реальности: постоянно проверять, не во сне ли вы, например включая и выключая свет или пытаясь
+    проткнуть ладонь пальцем, чтобы проверить, больно ли.'
+  type: teaching
+  polarity: null
+  scope_en: Practice instruction by the author; no data or source shown.
+  scope_ru: Практическая инструкция автора; данные и источник не приведены.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:3
+    quote: constantly check if you are currently dreaming. Try to switch the light on and off, attempt to pierce your palm
+      with your index finger to check if you feel pain.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the quoted instruction does not stand at the locator; the practice is a
+    teaching, not tested here.
+  falsifiable_by_ru: Запись ошибочна, если процитированной инструкции нет в указанном месте; практика это обучение, здесь
+    не проверяется.
+  alternatives_en:
+  - Other habits (dream journaling, intention) may produce lucidity without reality checks.
+  alternatives_ru:
+  - Другие привычки (дневник снов, намерение) могут давать осознанность и без проверок реальности.
+  assumptions_en:
+  - The reader can carry out the checks safely in everyday life.
+  assumptions_ru:
+  - Читатель может безопасно выполнять проверки в повседневной жизни.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-reality-check-carryover
+  claim_en: The article says that if reality checks are done regularly in everyday life, the habit carries over into dreams
+    and the dreamer becomes aware of dreaming faster.
+  claim_ru: Статья говорит, что регулярные проверки реальности в повседневной жизни переносятся в сны, и человек быстрее осознаёт,
+    что спит.
+  type: causal
+  polarity: null
+  scope_en: Causal claim stated without data, source or hedge; no sample or effect shown.
+  scope_ru: Причинное утверждение без данных, источника и оговорок; выборка и эффект не показаны.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:3
+    quote: If you do this regularly in everyday life, this habit will carry over into your dreams, and you will become aware
+      that you are inside a dream faster.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled comparison in which regular reality checkers do not become lucid faster than non-checkers.
+  falsifiable_by_ru: Контролируемое сравнение, в котором регулярно делающие проверки не становятся осознанными быстрее не
+    делающих.
+  alternatives_en:
+  - Habit transfer may differ by person; people who already dream lucidly may be the ones who practise checks.
+  alternatives_ru:
+  - Перенос привычки зависит от человека; осознанные сновидцы могли бы чаще практиковать проверки.
+  assumptions_en:
+  - Waking habits are carried into dream content.
+  assumptions_ru:
+  - Привычки бодрствования переносятся в содержание снов.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-multiple-checks
+  claim_en: The article teaches repeating checks of the surroundings inside a dream, and says that if something changes at
+    the second check it may indicate that you are dreaming.
+  claim_ru: Статья учит повторять проверку окружения во сне и говорит, что если при второй проверке что-то изменилось, это
+    может указывать на сон.
+  type: teaching
+  polarity: null
+  scope_en: Practice instruction with a hedged claim; no source or data.
+  scope_ru: Практическая инструкция с осторожным утверждением; источника и данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: budanova-literature-implicit
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:11
+    quote: try checking your surroundings several times
+    relation: supports
+  - source: budanova-literature-implicit
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:11
+    quote: If something changes during the second check, it may indicate that you are in a dream.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-mild-method
+  claim_en: The article describes the MILD technique (Mnemonic Induction of Lucid Dreams) as repeating a phrase such as 'I
+    am aware that I am dreaming' before sleep.
+  claim_ru: Статья описывает технику МИЛД (Mnemonic Induction of Lucid Dreams) как повторение перед сном фразы вроде «Я осознаю,
+    что сейчас сплю».
+  type: method
+  polarity: null
+  scope_en: Names a technique without author, work or evidence of effect.
+  scope_ru: Называет технику без автора, работы и данных об эффекте.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: mild-technique
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:15
+    quote: the 'MILD' technique (Mnemonic Induction of Lucid Dreams) involves repeating a phrase before sleep, such as 'I
+      am aware that I am dreaming'.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-mild-helps
+  claim_en: The article says that techniques such as MILD can help the mind become more conscious during sleep.
+  claim_ru: Статья говорит, что такие техники, как МИЛД, могут помочь разуму стать более осознанным во сне.
+  type: causal
+  polarity: null
+  scope_en: Hedged claim ('can help'); no study or effect size named.
+  scope_ru: Осторожное утверждение («могут помочь»); исследование и размер эффекта не названы.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: mild-technique
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:15
+    quote: Such techniques can help your mind become more conscious during sleep.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: A controlled trial showing no difference in lucid-dream frequency between MILD and a neutral bedtime
+    task.
+  falsifiable_by_ru: Контролируемое испытание без различия в частоте осознанных снов между МИЛД и нейтральным заданием перед
+    сном.
+  alternatives_en:
+  - Any effect may come from motivation and dream recall rather than the phrase itself.
+  alternatives_ru:
+  - Эффект может зависеть от мотивации и запоминания снов, а не от самой фразы.
+  assumptions_en:
+  - The phrase before sleep changes later dream awareness.
+  assumptions_ru:
+  - Фраза перед сном меняет осознанность в последующих снах.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-meditation
+  claim_en: The article says that regular meditation and contemplation can improve the ability to have lucid dreams.
+  claim_ru: Статья говорит, что регулярная медитация и созерцание могут улучшить способность видеть осознанные сны.
+  type: causal
+  polarity: null
+  scope_en: Hedged claim with no source or data.
+  scope_ru: Осторожное утверждение без источника и данных.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:19
+    quote: Regular meditation and contemplation can improve your ability to lucid dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A trial in which a meditation group shows no gain in lucid-dream frequency over a control group.
+  falsifiable_by_ru: Испытание, где группа медитации не повышает частоту осознанных снов относительно контроля.
+  alternatives_en:
+  - People who meditate may already have stronger dream recall or attention.
+  alternatives_ru:
+  - Медитирующие могут уже иметь лучшую память на сны или внимание.
+  assumptions_en:
+  - Meditation training transfers to awareness in dreams.
+  assumptions_ru:
+  - Тренировка медитацией переносится на осознанность во сне.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-meditation-mechanism
+  claim_en: The article says that meditation and contemplation promote inner awareness and strengthen the ability to control
+    one's mind and dreams.
+  claim_ru: Статья говорит, что медитация и созерцание развивают внутреннюю осознанность и усиливают способность управлять
+    своим разумом и сновидениями.
+  type: mechanism
+  polarity: null
+  scope_en: Mechanism asserted without source or data.
+  scope_ru: Механизм заявлен без источника и данных.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:19
+    quote: They promote the development of your inner awareness and enhance your ability to control your mind and dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-cue-devices
+  claim_en: The article says that applications and devices exist that help to reach lucid dreams, using sound signals or vibrations
+    to remind the sleeper to check reality in the dream.
+  claim_ru: Статья говорит, что существуют приложения и устройства для осознанных снов, которые звуком или вибрацией напоминают
+    спящему проверить реальность во сне.
+  type: observation
+  polarity: null
+  scope_en: General statement; no device, maker or evidence of effect named.
+  scope_ru: Общее утверждение; устройство, производитель и данные об эффекте не названы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: budanova-literature-implicit
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:23
+    quote: There are applications and devices designed to assist in achieving lucid dreams. They can use sound signals or
+      vibrations to remind you to check reality in your dream.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-patience
+  claim_en: The article says that achieving lucid dreaming may take time and patience, and that one should not be discouraged
+    if the result does not come right away; consistent practice and perseverance can help master the skill.
+  claim_ru: Статья говорит, что достижение осознанного сна может потребовать времени и терпения, не стоит унывать, если результат
+    не пришёл сразу; постоянная практика и упорство помогут овладеть навыком.
+  type: teaching
+  polarity: negative
+  scope_en: 'Self-limiting caveat: no guaranteed quick result. No data.'
+  scope_ru: 'Самоограничивающая оговорка: быстрый результат не гарантирован. Данных нет.'
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:25
+    quote: achieving lucid dreaming may take time and patience. Don't get discouraged if you don't achieve the desired result
+      right away.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the quoted caveat does not stand at the locator; the advice is normative.
+  falsifiable_by_ru: Запись ошибочна, если процитированной оговорки нет в указанном месте; совет нормативный.
+  alternatives_en:
+  - Some people may reach lucid dreams quickly, so patience is not always needed.
+  alternatives_ru:
+  - Некоторые могут достичь осознанных снов быстро, и терпение нужно не всем.
+  assumptions_en:
+  - Lucid dreaming is a skill that improves with continued practice.
+  assumptions_ru:
+  - Осознанные сны это навык, который растёт при продолжении практики.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-promo-arcanum
+  claim_en: The article recommends subscribing to the Arcanum12th channel and says that it has everything about lucid dreaming.
+  claim_ru: Статья рекомендует подписаться на канал Arcanum12th и говорит, что там есть всё про осознанные сновидения.
+  type: opinion
+  polarity: null
+  scope_en: Promotional statement by ASRP.media about an ASRP-affiliated channel; 'everything' is not verifiable.
+  scope_ru: Рекламное утверждение ASRP.media о канале, связанном с ASRP; «всё» непроверяемо.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: author
+  speaker: null
+  evidence:
+  - source: arcanum12th-channel
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:25
+    quote: we recommend subscribing to the Arcanum12th channel. They have everything about lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-six-vs-five
+  claim_en: The piece is titled as six life hacks, but its first and second sections are the same 'Reality check' section
+    repeated with slightly different wording, so only five distinct methods are given.
+  claim_ru: Материал назван «6 лайфхаков», но первый и второй разделы это один и тот же раздел «Проверка реальности», повторённый
+    с небольшими различиями формулировок, поэтому различных методов пять.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Compares the title in metadata.yaml ('6 Life Hacks') with the headings of content.en.md.
+  scope_ru: Сравнение заголовка из metadata.yaml («6 лайфхаков») с заголовками content.en.md.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:1
+    quote: Reality check.
+    relation: supports
+  - source: self
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:5
+    quote: Reality check.
+    relation: supports
+  - source: self
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/metadata.yaml:1
+    quote: Want to Control Your Dreams? Here are 6 Life Hacks for Achieving Lucid Dreaming!
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0604v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309

@@ -1,0 +1,41 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0601x
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas
+  sha256: null
+outputs:
+- path: knowledge/findings/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas.yaml
+  sha256: null
+counts:
+  findings_checked: 82
+  passed: 77
+  failed: 5
+  promoted_core: 12
+  sources_added: 1
+  links_removed: 0
+documents:
+- path: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas
+  findings_checked: 82
+  passed: 77
+  failed: 5
+  failed_ids:
+  - f-art-five-avenue-artists
+  - f-art-images-as-triggers
+  - f-art-asrp-exchange-trade-page
+  - f-art-inconsistency-platform-future-vs-available
+  - f-art-inconsistency-value-by-impact-vs-equal-estimate
+  promoted_core: 12
+  sources_added: 1
+  links_removed: 0
+  notes_en: 5 findings failed (1 inferred reason, 1 wrong type, 1 merged voices, 2 deduced inconsistencies); proven set on
+    passing own-text findings. 2 own-text findings that lean on a recorded source became study-text; asrp_ref of banchenko-algorithm
+    corrected to research-hub; one source added (Rarible tokens); the dream-market research link downgraded from disputed_by
+    to same_topic. 12 core findings promoted; 13th rests_on item (two-level analysis) left raw. The piece shows no experiment
+    or data; 'proven' means only that the document says it.
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,16 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0506
+date: '2026-12-09'
+corner: media-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+  sha256: null
+outputs:
+- path: knowledge/findings/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko.yaml
+  sha256: null
+counts:
+  findings: 108
+notes: Writer run; the model is not recorded in `origin`.

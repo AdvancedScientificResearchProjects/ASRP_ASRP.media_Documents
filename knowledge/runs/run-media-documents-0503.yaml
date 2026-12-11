@@ -1,0 +1,24 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0503
+date: '2026-12-09'
+corner: media-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective
+  sha256: null
+- path: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e
+  sha256: null
+- path: documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel
+  sha256: null
+outputs:
+- path: knowledge/findings/dreams-in-ancient-greek-philosophy-aristotles-perspective.yaml
+  sha256: null
+- path: knowledge/findings/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e.yaml
+  sha256: null
+- path: knowledge/findings/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel.yaml
+  sha256: null
+counts:
+  findings: 96
+notes: Writer run; the model is not recorded in `origin`.

@@ -1,0 +1,71 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0604v
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla
+  sha256: null
+- path: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming
+  sha256: null
+- path: documents/you-have-match
+  sha256: null
+outputs:
+- path: knowledge/findings/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla.yaml
+  sha256: null
+- path: knowledge/findings/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming.yaml
+  sha256: null
+- path: knowledge/findings/you-have-match.yaml
+  sha256: null
+counts:
+  findings_checked: 114
+  passed: 109
+  failed: 5
+  promoted_core: 24
+  sources_added: 0
+  links_removed: 1
+documents:
+- path: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla
+  findings_checked: 35
+  passed: 34
+  failed: 1
+  failed_ids:
+  - f-erlacher-practice-frequency
+  promoted_core: 9
+  sources_added: 0
+  links_removed: 1
+  notes_en: '34 of 35 pass. f-erlacher-practice-frequency fails: ''from his own experience'' is not in the text, the quoted
+    words are a general rule. Second research link (judged-without-eeg) removed as not concerning the article; two internal
+    evidence lines downgraded to thematic. Nine core promoted; four causal/mechanism/prediction core findings got falsifiability,
+    alternatives and assumptions.'
+- path: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming
+  findings_checked: 11
+  passed: 11
+  failed: 0
+  failed_ids: []
+  promoted_core: 5
+  sources_added: 0
+  links_removed: 0
+  notes_en: All 11 findings pass; none changed claims. Locators moved from section headings to the text lines, source cited_in
+    fixed, metadata title added as evidence to the six-vs-five finding. Five core findings promoted; two core teachings carry
+    'none - normative' falsifiability.
+- path: documents/you-have-match
+  findings_checked: 68
+  passed: 64
+  failed: 4
+  failed_ids:
+  - f-match-perelman-example
+  - f-match-lucid-states-reproduction-contradiction
+  - f-match-sync-implies-transferable
+  - f-match-repeatability-stance
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 0
+  notes_en: '64 of 68 pass. Failed: perelman-example (enlightenment vs insight), lucid-states-reproduction-contradiction (hedge
+    dropped), sync-implies-transferable (two speakers merged), repeatability-stance (writer interpretation in claim). Two
+    research links downgraded to same_topic; one internal note corrected; bir-game-compatibility added to rests_on. Money
+    (2 million rubles) and patent mention recorded only as speaker statements.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

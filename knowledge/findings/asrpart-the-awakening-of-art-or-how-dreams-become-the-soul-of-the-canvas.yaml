@@ -1,0 +1,3546 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-art-reflection-inner-world
+  claim_en: The text says that art has always been a reflection of a person's inner world, thoughts, emotions and subconscious
+    impulses.
+  claim_ru: Текст говорит, что искусство всегда было отражением внутреннего мира человека, его мыслей, эмоций и подсознательных
+    импульсов.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:1
+    quote: Art has always been a reflection of the inner world of a person
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-artists-turn-transcendental
+  claim_en: The text says that contemporary artists and researchers turn to transcendental states (lucid dreams, hypnagogia,
+    meditation) for inspiration and for works that reflect deep inner experience.
+  claim_ru: Текст говорит, что современные художники и исследователи обращаются к трансцендентным состояниям (осознанные сны,
+    гипнагогия, медитация) за вдохновением и для работ, отражающих глубокий внутренний опыт.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:3
+    quote: Contemporary artists and researchers turn to transcendental states, such as lucid dreams, hypnagogia, and meditation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-works-admired-market
+  claim_en: The text says that such works are already becoming objects of admiration in the art market, where objective assessment
+    of their impact on the viewer is becoming as important as aesthetics.
+  claim_ru: Текст говорит, что такие работы уже становятся предметом восхищения на арт-рынке, где объективная оценка их воздействия
+    на зрителя становится так же важна, как эстетика.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:3
+    quote: These works are already becoming objects of admiration in the art market
+    relation: supports
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:3
+    quote: the objective assessment of their impact on the viewer becomes as important as aesthetics
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-neurointerface-capture-impact
+  claim_en: The text proposes that neurointerfaces and consciousness analysis make it possible to capture the power of a work's
+    impact and turn works into unique substrates of mental states.
+  claim_ru: Текст предполагает, что нейроинтерфейсы и анализ сознания позволяют зафиксировать силу воздействия произведения
+    и превратить произведения в уникальные субстраты ментальных состояний.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:5
+    quote: with the help of neurointerfaces and consciousness analysis, we can capture the power of the impact of works of
+      art
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-russian-gallery-first-mention
+  claim_en: 'The interviewer says that ASRP.art was first mentioned in Banshenko''s article ''Awakening of Art: Creativity
+    through Lucid Dreams and New Technologies'' in the magazine ''Russian Gallery XXI'', No. 6 of 2024, pages 67-69.'
+  claim_ru: 'Интервьюер говорит, что ASRP.art впервые упомянут в статье Баншенко «Пробуждение искусства: творчество через
+    осознанные сны и новые технологии» в журнале «Русская галерея XXI», № 6 за 2024 год, стр. 67-69.'
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: russkaya-galereya-xxi-2024-no6
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:11
+    quote: 'Awakening of Art: Creativity through Lucid Dreams and New Technologies” in the publication “Russian Gallery XXI”,
+      No. 6 of 2024 (pages 67-69)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-market-idea-in-air
+  claim_en: Banshenko says that the idea of a market for artworks born in transcendental, metacognitive or metaphysical states,
+    including lucid and non-lucid dreams, has been in the air for a long time.
+  claim_ru: Баншенко говорит, что идея рынка произведений, рождённых в трансцендентных, метакогнитивных или метафизических
+    состояниях, включая осознанные и неосознанные сны, давно витает в воздухе.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17
+    quote: The idea of forming a market for artworks born in transcendental, metacognitive, or even metaphysical states, including
+      dreams (both lucid and non-lucid), has been in the air for a long time.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-lucid-induction-accessible
+  claim_en: Banshenko says that lucid-dream induction technology has become accessible to the masses and that research in
+    the area is gaining momentum.
+  claim_ru: Баншенко говорит, что технология вызывания осознанных снов стала доступной массам, а исследования в этой области
+    набирают темп.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17
+    quote: Now the technology for inducing lucid dreams has become accessible to the masses, and research in this area is
+      gaining momentum
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-algorithm-leading-method
+  claim_en: Banshenko says that the leading method in lucid-dream research is Banshenko's (Banchenko) Algorithm, linked to
+    a wiki page; no study result is given.
+  claim_ru: Баншенко говорит, что ведущий метод в исследованиях осознанных снов это Алгоритм Баншенко (Банченко), со ссылкой
+    на вики-страницу; результатов исследования не приводится.
+  type: opinion
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: banchenko-algorithm
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17
+    quote: with the leading method in this field being
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-green-paints-lucid-dreams
+  claim_en: Banshenko says that the UK artist Dave Green creates paintings during lucid dreams and then paints them in reality.
+  claim_ru: Баншенко говорит, что британский художник Дэйв Грин создаёт картины во время осознанных снов, а затем пишет их
+    наяву.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: dave-green-site
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17
+    quote: creates paintings during lucid dreams and then paints them in reality.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-green-works-in-demand
+  claim_en: Banshenko says that such works are in unprecedented demand, have a high value and have already gained popularity
+    in the art market; no sales, prices or sources are given.
+  claim_ru: Баншенко говорит, что такие работы пользуются небывалым спросом, высоко ценятся и уже стали популярны на арт-рынке;
+    продаж, цен и источников не приводится.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17
+    quote: Such works are in unprecedented demand and have a high value.
+    relation: supports
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17
+    quote: His works have already gained popularity in the art market
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-method-spreads-other-fields
+  claim_en: Banshenko says that the dream-inspiration method applies not only to painting but also to music, engineering and
+    various fields of science and art.
+  claim_ru: Баншенко говорит, что метод вдохновения из снов применим не только в живописи, но и в музыке, инженерии и разных
+    областях науки и искусства.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17
+    quote: Moreover, this applies not only to painting but also to music, engineering, and various fields of science and art.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-marushkin-dream-realism
+  claim_en: Banshenko says that Oleg Marushkin's works, shown at the 'Petersburg Artist' exhibition, show an approach that
+    can be called 'dream realism'.
+  claim_ru: Баншенко говорит, что работы Олега Марушкина на выставке «Петербургский художник» демонстрируют подход, который
+    можно назвать «сновидческим реализмом».
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: marushkin-culturolog
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:19
+    quote: a unique approach to painting that can be characterized as "dream realism"
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-shatseva-dream-plots
+  claim_en: Banshenko says that the St Petersburg artist Tanya Shatseva also uses dreams in metaphysical plots.
+  claim_ru: Баншенко говорит, что петербургская художница Таня Шацева также использует сны в метафизических сюжетах.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: shatseva-illustrators
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:19
+    quote: also uses dreams in metaphysical plots.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-lack-objective-assessment
+  claim_en: Banshenko says that the directions he names lack a mechanism for objective assessment of the final work.
+  claim_ru: Баншенко говорит, что в названных им направлениях нет механизма объективной оценки итоговой работы.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:21
+    quote: these directions lack a mechanism for objective assessment of the final work
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-evaluation-subjective
+  claim_en: Banshenko says that until today the evaluation of artworks has been maximally subjective.
+  claim_ru: Баншенко говорит, что до сих пор оценка произведений искусства была максимально субъективной.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:21
+    quote: until today, the evaluation of works of art has been maximally subjective.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The interview does not say that art evaluation has been maximally subjective; or an objective evaluation
+    method is shown already in wide use.
+  falsifiable_by_ru: Интервью не говорит, что оценка искусства была максимально субъективной; либо показан широко применяемый
+    объективный метод оценки.
+  alternatives_en:
+  - Auction houses, appraisal and provenance methods already add objective elements to valuation.
+  alternatives_ru:
+  - Аукционы, экспертиза и провенанс уже вносят объективные элементы в оценку.
+  assumptions_en:
+  - '''Objective'' means measurable by instruments, as the speaker uses it.'
+  assumptions_ru:
+  - '''Объективно'' означает измеримо приборами, как это использует собеседник.'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-transfer-states-direction
+  claim_en: Banshenko says that besides the states of consciousness themselves, one of the group's main research directions
+    is the transfer of these states from one biological object with a nervous system to another.
+  claim_ru: Баншенко говорит, что помимо самих состояний сознания одно из главных направлений исследований группы это перенос
+    этих состояний от одного биологического объекта с нервной системой к другому.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:23
+    quote: is the transfer of these states from one biological object with a nervous system to another.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-sepahri-quantum-transfer
+  claim_en: Banshenko quotes the Iranian colleague Alireza Sepahri as describing the transfer as 'transfer from one quantum
+    consciousness to another'; the source of the quote is not given.
+  claim_ru: Баншенко цитирует иранского коллегу Алиреза Сепахри, описавшего перенос как «передачу от одного квантового сознания
+    к другому»; источник цитаты не указан.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepahri-statement
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:23
+    quote: transfer from one quantum consciousness to another
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-ancient-practices-teacher-student
+  claim_en: Banshenko says the group investigates ancient practices in which the transfer of consciousness from teacher to
+    student actually occurs; no practice, source or evidence is named.
+  claim_ru: Баншенко говорит, что группа изучает древние практики, в которых перенос сознания от учителя к ученику действительно
+    происходит; практика, источник и доказательства не названы.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mandala-tradition
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
+    quote: we investigate some ancient practices in which the transfer of consciousness from teacher to student actually occurs
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-physical-carrier-mental-object
+  claim_en: Banshenko says the group noted that the transfer sometimes has a physical carrier, a substrate or container to
+    which a mental object, with a state and sometimes a volumetric holographic image, is attached.
+  claim_ru: 'Баншенко говорит, что группа заметила: у переноса иногда есть физический носитель, субстрат или контейнер, к
+    которому прикреплён ментальный объект, несущий состояние и порой объёмный голографический образ.'
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mandala-tradition
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
+    quote: 'we noted that sometimes there is a physical carrier of the transfer: a certain substrate or container to which
+      a mental object is somehow attached'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-monk-mandala-volumetric-copy
+  claim_en: Banshenko says that a monk who contemplates a mandala for several years ends up with its image inside his consciousness
+    as a volumetric real copy, not just a picture.
+  claim_ru: Баншенко говорит, что монах, созерцающий мандалу несколько лет, получает её образ в сознании как объёмную реальную
+    копию, а не просто картинку.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mandala-tradition
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:27
+    quote: a monk contemplates a mandala for several years, and as a result, its image concentrates inside his consciousness
+      not just as a picture, but as a volumetric real copy
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-monk-sees-mental-object
+  claim_en: Banshenko says that at the next stage the monk begins to see a mental object attached to the mandala on a physical
+    carrier such as canvas or board, and that such an object can be dynamic.
+  claim_ru: Баншенко говорит, что на следующем этапе монах начинает видеть ментальный объект, прикреплённый к мандале на физическом
+    носителе (холст, доска), и что такой объект может быть динамичным.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mandala-tradition
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:29
+    quote: after this, the monk begins to see a mental object attached to this mandala
+    relation: supports
+  - source: mandala-tradition
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:29
+    quote: such an object can be dynamic.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-not-all-monks-reach
+  claim_en: Banshenko says that not all monks reach this level, and some perceive and transmit mental objects only as sensations
+    or emotions, that is, as more generalised states.
+  claim_ru: Баншенко говорит, что не все монахи достигают этого уровня, и некоторые воспринимают и передают ментальные объекты
+    лишь как ощущения или эмоции, то есть более обобщённые состояния.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mandala-tradition
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:31
+    quote: Not all monks reach such a level, so some mental objects are perceived and transmitted by them in the form of sensations
+      or emotions
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-kaplan-studies-tibetan-practices
+  claim_en: Banshenko says that a deep study of Tibetan practices is conducted by Prof. Alexander Ya. Kaplan, psychophysiologist
+    at Lomonosov Moscow State University; no work is cited.
+  claim_ru: Баншенко говорит, что глубокое изучение тибетских практик ведёт проф. Александр Яковлевич Каплан, психофизиолог
+    МГУ имени Ломоносова; конкретная работа не названа.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kaplan-tibetan-practices
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:31
+    quote: A deep study of Tibetan practices is conducted by
+    relation: supports
+  - source: kaplan-tibetan-practices
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:31
+    quote: psychophysiologist, Doctor of Biological Sciences, Professor of the Biological Faculty of Lomonosov Moscow State
+      University Alexander Yakovlevich Kaplan
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-technology-basis-transfer
+  claim_en: Banshenko says that the basis of the group's technology is the concept of transferring states of consciousness.
+  claim_ru: Баншенко говорит, что основа технологии группы это концепция переноса состояний сознания.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:33
+    quote: The basis of our technology is precisely the concept of such a transfer of states of consciousness
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The interview, in EN or RU, does not state that the group's technology rests on the transfer of states
+    of consciousness.
+  falsifiable_by_ru: В интервью (EN или RU) не сказано, что технология группы основана на переносе состояний сознания.
+  alternatives_en:
+  - The speaker uses 'transfer of states' as a marketing frame for conventional viewer-response measurement.
+  alternatives_ru:
+  - Преобладающая рамка 'переноса состояний' может быть маркетинговой для обычного измерения реакции зрителя.
+  assumptions_en:
+  - '''Transfer of states of consciousness'' means what the speaker says it means; the claim is about the stated concept,
+    not a demonstrated effect.'
+  assumptions_ru:
+  - '''Перенос состояний сознания'' означает то, что говорит собеседник; утверждение о заявленной концепции, а не о доказанном
+    эффекте.'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-transmitted-state-gives-value
+  claim_en: Banshenko says that if a work created in altered states affects the viewer and transmits, at least partly, the
+    state its creator wanted to embed, then it has great value.
+  claim_ru: Баншенко говорит, что если произведение, созданное в изменённых состояниях, воздействует на зрителя и передаёт
+    хотя бы частично состояние, которое хотел вложить автор, то оно имеет большую ценность.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:33
+    quote: somehow affects the viewer when contemplated and transmits, at least partially, the state that its creator wanted
+      to embed in it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A viewer-response test in which artworks made in altered states show no more transmission of the creator's
+    state than control artworks would falsify the hypothesis; the record is wrong only if the interview does not say it.
+  falsifiable_by_ru: Тест реакции зрителей, где работы из изменённых состояний не передают состояние автора лучше контрольных,
+    опроверг бы гипотезу; запись неверна, лишь если интервью этого не говорит.
+  alternatives_en:
+  - Value of an artwork follows fame, rarity or aesthetics, not any transmitted state.
+  alternatives_ru:
+  - Ценность работы определяется известностью, редкостью или эстетикой, а не переданным состоянием.
+  assumptions_en:
+  - A creator's state can be embedded in a work and be received, even partly, by a viewer; the state can be identified and
+    compared.
+  assumptions_ru:
+  - Состояние автора можно вложить в работу и частично воспринять зрителем; состояние можно выделить и сравнить.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-impact-strength-sets-value
+  claim_en: Banshenko says that the strength of this impact precisely determines the value of the work.
+  claim_ru: Баншенко говорит, что сила этого воздействия как раз и определяет ценность произведения.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:33
+    quote: the strength of this impact precisely determines the value of the work.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A pricing test where the measured impact strength fails to track the value that buyers or markets assign
+    would show the statement unsupported; the record is wrong only if the interview does not say it.
+  falsifiable_by_ru: Ценовой тест, где измеренная сила воздействия не соответствует ценности, которую дают покупатели или
+    рынок, показал бы утверждение неподкреплённым; запись неверна, лишь если интервью этого не говорит.
+  alternatives_en:
+  - Value is set by market demand, provenance and aesthetics rather than by measured impact.
+  alternatives_ru:
+  - Ценность задают спрос, происхождение и эстетика, а не измеренное воздействие.
+  assumptions_en:
+  - Impact strength can be measured on one scale and is comparable across works and viewers.
+  assumptions_ru:
+  - Силу воздействия можно измерить по одной шкале и сравнивать между работами и зрителями.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-neiry-portable-neurointerfaces
+  claim_en: Banshenko says that at this stage the group uses portable neurointerfaces of the company Neiry (sold in the American
+    market under the brand WaveRox).
+  claim_ru: Баншенко говорит, что на этом этапе группа использует портативные нейроинтерфейсы компании Neiry (на американском
+    рынке бренд WaveRox).
+  type: personal-account
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: neiry-neurointerfaces
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35
+    quote: at this stage of development, we use portable neurointerfaces
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-neurointerface-fixes-changes
+  claim_en: Banshenko says that the collaboration lets the group fix changes in brain rhythms during contemplation of a work
+    and assess the work objectively by the strength of its impact on consciousness; no data are shown.
+  claim_ru: Баншенко говорит, что сотрудничество позволяет фиксировать изменения ритмов мозга при созерцании произведения
+    и объективно оценивать его по силе воздействия на сознание; данных не показано.
+  type: method
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35
+    quote: to fix changes in the rhythms of the human brain during the contemplation of a particular work of art and objectively
+      assess it by the strength of its impact on human consciousness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The interview does not say that the group fixes changes in brain rhythms with the neurointerfaces; or
+    a check shows EEG changes during contemplation do not reflect impact on consciousness.
+  falsifiable_by_ru: Интервью не говорит, что группа фиксирует изменения ритмов мозга нейроинтерфейсами; либо проверка покажет,
+    что изменения ЭЭГ при созерцании не отражают воздействие на сознание.
+  alternatives_en:
+  - EEG changes reflect attention, fatigue or visual features of the image rather than impact on consciousness.
+  alternatives_ru:
+  - Изменения ЭЭГ отражают внимание, усталость или зрительные признаки картины, а не воздействие на сознание.
+  assumptions_en:
+  - Portable-EEG rhythm changes measure 'strength of impact on consciousness'; the device records what the speaker claims.
+  assumptions_ru:
+  - Изменения ритмов переносной ЭЭГ измеряют 'силу воздействия на сознание'; устройство записывает то, что заявляет собеседник.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-artwork-as-substrate
+  claim_en: Banshenko says that a work of art acts as a substrate, a carrier of the state, preserving it.
+  claim_ru: Баншенко говорит, что произведение искусства выступает субстратом, носителем состояния, сохраняя его.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:37
+    quote: the work of art acts as a substrate, a carrier of the state, preserving it.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A test where viewers of an original and of a reproduction receive the creator's state equally would falsify
+    the claim that the work preserves the state; the record is wrong only if the interview does not say it.
+  falsifiable_by_ru: Тест, где зрители оригинала и репродукции получают состояние автора одинаково, опроверг бы утверждение,
+    что работа сохраняет состояние; запись неверна, лишь если интервью этого не говорит.
+  alternatives_en:
+  - The impression of an original comes from its aura and context, not from a stored state.
+  alternatives_ru:
+  - Впечатление от оригинала определяется аурой и контекстом, а не сохранённым состоянием.
+  assumptions_en:
+  - A physical object can carry and keep a state of consciousness in a form a viewer can receive.
+  assumptions_ru:
+  - Физический объект может нести и хранить состояние сознания в виде, доступном зрителю.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-mona-lisa-original-differs
+  claim_en: Banshenko says it is known that the original Mona Lisa gives a different impression than its reproductions because
+    it conveys the state of the artist; no source is given.
+  claim_ru: 'Баншенко говорит, что известно: оригинал «Моны Лизы» производит иное впечатление, чем репродукции, поскольку
+    передаёт состояние художника; источник не указан.'
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: art-literature-implicit
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:37
+    quote: produces a completely different impression than his reproductions, as it is he who manages to convey the state
+      of the artist.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-neiry-partners-caption
+  claim_en: The caption says that ASRP is among the partners of Neiry, together with other leaders in science and technology;
+    the image it describes is not shown in the text.
+  claim_ru: Подпись говорит, что ASRP входит в число партнёров Neiry вместе с другими лидерами науки и технологий; изображение,
+    которое она описывает, в тексте не показано.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:39
+    quote: Partners of Neiry, among which are ASRP and other world leaders in science and technology.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-trademark-94456
+  claim_en: The caption says the ASRP logo is an officially registered trademark, certificate No. 94456, issued by the Kazakhstan
+    National Institute of Intellectual Property on 30.09.2024.
+  claim_ru: Подпись говорит, что логотип ASRP это официально зарегистрированный товарный знак, свидетельство № 94456, выдано
+    Национальным институтом интеллектуальной собственности Казахстана 30.09.2024.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-trademark-94456
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:43
+    quote: is an officially registered trademark, certificate No. 94456, issued by the RGP 'National Institute of Intellectual
+      Property' of the Ministry of Justice of the Republic of Kazakhstan, 30.09.2024
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-patent-application-327274
+  claim_en: Banshenko says that a patent application titled 'System for evaluating works of art through neurophysiological
+    analysis of states of consciousness and biometric data as a mechanism for transmitting states through art' was filed in
+    Kazakhstan, registered under number 327274 from 18.11.2024; an application is not a granted patent.
+  claim_ru: Баншенко говорит, что в Казахстане подана заявка «Система оценки произведений искусства через нейрофизиологический
+    анализ состояний сознания и биометрических данных как механизм передачи состояний через искусство», зарегистрированная
+    под номером 327274 от 18.11.2024; заявка не является выданным патентом.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-patent-application-327274
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53
+    quote: registered under number 327274 from 18.11.2024
+    relation: supports
+  - source: kz-patent-application-327274
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53
+    quote: a patent application has already been submitted to
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-large-study-preparing
+  claim_en: Banshenko says that the group is currently preparing a large-scale study in this area, which means no such study
+    is reported in the piece.
+  claim_ru: Баншенко говорит, что группа сейчас готовит крупное исследование в этой области, то есть такое исследование в
+    материале не приводится.
+  type: personal-account
+  polarity: negative
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53
+    quote: Currently, we are preparing for a large-scale study in this area
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The interview does not say a large-scale study is being prepared; or the study is shown to be already
+    completed and published.
+  falsifiable_by_ru: Интервью не говорит о готовящемся крупном исследовании; либо показано, что оно уже завершено и опубликовано.
+  alternatives_en:
+  - The 'study' is a plan or a commercial pilot, not a research study.
+  alternatives_ru:
+  - '''Исследование'' может быть планом или коммерческим пилотом, а не научным исследованием.'
+  assumptions_en:
+  - The statement describes plans at the interview date; it is no result.
+  assumptions_ru:
+  - Утверждение описывает планы на дату интервью; это не результат.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-five-avenue-artists
+  claim_en: Banshenko says that 5th Avenue in Playa del Carmen, Mexico, is a place where many world-class artists live and
+    work; this is why it was chosen for the first study plan.
+  claim_ru: Баншенко говорит, что «5-я авеню» в Плая-дель-Кармен (Мексика) место, где живёт и работает много художников мирового
+    уровня; поэтому оно выбрано для первого плана исследования.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:55
+    quote: It is here that a large number of world-class artists live and work.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that 5th Avenue was chosen for the first study plan because many world-class artists live there.
+      The text's stated criterion is a place where the maximum number of people who own visual art are present; the quote
+      only says artists live and work there. The reason is inferred, not stated.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-first-plan-pgs-eeg-gallery
+  claim_en: Banshenko says that the first plan was to record the artist's polysomnography and the painting process in a neurointerface,
+    then show the painting in a gallery where visitors contemplate it in an EEG neurointerface while their state changes are
+    recorded.
+  claim_ru: Баншенко говорит, что первый план состоял в записи полисомнографии художника и процесса создания картины в нейроинтерфейсе,
+    затем в показе картины в галерее, где посетители созерцают её в ЭЭГ-нейроинтерфейсе, а изменения их состояния записываются.
+  type: method
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:57
+    quote: Our plans were to record the polysomnography of the artist, then the process of creating a painting in the neurointerface
+      as he paints it.
+    relation: supports
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:57
+    quote: offer visitors to contemplate it in the neurointerface with EEG functions, simultaneously recording changes in
+      their state.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-concept-implementation-stage
+  claim_en: Banshenko says that the gallery concept is currently in the implementation stage; no results are given.
+  claim_ru: Баншенко говорит, что концепция с галереей сейчас на стадии реализации; результатов не приводится.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:59
+    quote: This concept is currently in the implementation stage.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-search-dreamer-painter
+  claim_en: Banshenko says that the group went another way and looked for a person with extraordinary painting talent and
+    vivid lucid dreams who can reproduce their plots on canvas.
+  claim_ru: Баншенко говорит, что группа пошла другим путём и искала человека с незаурядным талантом художника и яркими осознанными
+    снами, способного воспроизводить их сюжеты на холсте.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:61
+    quote: we started looking for a person who possesses extraordinary talents in painting and has vivid lucid dreams, as
+      well as the ability to reproduce their plots on canvas
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-preprint-gms-gfs-banchenko-market
+  claim_en: Banshenko says that a preprint titled 'Technological transformations, formation of GMS (Global Mental System)
+    and GFS (Global Forecasting System) ... Banchenko-Market' is posted on ResearchGate and that Ovsyannikova is a co-author.
+  claim_ru: Баншенко говорит, что препринт «Технологические преобразования, формирование GMS (Global Mental System) и GFS
+    (Global Forecasting System) ... Banchenko-Market» размещён на ResearchGate и что Овсянникова его соавтор.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gms-gfs-preprint-researchgate
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:63
+    quote: Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System)
+    relation: supports
+  - source: gms-gfs-preprint-researchgate
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:63
+    quote: posted on the resource
+    relation: supports
+  - source: gms-gfs-preprint-researchgate
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:63
+    quote: is a co-author of this article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-preprint-content-objectification
+  claim_en: Banshenko says that Ovsyannikova's part of the preprint analyses crypto and blockchain market capitalisation and
+    describes technology for objectifying and evaluating dreams through neurointerfaces.
+  claim_ru: Баншенко говорит, что часть препринта, написанная Овсянниковой, анализирует капитализацию крипто- и блокчейн-рынка
+    и описывает технологию объективации и оценки снов через нейроинтерфейсы.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gms-gfs-preprint-researchgate
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:63
+    quote: describing the technology of objectification and evaluation of dreams through neurointerfaces
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-preprint-under-review
+  claim_en: Banshenko says that the article is currently under review in one of the scientific journals; no journal is named.
+  claim_ru: Баншенко говорит, что статья сейчас рецензируется в одном из научных журналов; журнал не назван.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: gms-gfs-preprint-researchgate
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:63
+    quote: currently the article is under review in one of the scientific journals
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-first-subject-three-paintings
+  claim_en: Banshenko says that Ovsyannikova became the first subject of ASRP.art and created three paintings that reproduced
+    both what she saw in the dream and the state of consciousness that stayed in memory; no measurement of the state is shown.
+  claim_ru: Баншенко говорит, что Овсянникова стала первой испытуемой ASRP.art и создала три картины, воспроизводящие и увиденное
+    во сне, и состояние сознания, оставшееся в памяти; измерения состояния не показано.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:65
+    quote: she created three paintings that reproduced not only what she saw in her dream but also the state of consciousness
+      that remained in memory during the process itself
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The interview does not say that Ovsyannikova was the first subject and created three paintings; or the
+    paintings are shown not to exist.
+  falsifiable_by_ru: Интервью не говорит, что Овсянникова была первым субъектом и создала три картины; либо показано, что
+    картин нет.
+  alternatives_en:
+  - The paintings reproduce dream imagery only; the 'state of consciousness' is the painter's later description.
+  alternatives_ru:
+  - Картины воспроизводят лишь образы сна; 'состояние сознания' позднее описание самой художницы.
+  assumptions_en:
+  - The speaker's account of the paintings and of the remembered state is accurate; no measurement backs it.
+  assumptions_ru:
+  - Рассказ говорящего о картинах и запомненном состоянии точен; измерений за ним нет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-asrp-art-page-description
+  claim_en: The tooltip describes ASRP.art as a project whose main idea is that dreams are a deep source of inspiration that
+    can become the 'soul of the canvas', combining neuroscience, psychology and art.
+  claim_ru: Всплывающая подсказка описывает ASRP.art как проект, главная идея которого в том, что сны это глубокий источник
+    вдохновения, способный стать «душой холста», на стыке нейронауки, психологии и искусства.
+  type: definition
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-art-project-page
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:65
+    quote: The main idea of ASRP.art is that dreams are not just fleeting images but a deep source of inspiration
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-perception-alters-state
+  claim_en: Ovsyannikova says that when a person interacts with an artwork the brain responds to visual stimuli, triggering
+    associations and emotions that can alter the state of consciousness.
+  claim_ru: Овсянникова говорит, что при взаимодействии человека с произведением мозг реагирует на зрительные стимулы, вызывая
+    ассоциации и эмоции, способные изменить состояние сознания.
+  type: mechanism
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: gamers-brain-sync-study
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:73
+    quote: When a person interacts with a work of art, their brain responds to visual stimuli, triggering associations and
+      emotions that can alter the state of consciousness
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-gamers-brain-rhythms-sync
+  claim_en: Ovsyannikova says that research on gamers at a computer game championship showed that team members' brain rhythms
+    synchronised so that they acted as a single organism, uniting their states through visual images; the study is linked
+    but not described.
+  claim_ru: Овсянникова говорит, что исследование игроков на чемпионате по компьютерным играм показало, что ритмы мозга членов
+    команды синхронизировались так, что они действовали как единый организм, объединяя состояния через зрительные образы;
+    исследование дано ссылкой, но не описано.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gamers-brain-sync-study
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:73
+    quote: which showed that the brain rhythms of team members synchronized in such a way that they acted as a single organism,
+      uniting their states through visual images.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-images-as-triggers
+  claim_en: Ovsyannikova says that in her works she creates images and compositions that act as triggers opening access to
+    inner experiences, suppressed memories or trance states.
+  claim_ru: Овсянникова говорит, что в своих работах создаёт образы и композиции, действующие как триггеры, открывающие доступ
+    к внутреннему опыту, подавленным воспоминаниям или трансовым состояниям.
+  type: teaching
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:73
+    quote: I strive to create images and compositions that act as triggers - opening access to inner experiences, suppressed
+      memories, or trance states.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Wrong type: ''I strive to create images ... that act as triggers'' is the artist''s own aim and practice (personal
+      account), not a practice taught to others (teaching).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-record-viewer-brain-activity
+  claim_en: Ovsyannikova says that she records viewers' brain activity to analyse their emotional and cognitive reactions
+    to her works; no data are shown.
+  claim_ru: Овсянникова говорит, что записывает мозговую активность зрителей, чтобы анализировать их эмоциональные и когнитивные
+    реакции на её работы; данных не показано.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:75
+    quote: We record the brain activity of viewers to analyze their emotional and cognitive reactions to my works.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-closed-loop-amplifies
+  claim_en: Ovsyannikova says that artwork and viewer form a closed loop in which the artwork influences the viewer, the viewer's
+    reactions influence the artwork, and this amplifies the effect.
+  claim_ru: 'Овсянникова говорит, что произведение и зритель образуют замкнутый контур: произведение влияет на зрителя, реакции
+    зрителя влияют на произведение, и это усиливает эффект.'
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:75
+    quote: 'This creates a kind of closed loop: the artwork influences the viewer, the viewer influences the artwork through
+      their reactions, and this, in turn, amplifies the effect of impact.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-entanglement-analogy-state
+  claim_en: Ovsyannikova says that the process resembles quantum entanglement, with an invisible connection between author
+    and viewer through which information and the state of consciousness itself are transmitted.
+  claim_ru: 'Овсянникова говорит, что процесс напоминает квантовую запутанность: между автором и зрителем возникает невидимая
+    связь, по которой передаётся информация и само состояние сознания.'
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:75
+    quote: 'This process resembles the effect of quantum entanglement: an invisible connection is formed between the author
+      and the viewer, through which not only information is transmitted, but also the very state of consciousness.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A viewer-creator study finding no association beyond content and expectancy factors would falsify the
+    claim of a transmitted state; the quantum-entanglement wording is an analogy with no stated test.
+  falsifiable_by_ru: Исследование автор-зритель, не находящее связи сверх содержания и ожиданий, опровергло бы утверждение
+    о передаче состояния; формулировка про квантовую запутанность это аналогия без заявленного теста.
+  alternatives_en:
+  - Any resemblance of viewer and creator responses is explained by the shared image and by expectation.
+  alternatives_ru:
+  - Сходство реакций зрителя и автора объясняется общим изображением и ожиданиями.
+  assumptions_en:
+  - '''Quantum entanglement'' is used literally or as a close analogy; a state of consciousness can travel along such a link.'
+  assumptions_ru:
+  - '''Квантовая запутанность'' используется буквально или как близкая аналогия; состояние сознания может передаваться по
+    такой связи.'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-quantum-nature-of-mind
+  claim_en: Ovsyannikova says that the border between sleep and reality is where the quantum nature of the mind manifests
+    most clearly and the observer and the observed blur.
+  claim_ru: Овсянникова говорит, что на границе сна и реальности квантовая природа разума проявляется ярче всего, а граница
+    между наблюдателем и наблюдаемым стирается.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:77
+    quote: These are spaces where the quantum nature of the mind manifests most clearly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-bearer-brain-quantum-processor
+  claim_en: In her description of 'Bearer of Souls', Ovsyannikova states the hypothesis that the brain is not just a carrier
+    of consciousness but its conductor, a quantum processor connected to larger cosmic cycles.
+  claim_ru: В описании «Bearer of Souls» Овсянникова формулирует гипотезу, что мозг не просто носитель сознания, а его проводник,
+    квантовый процессор, связанный с более крупными космическими циклами.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:81
+    quote: This allegory reveals the hypothesis that the human brain is not just a carrier of consciousness, but rather its
+      conductor, a quantum processor connected to larger cosmic cycles.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-bearer-state-compassion
+  claim_en: Ovsyannikova describes the state of consciousness transmitted by 'Bearer of Souls' as boundless, overwhelming
+    compassion in a dream; it was not measured.
+  claim_ru: Овсянникова описывает состояние сознания, передаваемое «Bearer of Souls», как безграничное, всепоглощающее сострадание
+    во сне; оно не измерялось.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:87
+    quote: This dream is permeated with a sense of boundless and overwhelming compassion.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-crowd-wave-function-metaphor
+  claim_en: 'Ovsyannikova interprets ''The Crowd'' with quantum vocabulary: collective consciousness as a superposition and
+    the end of the painting as the collapse of the wave function of collective emptiness.'
+  claim_ru: 'Овсянникова трактует «The Crowd» квантовым языком: коллективное сознание как суперпозиция, а финал картины как
+    коллапс волновой функции коллективной пустоты.'
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:93
+    quote: the moment when the wave function of collective emptiness collapses
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-crowd-state-toxic-field
+  claim_en: Ovsyannikova describes the state transmitted by 'The Crowd' as being part of a shapeless unified field, then alienation
+    and a painful freedom; it was not measured.
+  claim_ru: Овсянникова описывает состояние, передаваемое «The Crowd», как ощущение части бесформенного единого поля, затем
+    отчуждения и мучительной свободы; оно не измерялось.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:99
+    quote: In this dream, I felt like a part of a shapeless, yet unified field
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-watcher-direct-state-transfer
+  claim_en: Ovsyannikova says that the robot of 'The Watcher' transmits thought forms through the iris, which reveals the
+    possibility of transferring informational states directly, without intermediaries.
+  claim_ru: Овсянникова говорит, что робот на «The Watcher» передаёт мысле-формы через радужку, что раскрывает возможность
+    прямой передачи информационных состояний без посредников.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:105
+    quote: Its ability to transmit thought forms through changes in the iris reveals  the possibility of transferring informational
+      states directly, without intermediaries.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-watcher-state-curiosity
+  claim_en: Ovsyannikova describes the state transmitted by 'The Watcher' as insatiable desire to uncover how biology and
+    technology interact; it was not measured.
+  claim_ru: Овсянникова описывает состояние, передаваемое «The Watcher», как неутолимое желание раскрыть тайны взаимодействия
+    биологии и технологии; оно не измерялось.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:111
+    quote: The whole dream was a feeling of insatiable desire to uncover the mysteries of the interaction between biology
+      and technology
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-conduits-of-infinite
+  claim_en: Ovsyannikova says that her art aims to be a transcendent experience awakening the awareness that people are conduits
+    of the infinite, observers able to create new realities.
+  claim_ru: 'Овсянникова говорит, что её искусство стремится быть трансцендентным опытом, пробуждающим осознание: люди проводники
+    бесконечного, наблюдатели, способные создавать новые реальности.'
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:113
+    quote: we do not just exist, we are conduits of the infinite, observers capable of creating new realities through understanding
+      and interaction.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-no-nft-project-objective-value
+  claim_en: Banshenko says that he knows of many successful NFT trading projects but none with objective value assessment,
+    where the price is typically set subjectively.
+  claim_ru: Баншенко говорит, что знает много успешных проектов торговли NFT, но ни одного с объективной оценкой стоимости,
+    цена обычно назначается субъективно.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:123
+    quote: We know of many successful projects for trading and exchanging non-fungible tokens, but none with objective value
+      assessment.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-price-by-impact-on-consciousness
+  claim_en: Banshenko says that the platform will check the impact strength of a work on the consciousness of a biological
+    entity with a higher nervous system and set the price from it, with aesthetic qualities counted but transfer of state
+    as the key.
+  claim_ru: Баншенко говорит, что платформа будет проверять силу воздействия произведения на сознание биологического существа
+    с высшей нервной системой и по ней назначать цену; эстетические качества учитываются, но ключевое перенос состояния.
+  type: method
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:123
+    quote: the impact strength of the work on the consciousness of a biological entity with a higher nervous system is checked,
+      based on this, the price is set
+    relation: supports
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:123
+    quote: but the key will be the transfer of state.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The interview does not describe a pricing plan based on impact strength; or the platform, once built,
+    prices works without any impact measurement.
+  falsifiable_by_ru: Интервью не описывает ценообразование по силе воздействия; либо построенная платформа назначает цену
+    без измерения воздействия.
+  alternatives_en:
+  - Prices on the platform follow listings and demand like other NFT markets.
+  alternatives_ru:
+  - Цены на платформе определяются предложением и спросом, как на других NFT-рынках.
+  assumptions_en:
+  - The platform will be built and the impact on a 'biological entity with a higher nervous system' can be checked.
+  assumptions_ru:
+  - Платформа будет построена, а воздействие на 'биологическую сущность с высшей нервной системой' можно проверить.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-anyone-can-evaluate-and-sell
+  claim_en: Banshenko says that any artist, composer or other creative person will be able to objectively evaluate their work
+    on the platform and sell it safely.
+  claim_ru: Баншенко говорит, что любой художник, композитор и другой творческий человек сможет объективно оценить своё произведение
+    на платформе и безопасно продать.
+  type: prediction
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:123
+    quote: Any artist, composer, and other creative person will be able to objectively evaluate their work on our platform
+      and sell it safely.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-not-anyone-can-sell
+  claim_en: 'Asked whether anyone can draw a picture from a dream, sell it and make a lot of money, Banshenko does not confirm
+    it: he says ''No, anyone won''t be able to'' and that the main thing is being in the right state of consciousness while
+    creating.'
+  claim_ru: 'На вопрос, может ли любой нарисовать картину из сна, продать и заработать много денег, Баншенко это не подтверждает:
+    он говорит «Нет, не любой» и что главное быть в нужном состоянии сознания при создании.'
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:131
+    quote: No, anyone won't be able to.
+    relation: supports
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:131
+    quote: The main thing is the ability to be in the right state of consciousness during the process of creating a work,
+      and to create exclusively from that state.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The interview does not contain the speaker's refusal to confirm that anyone can sell a dream painting,
+    or the speaker elsewhere in it confirms it.
+  falsifiable_by_ru: В интервью нет отказа подтвердить, что любой может продать картину из сна, либо собеседник где-то подтверждает
+    это.
+  alternatives_en:
+  - The refusal is a sales framing that protects the platform's selectivity.
+  alternatives_ru:
+  - Отказ это маркетинговая рамка, защищающая избирательность платформы.
+  assumptions_en:
+  - The record is of the speaker's stance only; none — normative.
+  assumptions_ru:
+  - Запись только о позиции собеседника; нет — нормативное.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-state-over-technical-skill
+  claim_en: Banshenko says that a few splashes can capture a state of consciousness while a symmetrical, photographic picture
+    can be empty.
+  claim_ru: Баншенко говорит, что в нескольких брызгах краски можно запечатлеть состояние сознания, а симметричная картина
+    фотографического качества может быть пустой.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:131
+    quote: You can make a few splashes, but at the same time you can capture in them a state of consciousness, or you can
+      draw a completely symmetrical picture of photographic quality, but empty.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-left-right-sided-technologies
+  claim_en: Banshenko says the group coined the terms left-sided and right-sided technologies, by which hemisphere dominates
+    when working with a technology.
+  claim_ru: Баншенко говорит, что группа придумала термины левосторонние и правосторонние технологии по тому, какое полушарие
+    доминирует при работе с технологией.
+  type: definition
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:131
+    quote: We even came up with special terms - left-sided and right-sided technologies, analogous to which hemisphere dominates
+      when working with a particular technology.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-dreams-forgotten-observation
+  claim_en: Banshenko says that dreams are forgotten after waking and only some visions are remembered for years.
+  claim_ru: Баншенко говорит, что сны забываются после пробуждения и лишь некоторые видения помнятся годами.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:133
+    quote: Only some visions are remembered for years.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-recall-depends-hemisphere-connectivity
+  claim_en: Banshenko says that the ability to recall altered-state experience depends directly on the degree of connectivity
+    and depth between the left and right hemispheres; no data or source is given.
+  claim_ru: Баншенко говорит, что способность вспоминать опыт изменённых состояний прямо зависит от степени связности и глубины
+    между левым и правым полушариями; данных и источника нет.
+  type: causal
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:133
+    quote: The ability to recall the experience of altered states of consciousness directly depends on the degree of connectivity
+      and depth between the left and right hemispheres.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-vascular-supply-studied
+  claim_en: Banshenko says the group studied the brain's vascular supply in different altered states in detail and on that
+    basis developed techniques; no study or data is cited.
+  claim_ru: Баншенко говорит, что группа подробно изучила сосудистое снабжение мозга в разных изменённых состояниях и на этой
+    основе разработала техники; исследование и данные не названы.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:133
+    quote: We have studied the vascular supply system of the brain in different altered states of consciousness in detail
+      and based on this developed various techniques
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-techniques-reproduce-dream
+  claim_en: Banshenko says these techniques allow effectively reproducing a dream in consciousness and maintaining the needed
+    state for a long time; no results are shown.
+  claim_ru: Баншенко говорит, что эти техники позволяют эффективно воспроизводить сон в сознании и долго удерживать нужное
+    состояние; результатов не показано.
+  type: causal
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:133
+    quote: that allow effectively reproducing a dream in consciousness, maintaining the necessary state for a sufficiently
+      long time.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-ordinary-person-cannot
+  claim_en: Banshenko says that an ordinary person without proper training will not be able to do this, except for a few outstanding
+    individuals.
+  claim_ru: Баншенко говорит, что обычный человек без подготовки этого не сможет, кроме отдельных выдающихся людей.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:135
+    quote: An ordinary person without proper training won't be able to do this, except for some outstanding individuals I
+      mentioned above.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-methodology-formalized-course
+  claim_en: Banshenko says that the group developed a methodology and formalised it into a separate course on lucid dreams.
+  claim_ru: Баншенко говорит, что группа разработала методологию и оформила её в отдельный курс по осознанным снам.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: arcanum-lucid-course
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:135
+    quote: we have developed a whole methodology and formalized it into a separate course
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-course-develops-skill
+  claim_en: Banshenko says the course will help develop the skill of working in the right state of consciousness; no outcome
+    data are shown.
+  claim_ru: Баншенко говорит, что курс поможет развить умение работать в нужном состоянии сознания; данных об исходах не показано.
+  type: prediction
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: arcanum-lucid-course
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:135
+    quote: that will help develop such a skill.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-portable-eeg-started
+  claim_en: Banshenko says that the group has started using portable EEG devices and neurointerfaces for training the skill.
+  claim_ru: Баншенко говорит, что группа начала использовать портативные ЭЭГ-устройства и нейроинтерфейсы для тренировки этого
+    умения.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: banshenko-interview-2024
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:135
+    quote: we have started using portable EEG devices and neurointerfaces for these purposes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-biometrics-key-metrics
+  claim_en: Ovsyannikova says that biometric data from portable EEG devices and neurointerfaces are the key metrics for analysing
+    the cognitive and emotional influence of artworks on the viewer.
+  claim_ru: Овсянникова говорит, что биометрические данные портативных ЭЭГ-устройств и нейроинтерфейсов служат ключевыми метриками
+    анализа когнитивного и эмоционального влияния произведений на зрителя.
+  type: method
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:141
+    quote: Biometric data obtained using portable EEG devices and neurointerfaces become key metrics for analyzing the cognitive
+      and emotional influence of works of art on the viewer's consciousness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-beyond-subjective-pricing
+  claim_en: Ovsyannikova says the approach lets the platform go beyond subjective pricing toward a structured picture of perception
+    based on scientific data.
+  claim_ru: Овсянникова говорит, что подход позволяет платформе выйти за рамки субъективного ценообразования к структурированной
+    картине восприятия на основе научных данных.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:141
+    quote: This approach allows us to go beyond subjective pricing and move towards forming a structured and interpretable
+      picture of perception based on scientific data.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-neiry-leader-claim
+  claim_en: Ovsyannikova says that local manufacturers such as NEIRY have already established themselves as leaders in the
+    neurotechnology segment; no basis is given.
+  claim_ru: Овсянникова говорит, что местные производители вроде NEIRY уже утвердились как лидеры сегмента нейротехнологий;
+    оснований не приводится.
+  type: opinion
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: neiry-neurointerfaces
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:143
+    quote: that have already established themselves as leaders in the neurotechnology segment.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-two-level-analysis
+  claim_en: 'Ovsyannikova says analysis has two levels: individual reactions of viewer or artist, and a collective level where
+    the platform aggregates many users'' data into a statistically significant assessment of the work''s cultural significance.'
+  claim_ru: 'Овсянникова говорит, что анализ имеет два уровня: индивидуальные реакции зрителя или художника и коллективный
+    уровень, где платформа агрегирует данные многих пользователей в статистически значимую оценку культурной значимости работы.'
+  type: method
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:145
+    quote: At the collective level, the platform aggregates data from many users, forming a statistically significant assessment
+      that reflects the collective perception and cultural significance of the work.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-digitize-states-into-tokens
+  claim_en: Ovsyannikova says that recording and analysing altered states during creation allows digitising the creative process
+    into unique tokens, 'imprints of consciousness', that become independent artifacts.
+  claim_ru: Овсянникова говорит, что запись и анализ изменённых состояний при творчестве позволяют оцифровать творческий процесс
+    в уникальные токены, «отпечатки сознания», становящиеся самостоятельными артефактами.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:147
+    quote: Recording and analyzing these states allows us to digitize the very process of creativity, creating unique tokens
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Tokens made from recorded altered-state data that carry no reproducible state information, or a recording
+    that cannot distinguish creator states, would falsify the hypothesis.
+  falsifiable_by_ru: Токены из записей изменённых состояний, не несущие воспроизводимой информации о состоянии, или запись,
+    не различающая состояния автора, опровергли бы гипотезу.
+  alternatives_en:
+  - A token holds only metadata and an EEG file, not an 'imprint of consciousness'.
+  alternatives_ru:
+  - Токен хранит лишь метаданные и файл ЭЭГ, а не 'отпечаток сознания'.
+  assumptions_en:
+  - Altered states can be recorded and digitised; the digital record stands for the state itself.
+  assumptions_ru:
+  - Изменённые состояния можно записать и оцифровать; цифровая запись соответствует самому состоянию.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-asrp-exchange-trade-page
+  claim_en: The tooltip describes ASRP.exchange as a digital platform for trading and exchanging unique states of consciousness,
+    and Ovsyannikova says such tokens are available for digital trade on it.
+  claim_ru: Подсказка описывает ASRP.exchange как цифровую платформу для торговли и обмена уникальными состояниями сознания,
+    а Овсянникова говорит, что такие токены доступны для торговли на ней.
+  type: observation
+  polarity: null
+  scope_en: A statement in a media interview that points to a named work, person or tradition; the source was not opened.
+  scope_ru: Высказывание в медиа-интервью со ссылкой на названную работу, человека или традицию; источник не открывался.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: asrp-exchange-page
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:147
+    quote: an innovative digital platform designed for trading and exchanging unique
+    relation: supports
+  - source: asrp-exchange-page
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:147
+    quote: objects of digital trade available on our specialized platform
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim merges two voices: the first quote is the editor''s tooltip description of ASRP.exchange, the second
+      is Ovsyannikova''s statement; voice speaker mis-attributes the tooltip. Her sentence also does not state that the platform
+      already operates.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-universal-software-architecture
+  claim_en: Ovsyannikova says the platform architecture is built on universal software that supports standard protocols for
+    neurointerfaces; no code, protocol list or product is shown.
+  claim_ru: Овсянникова говорит, что архитектура платформы построена на универсальном ПО, поддерживающем стандартные протоколы
+    нейроинтерфейсов; кода, списка протоколов и продукта не показано.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: ovsyannikova-interview-2024
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:149
+    quote: The technological architecture of the platform is built on universal software that supports standard protocols
+      for interaction with neurointerfaces.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501
+- id: f-art-inconsistency-platform-future-vs-available
+  claim_en: The piece describes the NFT platform in the future tense in Banshenko's answer ('will be deployed') and as an
+    existing venue in Ovsyannikova's ('available on our specialized platform').
+  claim_ru: Материал описывает NFT-платформу в будущем времени в ответе Баншенко («будет развёрнута») и как существующую площадку
+    в ответе Овсянниковой («доступны на нашей специализированной платформе»).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: One statement in a media interview; no data, sample or reference shown.
+  scope_ru: Одно высказывание в медиа-интервью; данных, выборки и ссылок не показано.
+  tier: raw
+  basis: own-text
+  voice: editor
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:121
+    quote: our own NFT platform and certification center for the evaluation of artworks will be deployed.
+    relation: supports
+  - source: self
+    locator: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:147
+    quote: objects of digital trade available on our specialized platform
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim equates Banshenko's 'own NFT platform and certification center' with Ovsyannikova's 'specialized platform
+      ASRP.exchange'; the text never says they are the same, and her sentence may describe the concept. The inconsistency
+      is inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501

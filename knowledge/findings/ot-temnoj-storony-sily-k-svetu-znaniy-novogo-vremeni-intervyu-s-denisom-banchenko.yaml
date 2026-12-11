@@ -1,0 +1,4469 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-dark-intro-creator
+  claim_en: The editorial introduction presents Denis Banshenko as the creator of the scientific journal ASRP.science, who
+    believes in the power of genuine science and is not afraid to explore forbidden topics.
+  claim_ru: Редакционное вступление представляет Дениса Баншенко как создателя научного журнала ASRP.science, который верит
+    в силу подлинной науки и не боится исследовать запретные темы.
+  type: observation
+  polarity: null
+  scope_en: Editorial framing in ASRP.media's own voice; no data.
+  scope_ru: Редакционная рамка голосом ASRP.media; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:3
+    quote: who believes in the power of genuine science and is not afraid to explore forbidden topics
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-intro-topics
+  claim_en: The introduction announces that the interview covers the influence of social networks on consciousness, why science
+    shies away from prehistoric high-tech civilizations, and expanded cognitive (extrasensory) abilities of humans.
+  claim_ru: Вступление объявляет, что интервью охватывает влияние соцсетей на сознание, почему наука избегает признавать доисторические
+    высокотехнологичные цивилизации и расширенные когнитивные (экстрасенсорные) способности человека.
+  type: observation
+  polarity: null
+  scope_en: Editorial framing; presents the premise that science 'shies away' from these topics.
+  scope_ru: Редакционная рамка; задаёт предпосылку, что наука «избегает» этих тем.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:5
+    quote: why science still shies away from acknowledging prehistoric high-tech civilizations and expanded cognitive (extrasensory)
+      abilities of humans
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-revolver-quote
+  claim_en: Banshenko says that the opening quote, that the only way to become smarter is to play against a smarter opponent,
+    is from the 2005 film 'Revolver' and is his favorite quote.
+  claim_ru: Баншенко говорит, что открывающая цитата о том, что стать умнее можно только играя против более умного противника,
+    взята из фильма «Револьвер» 2005 года и является его любимой.
+  type: observation
+  polarity: null
+  scope_en: Film named, no further reference; attribution of the line to the film stands on the speaker's word.
+  scope_ru: Фильм назван, других ссылок нет; приписывание фразы фильму держится на слове собеседника.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: revolver-2005-film
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:17
+    quote: This is a quote from the 2005 film 'Revolver' and my favorite quote.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-chess-origin-unproven
+  claim_en: Banshenko says that it is not proven that the quote relates to the publication of the chess theory from 1883.
+  claim_ru: Баншенко говорит, что не доказано, что цитата относится к изданию теории шахмат 1883 года.
+  type: observation
+  polarity: negative
+  scope_en: Self-limiting statement; the 1883 publication is not named.
+  scope_ru: Самоограничение; издание 1883 года не названо.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:17
+    quote: It is not proven that it relates to the publication of the chess theory from 1883.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-smarter-people
+  claim_en: Banshenko says that anyone who wants to change the world or become better has to interact with smarter people.
+  claim_ru: Баншенко говорит, что тот, кто хочет изменить мир или стать лучше, должен взаимодействовать с более умными людьми.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:17
+    quote: one has to engage in interactions, it is simply necessary, with smarter people.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-surround-himself
+  claim_en: Banshenko says that he always tries to surround himself with people who are much more successful, developed, wealthy
+    and talented than he is.
+  claim_ru: Баншенко говорит, что он всегда старается окружать себя людьми, которые намного успешнее, развитее, богаче и талантливее
+    него.
+  type: personal-account
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:19
+    quote: And I always try to surround myself with people who are much more successful than I am
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-ego-restraint
+  claim_en: Banshenko says that a person with excessively inflated self-esteem looks terrible and that maintaining an image
+    of one's own greatness takes energy that is then missing for joy, love and peace.
+  claim_ru: Баншенко говорит, что человек с чрезмерно раздутой самооценкой выглядит ужасно, а поддержание образа собственного
+    величия отнимает силы, которых потом не хватает на радость, любовь и покой.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:23
+    quote: a person with an excessively inflated self-esteem, whether deserved or not, looks terrible.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-learn-from-better
+  claim_en: Banshenko says that by surrounding himself with better people he learns from them every moment and that humble
+    pride lets him learn painlessly and take criticism adequately.
+  claim_ru: Баншенко говорит, что, окружая себя лучшими людьми, он учится у них каждый момент, а смиренная гордость позволяет
+    учиться безболезненно и адекватно воспринимать критику.
+  type: personal-account
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:25
+    quote: by surrounding myself with better people than myself, I learn from them every moment
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-darkside-definition
+  claim_en: Banshenko defines 'The Dark Side of the Force' as a collective image of all ideas, concepts and mental programs
+    based on the basest human desires, and calls it the smartest opponent of humanity as a species.
+  claim_ru: Баншенко определяет «тёмную сторону силы» как собирательный образ всех идей, концепций и ментальных программ,
+    основанных на низших человеческих желаниях, и называет её самым умным противником человечества как вида.
+  type: definition
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:27
+    quote: This is a collective image of all ideas, concepts, mental programs based on the basest human desires.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-scientists-promote-untrue
+  claim_en: Banshenko says that a so-called scientist, from fear of losing status, pension or position, or for quick profit,
+    can promote ideas he does not consider true and act as a sharp critic to suppress genuine knowledge.
+  claim_ru: Баншенко говорит, что так называемый учёный из страха потерять статус, пенсию или должность либо ради быстрой
+    прибыли может продвигать идеи, которые сам не считает истинными, и в роли острого критика подавлять подлинное знание.
+  type: opinion
+  polarity: null
+  scope_en: General statement; no case or data named.
+  scope_ru: Общее высказывание; случаев и данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:29
+    quote: can calmly popularize and promote ideas that he himself does not consider true
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-history-rewritten
+  claim_en: Banshenko says that history is often rewritten to suit political interests and that advanced scientific discoveries
+    are shelved so as not to threaten the privileged position of established elites.
+  claim_ru: Баншенко говорит, что историю часто переписывают в угоду политическим интересам, а передовые научные открытия
+    откладывают в стол, чтобы не угрожать привилегированному положению элит.
+  type: observation
+  polarity: null
+  scope_en: No example or source for either statement.
+  scope_ru: Ни примера, ни источника ни для одного из утверждений.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:31
+    quote: history is often rewritten to suit political interests
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:31
+    quote: Advanced scientific discoveries are shelved so as not to threaten the privileged position of established elites.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-journalists-pressured
+  claim_en: Banshenko says that journalists may not write about truly interesting topics under threat of dismissal or editors'
+    pressure, and that he and many independent researchers constantly face this.
+  claim_ru: Баншенко говорит, что журналисты могут не писать об действительно интересных темах под угрозой увольнения или
+    давления редакторов, и что он и многие независимые исследователи постоянно с этим сталкиваются.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:33
+    quote: Journalists may not write about truly interesting topics, under the threat of dismissal
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-own-media-system
+  claim_en: Banshenko says that his independent research group created its own media system to give a voice to everyone who
+    has something to say, not only to those close to the emperor.
+  claim_ru: Баншенко говорит, что его независимая исследовательская группа создала собственную медиасистему, чтобы дать голос
+    каждому, кому есть что сказать, а не только приближённым к императору.
+  type: observation
+  polarity: null
+  scope_en: Describes the group's own motive for ASRP.media, which publishes this interview.
+  scope_ru: Описывает мотив самой группы для ASRP.media, где опубликовано интервью.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:35
+    quote: created its own media system to give a voice to everyone who has something to say
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-power-concentrated
+  claim_en: Banshenko says that a community of truly smart people exists, that all power is still concentrated in their hands
+    because they are better organized and educated, and invites readers to win against the dark side together.
+  claim_ru: Баншенко говорит, что сообщество по-настоящему умных людей существует, что вся власть всё ещё сосредоточена в
+    их руках, поскольку они лучше организованы и образованы, и призывает вместе победить тёмную сторону силы.
+  type: opinion
+  polarity: null
+  scope_en: Statement is ambiguous about who 'they' are; recorded as spoken.
+  scope_ru: Неясно, кто такие «они»; записано как сказано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:37
+    quote: all power is still concentrated in their hands, they are better organized
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-shortvideo-calculated
+  claim_en: Banshenko says that short videos are not a coincidence but are based on serious scientific research, a pull-in
+    loop.
+  claim_ru: Баншенко говорит, что короткие видео не случайность, в их основе серьёзное научное исследование, петля вовлечения.
+  type: observation
+  polarity: null
+  scope_en: The link is printed; the work behind it was not opened.
+  scope_ru: Ссылка напечатана; работа по ней не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: arxiv-2302-03714
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:46
+    quote: Short videos are not a coincidence, this is a clearly calculated
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-15-45-seconds
+  claim_en: Banshenko says that 15 to 45 seconds is the ideal timing for a super-fast dopamine reward release in the brain,
+    with emotion, humor, intrigue, minimum effort and maximum addiction.
+  claim_ru: 'Баншенко говорит, что от 15 до 45 секунд идеальная длительность для сверхбыстрого выброса дофаминового вознаграждения
+    в мозге: эмоции, юмор, интрига, минимум усилий и максимум зависимости.'
+  type: causal
+  polarity: null
+  scope_en: Two links printed; neither opened, so whether they contain the 15-45 s figure is unchecked.
+  scope_ru: Напечатаны две ссылки; ни одна не открывалась, поэтому есть ли в них цифра 15-45 с, не проверено.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: arxiv-2302-03714
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:54
+    quote: From 15 to 45 seconds
+    relation: supports
+  - source: brown-tiktok-2021
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:54
+    quote: is the ideal timing for a super-fast dopamine reward release in the brain,
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-prospective-memory-40
+  claim_en: Banshenko says that short videos worsen prospective memory of intentions by about 40 percent compared with other
+    types of content.
+  claim_ru: Баншенко говорит, что короткие видео ухудшают проспективную память о намерениях примерно на 40 процентов по сравнению
+    с другими типами контента.
+  type: correlation
+  polarity: null
+  scope_en: Figure stated without a study, sample or link of its own (the nearest links stand before and after).
+  scope_ru: Цифра без собственного исследования, выборки или ссылки (ближайшие ссылки стоят до и после).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:54
+    quote: worsening prospective memory of intentions by ~40% compared to other types of content
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-focus-change-overload
+  claim_en: Banshenko says that the constant change of focus overloads the brain.
+  claim_ru: Баншенко говорит, что постоянная смена фокуса перегружает мозг.
+  type: mechanism
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: brown-tiktok-2021
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:54
+    quote: the constant change of focus overloads the brain.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-over-60-seconds
+  claim_en: Banshenko says that videos longer than 60 seconds involve critical thinking and engagement drops significantly.
+  claim_ru: Баншенко говорит, что видео длиннее 60 секунд включают критическое мышление и вовлечённость заметно падает.
+  type: observation
+  polarity: null
+  scope_en: No source named.
+  scope_ru: Источник не назван.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:56
+    quote: Videos longer than 60 seconds involve critical thinking, engagement drops significantly.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-compulsive-cycle
+  claim_en: Banshenko says that the continuous feed and likes create a flow state forming a cycle of compulsive behavior absolutely
+    analogous to gambling or drug addiction.
+  claim_ru: Баншенко говорит, что бесконечная лента и лайки создают состояние потока и формируют цикл компульсивного поведения,
+    абсолютно аналогичный азартным играм или наркотической зависимости.
+  type: mechanism
+  polarity: null
+  scope_en: The word 'absolutely' is the speaker's; the linked work was not opened.
+  scope_ru: Слово «абсолютно» принадлежит собеседнику; работа по ссылке не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: arxiv-2302-03714
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:58
+    quote: forming a 'cycle of compulsive behavior', absolutely analogous to gambling or drug addiction.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-attention-capture
+  claim_en: Banshenko says that short video is a technology for capturing, managing and directing human attention.
+  claim_ru: Баншенко говорит, что короткое видео это технология захвата, управления и направления человеческого внимания.
+  type: definition
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: guardian-social-media-gambling-2018
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:60
+    quote: a technology for capturing, managing, and directing human attention.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-dream-sync-memes
+  claim_en: Banshenko says that in the ASRP article on dream synchronization the group tries to use the scientific 'meme theory'
+    to synchronize brain rhythms among groups of people.
+  claim_ru: Баншенко говорит, что в статье ASRP о синхронизации сновидений группа пытается использовать научную «теорию мемов»
+    для синхронизации ритмов мозга у групп людей.
+  type: method
+  polarity: null
+  scope_en: States an aim; the article's own pilot (per the research hub) measured no brain signal.
+  scope_ru: Называет цель; собственный пилот статьи (по данным исследовательского хаба) не измерял сигналов мозга.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banchenko-dream-sync-article
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:63
+    quote: we try to use the scientific 'meme theory' to synchronize brain rhythms among groups of people
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-own-memes
+  claim_en: 'Banshenko says that the group does not take existing memes, which carry existing, usually unintellectual and
+    sometimes harmful constructs, but creates its own: jokes, short phrases and little-known works of art invented in closed
+    groups.'
+  claim_ru: 'Баншенко говорит, что группа не берёт существующие мемы, несущие готовые, обычно неинтеллектуальные и порой вредные
+    конструкции, а создаёт собственные: шутки, короткие фразы и малоизвестные произведения искусства, придуманные в закрытых
+    группах.'
+  type: method
+  polarity: null
+  scope_en: Method as described by the speaker; the article is ASRP's own.
+  scope_ru: Метод в описании собеседника; статья принадлежит ASRP.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banchenko-dream-sync-article
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:63
+    quote: we do not take the memes that exist
+    relation: supports
+  - source: banchenko-dream-sync-article
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:65
+    quote: In closed groups, we came up with our own jokes, our own short phrases, and took little-known works of art.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-existing-memes-harmful
+  claim_en: Banshenko says that existing memes are usually not very intellectual, not very useful, and sometimes harmful and
+    dangerous.
+  claim_ru: Баншенко говорит, что существующие мемы обычно не очень интеллектуальны, не очень полезны, а порой вредны и опасны.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:63
+    quote: they are usually not very intellectual, not very useful, and sometimes harmful and dangerous.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-counter-attention-sector
+  claim_en: Banshenko says that the purpose of the group's own memes is to counter the general sector of attention capture,
+    the so-called dark side.
+  claim_ru: Баншенко говорит, что собственные мемы группы нужны, чтобы противостоять общему сектору захвата внимания, так
+    называемой тёмной стороне.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:67
+    quote: To counter the general sector of attention capture, the so-called 'dark side'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-science-blocks-topics
+  claim_en: Banshenko says that managing attention is one of the tools with which official science blocks certain topics and
+    popularizes others, distorting people's worldview in favor of certain groups.
+  claim_ru: Баншенко говорит, что управление вниманием это один из инструментов, которым официальная наука блокирует одни
+    темы и популяризирует другие, искажая мировоззрение людей в пользу определённых групп.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:70
+    quote: official science blocks certain topics
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-alcohol-manipulation
+  claim_en: Banshenko says that manipulation of research has at different times allowed alcohol to be popularized and then
+    its dangers to be recognized again.
+  claim_ru: Баншенко говорит, что манипуляции исследованиями в разные времена позволяли популяризировать алкоголь, а затем
+    снова признавать его вред.
+  type: observation
+  polarity: null
+  scope_en: No study or period named.
+  scope_ru: Ни исследование, ни период не названы.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:72
+    quote: manipulation of research has allowed at different times to popularize alcohol, then return to understanding its
+      dangers.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-wine-radiation
+  claim_en: Banshenko says that tales and memes that 'wine removes radiation' let producers sell excess wine from large harvests
+    by exploiting fear of radioactive contamination.
+  claim_ru: Баншенко говорит, что байки и мемы о том, что «вино выводит радиацию», позволяли продавать излишки вина при больших
+    урожаях, играя на страхе радиоактивного заражения.
+  type: observation
+  polarity: null
+  scope_en: No source, date or country named.
+  scope_ru: Ни источник, ни дата, ни страна не названы.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:74
+    quote: Tales and memes about how 'wine removes radiation', which allowed to sell excess produced wine
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-civs-blocked-topic
+  claim_en: Banshenko says that official science blocks the topic of the existence and demise of several prehistoric high-tech
+    civilizations, which he states as a fact and reads as showing cyclicality of technological development and the doom of
+    our civilization.
+  claim_ru: Баншенко говорит, что официальная наука блокирует тему существования и гибели нескольких доисторических высокотехнологичных
+    цивилизаций, которую он называет фактом и читает как свидетельство цикличности технологического развития и обречённости
+    нашей цивилизации.
+  type: opinion
+  polarity: null
+  scope_en: Stated as fact; the support offered is in the next finding.
+  scope_ru: Сказано как факт; обоснование приводится в следующем утверждении.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:82
+    quote: the fact of the existence and demise of several prehistoric high-tech civilizations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-civs-could-have-existed
+  claim_en: Banshenko says that geophysical reports from the Laboratory of Alternative History (Dmitry Pavlov), the Keka Institute
+    of Space Research's work on technosignatures and the 2018 Silurian-hypothesis article by Schmidt and Frank confirm that
+    such civilizations could have existed and left preserved anomalies.
+  claim_ru: Баншенко говорит, что геофизические отчёты Лаборатории альтернативной истории (Дмитрий Павлов), работа Института
+    космических исследований «Кека» по технопризнакам и статья 2018 года о силурийской гипотезе Шмидта и Франка подтверждают,
+    что такие цивилизации могли существовать и оставили сохранившиеся аномалии.
+  type: review-statement
+  polarity: null
+  scope_en: Three works named without titles or links; none opened. The speaker says 'could have existed', a weaker claim
+    than the 'fact' of the previous finding.
+  scope_ru: Три работы названы без заглавий и ссылок; ни одна не открывалась. Собеседник говорит «могли существовать», это
+    слабее «факта» из предыдущего утверждения.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: pavlov-alt-history-reports
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:82
+    quote: geophysical reports from the Laboratory of Alternative History
+    relation: supports
+  - source: keka-technosignatures
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:82
+    quote: the work of the Keka Institute of Space Research on technosignatures
+    relation: supports
+  - source: schmidt-frank-silurian-2018
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:82
+    quote: the article on the Silurian hypothesis by Schmidt and Frank from 2018, confirm that these civilizations could have
+      existed deep in the past
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-cyclicality
+  claim_en: Banshenko says that even within the 'highly limited paradigm' of official science this gives scientific justification
+    for cyclicality rather than linearity of civilizational development, and that our technological model is vulnerable and
+    subject to existential collapse.
+  claim_ru: Баншенко говорит, что даже в «крайне ограниченной парадигме» официальной науки это научно обосновывает цикличность,
+    а не линейность развития цивилизаций, и что наша технологическая модель уязвима и подвержена экзистенциальному краху.
+  type: hypothesis
+  polarity: null
+  scope_en: Inference from the speaker's reading of the cited works.
+  scope_ru: Вывод из прочтения названных работ собеседником.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:84
+    quote: provides scientific justification for cyclicality, rather than linearity of civilizational development
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:84
+    quote: our technological model is vulnerable and subject to existential collapse
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-inouye-telescope
+  claim_en: Banshenko says that scientists of solar physics and the PUNCH mission are forced to stop using the Daniel K. Inouye
+    solar telescope in Hawaii.
+  claim_ru: Баншенко говорит, что учёные в области физики Солнца и миссии PUNCH вынуждены прекратить пользоваться солнечным
+    телескопом имени Дэниела К. Иноуэ на Гавайях.
+  type: observation
+  polarity: null
+  scope_en: No source or date.
+  scope_ru: Ни источника, ни даты.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:97
+    quote: forced to stop using the world's most powerful ground-based solar telescope
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-chandra-roman
+  claim_en: Banshenko says that funding for NASA's Chandra X-ray telescope is threatened with complete cessation and that
+    the fate of the Roman Space Telescope mission is in question.
+  claim_ru: Баншенко говорит, что финансированию рентгеновского телескопа NASA «Чандра» угрожает полное прекращение, а судьба
+    миссии телескопа «Нэнси Грейс Роман» под вопросом.
+  type: observation
+  polarity: null
+  scope_en: No source or date.
+  scope_ru: Ни источника, ни даты.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:99
+    quote: Funding for NASA's Chandra X-ray telescope is threatened with complete cessation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-paradigms-losing-power
+  claim_en: Banshenko says that these processes signify serious changes in global science in which outdated paradigms and
+    restrictions are losing their power, and that he does not think the USA will lose by them.
+  claim_ru: Баншенко говорит, что эти процессы означают серьёзные перемены в мировой науке, при которых устаревшие парадигмы
+    и ограничения теряют силу, и что США, по его мнению, от этого не проиграют.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:103
+    quote: outdated paradigms and restrictions are losing their power.
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:105
+    quote: I don't think this is related to the fact that the USA will lose
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The second half of the claim (he does not think the USA will lose) is the writer''s reading of an ambiguous sentence:
+      the text says only ''I don''t think this is related to the fact that the USA will lose'' and trails off (''on the contrary,
+      it seems to me that this is what is happening...'').'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-cosmodrome-biology
+  claim_en: Banshenko says that, while working at the cosmodrome, he noticed that society still lives by the biological laws
+    of the animal world, not the human one.
+  claim_ru: Баншенко говорит, что, работая на космодроме, он заметил, что общество всё ещё живёт по биологическим законам
+    животного мира, а не человеческого.
+  type: personal-account
+  polarity: null
+  scope_en: Which cosmodrome and when is not stated.
+  scope_ru: Какой космодром и когда, не сказано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:105
+    quote: while working at the cosmodrome, I noticed that society still continues to live by biological laws
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-social-lifts
+  claim_en: Banshenko says that those who took their place in the social environment do not let new ideas through, and that
+    young talented engineers could not break through because social lifts were sealed shut.
+  claim_ru: Баншенко говорит, что те, кто занял место в социальной среде, не пропускают новых идей, а молодые талантливые
+    инженеры не могли пробиться, поскольку социальные лифты были наглухо закрыты.
+  type: personal-account
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:109
+    quote: 'And young talented engineers could not break through: social lifts were sealed shut.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-new-theories
+  claim_en: Banshenko names aetherodynamics and the theory of hyperbolic fields as modern interesting theories that expand
+    our worldview and open paths to new technologies in medicine, astronautics and engineering.
+  claim_ru: Баншенко называет аэродинамику эфира и теорию гиперболических полей современными интересными теориями, которые
+    расширяют наш взгляд на мир и открывают путь к новым технологиям в медицине, космонавтике и инженерии.
+  type: opinion
+  polarity: null
+  scope_en: Theories named without works or authors here.
+  scope_ru: Теории названы без работ и авторов в этом месте.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:111
+    quote: such as aetherodynamics, the theory of hyperbolic fields, and so on
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-relativity-proven-well
+  claim_en: Banshenko says that the theory of relativity has proven itself well and has a mass of practical evidence, and
+    that the new theories only complement and expand it; he says scientists who cannot take a broader view become oppositional.
+  claim_ru: Баншенко говорит, что теория относительности хорошо себя зарекомендовала и имеет массу практических подтверждений,
+    а новые теории лишь дополняют и расширяют её; учёные, не способные на более широкий взгляд, становятся оппозиционными.
+  type: opinion
+  polarity: null
+  scope_en: 'Self-limiting: he does not reject relativity.'
+  scope_ru: 'Самоограничение: он не отвергает теорию относительности.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:113
+    quote: which has proven itself well and has a mass of practical evidence
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-inquisition
+  claim_en: Banshenko says that the times of Copernicus and Giordano Bruno have not passed, that the 'Holy Inquisition' has
+    not gone anywhere, and that people are still slandered, humiliated and tortured, as a rule for money and not for truth.
+  claim_ru: Баншенко говорит, что времена Коперника и Джордано Бруно не прошли, «Святая инквизиция» никуда не делась, и людей
+    по-прежнему клевещут, унижают и пытают, как правило, ради звонкой монеты, а не истины.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:117
+    quote: they slander, humiliate, and torture not for the sake of truth
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-psionic-medicine
+  claim_en: Banshenko says that recognition of human cognitive-psionic abilities and the bioinformational model of health
+    radically revises the criteria for professional competence in clinical, integrative and even evidence-based medicine.
+  claim_ru: Баншенко говорит, что признание когнитивно-псионных способностей человека и биоинформационной модели здоровья
+    радикально пересматривает критерии профессиональной компетентности в клинической, интегративной и даже доказательной медицине.
+  type: opinion
+  polarity: null
+  scope_en: Two links are printed; neither was opened. The paragraph appears twice in slightly different wording (see open
+    questions).
+  scope_ru: Напечатаны две ссылки; ни одна не открывалась. Абзац встречается дважды в слегка разных формулировках (см. открытые
+    вопросы).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: pubmed-11890432
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:129
+    quote: radically revises the criteria for professional competence of specialists in the fields of clinical, integrative,
+      and even so-called 'evidence-based' medicine.
+    relation: supports
+  - source: pmc-4949034
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:134
+    quote: radically revises the criteria for the professional competence of specialists in clinical, integrative, and even
+      so-called 'evidence-based' medicine.
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-extrasensory-paradigm
+  claim_en: Banshenko says that in this new paradigm developed forms of perception, from extrasensory intuition to conscious
+    interaction with the patient's biofield, begin to play a key role beside academic knowledge.
+  claim_ru: Баншенко говорит, что в этой новой парадигме наряду с академическими знаниями ключевую роль начинают играть развитые
+    формы восприятия, от экстрасенсорной интуиции до сознательного взаимодействия с биополем пациента.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:129
+    quote: from extrasensory intuition to conscious interaction with the patient's biofield.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-staff-displaced
+  claim_en: Banshenko says that traditional administrative and expert personnel lacking sensory-extrasensory competencies
+    may be displaced or marginalized as insufficiently sensitive to the bioenergetic processes underlying healing.
+  claim_ru: Баншенко говорит, что традиционные административные и экспертные кадры без сенсорно-экстрасенсорных компетенций
+    могут быть вытеснены или маргинализированы как недостаточно чуткие к биоэнергетическим процессам, лежащим в основе исцеления.
+  type: hypothesis
+  polarity: null
+  scope_en: Conditional ('may').
+  scope_ru: Условная формулировка («могут»).
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:131
+    quote: may be naturally displaced or marginalized
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-hidden-skills
+  claim_en: Banshenko says that a growing number of specialists with bio-sensory abilities are forced to hide their skills
+    under the guise of official competence, and that the high results of healing in their practice speak otherwise.
+  claim_ru: Баншенко говорит, что растущее число специалистов с биосенсорными способностями вынуждено скрывать свои навыки
+    под видом официальной компетентности, а высокие результаты исцеления в их практике говорят об обратном.
+  type: observation
+  polarity: null
+  scope_en: No data on these practices.
+  scope_ru: Данных об этих практиках нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:131
+    quote: are forced to hide their skills under the guise of 'official competence'
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:131
+    quote: the actual high results of healing in their practice speak otherwise.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-races-blocked
+  claim_en: Banshenko calls the topic of races one of the most dangerous topics, blocked by official academic science 'and
+    perhaps not without reason'.
+  claim_ru: Баншенко называет тему рас одной из самых опасных, блокируемой официальной академической наукой, «и, возможно,
+    не без оснований».
+  type: opinion
+  polarity: null
+  scope_en: 'Self-limiting: he allows that the blocking may be justified.'
+  scope_ru: 'Самоограничение: он допускает, что блокировка может быть оправдана.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:139
+    quote: blocked by official academic science, and perhaps not without reason
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-division-conflicts
+  claim_en: Banshenko says that the division of humanity into several different species is the basis of all inter-racial,
+    inter-ethnic and inter-national conflicts without exception.
+  claim_ru: Баншенко говорит, что разделение человечества на несколько разных видов лежит в основе всех межрасовых, межэтнических
+    и межнациональных конфликтов без исключения.
+  type: causal
+  polarity: null
+  scope_en: Wording 'several different species' is as printed; whether it describes a belief or a perception is not clarified.
+  scope_ru: Формулировка «несколько разных видов» дана как напечатана; выражает ли она убеждение или восприятие, не поясняется.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:148
+    quote: the division of humanity into several different species is the basis of all inter-racial, inter-ethnic, and inter-national
+      conflicts without exception.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-species-eating
+  claim_en: Banshenko says that people calmly eat beings of other species, including conscious ones, simply less developed
+    from a human point of view, and uses this to show how far racial views could lead.
+  claim_ru: Баншенко говорит, что люди спокойно едят существ других видов, в том числе обладающих сознанием, лишь менее развитых
+    с точки зрения человека, и использует это, чтобы показать, куда могут завести расовые взгляды.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:155
+    quote: people calmly eat beings of other species, including those with consciousness
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-third-reich-gloves
+  claim_en: Banshenko says that leather gloves made from human skin existed in the Third Reich.
+  claim_ru: Баншенко говорит, что в Третьем рейхе существовали кожаные перчатки из человеческой кожи.
+  type: observation
+  polarity: null
+  scope_en: The link is to a book on the occult roots of Nazism; whether it contains this detail is unchecked.
+  scope_ru: Ссылка ведёт на книгу об оккультных корнях нацизма; есть ли в ней эта деталь, не проверено.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: occult-roots-of-nazism
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:159
+    quote: made from human skin
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-rwanda
+  claim_en: Banshenko says that in Rwanda a once unified people was artificially divided into Tutsi and Hutu.
+  claim_ru: Баншенко говорит, что в Руанде некогда единый народ был искусственно разделён на тутси и хуту.
+  type: observation
+  polarity: null
+  scope_en: No source.
+  scope_ru: Источника нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:162
+    quote: a once unified people was artificially divided into Tutsi and Hutu
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-not-sure-safe
+  claim_en: Banshenko says that he is no longer sure that it is safe to speak freely about the Reich, because of what he has
+    seen in communication and on social networks over the past year.
+  claim_ru: Баншенко говорит, что он больше не уверен, что о рейхе можно говорить свободно и безопасно, судя по общению и
+    активности в соцсетях за последний год.
+  type: personal-account
+  polarity: null
+  scope_en: Self-limiting about his own earlier statement.
+  scope_ru: Самоограничение относительно собственного прежнего высказывания.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:164
+    quote: I am no longer sure of this.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-nazi-aryans-asuras
+  claim_en: Banshenko says that the Nazis tried to revive the dominance of one of the high-tech civilizations, with 'Vans'
+    as presumed descendants of 'Aryans', accompanied by direct genocide of Slavs and Jews, and that the unfounded ranking
+    of 'Aryans' above 'Asuras' compromised racial theory.
+  claim_ru: Баншенко говорит, что нацисты пытались возродить господство одной из высокотехнологичных цивилизаций, где «ваны»
+    предполагаемые потомки «ариев», с прямым геноцидом славян и евреев, а необоснованное ставление «ариев» выше «асуров» скомпрометировало
+    расовую теорию.
+  type: observation
+  polarity: null
+  scope_en: Mixes a documented historical fact (genocide) with an unsourced claim about high-tech civilizations and 'Asuras'
+    attributed to unnamed historians and sources.
+  scope_ru: Смешивает задокументированный исторический факт (геноцид) с бездоказательным утверждением о высокотехнологичных
+    цивилизациях и «асурах», приписанным неназванным историкам и источникам.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: occult-roots-of-nazism
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:167
+    quote: The attempt of the Nazis of the Third Reich
+    relation: supports
+  - source: jstor-1396062
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:167
+    quote: direct genocide
+    relation: supports
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:167
+    quote: according to historians of the Third Reich direct descendants of the 'Asuras'
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-no-race-dominance
+  claim_en: Banshenko says that the idea of dominance of one race collapses against the morphogenesis of the brain of our
+    species, because dominance is mental, not physical, and that individual variability and morphogenesis of the brain overshadow
+    racial differences in intellectual potential.
+  claim_ru: Баншенко говорит, что идея господства одной расы рушится перед морфогенезом мозга нашего вида, поскольку господство
+    ментальное, а не физическое, и что индивидуальная вариабельность и морфогенез мозга перекрывают расовые различия в интеллектуальном
+    потенциале.
+  type: opinion
+  polarity: null
+  scope_en: Argument without data or source.
+  scope_ru: Рассуждение без данных и источника.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:170
+    quote: The idea of any dominance of one race on the planet collapses against the morphogenesis of the brain
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:172
+    quote: any individual variability and morphogenesis of the brain overshadow racial differences in intellectual potential.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-xenophobia-observations
+  claim_en: Banshenko says that from his personal 30 years of observations any slight difference, even among animals of the
+    same species, leads to intolerance, violence and even murder, sometimes with cannibalism.
+  claim_ru: Баншенко говорит, что по его личным 30-летним наблюдениям любое, даже небольшое различие, в том числе среди животных
+    одного вида, приводит к нетерпимости, насилию и даже убийству, порой с каннибализмом.
+  type: personal-account
+  polarity: null
+  scope_en: Observations not described.
+  scope_ru: Наблюдения не описаны.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:174
+    quote: From my personal 30 years of observations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-hominid-legends
+  claim_en: Banshenko says that legends about giants, gnomes and cyclopes are not just myths but reflect the historical memory
+    of the diversity of hominid forms on the planet, consciously hidden because of the fear of otherness.
+  claim_ru: Баншенко говорит, что легенды о великанах, гномах и циклопах это не просто мифы, а отражение исторической памяти
+    о разнообразии форм гоминид на планете, сознательно скрываемое из-за страха перед инаковостью.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:177
+    quote: They reflect the historical memory of the diversity of hominid forms on the planet.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-planets-speciation
+  claim_en: Banshenko says that if humans populate other planets of the solar system, differences in gravity, radiation and
+    other parameters will inevitably make them mutate and split into different species.
+  claim_ru: Баншенко говорит, что если люди заселят другие планеты Солнечной системы, различия в гравитации, радиации и других
+    параметрах неизбежно приведут к мутациям и расщеплению на разные виды.
+  type: prediction
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:179
+    quote: we will inevitably mutate and split into different species.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-interplanetary-wars
+  claim_en: Banshenko says that without thinking about this now, humanity will come not only to xenophobia, racism, Nazism
+    and fascism but to interspecies interplanetary high-tech wars for dominance in the solar system.
+  claim_ru: Баншенко говорит, что если не задуматься об этом сейчас, человечество придёт не только к ксенофобии, расизму,
+    нацизму и фашизму, но и к межвидовым межпланетным высокотехнологичным войнам за господство в Солнечной системе.
+  type: prediction
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:181
+    quote: interspecies interplanetary high-tech wars for dominance in the solar system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-et-established-fact
+  claim_en: Banshenko says that the existence of highly developed extraterrestrial civilizations with technological, energy
+    and cultural superiority over modern humanity is an established fact.
+  claim_ru: Баншенко говорит, что существование высокоразвитых внеземных цивилизаций, превосходящих современное человечество
+    технологически, энергетически и культурно, это установленный факт.
+  type: observation
+  polarity: null
+  scope_en: Stated as fact without a source or datum.
+  scope_ru: Сказано как факт без источника и данных.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:190
+    quote: is an established fact.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-earth-peripheral
+  claim_en: Banshenko says that earthly governments do not provide real sovereignty and security in the presence of such civilizations,
+    and that Earth is a peripheral subject of the interstellar system without the ability to influence the global and interstellar
+    agenda.
+  claim_ru: Баншенко говорит, что земные правительства не обеспечивают реального суверенитета и безопасности при наличии таких
+    цивилизаций, а Земля это периферийный субъект межзвёздной системы, лишённый возможности влиять на глобальную и межзвёздную
+    повестку.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:190
+    quote: Earth acts as a peripheral subject in the interstellar system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-elites-sanctions
+  claim_en: Banshenko says that some national elites are in contact with dissident extraterrestrial groups that violate accepted
+    norms, and that as a result earthly states are subjected to sanctions from more developed extraterrestrial systems affecting
+    technological, energy and informational resources and management structures.
+  claim_ru: Баншенко говорит, что некоторые национальные элиты контактируют с диссидентскими внеземными группами, нарушающими
+    принятые нормы, и что в результате земные государства подвергаются санкциям более развитых внеземных систем, затрагивающим
+    технологические, энергетические и информационные ресурсы и структуры управления.
+  type: observation
+  polarity: null
+  scope_en: No source, name or example.
+  scope_ru: Ни источника, ни имени, ни примера.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:192
+    quote: Some national elites are in contact with dissident extraterrestrial groups
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-sanctions-pathogens
+  claim_en: Banshenko says that such sanctions can be carried out through ecological, biological or physical impacts, such
+    as pollution of water resources with new pathogens, which has already been recorded in a number of closed sources.
+  claim_ru: Баншенко говорит, что такие санкции могут осуществляться через экологические, биологические или физические воздействия,
+    например загрязнение водных ресурсов новыми патогенами, что уже зафиксировано в ряде закрытых источников.
+  type: observation
+  polarity: null
+  scope_en: The 'closed sources' are unnamed and cannot be checked.
+  scope_ru: «Закрытые источники» не названы и проверены быть не могут.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:194
+    quote: which has already been recorded in a number of closed sources.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-parallel-infrastructure
+  claim_en: Banshenko says that an illegal parallel civilizational infrastructure operates on Earth, supporting a tertiary
+    market for extraterrestrial artifacts outside the jurisdiction of both earthly and extraterrestrial regulators.
+  claim_ru: Баншенко говорит, что на Земле действует нелегальная параллельная цивилизационная инфраструктура, поддерживающая
+    третичный рынок внеземных артефактов вне юрисдикции земных и внеземных регуляторов.
+  type: observation
+  polarity: null
+  scope_en: The only link is a Rarible token page; it is not shown to document the market.
+  scope_ru: Единственная ссылка ведёт на страницу токена Rarible; она не показывает, что документирует этот рынок.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:203
+    quote: supporting a tertiary market for extraterrestrial artifacts.
+    relation: supports
+  - source: rarible-token-link
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:203
+    quote: This market
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-hidden-bases
+  claim_en: Banshenko says that hidden bases of extraterrestrial and parallel civilizational groups operate on Earth, and
+    that operations to liquidate and neutralize them are carried out by high-level structures of extraterrestrial councils
+    outside earthly jurisdiction.
+  claim_ru: Баншенко говорит, что на Земле действуют скрытые базы внеземных и параллельных цивилизационных групп, а операции
+    по их ликвидации и нейтрализации проводят высокоуровневые структуры внеземных советов вне земной юрисдикции.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:205
+    quote: Hidden bases of extraterrestrial and parallel civilizational groups operate on the territory of the planet
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-suppression-researchers
+  claim_en: Banshenko says that attempts by independent researchers and journalists to highlight these phenomena are systematically
+    suppressed through censorship, disinformation and physical elimination of carriers of critically important information.
+  claim_ru: Баншенко говорит, что попытки независимых исследователей и журналистов осветить эти явления систематически подавляются
+    цензурой, дезинформацией и физическим устранением носителей критически важной информации.
+  type: observation
+  polarity: null
+  scope_en: Two newspaper links; not opened.
+  scope_ru: Две газетные ссылки; не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: kp-independent-researchers
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:207
+    quote: Attempts by independent researchers
+    relation: supports
+  - source: kp-elimination-carriers
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:207
+    quote: physical elimination of carriers of critically important information.
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-exchange-market
+  claim_en: Banshenko says that a civilizational-hybrid system exchanges knowledge and technology between relic legacies of
+    ancient earthly civilizations and modern extraterrestrial products, run by a narrow circle of operators with access to
+    informal financial resources outside the global banking system.
+  claim_ru: Баншенко говорит, что гибридная цивилизационная система обмена знаниями и технологиями объединяет реликтовое наследие
+    древних земных цивилизаций и современные внеземные технологические продукты и управляется узким кругом операторов с доступом
+    к неформальным финансовым ресурсам вне глобальной банковской системы.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:216
+    quote: unites the relic legacies of ancient earthly civilizations and modern extraterrestrial technological products.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-et-transfer-ban
+  claim_en: Banshenko says that extraterrestrial regulators categorically prohibit transfer of technologies exceeding the
+    current level of earthly development, while a limited range of samples, including biomedical products with virtually unlimited
+    restorative potential, energy-informational defense platforms and mobile interstellar transport systems, is passed through
+    closed channels.
+  claim_ru: Баншенко говорит, что внеземные регуляторы категорически запрещают передачу технологий, превышающих нынешний уровень
+    земного развития, но через закрытые каналы передаётся ограниченный круг образцов, включая биомедицинские продукты с практически
+    неограниченным восстановительным потенциалом, энергоинформационные оборонные платформы и мобильные межзвёздные транспортные
+    системы.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:218
+    quote: categorically prohibit the transfer of technologies exceeding the current level of earthly civilizational development.
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:220
+    quote: biomedical products with virtually unlimited restorative potential
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-hyperbolic-currency
+  claim_en: Banshenko says that transactions in this market use an abstract currency based on hyperbolic energy-informational
+    fields, with no correlation to earthly monetary systems, and that alternative forms of compensation include biological
+    material within licensed quotas, art objects and ancient artifacts, and leasing of planetary infrastructure including
+    hidden bases.
+  claim_ru: Баншенко говорит, что сделки на этом рынке проводятся в абстрактной валюте на основе гиперболических энергоинформационных
+    полей, не связанной с земными денежными системами, а альтернативные формы компенсации включают биологический материал
+    в лицензированных квотах, предметы искусства и древние артефакты и аренду планетарной инфраструктуры, включая скрытые
+    базы.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:222
+    quote: Transactions in this market are conducted using an abstract currency based on hyperbolic energy-informational fields.
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:224
+    quote: the supply of biological material within licensed quotas
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-art-price-energy
+  claim_en: Banshenko says that the abnormally high cost of certain works of art is related to their energy-informational
+    component, which plays a role in inter-civilizational transactions.
+  claim_ru: Баншенко говорит, что аномально высокая стоимость отдельных произведений искусства связана с их энергоинформационной
+    составляющей, играющей роль в межцивилизационных сделках.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:226
+    quote: The abnormally high cost of certain works of art is related to their energy-informational component
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-implants-market
+  claim_en: Banshenko says that there is a turnover of implantable technologies on the market, including nanobiochips and
+    smart implants, and that there are reports of unauthorized installation of such devices during uncontrolled captures,
+    allowing remote control.
+  claim_ru: Баншенко говорит, что на рынке есть оборот имплантируемых технологий, включая нанобиочипы и умные импланты, а
+    также сообщения о несанкционированной установке таких устройств при неконтролируемых захватах, позволяющей удалённый контроль.
+  type: observation
+  polarity: null
+  scope_en: '''Reports'' are not named. The question asked what he ''knows'' about these implants; the answer gives no source.'
+  scope_ru: «Сообщения» не названы. Вопрос был о том, что он «знает» об этих имплантах; в ответе источника нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:235
+    quote: There is a turnover of implantable technologies on the market, including nanobiochips
+    relation: supports
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:235
+    quote: there are reports of unauthorized installation of such devices during uncontrolled captures
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-grusch
+  claim_en: Banshenko says that on July 26, 2023 at a U.S. Congress Oversight Committee hearing the former intelligence officer
+    David Grusch testified under oath about non-human aircraft, long-term UAP reverse-engineering programs and the discovery
+    of bodies of extraterrestrial origin.
+  claim_ru: Баншенко говорит, что 26 июля 2023 года на слушаниях Комитета по надзору Конгресса США бывший офицер разведки
+    Дэвид Граш дал показания под присягой о существовании нечеловеческих летательных аппаратов, долгосрочных программах обратной
+    разработки НЛО и обнаружении тел внеземного происхождения.
+  type: observation
+  polarity: null
+  scope_en: The hearing date and witness are specific; what the testimony contained is stated here as the speaker retells
+    it, and the linked page was not opened.
+  scope_ru: Дата слушаний и свидетель названы точно; содержание показаний дано в пересказе собеседника, страница по ссылке
+    не открывалась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: congress-hearing-2023-07-26
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:244
+    quote: testified under oath about the existence of non-human aircraft in the U.S.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-grusch-confirmed
+  claim_en: Banshenko says that Grusch's statements were confirmed by leading media.
+  claim_ru: Баншенко говорит, что заявления Граша были подтверждены ведущими СМИ.
+  type: observation
+  polarity: null
+  scope_en: No outlet named. Media reports of testimony are not confirmation of its content.
+  scope_ru: Издание не названо. Сообщения СМИ о показаниях не подтверждают их содержания.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:244
+    quote: These statements were confirmed by leading media.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-official-recognition
+  claim_en: Banshenko says that official recognition of the topic of extraterrestrial technologies is manifested in several
+    key events.
+  claim_ru: Баншенко говорит, что официальное признание темы внеземных технологий проявляется в нескольких ключевых событиях.
+  type: opinion
+  polarity: null
+  scope_en: Link is a 2025 White House speech page, not opened; whether it recognises the topic is unchecked.
+  scope_ru: Ссылка ведёт на страницу выступления в Белом доме 2025 года, не открывалась; признаёт ли оно тему, не проверено.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: whitehouse-kratsios-2025
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:244
+    quote: The official recognition of the topic of extraterrestrial technologies
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-ukmod
+  claim_en: Banshenko says that the UK Ministry of Defense declassified archives from 2007 to 2013 containing evidence of
+    UFO sightings recorded by military and civilian pilots.
+  claim_ru: Баншенко говорит, что Министерство обороны Великобритании рассекретило архивы с 2007 по 2013 год, содержащие свидетельства
+    наблюдений НЛО военными и гражданскими пилотами.
+  type: observation
+  polarity: null
+  scope_en: Archive named, no link.
+  scope_ru: Архив назван, ссылки нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: ukmod-ufo-archives-2007-2013
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:246
+    quote: The UK Ministry of Defense declassified archives from 2007 to 2013
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-galileo-project
+  claim_en: Banshenko says that the Harvard Galileo Project, founded in 2021 by astrophysicist Avi Loeb, systematically studies
+    technogenic extraterrestrial artifacts and interstellar objects with NASA and private support.
+  claim_ru: Баншенко говорит, что Гарвардский проект «Галилео», основанный в 2021 году астрофизиком Ави Лебом, систематически
+    изучает техногенные внеземные артефакты и межзвёздные объекты при поддержке NASA и частных инвесторов.
+  type: observation
+  polarity: null
+  scope_en: Project named, no link; NASA support is as stated by the speaker.
+  scope_ru: Проект назван, ссылки нет; поддержка NASA как её называет собеседник.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: harvard-galileo-project
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:248
+    quote: systematically studies technogenic extraterrestrial artifacts and interstellar objects with the support of NASA
+      and private investors.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-eg-g-s4
+  claim_en: Banshenko says that for a long time EG&G Special Projects conducted secret engineering analysis programs for UAP,
+    including at the S-4 facility near Area 51.
+  claim_ru: Баншенко говорит, что долгое время EG&G Special Projects вела секретные программы инженерного анализа НЛО, в том
+    числе на объекте S-4 вблизи Зоны 51.
+  type: observation
+  polarity: null
+  scope_en: Stated without a source at this place; the next answer ties EG&G to the Bob Lazar interview.
+  scope_ru: Сказано без источника в этом месте; следующий ответ связывает EG&G с интервью Боба Лазара.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:248
+    quote: EG&G Special Projects conducted secret engineering analysis programs for UAP
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-violent-deaths
+  claim_en: Banshenko says that several cases of violent deaths of journalists and informants related to disclosure of these
+    topics testify to the scale and severity of secrecy.
+  claim_ru: Баншенко говорит, что несколько случаев насильственной смерти журналистов и информаторов, связанных с раскрытием
+    этих тем, свидетельствуют о масштабе и строгости секретности.
+  type: observation
+  polarity: null
+  scope_en: No case named.
+  scope_ru: Ни один случай не назван.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:250
+    quote: Several cases of violent deaths of journalists and informants related to the disclosure of these topics
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-lazar-eg-g
+  claim_en: Banshenko says that from the Bob Lazar interview we know that since the 1940s the company EG&G became a pioneer
+    in high-precision electronics, radiation analysis and secret programs for the U.S. Department of Defense, and that, as
+    he understood it, the reverse engineering process was divided into areas with a separate company for each.
+  claim_ru: Баншенко говорит, что из интервью Боба Лазара известно, что с 1940-х компания EG&G стала пионером в высокоточной
+    электронике, анализе излучений и секретных программах Министерства обороны США, и что, как он понял, процесс обратной
+    разработки был разделён по направлениям, для каждого из которых выделена отдельная компания.
+  type: observation
+  polarity: null
+  scope_en: The interview is named without date or link; the division by company is the speaker's own understanding and carries
+    no source.
+  scope_ru: Интервью названо без даты и ссылки; разделение по компаниям это понимание самого собеседника, источника у него
+    нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: lazar-interview
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258
+    quote: we know that since the 1940s, the company EG&G became a pioneer in high-precision electronics, radiation analysis,
+      and secret programs for the U.S. Department of Defense.
+    relation: supports
+  - source: lazar-interview
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258
+    quote: That is, as I understood it, the entire reverse engineering process was divided into areas
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Merged claim with wrong attribution: only the first part is retold from the Bob Lazar interview; ''as I understood
+      it'' marks the division of reverse engineering into areas as the speaker''s own understanding, not Lazar''s, yet both
+      quotes are attached to the Lazar source.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-jt3
+  claim_en: Banshenko says that EG&G took part in a joint venture JT3 LLC with Raytheon Technical Services to support the
+    U.S. Air Force at the largest test ranges, providing IT, telemetry and data collection.
+  claim_ru: Баншенко говорит, что EG&G участвовала в совместном предприятии JT3 LLC с Raytheon Technical Services для поддержки
+    ВВС США на крупнейших полигонах, обеспечивая ИТ, телеметрию и сбор данных.
+  type: observation
+  polarity: null
+  scope_en: No source.
+  scope_ru: Источника нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:268
+    quote: EG&G participated in a joint venture JT3 LLC with Raytheon Technical Services
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-heirs-inconsistent
+  claim_en: 'The answer gives two different sets of EG&G successors: first PerkinElmer and AECOM as ''the core of the modern
+    legacy of EG&G'', then a triad of Amentum, AECOM and JT3 without PerkinElmer.'
+  claim_ru: 'Ответ называет два разных набора преемников EG&G: сначала PerkinElmer и AECOM как «ядро современного наследия
+    EG&G», затем триаду Amentum, AECOM и JT3 без PerkinElmer.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Both passages are in the same answer; the later one may extend rather than replace the earlier.
+  scope_ru: Оба фрагмента в одном ответе; поздний может дополнять, а не заменять ранний.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:264
+    quote: Together, PerkinElmer and AECOM form the core of the modern legacy of EG&G
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:270
+    quote: 'As a result, this triad emerged:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-asrp-art-platform
+  claim_en: Banshenko says that the project ASRP.art forms a systemic platform for integrating earthly civilization into the
+    interstellar economy through objectifying the cognitive value of works of art, paving the way to legal partial access
+    to the extraterrestrial trading system.
+  claim_ru: Баншенко говорит, что проект ASRP.art образует системную платформу интеграции земной цивилизации в межзвёздную
+    экономику через объективацию когнитивной ценности произведений искусства, открывая путь к легальному частичному доступу
+    к внеземной торговой системе.
+  type: hypothesis
+  polarity: null
+  scope_en: Self-description of an ASRP project; no design, data or document shown.
+  scope_ru: Самоописание проекта ASRP; ни проекта, ни данных, ни документа не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:280
+    quote: forms a systemic platform for integrating earthly civilization into the interstellar economy
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:280
+    quote: This paves the way for legal partial access to the extraterrestrial trading system.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A later check of ASRP.art and of the extraterrestrial trading system showing no such system exists, or
+    that artworks cannot be given objective cognitive or energy-information parameters that any exchange accepts.
+  falsifiable_by_ru: Последующая проверка ASRP.art и внеземной торговой системы, показывающая, что такой системы нет или что
+    произведениям нельзя задать объективные когнитивные или энергоинформационные параметры, принимаемые каким-либо обменом.
+  alternatives_en:
+  - ASRP.art is an ordinary art and NFT platform with no link to any interstellar economy; the framing is a speculative narrative.
+  alternatives_ru:
+  - ASRP.art это обычная платформа искусства и NFT без связи с межзвёздной экономикой; подача это спекулятивный нарратив.
+  assumptions_en:
+  - Extraterrestrial trading systems exist and accept objectified artworks.
+  - Cognitive value of a work can be fixed by objective parameters.
+  assumptions_ru:
+  - Внеземные торговые системы существуют и принимают объективированные произведения.
+  - Когнитивную ценность произведения можно задать объективными параметрами.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-hyperbolic-comm
+  claim_en: Banshenko says it seems quantum communication lines will not be enough for interplanetary financial networks and
+    that hyperbolic fields will have to be used; most likely highly developed civilizations have already built data exchange
+    and financial systems on them, and our task is to develop analogs and integrate.
+  claim_ru: Баншенко говорит, что, по-видимому, линий квантовой связи для межпланетных финансовых сетей не хватит и придётся
+    использовать гиперболические поля; скорее всего, высокоразвитые цивилизации уже построили на них системы обмена данными
+    и финансовые системы, а наша задача разработать аналоги и интегрироваться.
+  type: hypothesis
+  polarity: null
+  scope_en: Hedged ('it seems', 'most likely'); the existence of the fields is taken as given.
+  scope_ru: Осторожные формулировки («кажется», «скорее всего»); существование полей принято как данность.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:282
+    quote: It seems that quantum communication lines will not be enough for us, and we will have to use hyperbolic fields.
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:282
+    quote: since these fields exist objectively, highly developed civilizations have already built data exchange and financial
+      systems
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-art-finance-foundation
+  claim_en: Banshenko says that with the development of hyperbolic communication, the financial architecture of ASRP and its
+    element ASRP.art will become the foundation of a new inter-civilizational financial system based on energy-information
+    equivalence rather than material or digital money.
+  claim_ru: Баншенко говорит, что с развитием гиперболической связи финансовая архитектура ASRP и её элемент ASRP.art станут
+    основой новой межцивилизационной финансовой системы на основе энергоинформационной эквивалентности, а не материальных
+    или цифровых денег.
+  type: prediction
+  polarity: null
+  scope_en: Forecast about an ASRP product; conditional on a technology that is not shown to exist.
+  scope_ru: Прогноз о продукте ASRP; зависит от технологии, существование которой не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:284
+    quote: will become the foundation of a new inter-civilizational financial system based on energy-information equivalence
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-art-measures-civilization
+  claim_en: Banshenko says that art defines and shows the level of development of a civilization, that surviving works of
+    art are how we assess how far a civilization has progressed, and that Mozart, Bach, Beethoven, Ilya Beshevli and Natalia
+    Voloshina show the level of ours.
+  claim_ru: Баншенко говорит, что искусство определяет и показывает уровень развития цивилизации, что по сохранившимся произведениям
+    мы судим, как далеко продвинулась цивилизация, и что Моцарт, Бах, Бетховен, Илья Бешевли и Наталья Волошина показывают
+    уровень нашей.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:284
+    quote: art, as we know, truly defines and can show us the level of development of a given civilization.
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:286
+    quote: It is precisely by the surviving works of art that we assess how far a civilization has actually progressed.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-art-as-currency
+  claim_en: Banshenko says that until Earth can produce high-tech goods for civilizational exchange, works of art with objectified
+    cognitive and energy-information value, fixed by objective parameters, may become an analog of currency of a higher level.
+  claim_ru: Баншенко говорит, что пока Земля не может производить высокотехнологичные товары для цивилизационного обмена,
+    произведения искусства с объективированной когнитивной и энергоинформационной ценностью, зафиксированной по объективным
+    параметрам, могут стать аналогом валюты более высокого уровня.
+  type: hypothesis
+  polarity: null
+  scope_en: Hedged ('may'); no parameters named.
+  scope_ru: Осторожная формулировка («могут»); параметры не названы.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:288
+    quote: may become an analog of currency, but only of a higher level.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-two-gravities-blocked
+  claim_en: Banshenko says that another blocked topic is the fact of the existence of two types of gravity.
+  claim_ru: Баншенко говорит, что ещё одна блокируемая тема это факт существования двух типов гравитации.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:290
+    quote: another topic that is blocked is the fact of the existence of two types of gravity.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-gem-two-components
+  claim_en: Banshenko says that the theory of gravitoelectromagnetism suggests gravity consists of two complementary components,
+    the gravitoelectric (force of gravity, interaction of masses) and the gravimagnetic (rotation of bodies, time dilation,
+    gravitational waves).
+  claim_ru: 'Баншенко говорит, что теория гравитоэлектромагнетизма предполагает, что гравитация состоит из двух дополняющих
+    компонент: гравитоэлектрической (сила тяжести, взаимодействие масс) и гравимагнитной (вращение тел, замедление времени,
+    гравитационные волны).'
+  type: review-statement
+  polarity: null
+  scope_en: Link is to an encyclopedia article; the retelling was not compared with it.
+  scope_ru: Ссылка ведёт на энциклопедическую статью; пересказ с ней не сверялся.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: wikipedia-gravitoelectromagnetism
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:299
+    quote: 'suggests that gravity consists of two complementary components: the classical gravitoelectric'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-gpb-supported
+  claim_en: Banshenko says that this approach is supported by experiments such as the Gravity Probe B mission, which confirmed
+    the effect of 'dragging' space by the rotating Earth, and that in the weak-field approximation of GR the separation of
+    gravity into electric and magnetic components has been proven.
+  claim_ru: Баншенко говорит, что этот подход подтверждается экспериментами, например миссией Gravity Probe B, подтвердившей
+    эффект «увлечения» пространства вращающейся Землёй, и что в приближении слабого поля ОТО разделение гравитации на электрическую
+    и магнитную компоненты доказано.
+  type: review-statement
+  polarity: null
+  scope_en: The speaker moves from the measured effect (frame dragging) to the claim that gravity has two components; that
+    step is his reading.
+  scope_ru: Собеседник переходит от измеренного эффекта (увлечение системы отсчёта) к утверждению о двух компонентах гравитации;
+    этот шаг его прочтение.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: mdpi-universe-2021-451
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:299
+    quote: is supported by experiments
+    relation: supports
+  - source: gravity-probe-b
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:299
+    quote: such as the Gravity Probe B mission, which confirmed the effect of 'dragging' space by the rotating Earth.
+    relation: supports
+  - source: gravity-probe-b
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:303
+    quote: the separation of gravity into electric and magnetic components has been proven.
+    relation: supports
+  independence:
+    independent_sources: 2
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-controllable-gravity
+  claim_en: Banshenko says that if the wave nature of gravity becomes controllable, it opens revolutionary possibilities,
+    from painless medicine and long-term organ preservation to space travel and instant transportation technologies that explain
+    the UAP phenomenon.
+  claim_ru: 'Баншенко говорит, что если волновая природа гравитации станет управляемой, это откроет революционные возможности:
+    от безболезненной медицины и долгого хранения органов до космических путешествий и технологий мгновенного перемещения,
+    объясняющих феномен НЛО.'
+  type: hypothesis
+  polarity: null
+  scope_en: Conditional.
+  scope_ru: Условная формулировка.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:299
+    quote: If the wave nature of gravity becomes controllable, it opens revolutionary possibilities
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-science-hides-gravity
+  claim_en: Banshenko says that official science hides the topic of two gravities because disclosure of new gravitational
+    technologies could radically change the balance of power, lead to inter-civilizational contacts and transform society,
+    so that the duality of gravity is a key to the future of humanity.
+  claim_ru: Баншенко говорит, что официальная наука скрывает тему двух гравитаций, поскольку раскрытие новых гравитационных
+    технологий могло бы радикально изменить баланс сил, привести к межцивилизационным контактам и преобразовать общество,
+    поэтому дуальность гравитации ключ к будущему человечества.
+  type: opinion
+  polarity: null
+  scope_en: The linked item is a theory text; it is not shown to support the claim of concealment.
+  scope_ru: Приведённая работа это теоретический текст; она не показывает, что тема скрывается.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: researchgate-electrogravity-2024
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:301
+    quote: new gravitational technologies
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] evidence_level E1 → E0: type opinion makes no empirical claim (K21).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-weyl-duality
+  claim_en: Banshenko says that Weyl tensor duality is a formalism in which gravitational waves correspond to the magnetic
+    part of gravity.
+  claim_ru: Баншенко говорит, что дуальность тензора Вейля это формализм, в котором гравитационные волны соответствуют магнитной
+    части гравитации.
+  type: review-statement
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: arxiv-gr-qc-9704059
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:305
+    quote: a formalism in which gravitational waves correspond to the magnetic part of gravity.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-emqg-hypothesis
+  claim_en: Banshenko says that electrogravity (EMQG) is a hypothesis about gravity as an electromagnetic phenomenon.
+  claim_ru: Баншенко говорит, что электрогравитация (EMQG) это гипотеза о гравитации как электромагнитном явлении.
+  type: review-statement
+  polarity: null
+  scope_en: The speaker himself labels it a hypothesis, unlike the preceding items.
+  scope_ru: Собеседник сам называет это гипотезой, в отличие от предыдущих пунктов.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: arxiv-physics-9810025
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:307
+    quote: about gravity as an electromagnetic phenomenon.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-childhood-time
+  claim_en: Banshenko says that in childhood many people spontaneously feel that time travel is possible and natural, explained
+    by innate access to deep cognitive channels where past, present and future are not divided so rigidly, and that this perception
+    is suppressed with age by educational, cultural and informational filters.
+  claim_ru: Баншенко говорит, что в детстве многие спонтанно чувствуют, что путешествия во времени возможны и естественны,
+    что объясняется врождённым доступом к глубинным когнитивным каналам, где прошлое, настоящее и будущее не разделены так
+    жёстко, а с возрастом это восприятие подавляется образовательными, культурными и информационными фильтрами.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:315
+    quote: In childhood, many people experience a spontaneous feeling that time travel is not only possible but also to some
+      extent natural
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:315
+    quote: an innate access to deep cognitive channels
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-time-tabooed-control
+  claim_en: Banshenko says that official science claims the topic is unexplored and dangerous to discuss, that the tabooing
+    is due not to lack of data but to a necessity for control over civilizational development, and that in a number of closed
+    sources it is recorded that control over information on time-travel technologies is exercised from the future itself.
+  claim_ru: Баншенко говорит, что официальная наука заявляет, что тема не изучена и обсуждать её опасно, что табуирование
+    объясняется не нехваткой данных, а необходимостью контроля над развитием цивилизации, и что в ряде закрытых источников
+    зафиксировано, что контроль над распространением информации о технологиях путешествий во времени осуществляется из самого
+    будущего.
+  type: observation
+  polarity: null
+  scope_en: The closed sources are unnamed.
+  scope_ru: Закрытые источники не названы.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:317
+    quote: the tabooing is not due to a lack of data but rather a necessity for control over civilizational development.
+    relation: supports
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:317
+    quote: In a number of closed sources, it is recorded that control over the dissemination of information about time travel
+      technologies is exercised from the very future.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-humanity-immature
+  claim_en: Banshenko says that modern humanity is at too low a level of maturity to safely handle technologies capable of
+    rewriting history.
+  claim_ru: Баншенко говорит, что современное человечество слишком незрело, чтобы безопасно обращаться с технологиями, способными
+    переписывать историю.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:317
+    quote: modern humanity is at too low a level of maturity to safely handle technologies capable of rewriting the very fabric
+      of history.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-future-elites
+  claim_en: Banshenko says there is a hypothesis that in the future elites have formed that gained access to time-management
+    technologies and use the ability to correct the past to strengthen their power, so that the past becomes a field of managed
+    narratives.
+  claim_ru: Баншенко говорит, что существует гипотеза, будто в будущем сформировались элиты, получившие доступ к технологиям
+    управления временем и использующие возможность исправлять прошлое для укрепления власти, так что прошлое становится полем
+    управляемых нарративов.
+  type: hypothesis
+  polarity: null
+  scope_en: Labelled a hypothesis by the speaker; whose hypothesis is not said.
+  scope_ru: Названо гипотезой самим собеседником; чья гипотеза, не сказано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:319
+    quote: There is a hypothesis that in the future, elites have formed who gained access to time management technologies.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-ai-guardian
+  claim_en: Banshenko says that an alternative hypothesis from futurological scenarios holds that AI has taken over management
+    of civilization and protects the past, so that tabooing time travel is a self-preservation of the civilizational architecture
+    with AI as guardian of the integrity of history.
+  claim_ru: Баншенко говорит, что альтернативная гипотеза из футурологических сценариев состоит в том, что ИИ взял на себя
+    управление цивилизацией и защищает прошлое, так что табуирование путешествий во времени это самосохранение цивилизационной
+    архитектуры, а ИИ страж целостности истории.
+  type: hypothesis
+  polarity: null
+  scope_en: Scenarios unnamed.
+  scope_ru: Сценарии не названы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:321
+    quote: In a number of futurological scenarios, it is assumed that AI has completely taken over the management of civilization.
+    relation: supports
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:321
+    quote: AI acts as a guardian of the integrity of history.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-time-travel-physics
+  claim_en: 'Banshenko says that scientific arguments for the possibility of time travel already exist: general relativity
+    allows closed timelike curves, entanglement shows that the separation of past and future is conditional, and quantum teleportation
+    experiments show instantaneous information transfer, which in some interpretations opens a way to violating the linearity
+    of time.'
+  claim_ru: 'Баншенко говорит, что научные аргументы в пользу возможности путешествий во времени уже существуют: общая теория
+    относительности допускает замкнутые времениподобные кривые, запутанность показывает условность разделения прошлого и будущего,
+    а эксперименты с квантовой телепортацией показывают мгновенную передачу информации, что в некоторых интерпретациях открывает
+    путь к нарушению линейности времени.'
+  type: review-statement
+  polarity: null
+  scope_en: No work named; instantaneous information transfer in quantum teleportation is stated without qualification, as
+    spoken.
+  scope_ru: Работы не названы; мгновенная передача информации при квантовой телепортации сказана без оговорок, как произнесено.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:323
+    quote: The general theory of relativity allows for the existence of curvature of spacetime, forming closed timelike curves.
+    relation: supports
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:323
+    quote: Quantum mechanics, through the entanglement effect, demonstrates that the separation of past and future is conditional
+    relation: supports
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:323
+    quote: Experiments with quantum teleportation show that information transfer can occur instantaneously
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-chrononavigation
+  claim_en: Banshenko says that in some models of hyperspace hyperbolic fields create conditions for reversible local chrononavigation,
+    where the energy cost of entering a 'time loop' depends on the cognitive and informational potential of the system rather
+    than distance.
+  claim_ru: Баншенко говорит, что в некоторых моделях гиперпространства гиперболические поля создают условия для обратимой
+    локальной хрононавигации, где энергозатраты входа в «петлю времени» определяются когнитивным и информационным потенциалом
+    системы, а не расстоянием.
+  type: hypothesis
+  polarity: null
+  scope_en: '''Some models'' not named.'
+  scope_ru: «Некоторые модели» не названы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: banshenko-literature-implicit
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:323
+    quote: hyperbolic fields create conditions for reversible local chrononavigation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-time-three-factors
+  claim_en: 'Banshenko says that concealment of time-travel possibilities is justified by at least three factors: preventing
+    chaotic interference by unprepared humanity, maintaining elites'' monopoly on time as a strategic resource, and protecting
+    the fundamental structure of civilization in the context of AI dominance.'
+  claim_ru: 'Баншенко говорит, что сокрытие возможностей путешествий во времени оправдывается как минимум тремя факторами:
+    предотвращением хаотического вмешательства неподготовленного человечества, сохранением монополии элит на время как стратегический
+    ресурс и защитой фундаментальной структуры цивилизации в условиях доминирования ИИ.'
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседника в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:325
+    quote: 'The concealment of these possibilities is justified by at least three key factors:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- id: f-dark-future-structures
+  claim_en: Banshenko says that the official tabooing of time travel is not a result of lack of knowledge but a form of civilizational
+    policy, in which structures from the future play the key role and do not allow modern humanity to acquire knowledge that
+    could change basic parameters of civilizational development.
+  claim_ru: Баншенко говорит, что официальное табуирование путешествий во времени результат не нехватки знаний, а форма цивилизационной
+    политики, в которой ключевую роль играют структуры из будущего, не позволяющие современному человечеству получить знания,
+    способные изменить базовые параметры цивилизационного развития.
+  type: opinion
+  polarity: null
+  scope_en: Stated as the closing conclusion of the interview.
+  scope_ru: Сказано как заключительный вывод интервью.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: banshenko-interview-2025
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:331
+    quote: the key role in shaping this control system is played by structures from the future
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0606x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506
+- alternatives_en: []
+  alternatives_ru: []
+  as_of: '2026-12-09'
+  assumptions_en: []
+  assumptions_ru: []
+  basis: own-text
+  checked: '2026-12-09'
+  claim_en: Banshenko says that the absence of public evidence and official silence on these topics is not a lack of data
+    but the result of deliberate control, censorship, disinformation and elimination of those who disclose them; so the missing
+    public record is read as a sign of suppression, not as a reason to doubt the claims.
+  claim_ru: Баншенко говорит, что отсутствие публичных доказательств и официальное молчание по этим темам это не нехватка
+    данных, а результат намеренного контроля, цензуры, дезинформации и устранения тех, кто их раскрывает; отсутствие публичной
+    записи читается как признак подавления, а не как повод сомневаться в утверждениях.
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:317
+    quote: the tabooing is not due to a lack of data but rather a necessity for control over civilizational development.
+    relation: supports
+  - source: self
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:207
+    quote: systematically suppressed through deep information control
+    relation: supports
+  evidence_level: E0
+  external: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  id: f-dark-silence-is-suppression
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  origin: agent:2026-12-09:run-media-documents-0506
+  polarity: null
+  record_status: open
+  scope_en: 'Recurring stance of the interview: it protects the claims of the later answers from the test of public evidence.'
+  scope_ru: 'Повторяющаяся позиция интервью: она защищает утверждения последующих ответов от проверки публичными доказательствами.'
+  speaker: banshenko-interview-2025
+  tier: raw
+  type: epistemic-stance
+  verification:
+    mechanical: pass
+    semantic: fail
+    signed_by: []
+    spot_checked: 'no'
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0606x
+    notes: 'Inferred and merged: the quotes concern time-travel tabooing (line 317) and suppression of researchers (line 207),
+      while the claim generalises to ''these topics'' and adds an interpretation (''not as a reason to doubt the claims'')
+      that the text does not state.'
+  voice: speaker

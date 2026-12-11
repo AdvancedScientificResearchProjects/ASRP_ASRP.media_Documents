@@ -1,0 +1,80 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-want-to-control-your-dreams-6-life-hacks
+  path: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming
+  title_en: Want to Control Your Dreams? Here are 6 Life Hacks for Achieving Lucid Dreaming!
+  title_ru: Хотите управлять своими снами? Вот 6 лайфхаков для достижения осознанных сновидений!
+  genre: practice-guide
+  topic: lucid-dreaming
+  author_en: 'Anna Budanova (translation and editing: Mykhailo Kapustin)'
+  series: null
+  thesis_en: 'The article teaches that lucid dreaming can be learned with regular practice: reality checks, repeated checks
+    inside the dream, the MILD phrase, meditation and cue devices, and that it needs patience.'
+  thesis_ru: 'Статья учит, что осознанные сны можно освоить регулярной практикой: проверками реальности, повторными проверками
+    во сне, фразой МИЛД, медитацией и устройствами-подсказками, и что для этого нужно терпение.'
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: f-lifehacks-reality-check-carryover
+    relation: supports
+  - finding: f-lifehacks-reality-check-method
+    relation: supports
+  - finding: f-lifehacks-mild-helps
+    relation: supports
+  - finding: f-lifehacks-meditation
+    relation: supports
+  - finding: f-lifehacks-patience
+    relation: qualifies
+  source_base_en: 'A short practice guide in the author''s voice. Nothing is cited: no study, author or data. Only the MILD
+    technique is named (acronym expanded, no origin). The effects are asserted with hedges (''can help''). The piece ends
+    by recommending the ASRP-affiliated Arcanum12th channel.'
+  source_base_ru: 'Короткая практическая инструкция от лица автора. Ничего не цитируется: ни исследований, ни авторов, ни
+    данных. Названа только техника МИЛД (аббревиатура расшифрована, происхождение не указано). Эффекты заявлены с оговорками
+    («могут помочь»). В конце рекомендован канал Arcanum12th, связанный с ASRP.'
+  links_internal:
+  - document: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness
+    relation: related
+    note_en: 'Same theme: devices that cue the dreamer by sound or vibration.'
+    note_ru: 'Та же тема: устройства, подающие спящему сигнал звуком или вибрацией.'
+    evidence: thematic
+  - document: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla
+    relation: related
+    note_en: The Erlacher interview also says lucid-dream frequency depends on practice and reality checks, and discusses
+      cue-based induction devices.
+    note_ru: Интервью с Эрлахером тоже говорит, что частота осознанных снов зависит от практики и проверок реальности, и обсуждает
+      устройства-подсказки.
+    evidence: thematic
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: Another ASRP.media piece on methods for inducing lucid dreams; no textual link.
+    note_ru: Другой материал ASRP.media о методах вызывания осознанных снов; текстуальной связи нет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: thematic
+    note_en: The article teaches generic induction practices; the hub claim concerns the Banchenko algorithm. Same topic (induction),
+      not the same method.
+    note_ru: Статья учит общим практикам вызывания; утверждение хаба касается алгоритма Банченко. Та же тема (вызывание),
+      не тот же метод.
+    finding: f-lifehacks-reality-check-carryover
+  links_other_hubs:
+  - target: 'channel: Arcanum12th'
+    relation: promotes
+    note_en: Closing recommendation to subscribe.
+    note_ru: Заключительная рекомендация подписаться.
+  open_questions_en:
+  - 'The title says six life hacks but only five distinct methods are given (the reality-check section is duplicated in EN
+    and RU): decide whether a sixth method was lost.'
+  - No source for any effect claim; a later run should check MILD against its original description.
+  open_questions_ru:
+  - 'В заголовке шесть лайфхаков, но различных методов пять (раздел о проверке реальности продублирован в EN и RU): выяснить,
+    не потерян ли шестой метод.'
+  - Источников для утверждений об эффекте нет; позднее стоит сверить МИЛД с первоисточником.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0309

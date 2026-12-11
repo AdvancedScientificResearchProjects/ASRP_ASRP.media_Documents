@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-a-chance-shared-dream-led-to-a-unique-study-of-lucid-dream
+  path: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t
+  title_en: A chance shared dream led to a unique study of lucid dreaming. The personal story of Professor V. B. Dorokhov,
+    a member of the Russian Academy of Sciences.
+  title_ru: Случайный общий сон привёл к уникальному исследованию осознанных сновидений. Личная история профессора В. Б. Дорохова,
+    члена-корреспондента РАН.
+  genre: interview
+  topic: lucid-dreaming
+  thesis_en: Vladimir Dorokhov says that a shared-dream observation in his youth led him to support Russia's first officially
+    approved lucid-dream dissertation, that dialogue with a sleeping person lets researchers study dreams objectively beyond
+    subjective reports, and that the work is held back by the lack of experienced dreamers and by a single-participant sample.
+  thesis_ru: Владимир Дорохов говорит, что наблюдение общего сна в юности привело его к поддержке первой в России официально
+    утверждённой диссертации об осознанных снах, что диалог со спящим позволяет объективно изучать сны вне субъективных отчётов,
+    а работу тормозят нехватка опытных сновидцев и выборка из одного участника.
+  rests_on:
+  - finding: f-dorokhov-enter-dream-influence
+    relation: supports
+  - finding: f-dorokhov-first-official-recognition
+    relation: supports
+  - finding: f-dorokhov-shared-dream-observed
+    relation: supports
+  - finding: f-dorokhov-lab-then-internet
+    relation: supports
+  - finding: f-dorokhov-single-participant
+    relation: qualifies
+  - finding: f-dorokhov-no-experienced-dreamers
+    relation: qualifies
+  - finding: f-dorokhov-portion-removed
+    relation: qualifies
+  - finding: f-dorokhov-dialogue-powerful-tool
+    relation: supports
+  author_en: 'Tatiana Burilova (author of the material); translation and editing: Mykhailo Kapustin'
+  series: null
+  source_base_en: 'A first-person interview. Almost everything rests on the interviewee''s own memory and professional opinion
+    (own-text, speaker voice), with no data, sample sizes or results shown. Three outside items are named without references:
+    an engineer''s informal experiments, a Russian-journal article of the team (marked [7]) and a joint four-laboratory paper
+    from which the team''s part was removed. The strongest claim, the first official recognition, is a stated belief with
+    no document. The text itself admits a single-participant sample and the unverifiable nature of the shared-dream story.'
+  source_base_ru: 'Интервью от первого лица. Почти всё опирается на память и профессиональное мнение интервьюируемого (own-text,
+    голос говорящего); данных, размеров выборок и результатов нет. Без ссылок названы три внешних элемента: неформальные опыты
+    инженера, статья команды в российском журнале (сноска [7]) и совместная статья четырёх лабораторий, из которой часть команды
+    исключили. Сильнейшее утверждение, первое официальное признание, это заявленное убеждение без документа. Сам текст признаёт
+    выборку из одного участника и непроверяемость истории об общем сне.'
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help
+    relation: related
+    note_en: Schredl's interview names a real-time dialogue study with lucid dreamers, the same line of work Dorokhov describes
+      (two-way communication with sleepers); the link is thematic only.
+    note_ru: Интервью Шредля называет исследование диалога в реальном времени с осознанными сновидцами, то же направление,
+      что описывает Дорохов; связь тематическая.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    relation: same_topic
+    strength: thematic
+    finding: f-dorokhov-dream-reports-subjective
+    note_en: Dorokhov argues that dialogue with sleepers is a way past subjective after-waking reports; the hub claim says
+      ASRP studies judge lucid dreams by self-report. Same measurement question, not the same work.
+    note_ru: Дорохов утверждает, что диалог со спящими позволяет уйти от субъективных отчётов после пробуждения; заявление
+      хаба говорит, что в исследованиях ASRP осознанность определяют по самоотчёту. Один и тот же вопрос измерения, но не
+      та же работа.
+  links_other_hubs:
+  - target: 'person: Tatiana Burilova (author of the material); Mykhailo Kapustin (translation and editing)'
+    relation: mentions
+    note_en: Credit line at the end of the article; ASRP.media staff.
+    note_ru: Строка авторства в конце статьи; сотрудники ASRP.media.
+  open_questions_en:
+  - 'Footnote [7] has no reference list: identify the Russian-journal article (title, journal, year) against the source.'
+  - Identify the joint four-laboratory publication; the text gives no title or journal and the agent's match is from background
+    knowledge only.
+  - Whether the 'first official recognition' of lucid dreams by an academic council can be confirmed by a document of the
+    council.
+  - The interviewee also says why the team's portion was removed (original materials not provided); the editorial side is
+    not in the text.
+  open_questions_ru:
+  - 'У сноски [7] нет списка литературы: установить статью в российском журнале (название, журнал, год) по источнику.'
+  - Установить совместную публикацию четырёх лабораторий; в тексте нет названия и журнала, совпадение агента основано только
+    на фоновых знаниях.
+  - Можно ли подтвердить документом совета «первое официальное признание» осознанных снов учёным советом.
+  - Интервьюируемый также объясняет, почему часть команды исключили (не предоставлены исходные материалы); позиция редакции
+    в тексте не приведена.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301

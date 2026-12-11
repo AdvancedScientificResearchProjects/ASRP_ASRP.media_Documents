@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-innovating-at-blockjam-2025-interview-siamon-piazolo
+  path: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo
+  title_en: 'Innovating at BlockJam 2025: An Interview with Siamon Piazolo'
+  title_ru: 'Инновации на BlockJam 2025: интервью с Симоном Пьяццоло'
+  genre: interview
+  topic: blockjam-2025
+  author_en: null
+  series:
+    id: blockjam-2025-interviews
+    part: 2
+    of: 2
+  thesis_en: Siamon Piazolo, a co-founder of THETA EuroCon, says that BlockJam stands out by lasting five days and by an incubator
+    that can turn winning projects into startups, and that the organisers aim to grow Theta Edge Cloud usage and double hackathon
+    participation next year.
+  thesis_ru: Симон Пьяццоло, сооснователь THETA EuroCon, говорит, что BlockJam выделяется длительностью в пять дней и инкубатором,
+    способным превратить проекты-победители в стартапы, а организаторы стремятся увеличить использование Theta Edge Cloud
+    и удвоить число участников хакатона в следующем году.
+  rests_on:
+  - finding: f-siamon-five-days
+    relation: supports
+  - finding: f-siamon-incubator-after
+    relation: supports
+  - finding: f-siamon-incubator-prize
+    relation: supports
+  - finding: f-siamon-project-to-startup
+    relation: hypothesis_source
+  - finding: f-siamon-edge-cloud-goal
+    relation: supports
+  - finding: f-siamon-double-participants
+    relation: supports
+  source_base_en: An interview in which every substantive statement is the guest's own statement of fact, opinion or intention;
+    the host's questions and closing carry the editor's voice. Nothing is cited and no data or documents are shown; only LinkedIn
+    pages are linked, none opened.
+  source_base_ru: 'Интервью, где все содержательные утверждения это собственные утверждения гостя: факты, мнения или намерения;
+    вопросы и завершение ведущего это голос редактора. Ничего не цитируется, данных и документов нет; даны лишь ссылки на
+    страницы LinkedIn, ни одна не открывалась.'
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao
+    relation: part_of_series
+    note_en: First interview of the same event with another co-founder; the host asks the same three questions.
+    note_ru: Первое интервью с того же мероприятия с другим сооснователем; ведущий задаёт те же три вопроса.
+    evidence: thematic
+  - document: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao
+    relation: related
+    note_en: 'Both interviews speak about the first Theta Hackathon: here this year''s hackathon is called the very first,
+      there it was last year in Prague. They may mean different events; this is not a confirmed contradiction.'
+    note_ru: 'В обоих интервью речь о первом Theta Hackathon: здесь нынешний хакатон назван самым первым, там он прошёл в
+      прошлом году в Праге. Возможно, речь о разных событиях; противоречие не подтверждено.'
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'product: THETA EuroCon / BlockJam Hackathon (third-party event)'
+    relation: mentions
+    note_en: Event of a non-ASRP organiser covered by ASRP.media.
+    note_ru: Мероприятие стороннего организатора, освещаемое ASRP.media.
+  - target: 'product: Theta Edge Cloud (third party)'
+    relation: mentions
+    note_en: The guest names user onboarding and startups building on it as the goal.
+    note_ru: Гость называет целью привлечение пользователей и стартапов, строящих на платформе.
+  open_questions_en:
+  - Was this year's hackathon the first, as the guest says, or was there a first Theta Hackathon last year in Prague, as the
+    other guest says?
+  - The incubator's funding amount and terms are not stated.
+  open_questions_ru:
+  - Был ли нынешний хакатон первым, как говорит гость, или первый Theta Hackathon прошёл в прошлом году в Праге, как говорит
+    другой гость?
+  - Размер финансирования инкубатора и условия не названы.
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'

@@ -1,0 +1,70 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-this-is-a-real-experience-professor-michael-schredl
+  path: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help
+  title_en: This is a real experience. Professor Michael Schredl talked about the areas in which studying lucid dreams can
+    help.
+  title_ru: Это реальный опыт. Профессор Михаэль Шредль рассказал, в каких областях может помочь изучение осознанных снов.
+  genre: interview
+  topic: lucid-dreaming
+  thesis_en: Michael Schredl says that dreaming is a real subjective experience produced by the always-active brain, not a
+    separate reality, and that studying dreams serves fundamental consciousness science and clinical nightmare treatment,
+    while data on substances or food for lucid dreaming are inconclusive.
+  thesis_ru: Михаэль Шредль говорит, что сон это реальный субъективный опыт работающего мозга, а не отдельная реальность,
+    что изучение снов полезно для фундаментальной науки о сознании и клинического лечения кошмаров, а данные о веществах и
+    пище для осознанных снов неубедительны.
+  rests_on:
+  - finding: f-schredl-not-separate-reality
+    relation: supports
+  - finding: f-schredl-dream-is-real-experience
+    relation: supports
+  - finding: f-schredl-dream-study-consciousness
+    relation: supports
+  - finding: f-schredl-dream-study-clinical
+    relation: supports
+  - finding: f-schredl-realtime-dialogue-significance
+    relation: supports
+  - finding: f-schredl-lueth-30-minutes-relief
+    relation: supports
+  - finding: f-schredl-substances-food-inconclusive
+    relation: qualifies
+  source_base_en: The article is an expert interview in three questions. Most statements are the interviewee's professional
+    opinion with no reference. Two works are named explicitly (the Real-time dialogue paper with only a footnote marker and
+    no reference; the Lüth, Schmitt and Schredl 2021 paper with a full citation, co-authored by the interviewee). No data,
+    sample sizes or effect sizes are given. The inconclusiveness of the substance and food evidence is stated without any
+    study named.
+  source_base_ru: Статья это экспертное интервью из трёх вопросов. Большинство утверждений это профессиональное мнение интервьюируемого
+    без ссылок. Явно названы две работы (статья о диалоге в реальном времени только со сноской [1] без ссылки; работа Лют,
+    Шмитт и Шредль 2021 с полной ссылкой, соавтор интервьюируемый). Данных, размеров выборок и эффектов нет. Неубедительность
+    данных о веществах и пище заявлена без указания исследований.
+  links_internal:
+  - document: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health
+    relation: related
+    note_en: 'Same corner topic (clinical and health uses of lucid-dream research); thematic only: the other article does
+      not mention nightmares or Schredl.'
+    evidence: thematic
+    note_ru: Тот же тематический уголок (клиническое и оздоровительное применение исследований осознанных снов); связь только
+      тематическая, в тексте другой статьи не проверялась.
+  links_research: []
+  links_other_hubs:
+  - target: 'person: Marina Kutsina (author of the material); Mykhailo Kapustin (translation and editing)'
+    relation: mentions
+    note_en: Credit line at the end of the article; ASRP.media staff.
+    note_ru: Строка авторов в конце статьи; сотрудники ASRP.media.
+  open_questions_en:
+  - 'Footnote [1] has no reference list: confirm the Real-time dialogue paper (authors, year, DOI) against the source.'
+  - 'Lines 28 and 32 are not marked as quotations: decide whether the retelling of the two studies is Schredl''s or the editor''s.'
+  - The interviewer's market and restaurant question is not answered in kind; no finding records a market claim.
+  - Whether the interviewee Michael Schredl is the co-author 'Schredl, M.' of the 2021 Somnologie paper is not stated in the
+    text.
+  origin: agent:2026-12-09:run-media-documents-0101
+  author_en: 'Marina Kutsina (translation and editing: Mykhailo Kapustin)'
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  open_questions_ru:
+  - 'У сноски [1] нет списка литературы: сверить статью о диалоге в реальном времени (авторы, год, DOI) с первоисточником.'
+  - 'Строки 28 и 32 не оформлены как цитата: решить, чей это пересказ двух исследований, Шредля или редактора.'
+  - На вопрос интервьюера о рынке и ресторанах не дан ответ по существу; ни один вывод не фиксирует рыночное утверждение.
+  - Является ли интервьюируемый Михаэль Шредль соавтором «Schredl, M.» статьи Somnologie 2021, в тексте не сказано.

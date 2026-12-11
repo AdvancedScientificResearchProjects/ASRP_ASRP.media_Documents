@@ -1,0 +1,39 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0604x
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space
+  sha256: null
+outputs:
+- path: knowledge/findings/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space.yaml
+  sha256: null
+counts:
+  findings_checked: 103
+  passed: 100
+  failed: 3
+  promoted_core: 12
+  sources_added: 1
+  links_removed: 0
+documents:
+- path: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space
+  findings_checked: 103
+  passed: 100
+  failed: 3
+  failed_ids:
+  - f-pavlov-ed-credential-inconsistency
+  - f-pavlov-pyramid-shape-inconsistency
+  - f-pavlov-altered-plants
+  promoted_core: 12
+  sources_added: 1
+  links_removed: 0
+  notes_en: 'Interview. Quotes all stand verbatim. Three findings failed (two unproven ''inconsistency'' labels, one hedge
+    dropped and attribution unclear). Own-data speaker findings normalised to own-text; unified-field finding re-based on
+    the added Pavlov persona page source. Core set: pyramid section/device/remote/ruins, source of knowledge, incompleteness,
+    lab lens, quartz clocks, lab-data tension, test route, UFO scepticism, fantasy-within-science. One research link downgraded
+    to same_topic. Open: the two duplicated answers (lines 161, 169) and the unresolved LAI/Sklyarov/Chernobrov sources.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

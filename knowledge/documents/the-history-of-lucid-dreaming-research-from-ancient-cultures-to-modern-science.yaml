@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-the-history-of-lucid-dreaming-research-from-ancient-cultures
+  path: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
+  title_en: 'The History of Lucid Dreaming Research: From Ancient Cultures to Modern Science.'
+  title_ru: 'История исследований осознанных сновидений: от древних культур до современной науки.'
+  genre: explainer
+  topic: history-and-philosophy
+  author_en: 'Anna Budanova (translation and editing: Mykhailo Kapustin)'
+  series: null
+  thesis_en: The article sketches the history of dream and lucid-dream research as a line from Freud's psychoanalysis through
+    LaBerge's techniques of the 1980s to neuroimaging and applications such as PTSD treatment, and says that modern methods
+    make awareness and control of dreams more accessible.
+  thesis_ru: Статья в общих чертах излагает историю исследований снов и осознанных снов как линию от психоанализа Фрейда через
+    методики Лаберджа 1980-х к нейровизуализации и применениям вроде лечения ПТСР и говорит, что современные методы делают
+    осознание снов и управление ими доступнее.
+  rests_on:
+  - finding: f-hist-ld-freud-royal-road
+    relation: supports
+  - finding: f-hist-ld-laberge-first-systematic
+    relation: supports
+  - finding: f-hist-ld-laberge-techniques
+    relation: supports
+  - finding: f-hist-ld-neuro-regions-distinct
+    relation: supports
+  - finding: f-hist-ld-ptsd-application
+    relation: supports
+  - finding: f-hist-ld-future-more-accessible
+    relation: supports
+  source_base_en: A very short popular survey. It names Freud and LaBerge without a work, retells unnamed fMRI/EEG findings
+    and a PTSD application, and points to two other ASRP.media articles (LaBerge, neurophysiological methods). No dates beyond
+    'early 20th century' and 'the 1980s', no references. Despite the title, no ancient culture is discussed.
+  source_base_ru: Очень краткий научно-популярный обзор. Фрейд и Лаберж названы без работ, пересказаны безымянные результаты
+    фМРТ/ЭЭГ и применение при ПТСР, есть отсылки к двум другим статьям ASRP.media (Лаберж, нейрофизиологические методы). Дат,
+    кроме «начала XX века» и «1980-х», и ссылок нет. Вопреки заголовку, древние культуры не рассматриваются.
+  links_internal:
+  - document: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
+    relation: cites
+    note_en: Pointed to for more on LaBerge.
+    note_ru: Указана для подробностей о Лаберже.
+    evidence: content.en.md:7
+  - document: documents/lucid-dreams-neurophysiological-research-methods
+    relation: cites
+    note_en: Pointed to for methods of studying lucid dreaming.
+    note_ru: Указана для методов изучения осознанных снов.
+    evidence: content.en.md:11
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: The Banchenko Algorithm article points to this one for the history of research; this article does not name it.
+    note_ru: Статья об Алгоритме Банченко отсылает сюда за историей исследований; эта статья её не называет.
+    evidence: thematic
+  - document: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective
+    relation: related
+    note_en: Covers an ancient source of dream theory that this survey does not discuss.
+    note_ru: Рассматривает древний источник теории снов, которого этот обзор не касается.
+    evidence: thematic
+  - document: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science
+    relation: related
+    note_en: Covers a medieval source on lucid dreams that this survey does not mention.
+    note_ru: Рассматривает средневековый источник об осознанных снах, который обзор не упоминает.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'person: Anna Budanova (author); Mykhailo Kapustin (translation and editing)'
+    relation: mentions
+    note_en: Public credits as printed.
+    note_ru: Публичные упоминания как напечатаны.
+  shielding_en: null
+  shielding_ru: null
+  open_questions_en:
+  - 'The title promises ''ancient cultures'' but the text starts with Freud: is the EN text truncated or was the section never
+    written? Check the RU file and the source export.'
+  - Which fMRI/EEG findings does 'one key finding' mean, and which brain regions?
+  - Which PTSD studies stand behind the application claim?
+  - The text spells the researcher 'Steven LaBerge' in a heading and 'Stephen LaBerge' in the body.
+  open_questions_ru:
+  - 'Заголовок обещает «древние культуры», но текст начинается с Фрейда: усечён ли EN-текст или раздел не написан? Проверить
+    RU-файл и исходный экспорт.'
+  - Какие результаты фМРТ/ЭЭГ имеются в виду под «ключевым открытием» и какие области мозга?
+  - Какие исследования ПТСР стоят за утверждением о применении?
+  - В заголовке исследователь назван Steven LaBerge, в тексте Stephen LaBerge.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308

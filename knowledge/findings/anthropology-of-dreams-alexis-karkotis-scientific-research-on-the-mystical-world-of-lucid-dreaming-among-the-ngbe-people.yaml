@@ -1,0 +1,1341 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-karkotis-fieldwork-2006-2012
+  claim_en: Alexis Karkotis says that he lived and worked with the Ngobe-Bugle people in Panama for his doctoral degree in
+    social anthropology at the University of Bristol, between 2006 and 2012.
+  claim_ru: Алексис Каркотис говорит, что жил и работал среди народа нгобе-бугле в Панаме в рамках докторской степени по социальной
+    антропологии в Бристольском университете в 2006-2012 годах.
+  type: personal-account
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:13
+    quote: This took place from 2006 to 2012.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-18-months
+  claim_en: Karkotis says that he lived with the Ngobe-Bugle for 18 months in their semi-autonomous territory, the comarca.
+  claim_ru: Каркотис говорит, что жил с нгобе-бугле 18 месяцев на их полуавтономной территории, комарке.
+  type: personal-account
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:16
+    quote: the Ngobe-Bugle, with whom I lived for 18 months, in their own semi-autonomous territory
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-topics-studied
+  claim_en: Karkotis says that during the stay he studied community formation, politicization, gender relations, crafts, myths
+    and cosmological narratives.
+  claim_ru: Каркотис говорит, что за время пребывания изучал формирование общин, политизацию, гендерные отношения, ремёсла,
+    мифы и космологические повествования.
+  type: personal-account
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:20
+    quote: I studied various interconnected topics such as community formation, politicization, gender relations, crafts,
+      myths, and cosmological narratives.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-participant-observation
+  claim_en: Karkotis says that social anthropology is distinguished from other social sciences by the method of participant
+    observation, which requires living with the people studied and trying to see the world from the natives' point of view.
+  claim_ru: Каркотис говорит, что социальная антропология отличается от других социальных наук методом включённого наблюдения,
+    требующим жить с изучаемыми людьми и стараться увидеть мир их глазами.
+  type: teaching
+  polarity: null
+  scope_en: Description of a disciplinary method by the speaker; no reference to a methodological work.
+  scope_ru: Описание методики дисциплины говорящим; ссылки на методологическую работу нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: anthropology-tradition
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:14
+    quote: It is called 'participant observation', which essentially requires you to get off your couch, travel, live with
+      people, and interact with the cultures you are studying.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-native-any-group
+  claim_en: Karkotis says that the word 'native' once meant the indigenous population but can now refer to any social group,
+    so a group practising lucid dreaming would need anthropology both for the practice and for observing its social aspects.
+  claim_ru: Каркотис говорит, что слово «туземец» раньше означало коренное население, но теперь может относиться к любой социальной
+    группе, поэтому группе, практикующей осознанные сны, антропология нужна и для практики, и для наблюдения её социальных
+    аспектов.
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:15
+    quote: if we study lucid dreaming practiced by a particular group, anthropology will be needed both for the practice of
+      lucid dreaming and for observing the social aspects of this practice.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-ngobe-early-contact
+  claim_en: Karkotis says that the Ngobe were among the first indigenous groups to meet the Spanish five hundred years ago
+    and one of the few that survived the conquest.
+  claim_ru: Каркотис говорит, что нгобе были одной из первых коренных групп, встретивших испанцев пятьсот лет назад, и одной
+    из немногих, пережившей завоевание.
+  type: observation
+  polarity: null
+  scope_en: Historical statement with no reference.
+  scope_ru: Историческое утверждение без ссылки.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:17
+    quote: They were one of the first indigenous groups to encounter the Spanish five hundred years ago when they arrived
+      on the continent, and one of the few who survived the subsequent conquest.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-population
+  claim_en: Karkotis says that today the Ngobe number about 350,000 people, of whom 200,000 live in the comarca, and that
+    the Bugle are about 20,000 people living peacefully alongside them.
+  claim_ru: Каркотис говорит, что сегодня нгобе насчитывают около 350 000 человек, из которых 200 000 живут в комарке, а бугле
+    это около 20 000 человек, мирно живущих рядом.
+  type: observation
+  polarity: null
+  scope_en: Population figures stated without a census or source; speaker's estimates.
+  scope_ru: Численность без переписи или источника; оценки говорящего.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:18
+    quote: their population is about 350,000 people, of whom 200,000 live in their own semi-autonomous territory called the
+      Ngobe-Bugle comarca.
+    relation: supports
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:19
+    quote: Buglé is another group of indigenous people, about 20,000 individuals, who coexist peacefully with the Ngöbe.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-comarca-description
+  claim_en: Karkotis says that the comarca is about 10,000 square kilometres, tropical, crossed by the Central Cordillera,
+    with no roads, electricity or modern infrastructure, and that the Ngobe live in scattered communities of 200-300 people
+    in a decentralized, egalitarian, acephalous and peaceful society.
+  claim_ru: Каркотис говорит, что комарка занимает около 10 000 кв. км, тропическая, пересекается Центральной Кордильерой,
+    без дорог, электричества и современной инфраструктуры, а нгобе живут в рассеянных общинах по 200-300 человек в децентрализованном,
+    эгалитарном, акефальном и мирном обществе.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:19
+    quote: There are no roads, electricity, or modern infrastructure here. The Ngöbe live in scattered communities and hamlets,
+      with 200-300 people in a decentralized, egalitarian, and acephalous society.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-cosmology-implied
+  claim_en: Karkotis says that the Ngobe's traditional religious beliefs about the world are more implied than explicitly
+    expressed.
+  claim_ru: Каркотис говорит, что традиционные религиозные представления нгобе о мире скорее подразумеваются, чем выражаются
+    явно.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:20
+    quote: the 'traditional' religious beliefs of the Ngobe about the world are more implied than explicitly expressed.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-animists-spirits
+  claim_en: 'Karkotis says that the Ngobe can be called animists in the Western sense: they perceive the whole physical world
+    as filled with good and evil spirits in constant spiritual warfare, with the spirit world coexisting with the physical
+    and the dream world.'
+  claim_ru: 'Каркотис говорит, что нгобе можно назвать анимистами в западном понимании: они воспринимают весь физический мир
+    наполненным добрыми и злыми духами в постоянной духовной войне, а мир духов сосуществует с физическим и миром снов.'
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:21
+    quote: Ngobe is what can be called 'animists' in Western understanding, as they perceive the entire physical world as
+      filled with spirits, both good and evil, engaged in a constant spiritual warfare.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-avoid-western-centrism
+  claim_en: Karkotis says that a central aspect of anthropology is to avoid fully adopting a Western-centric approach when
+    studying non-Western others, and that Western psychology is not as directly applicable to other cultures as Westerners
+    would like.
+  claim_ru: Каркотис говорит, что центральный аспект антропологии это избегать полного принятия западноцентричного подхода
+    при изучении незападных «других», а западная психология не так прямо применима к другим культурам, как хотелось бы жителям
+    Запада.
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:22
+    quote: The central aspect of anthropology as a discipline is to avoid fully embracing a "Western-centric approach" when
+      studying the "others" who are not Western.
+    relation: supports
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:23
+    quote: Western psychology is not as directly applicable to other cultures as Westerners would like.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: None - normative or opinion; the record would be wrong only if the article text did not attribute this
+    statement to the speaker.
+  falsifiable_by_ru: Нет - оценочное суждение; запись была бы неверна, только если бы текст статьи не приписывал это высказывание
+    говорящему.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-spirits-seen-quote
+  claim_en: Karkotis says that a Ngobe man told him that the Ngobe can see spirits and white people cannot, and that the Ngobe
+    do not know why.
+  claim_ru: Каркотис говорит, что один мужчина-нгобе сказал ему, что нгобе видят духов, а белые нет, и что нгобе не знают
+    почему.
+  type: personal-account
+  polarity: null
+  scope_en: One remark recalled from a group discussion; the speaker is unnamed.
+  scope_ru: Одна реплика, вспомненная из групповой беседы; говорящий не назван.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:24
+    quote: we don't know why we, the Ngobe, can see spirits and white people can't, but that's how it is.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-blurred-ontology
+  claim_en: Karkotis says that for the Ngobe the ontological boundaries between domains are blurred, since spirits, dream
+    entities, trees, insects, animals and humans share one dimension and interact as personalities.
+  claim_ru: 'Каркотис говорит, что у нгобе онтологические границы между областями размыты: духи, существа снов, деревья, насекомые,
+    животные и люди сосуществуют в одном измерении и взаимодействуют как личности.'
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:25
+    quote: Spirits, entities in dreams, trees, insects, animals, and humans coexist in one dimension and do so as 'personalities'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-omens
+  claim_en: Karkotis says that for the Ngobe a butterfly visit may mean someone is thinking of you, a firefly in the house
+    may mean someone far away plans to visit, and snakes and eagles may possess a spirit.
+  claim_ru: Каркотис говорит, что для нгобе визит бабочки может означать, что о вас думают, светлячок в доме может означать,
+    что издалека собирается приехать гость, а змеи и орлы могут обладать духом.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:25
+    quote: A firefly in your house may indicate that someone is planning to visit you from afar.
+    relation: supports
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:25
+    quote: a butterfly visit may not mean anything, but it can signify that someone, perhaps, is thinking of you and has prompted
+      it to come.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-viveiros-perspectivism
+  claim_en: Karkotis says that the Ngobe cosmological theatre of alliances and wars among beings in one dimension is what
+    Eduardo Viveiros de Castro calls 'multinatural perspectivism' (1998), though he calls this a lengthy discussion.
+  claim_ru: Каркотис говорит, что космологический театр союзов и войн существ в одном измерении у нгобе это то, что Эдуарду
+    Вивейруш де Кастру называет «мультинатуральным перспективизмом» (1998), но называет это долгой дискуссией.
+  type: observation
+  polarity: null
+  scope_en: The work is named by author and year only; the speaker adds that it is a lengthy discussion and does not develop
+    it.
+  scope_ru: Работа названа только автором и годом; говорящий отмечает, что это долгая дискуссия, и не развивает её.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: viveiros-de-castro-1998
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:25
+    quote: This is what Eduardo Viveiros de Castro calls 'multinatural perspectivism' (1998), but it is a lengthy discussion.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-morning-greeting
+  claim_en: Karkotis says that the Ngobe morning greeting 'Mo boko ninio?' means 'What did you dream last night?', and the
+    usual answer 'Niaka' means 'nothing', that is, nothing of social significance.
+  claim_ru: Каркотис говорит, что утреннее приветствие нгобе «Mo boko ninio?» означает «Что тебе снилось ночью?», а привычный
+    ответ «Niaka» означает «ничего», то есть ничего социально значимого.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:35
+    quote: The morning greeting in Ngobe sounds like "Mo boko ninio?", which translates to "What did you dream last night?".
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-vivid-dream-elders
+  claim_en: Karkotis says that if a Ngobe has a vivid symbolic dream that wakes them at night, they may wake the family elders,
+    who discuss it by the fire over cocoa, and if no interpretation is reached the person visits the local wise man, whom
+    he calls a shaman.
+  claim_ru: Каркотис говорит, что если нгобе видит яркий символический сон, разбудивший его ночью, он может разбудить старейшин
+    семьи, которые обсуждают его у огня за какао, а если толкования нет, идёт к местному мудрецу, которого Каркотис называет
+    шаманом.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:35
+    quote: If a person has a vivid symbolic dream that wakes them up in the middle of the night, they may wake up all the
+      elders of the family, who will gather around the fire and drink cocoa to discuss it.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-nightmare-no-activity
+  claim_en: 'Karkotis says that dreams are very important in Ngobe society: after a nightmare a Ngobe will not engage in activities
+    the next day and will stay at home until understanding it.'
+  claim_ru: 'Каркотис говорит, что сны очень важны в обществе нгобе: после кошмара нгобе на следующий день не занимается делами
+    и остаётся дома, пока не поймёт увиденное.'
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:36
+    quote: If a Ngobe, for example, has a nightmare, then the next day he or she will not engage in any activities.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-bag-weaving
+  claim_en: Karkotis says that after a bad dream or a frightening spirit a Ngobe woman will not weave her bag the next day,
+    because anxious thoughts are believed to weave into the threads and transmit negative energy to the child, food and firewood
+    carried in it.
+  claim_ru: Каркотис говорит, что после плохого сна или пугающего духа женщина-нгобе на следующий день не плетёт сумку, поскольку
+    считается, что тревожные мысли вплетаются в нити и передают негативную энергию ребёнку, еде и дровам, которые в ней носят.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:37
+    quote: anxious thoughts will weave into the threads of the bag and transmit this negative energy to its contents
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-uplifted-mood-tasks
+  claim_en: Karkotis says that a woman needs an uplifted mood for the threads to become perfectly white, and that a man repairing
+    a canoe or visiting a field will not do so in a low mood because negative thoughts attract negative spirits.
+  claim_ru: Каркотис говорит, что женщине нужно приподнятое настроение, чтобы нити стали идеально белыми, а мужчина не чинит
+    каноэ и не идёт в поле в плохом настроении, поскольку негативные мысли привлекают негативных духов.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:37
+    quote: Negative thoughts attract negative spirits.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-pattern-worldwide
+  claim_en: Karkotis says that the link between negative thoughts and negative spirits is a pattern observed among indigenous
+    peoples around the world.
+  claim_ru: Каркотис говорит, что связь негативных мыслей и негативных духов это закономерность, наблюдаемая у коренных народов
+    по всему миру.
+  type: observation
+  polarity: null
+  scope_en: A cross-cultural generalisation with no study named.
+  scope_ru: Межкультурное обобщение без названного исследования.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: anthropological-literature-implicit
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:37
+    quote: And this is a pattern observed among indigenous peoples around the world.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-night-journey-no-electricity
+  claim_en: Karkotis says that without electricity the Ngobe day follows natural rhythms, that from noon the community starts
+    a quiet, dark 'night journey', and that they do not use phones or television.
+  claim_ru: Каркотис говорит, что без электричества день нгобе следует естественным ритмам, с полудня община начинает тихое
+    тёмное «ночное путешествие», а телефонами и телевидением они не пользуются.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:45
+    quote: From noon, everyone in the community starts, so to speak, a night journey.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-no-weekdays-work
+  claim_en: Karkotis says that the Ngobe have no weekday structure, may work two weeks without a break when a field needs
+    care, and feel no obligation to do anything when there is no work.
+  claim_ru: Каркотис говорит, что у нгобе нет недельной структуры, они могут работать две недели без перерыва, когда поле
+    требует ухода, и не чувствуют обязанности что-либо делать, когда работы нет.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:45
+    quote: There is no Monday, Tuesday, Wednesday, and so on.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-segmented-sleep
+  claim_en: Karkotis says that the Ngobe, like many indigenous peoples, do not follow the Western 8-hour sleep and 16-hour
+    wakefulness pattern but divide the day into several sleep and wakefulness segments, for example sleeping at 6 PM for an
+    hour and again at 10 PM, waking at 4 AM and sleeping again at 7 AM.
+  claim_ru: Каркотис говорит, что нгобе, как и многие коренные народы, не следуют западной схеме 8 часов сна и 16 часов бодрствования,
+    а делят день на несколько отрезков сна и бодрствования, например спят в 18:00 один час и снова в 22:00, просыпаются в
+    4:00 и снова спят в 7:00.
+  type: observation
+  polarity: null
+  scope_en: Illustrative schedule given by the speaker; no sleep recordings or counts shown, and 'many indigenous peoples'
+    is not sourced.
+  scope_ru: Иллюстративный график со слов говорящего; записей сна и чисел нет, а «многие коренные народы» без источника.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:46
+    quote: They divide their day into multiple segments of sleep and wakefulness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-sleep-hours-total
+  claim_en: Karkotis says that the Ngobe sleep 6-8 hours a day in segments and that wakefulness and sleep follow each other
+    like waves.
+  claim_ru: Каркотис говорит, что нгобе спят 6-8 часов в сутки отрезками, а бодрствование и сон сменяют друг друга как волны.
+  type: observation
+  polarity: null
+  scope_en: Speaker's estimate from observation; not measured.
+  scope_ru: Оценка говорящего по наблюдению; не измерено.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:46
+    quote: They sleep for 6-8 hours a day, but break these hours into segments.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-cocoa
+  claim_en: Karkotis says that the Ngobe drink a lot of homemade cocoa and that cocoa, simple food, chants, dances and long
+    conversations by the fire are among their traditions around dreams and evenings.
+  claim_ru: Каркотис говорит, что нгобе пьют много домашнего какао, а какао, простая еда, песни, танцы и долгие беседы у огня
+    входят в их традиции вокруг снов и вечеров.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee about his fieldwork; no field data, sample or counts shown.
+  scope_ru: Высказывание интервьюируемого о его полевой работе; полевых данных, выборки и чисел нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: karkotis-interview-2023
+  record_status: proven
+  evidence_level: E1
+  design: case
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:45
+    quote: Cocoa. Simple, untouched food, such as tubers and rice. Chants. Dances. Long and peaceful conversations by the
+      fire in the hut at night.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-no-lucid-technique-named
+  claim_en: Asked about traditions, techniques and methods of dreaming, Karkotis lists cocoa, food, chants, dances and evening
+    talk and describes no specific method of inducing or training lucid dreaming among the Ngobe.
+  claim_ru: На вопрос о традициях, техниках и методах сновидения Каркотис перечисляет какао, пищу, песни, танцы и вечерние
+    беседы и не описывает конкретного метода вызывания или тренировки осознанных снов у нгобе.
+  type: observation
+  polarity: negative
+  scope_en: 'Observation about what the interview contains: lucid dreaming among the Ngobe, named in the title, is not described
+    in the answers.'
+  scope_ru: 'Наблюдение о содержании интервью: осознанные сны у нгобе, названные в заголовке, в ответах не описаны.'
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:45
+    quote: Cocoa. Simple, untouched food, such as tubers and rice. Chants. Dances.
+    relation: supports
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:41
+    quote: What traditions, rituals, techniques, and methods of dreaming exist among them?
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim is an absence (no lucid-dream method described) that no quote states; it is inferred by the writer, and
+      the voice is mixed (question by editor, answer by speaker).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-term-inconsistency
+  claim_en: 'The article uses different words for the woven bag and thread: ''bag (kiga)'', ''chakare bag'', and ''kigi threads''.'
+  claim_ru: 'Статья использует разные слова для плетёной сумки и нити: «bag (kiga)», «chakare bag» и «kigi threads».'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Terminology varies inside one answer; may be a translation artefact, not checked against the RU text.
+  scope_ru: Терминология различается внутри одного ответа; возможно, артефакт перевода, с русским текстом не сверялось.
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:37
+    quote: she most likely will not weave her bag (kiga) the next day.
+    relation: supports
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:37
+    quote: in the chakare bag, they carry infants up to three months old
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim lists three terms including "kigi threads", but the quotes show only "kiga" and "chakare"; the third term
+      is not quoted and the inconsistency is the writer's inference (likely transliteration variants of one word).
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-intro-framing
+  claim_en: The editorial introduction says that Karkotis discovered the profound significance dreams hold for the community,
+    as a way to gain knowledge, healing and interaction with the spiritual world, and that the experience enriched his understanding
+    of lucid dreaming.
+  claim_ru: Редакционное введение говорит, что Каркотис обнаружил глубокое значение снов для общины как способа обрести знание,
+    исцеление и взаимодействие с миром духов, и что этот опыт обогатил его понимание осознанных снов.
+  type: opinion
+  polarity: null
+  scope_en: Editorial framing; the interview itself describes dreams and sleep, not healing or lucid dreaming.
+  scope_ru: Редакционная рамка; в самом интервью речь о снах и сне, а не об исцелении или осознанных снах.
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:1
+    quote: He discovered the profound significance that dreams hold for this community and how they use them to gain knowledge,
+      healing, and interaction with the spiritual world.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301
+- id: f-karkotis-comparing-cultures
+  claim_en: The introduction says that Karkotis emphasizes the importance of comparing knowledge from different cultural contexts
+    to enrich understanding of dream mechanisms and their potential in science, psychology and philosophy.
+  claim_ru: Во введении сказано, что Каркотис подчёркивает важность сравнения знаний из разных культурных контекстов для углубления
+    понимания механизмов снов и их потенциала в науке, психологии и философии.
+  type: opinion
+  polarity: null
+  scope_en: One speaker's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного говорящего в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:3
+    quote: Alexis emphasizes the importance of comparing knowledge obtained from different cultural contexts
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301

@@ -1,0 +1,993 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-arist-sleep-physiology-analysis
+  claim_en: The article says that Aristotle analysed the physiology of sleep in detail, describing the state of the body,
+    breathing and heart rate during sleep.
+  claim_ru: Статья говорит, что Аристотель подробно анализировал физиологию сна, описывая состояние тела, дыхание и пульс
+    во сне.
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-sleep-writings
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:1
+    quote: Aristotle conducts a detailed analysis of the physiological aspects of sleep, describing the state of the body
+      during sleep, changes in breathing and heart rate.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The text of the Aristotle works the article names, or the Parva Naturalia, showing that Aristotle does
+    not say this, would show the record wrong about what the article attributes to him.
+  falsifiable_by_ru: Текст названных трудов Аристотеля или Parva Naturalia, показывающий, что Аристотель этого не говорит,
+    показал бы, что запись неверно передаёт приписываемое ему.
+  alternatives_en:
+  - The article attributes to Aristotle an idea that is later or modern.
+  alternatives_ru:
+  - Статья приписывает Аристотелю более позднюю или современную идею.
+  assumptions_en:
+  - The article's 'Aristotle' is the author of On Sleep and On Dreams and the work titles are as printed.
+  assumptions_ru:
+  - «Аристотель» статьи — автор трудов о сне и сновидениях, а названия работ напечатаны верно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-breathing-slower-regular
+  claim_en: The article says that, according to Aristotle, breathing during sleep becomes slower and more regular than in
+    waking.
+  claim_ru: Статья говорит, что по Аристотелю дыхание во сне становится медленнее и ровнее, чем в бодрствовании.
+  type: observation
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-sleep-writings
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:1
+    quote: He notes that breathing during sleep becomes slower and more regular.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-heart-rate-stable
+  claim_en: The article says that Aristotle points to a stable heart rate during sleep, not subject to significant change.
+  claim_ru: Статья говорит, что Аристотель указывает на устойчивый пульс во сне, не подверженный значительным изменениям.
+  type: observation
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-sleep-writings
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:1
+    quote: Heart rate during sleep is not subject to significant changes.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-sleep-restoration
+  claim_en: The article says that, in Aristotle's view, these physiological changes show sleep to be a time of restoration
+    and replenishment of energy.
+  claim_ru: 'Статья говорит, что по Аристотелю эти физиологические изменения показывают: сон — время восстановления и пополнения
+    энергии.'
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-sleep-writings
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:1
+    quote: these physiological changes indicate that sleep is a time for restoration and replenishment of energy.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-brain-processes
+  claim_en: The article says that Aristotle paid attention to physiological processes in the brain during sleep.
+  claim_ru: Статья говорит, что Аристотель обращал внимание на физиологические процессы в мозге во время сна.
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-sleep-writings
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:3
+    quote: Aristotle pays attention to the physiological processes that occur in the brain during sleep.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-memory-consolidation
+  claim_en: The article says that Aristotle suggests sleep may matter for information processing and memory consolidation,
+    and may relate to learning and memory mechanisms.
+  claim_ru: Статья говорит, что Аристотель предполагает важность сна для обработки информации и консолидации памяти и связь
+    с механизмами обучения и памяти.
+  type: hypothesis
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-sleep-writings
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:3
+    quote: He suggests that sleep may have important significance for information processing and memory consolidation.
+    relation: supports
+  - source: aristotle-sleep-writings
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:3
+    quote: this aspect of the physiology of sleep may be related to mechanisms of learning and memory.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-classification-four-types
+  claim_en: The article says that Aristotle classifies dreams into ordinary dreams, dream visions, prophetic dreams and dreams
+    related to health condition.
+  claim_ru: Статья говорит, что Аристотель классифицирует сны на обычные, видения во сне, пророческие и связанные с состоянием
+    здоровья.
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:7
+    quote: He distinguishes ordinary dreams, dream visions, as well as special types of dreams, such as prophetic dreams and
+      dreams related to health conditions.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The text of the Aristotle works the article names, or the Parva Naturalia, showing that Aristotle does
+    not say this, would show the record wrong about what the article attributes to him.
+  falsifiable_by_ru: Текст названных трудов Аристотеля или Parva Naturalia, показывающий, что Аристотель этого не говорит,
+    показал бы, что запись неверно передаёт приписываемое ему.
+  alternatives_en:
+  - The article attributes to Aristotle an idea that is later or modern.
+  alternatives_ru:
+  - Статья приписывает Аристотелю более позднюю или современную идею.
+  assumptions_en:
+  - The article's 'Aristotle' is the author of On Sleep and On Dreams and the work titles are as printed.
+  assumptions_ru:
+  - «Аристотель» статьи — автор трудов о сне и сновидениях, а названия работ напечатаны верно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-ordinary-dreams-processing
+  claim_en: The article says that Aristotle held ordinary dreams to be linked to the processing of information and impressions
+    received in waking.
+  claim_ru: Статья говорит, что Аристотель считал обычные сны связанными с обработкой информации и впечатлений, полученных
+    наяву.
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:9
+    quote: Aristotle believed that such dreams are related to the process of processing information and impressions obtained
+      in a waking state.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-visions-physiological-causes
+  claim_en: The article says that Aristotle claimed vivid dream visions can arise from physiological changes in the body such
+    as digestion or illness.
+  claim_ru: 'Статья говорит, что Аристотель утверждал: яркие видения во сне могут возникать из-за физиологических изменений
+    тела, например пищеварения или болезни.'
+  type: causal
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:10
+    quote: Aristotle claimed that dream visions can arise as a result of physiological changes in the human body, such as
+      digestion or illness.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-prophetic-dreams
+  claim_en: The article says that Aristotle attached special importance to prophetic dreams as a means of predicting future
+    events or making decisions.
+  claim_ru: Статья говорит, что Аристотель придавал особое значение пророческим снам как средству предсказания событий и принятия
+    решений.
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:11
+    quote: Aristotle attached special importance to such dreams, considering them important for predicting future events or
+      making decisions.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The text of the Aristotle works the article names, or the Parva Naturalia, showing that Aristotle does
+    not say this, would show the record wrong about what the article attributes to him.
+  falsifiable_by_ru: Текст названных трудов Аристотеля или Parva Naturalia, показывающий, что Аристотель этого не говорит,
+    показал бы, что запись неверно передаёт приписываемое ему.
+  alternatives_en:
+  - The article attributes to Aristotle an idea that is later or modern.
+  alternatives_ru:
+  - Статья приписывает Аристотелю более позднюю или современную идею.
+  assumptions_en:
+  - The article's 'Aristotle' is the author of On Sleep and On Dreams and the work titles are as printed.
+  assumptions_ru:
+  - «Аристотель» статьи — автор трудов о сне и сновидениях, а названия работ напечатаны верно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-health-dreams
+  claim_en: The article says that Aristotle drew attention to dreams that arise from a person's physical or mental state,
+    for example during illness, and that such dreams can influence perception and emotions.
+  claim_ru: Статья говорит, что Аристотель обращал внимание на сны, возникающие из-за физического или психического состояния,
+    например при болезни, и влияющие на восприятие и эмоции.
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:12
+    quote: Aristotle draws attention to dreams that can arise as a result of a person's physical or mental state.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that such dreams can influence perception and emotions; the quote states only the first half, and
+      the rest of line 12 is the article's own illustration, not attributed to Aristotle.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-enypnion-controllable-state
+  claim_en: The article's image caption says that 'Enipion' is a state from which dreams can be controlled.
+  claim_ru: Подпись к изображению в статье говорит, что «Enipion» — состояние, из которого можно управлять снами.
+  type: definition
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:16
+    quote: a state from which dreams can be controlled.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The caption is the article's own words, not attributed to Aristotle, yet the finding is recorded as study-text
+      on the source aristotle-on-dreams; basis and attribution do not match, and the quote omits the term it defines.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-enypnion-awareness-control
+  claim_en: The article says that Aristotle discusses dreams in which consciousness becomes aware of what is happening during
+    sleep, calls this 'enypnion', and explains how in such dreams consciousness can control events.
+  claim_ru: Статья говорит, что Аристотель обсуждает сны, в которых сознание осознаёт происходящее во сне, называет это «enypnion»
+    и объясняет, как в таких снах сознание управляет событиями.
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:20
+    quote: One of the key points in Aristotle's work is his discussion of dreams, in which a person's consciousness becomes
+      aware of what is happening during sleep.
+    relation: supports
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:20
+    quote: He explains how in such dreams, consciousness can control the course of events and compares it to other types of
+      dreams.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The text of the Aristotle works the article names, or the Parva Naturalia, showing that Aristotle does
+    not say this, would show the record wrong about what the article attributes to him.
+  falsifiable_by_ru: Текст названных трудов Аристотеля или Parva Naturalia, показывающий, что Аристотель этого не говорит,
+    показал бы, что запись неверно передаёт приписываемое ему.
+  alternatives_en:
+  - The article attributes to Aristotle an idea that is later or modern.
+  alternatives_ru:
+  - Статья приписывает Аристотелю более позднюю или современную идею.
+  assumptions_en:
+  - The article's 'Aristotle' is the author of On Sleep and On Dreams and the work titles are as printed.
+  assumptions_ru:
+  - «Аристотель» статьи — автор трудов о сне и сновидениях, а названия работ напечатаны верно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-hypnos-root
+  claim_en: The article says that the Greek word 'enypnion' shares a root with the name of the deity of dreams, Hypnos.
+  claim_ru: Статья говорит, что греческое слово «enypnion» имеет тот же корень, что и имя божества снов Гипноса.
+  type: definition
+  polarity: null
+  scope_en: Linguistic statement with no source given; the article itself calls Hypnos the deity of dreams.
+  scope_ru: Лингвистическое утверждение без источника; статья сама называет Гипноса божеством снов.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:20
+    quote: the same root as the name of the pagan deity of dreams, Hypnos.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-dreams-functions
+  claim_en: The article says that Aristotle concluded that dreams serve both physiological and psychological functions.
+  claim_ru: 'Статья говорит, что Аристотель пришёл к выводу: сны выполняют и физиологические, и психологические функции.'
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:22
+    quote: dreams serve both physiological and psychological functions.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-dreams-organise-information
+  claim_en: The article says that Aristotle believes dreams can help organise and process information obtained in waking.
+  claim_ru: 'Статья говорит, что Аристотель считает: сны могут помогать упорядочивать и обрабатывать информацию, полученную
+    наяву.'
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:22
+    quote: He believes that dreams can assist in organizing and processing information obtained during wakefulness.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-interpretation-symbolic
+  claim_en: The article says that, in the conclusion of his work, Aristotle takes up dream interpretation and asserts that
+    dreams can have symbolic significance important for the dreamer.
+  claim_ru: Статья говорит, что в заключение своего труда Аристотель обращается к толкованию снов и утверждает, что сны могут
+    иметь символическое значение, важное для видящего.
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:26
+    quote: dreams can have symbolic significance that is important for understanding the meaning they hold for the dreamer.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-refers-ai-dream-article
+  claim_en: The article refers readers to the ASRP.media article on AI dream interpretation for modern methods of interpreting
+    dreams.
+  claim_ru: Статья отсылает читателей к статье ASRP.media об ИИ-толковании снов для современных методов толкования.
+  type: method
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: asrp-dream-dictionary-ai-article
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:26
+    quote: For more information on modern methods of dream interpretation, you can read the article
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-predictions-book-continuation
+  claim_en: The article says that Aristotle's book 'On Predictions in Dreams' (Greek title given as Περὶ τῶν ἐνυπνίων) continues
+    and complements 'On Dreams'.
+  claim_ru: Статья говорит, что книга Аристотеля «О предсказаниях во сне» (греческое заглавие приведено как Περὶ τῶν ἐνυπνίων)
+    продолжает и дополняет «О сновидениях».
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-predictions-in-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:28
+    quote: 'Aristotle''s book "On Predictions in Dreams" (Greek: "Περὶ τῶν ἐνυπνίων") is a continuation and complement to
+      his work "On Dreams".'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-predictive-dreams-convey-info
+  claim_en: The article says that Aristotle asserts predictive dreams can carry information about future events and treats
+    them as possible predictions and warnings for decisions and planning.
+  claim_ru: 'Статья говорит, что Аристотель утверждает: предсказательные сны могут нести информацию о будущих событиях, и
+    считает их возможными предсказаниями и предупреждениями для решений и планирования.'
+  type: review-statement
+  polarity: null
+  scope_en: The article retells or leans on a source; the source was not opened in this run.
+  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: aristotle-on-predictions-in-dreams
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:28
+    quote: dreams related to predictions can have significance and convey information about future events.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: The text of the Aristotle works the article names, or the Parva Naturalia, showing that Aristotle does
+    not say this, would show the record wrong about what the article attributes to him.
+  falsifiable_by_ru: Текст названных трудов Аристотеля или Parva Naturalia, показывающий, что Аристотель этого не говорит,
+    показал бы, что запись неверно передаёт приписываемое ему.
+  alternatives_en:
+  - The article attributes to Aristotle an idea that is later or modern.
+  alternatives_ru:
+  - Статья приписывает Аристотелю более позднюю или современную идею.
+  assumptions_en:
+  - The article's 'Aristotle' is the author of On Sleep and On Dreams and the work titles are as printed.
+  assumptions_ru:
+  - «Аристотель» статьи — автор трудов о сне и сновидениях, а названия работ напечатаны верно.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-research-contributes
+  claim_en: The article says that Aristotle's research on dreams continues to contribute to understanding of the human mind
+    and to interest scientists in dream research.
+  claim_ru: Статья говорит, что исследования Аристотеля о снах и сегодня вносят вклад в понимание человеческого разума и вызывают
+    интерес учёных к изучению снов.
+  type: opinion
+  polarity: null
+  scope_en: The article's own statement; no outside source recorded.
+  scope_ru: Собственное утверждение статьи; внешний источник не записан.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:30
+    quote: Aristotle's research in the field of dreams continues to contribute to our understanding of the human mind and
+      piques the interest of scientists in dream research.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503
+- id: f-arist-enypnion-gloss-inconsistent
+  claim_en: 'The article glosses ''enypnion'' in two ways: as a plain word for ''dream'' (with Greek forms) and as a state
+    from which dreams can be controlled; the caption also spells it ''Enipion'' while the text spells it ''enypnion''.'
+  claim_ru: 'Статья толкует «enypnion» двояко: как обычное слово «сон» (с греческими формами) и как состояние, из которого
+    можно управлять снами; в подписи он назван «Enipion», в тексте — «enypnion».'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Two places in the same article.
+  scope_ru: Два места в одной статье.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:16
+    quote: a state from which dreams can be controlled.
+    relation: supports
+  - source: self
+    locator: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:20
+    quote: in Greek 'ἐνύπνιος' or 'ἐνυπνίων', 'dream'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Merges two different things (a gloss of the word versus a state, and a spelling variant); line 20 glosses the word
+      as dream and also describes aware dreams, so the two glosses are not shown to contradict each other.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0503

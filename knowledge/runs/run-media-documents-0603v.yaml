@@ -1,0 +1,90 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0603v
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life
+  sha256: null
+- path: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+  sha256: null
+- path: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
+  sha256: null
+- path: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help
+  sha256: null
+outputs:
+- path: knowledge/findings/stress-kills-how-to-bring-the-brain-back-to-normal-life.yaml
+  sha256: null
+- path: knowledge/findings/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health.yaml
+  sha256: null
+- path: knowledge/findings/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science.yaml
+  sha256: null
+- path: knowledge/findings/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help.yaml
+  sha256: null
+counts:
+  findings_checked: 138
+  passed: 132
+  failed: 6
+  promoted_core: 34
+  sources_added: 0
+  links_removed: 3
+documents:
+- path: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life
+  findings_checked: 87
+  passed: 82
+  failed: 5
+  failed_ids:
+  - f-stress-society-brain-strategy
+  - f-stress-adv-relaxation-creativity
+  - f-stress-teams-psychohygiene
+  - f-stress-alpha-stimulation-pathways
+  - f-stress-centres-in-every-city
+  promoted_core: 14
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Failed 5 of 87: each claim merges separate statements from different paragraphs (society strategy plus healing
+    of society; relaxation plus creativity with an unquoted causal clause; teams plus psych hygiene plus an inference from
+    absence; demand plus training plan plus neuro-office wish; neural pathways plus applications). All others pass as ''the
+    interviewee says''; none shows data, so no evidence beyond E1. Removed internal link to the participant story (no alpha-rhythm
+    neurotraining in it), reworded the neurophysiological-methods link, downgraded one research link from direct to thematic
+    (the quote names no study). Case examples of unnamed minors with diagnoses are sensitive; the interviewee''s own health
+    disclosure at line 190 was not recorded as a finding.'
+- path: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+  findings_checked: 19
+  passed: 19
+  failed: 0
+  failed_ids: []
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 1
+  notes_en: All 19 pass as 'the article says' records; none establishes efficacy (no data in text). Removed research link
+    to the EEG hub claim (article says nothing about how lucidity is measured); the Banchenko-claim link downgraded from direct
+    to thematic because the article names no study or numbers. Merged-clause claims (motor activity, expands-research, participants-experience)
+    passed because the quoted line states all clauses in context.
+- path: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
+  findings_checked: 13
+  passed: 13
+  failed: 0
+  failed_ids: []
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: All 13 pass. Title promises ancient cultures but the text has none (recorded as open question by the writer).
+    No research links; internal links checked and hold.
+- path: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help
+  findings_checked: 19
+  passed: 18
+  failed: 1
+  failed_ids:
+  - f-schredl-lueth-key-clinical-work
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Failed 1: line 30 is outside the quoted answer, so the text does not show that Schredl names the Lueth study,
+    and the claim merges in an unstated co-author identity. Rewrote basis for 6 findings (own-text leaning on a recorded source
+    became study-text; speaker statements got voice speaker). Removed the research link (article never discusses self-report
+    or EEG judgement); internal link downgraded expands to related. Interview source attribution set to speaker.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

@@ -1,0 +1,41 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0607x
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc
+  sha256: null
+outputs:
+- path: knowledge/findings/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc.yaml
+  sha256: null
+counts:
+  findings_checked: 62
+  passed: 56
+  failed: 6
+  promoted_core: 11
+  sources_added: 0
+  links_removed: 1
+documents:
+- path: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc
+  findings_checked: 62
+  passed: 56
+  failed: 6
+  failed_ids:
+  - f-blokhin-ar-enthusiasts-russia
+  - f-blokhin-ar-dream-censorship
+  - f-blokhin-ar-ar-index-dream-correlation
+  - f-blokhin-ar-elf-pemf-sleep-quality
+  - f-blokhin-ar-kaznacheev-1981-discovery
+  - f-blokhin-ar-dreams-are-augmented-reality
+  promoted_core: 11
+  sources_added: 0
+  links_removed: 1
+  notes_en: Six findings failed on inferred wording (see verification.notes). Publication-growth finding moved to study-text
+    with the catch-all implicit source. Source blokhin-2015-schumann lost its inferred authors. Research link to the dream-sync
+    pilot removed (article does not name or concern it); Schumann link downgraded to same_topic. Rests_on lost the three failed
+    findings and gained cell-model-works-in-practice and sleep-cube-device.
+notes: Strict default-reject semantic verifier; not the writer of the records.

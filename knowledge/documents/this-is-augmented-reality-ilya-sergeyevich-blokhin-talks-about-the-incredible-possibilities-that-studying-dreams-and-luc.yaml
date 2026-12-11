@@ -1,0 +1,149 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-this-is-augmented-reality-ilya-blokhin
+  path: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc
+  title_en: '"This is augmented reality." Ilya Sergeyevich Blokhin talks about the incredible possibilities that studying
+    dreams and lucid dreaming opens up.'
+  title_ru: «Это дополненная реальность». Илья Сергеевич Блохин о том, какие невероятные возможности открывает изучение снов
+    и осознанных сновидений.
+  genre: interview
+  topic: lucid-dreaming
+  author_en: 'Denis Banchenko and Marina Kutsina (translation and editing: Mykhailo Kapustin)'
+  series: null
+  thesis_en: Ilya Blokhin says that dreams, lucid dreams included, work like augmented reality that shows more than ordinary
+    reality, that dream study is held back in Russia by scarce specialists and costly, methodologically unclear experiments,
+    and that his cell model of dreams and his weak-field sleep device are useful in practice even though they cannot yet be
+    tested.
+  thesis_ru: Илья Блохин говорит, что сны, включая осознанные, работают как дополненная реальность, показывающая больше обычной
+    реальности; что изучение снов в России сдерживают нехватка специалистов и дорогие, методологически неясные эксперименты;
+    и что его модель ячеек и устройство со слабыми полями полезны на практике, хотя пока не проверяемы.
+  rests_on:
+  - finding: f-blokhin-ar-reports-not-scientific-data
+    relation: supports
+  - finding: f-blokhin-ar-dream-cell-model
+    relation: supports
+  - finding: f-blokhin-ar-model-valid-by-usefulness
+    relation: qualifies
+  - finding: f-blokhin-ar-cell-model-not-testable-yet
+    relation: qualifies
+  - finding: f-blokhin-ar-methodology-unclear
+    relation: supports
+  - finding: f-blokhin-ar-geomagnetic-influence-hypothesis
+    relation: hypothesis_source
+  - finding: f-blokhin-ar-complete-intercellular-glow
+    relation: hypothesis_source
+  - finding: f-blokhin-ar-no-em-telepathy
+    relation: qualifies
+  - finding: f-blokhin-ar-letter-shows-doors
+    relation: supports
+  - finding: f-blokhin-ar-cell-model-works-in-practice
+    relation: supports
+  - finding: f-blokhin-ar-sleep-cube-device
+    relation: supports
+  - finding: f-blokhin-ar-cell-model-works-in-practice
+    relation: supports
+  - finding: f-blokhin-ar-sleep-cube-device
+    relation: supports
+  - finding: f-blokhin-ar-cell-model-works-in-practice
+    relation: supports
+  - finding: f-blokhin-ar-sleep-cube-device
+    relation: supports
+  source_base_en: 'The article is an interview with Ilya Blokhin, so most statements are the speaker''s own opinion, hypothesis
+    or experience with no data shown. Roughly a dozen works are cited, most with a printed citation: his own papers and co-authored
+    sleep studies, Voss 2014, Agaltsov and Garyaev 1996, Raduga 2021, LaBerge''s book and Soviet-era works named in the interviewer''s
+    question. None was opened. Several factual statements (growth of publications, US soldier practice, field intensities,
+    retinal mechanism) name nothing. The cell model and the claim that it works in practice rest on the speaker alone, and
+    he states that the model cannot be tested at present.'
+  source_base_ru: 'Статья это интервью с Ильёй Блохиным, поэтому большинство утверждений это личное мнение, гипотезы или опыт
+    говорящего без данных. Названо около десятка работ, большей частью с напечатанной ссылкой: его собственные статьи и совместные
+    исследования сна, Voss 2014, Агальцов и Гаряев 1996, Радуга 2021, книга ЛаБержа и советские работы из вопроса интервьюера.
+    Ни одна не открывалась. Ряд фактических утверждений (рост числа публикаций, практика США с военными, интенсивности полей,
+    сетчаточный механизм) ничего не называет. Модель ячеек и утверждение о её практической работе держатся на самом говорящем,
+    и он сам говорит, что модель пока нельзя проверить.'
+  shielding_en: The cell model is defended by its usefulness in practice and by a stated lack of means to test it, so lack
+    of a test is not counted against it.
+  shielding_ru: Модель ячеек защищена ссылкой на практическую пользу и заявленную невозможность проверки, поэтому отсутствие
+    проверки не считается доводом против неё.
+  links_internal:
+  - document: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid
+    relation: related
+    note_en: Both pieces are ASRP.media interviews about dream research; this one names Mikhail Raduga and his 2021 paper,
+      while the other is an interview with him.
+    note_ru: Оба материала это интервью ASRP.media об исследованиях сна; здесь назван Михаил Радуга и его статья 2021 года,
+      а другое интервью взято у него самого.
+    evidence: content.en.md:67
+  - document: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t
+    relation: related
+    note_en: Blokhin names V. B. Dorokhov as co-author of the sleep-quality studies; the other piece is Dorokhov's own story.
+      The author's name stands at the line, the other article was not read for this link.
+    note_ru: Блохин называет В. Б. Дорохова соавтором исследований качества сна; другой материал это рассказ самого Дорохова.
+      Имя названо в указанной строке, другая статья для связи не читалась.
+    evidence: content.en.md:43
+  - document: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+    relation: related
+    note_en: The other interview links to the dream-synchronisation article that builds on Blokhin's cell concept (line 63
+      there); this one holds Blokhin's own account of that concept.
+    note_ru: Другое интервью ссылается на статью о синхронизации снов, опирающуюся на концепцию ячеек Блохина (строка 63 там);
+      здесь изложено собственное описание концепции Блохиным.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+    relation: same_topic
+    strength: thematic
+    finding: null
+    note_en: Blokhin's geomagnetic and optical-communication ideas (Schumann resonances, cellular glow) concern the same mechanism
+      the hub claim calls a hypothesis from outside literature; the interview is not an ASRP study that tests it, so only
+      a topic link is kept.
+    note_ru: Идеи Блохина о геомагнитном влиянии и оптической связи (резонансы Шумана, свечение клеток) касаются того же механизма,
+      который утверждение хаба называет гипотезой из внешней литературы; интервью не является исследованием ASRP, проверяющим
+      его, поэтому оставлена только тематическая связь.
+  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    relation: same_topic
+    strength: thematic
+    finding: null
+    note_en: Blokhin says dreamers' reports are not scientific data and that laboratory work needs many wires; the hub claim
+      says ASRP studies judge lucid dreams by self-report. Same measurement question, not the same work.
+    note_ru: Блохин говорит, что отчёты сновидцев не являются научными данными и что лабораторная работа требует множества
+      проводов; утверждение хаба говорит, что в исследованиях ASRP осознанные сны определяют по самоотчёту. Тот же вопрос
+      измерения, не та же работа.
+  links_other_hubs:
+  - target: 'product: Dream Cube (Sleep Cube) sleep device'
+    relation: mentions
+    note_en: The heading and answers describe the device and Blokhin's work on it; no data on its effect are shown.
+    note_ru: Заголовок и ответы описывают устройство и работу Блохина над ним; данных о его эффекте нет.
+  - target: 'person: Denis Banchenko and Marina Kutsina (authors); Mykhailo Kapustin (translation and editing)'
+    relation: mentions
+    note_en: Credit line at the end of the article; ASRP.media staff.
+    note_ru: Строка авторства в конце статьи; сотрудники ASRP.media.
+  open_questions_en:
+  - Voss et al. 2014 is about frontal low-current stimulation of gamma activity; check whether it supports a lucid-dream range
+    for pulsed electromagnetic impulses as the answer implies (from background knowledge the techniques differ; not opened).
+  - 'The Journal of Sleep Research item (volume 27, supplement S1) has no year or pages: find the exact item and whether it
+    is a full paper or an abstract before counting it as evidence of effectiveness.'
+  - 'The device is called ''Dream Cube'' in the heading and ''Sleep Cube'' in the answer: confirm the product name.'
+  - The book reprint is planned for the end of 2023; check whether it happened and under what title.
+  - 'The 5% annual growth of lucid-dreaming publications is given without a source: find a bibliometric source or leave it
+    as an unsupported statement.'
+  - The 1978 and 1984 dates for 'Electromagnetic Fields in the Biosphere' are not tied to separate editions; resolve the exact
+    work.
+  - The dream-cell concept has no cited paper in this piece; connect it to the dream-synchronisation article by Blokhin and
+    Banchenko after a human check.
+  open_questions_ru:
+  - Voss и др. 2014 посвящена лобной стимуляции гамма-активности слабым током; проверить, поддерживает ли она диапазон осознанных
+    снов для импульсных электромагнитных воздействий, как следует из ответа (по общим знаниям методы различаются; не открывалось).
+  - 'У материала Journal of Sleep Research (том 27, приложение S1) нет года и страниц: найти точный материал и выяснить, статья
+    это или тезисы, прежде чем считать его доказательством эффективности.'
+  - 'Устройство названо «Dream Cube» в заголовке и «Sleep Cube» в ответе: уточнить название продукта.'
+  - Переиздание книги запланировано на конец 2023 года; проверить, состоялось ли оно и под каким названием.
+  - 'Годовой рост публикаций об осознанных сновидениях на 5% дан без источника: найти библиометрический источник или оставить
+    утверждение неподтверждённым.'
+  - Даты 1978 и 1984 для «Электромагнитных полей в биосфере» не привязаны к отдельным изданиям; определить точную работу.
+  - В этом материале у концепции ячеек нет цитируемой работы; после проверки человеком связать её со статьёй о синхронизации
+    снов Блохина и Банченко.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507

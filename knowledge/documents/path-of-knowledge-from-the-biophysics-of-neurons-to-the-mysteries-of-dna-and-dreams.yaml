@@ -1,0 +1,127 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams
+  path: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams
+  title_en: 'The Path of Knowledge: from the Biophysics of Neurons to the Mysteries of DNA and Dreams'
+  title_ru: 'Путь познания: от биофизики нейронов до загадок ДНК и сновидений'
+  genre: interview
+  topic: lucid-dreaming
+  thesis_en: 'Ivan Saveliev tells his path from experimental biophysics through DNA-resonance computation to ASRP dream research
+    and says it is one holistic path: that information fills pre-made forms, that DNA is a mobile carrier whose resonant,
+    mostly unexplained code may link to dreams, and that dreams are a derivative of bodily experience rather than a product
+    of the brain alone.'
+  thesis_ru: 'Иван Савельев рассказывает свой путь от экспериментальной биофизики через вычислительную работу по резонансу
+    ДНК к исследованиям снов в ASRP и говорит, что это единый целостный путь: информация заполняет готовые формы, ДНК подвижный
+    носитель с резонансными, в основном непонятыми кодами, который, возможно, связан со снами, а сны производны от телесного
+    опыта, а не только от мозга.'
+  rests_on:
+  - finding: f-saveliev-one-path-nonlinear-time
+    relation: supports
+  - finding: f-saveliev-dna-resonance-possible
+    relation: supports
+  - finding: f-saveliev-dna-information-carrier
+    relation: supports
+  - finding: f-saveliev-dreams-derivative-of-bodily-experience
+    relation: supports
+  - finding: f-saveliev-body-does-not-sleep
+    relation: supports
+  - finding: f-saveliev-brain-not-organ-of-dreaming
+    relation: supports
+  - finding: f-saveliev-dreams-immaterial-asset
+    relation: supports
+  - finding: f-saveliev-check-dream-quality-on-dna
+    relation: supports
+  - finding: f-saveliev-dna-dream-test-technically-infeasible
+    relation: qualifies
+  - finding: f-saveliev-dreams-correlate-with-reality
+    relation: hypothesis_source
+  source_base_en: 'A long first-person interview. Almost everything rests on the interviewee''s own experience and opinion:
+    biography (personal-account), philosophy of science, readings of ancient texts and a set of hypotheses about DNA resonance,
+    DNA motion, dreams as bodily experience and AI. Named works are few and mostly book titles (Schmidt, Nicholas of Cusa),
+    one PubMed link and one website of DNA-resonance articles; no scientific claim about DNA or dreams is tied to a specific
+    study, and figures (7-11% or 92% of DNA understood) are unreferenced and differ within the text. The interviewee is a
+    scientific assistant of the ASRP head, so the piece is not independent of ASRP. Several hypotheses are marked by the interviewee
+    himself as hard or almost impossible to test.'
+  source_base_ru: 'Длинное интервью от первого лица. Почти всё держится на собственном опыте и мнении интервьюируемого: биография
+    (личный рассказ), философия науки, чтение древних текстов и набор гипотез о резонансе ДНК, движении ДНК, снах как телесном
+    опыте и ИИ. Названных работ мало, в основном названия книг (Шмидт, Николай Кузанский), одна ссылка PubMed и один сайт
+    со статьями о резонансе ДНК; ни одно научное утверждение о ДНК или снах не привязано к конкретному исследованию, цифры
+    (7-11% или 92% ДНК понято) без ссылок и расходятся внутри текста. Интервьюируемый научный ассистент руководителя ASRP,
+    поэтому материал не независим от ASRP. Несколько гипотез сам интервьюируемый называет трудно или почти непроверяемыми.'
+  links_internal:
+  - document: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+    relation: related
+    note_en: Interview with Denis Banchenko, the head under whom Saveliev works; same ASRP research team. The two texts do
+      not name each other.
+    note_ru: Интервью с Денисом Банченко, руководителем, под началом которого работает Савельев; одна исследовательская команда
+      ASRP. Тексты друг друга не называют.
+    evidence: thematic
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: Same ASRP dream-research programme; no textual link either way.
+    note_ru: Та же программа исследований снов ASRP; текстовой связи ни в одну сторону нет.
+    evidence: thematic
+  links_research:
+  - target: banchenko-dream-research:t-main
+    relation: same_topic
+    strength: thematic
+    note_en: Saveliev says he helped write and design an unnamed ASRP dream article; the hub thesis is the dream-synchronisation
+      pilot. The identity of the article is not confirmed.
+    note_ru: Савельев говорит, что помогал писать и планировать неназванную статью ASRP о снах; тезис хаба — пилот синхронизации
+      снов. Что это именно та статья, не подтверждено.
+    finding: f-saveliev-banchenko-first-dream-article
+  - target: research-hub:f-p1-dream-sync-nft-dna-holographic-plate
+    relation: same_topic
+    strength: thematic
+    note_en: Saveliev links DNA, information carriers and a dynamic hologram; a hub finding records an ASRP paper hypothesis
+      of DNA as a holographic plate. A finding, not a claim.
+    note_ru: Савельев связывает ДНК, носители информации и динамическую голограмму; находка хаба фиксирует гипотезу статьи
+      ASRP о ДНК как голографической пластине. Находка, а не claim.
+    finding: f-saveliev-dynamic-hologram-analogy
+  - target: research-hub:c-dreams-forecast-events-unproven
+    relation: same_topic
+    strength: thematic
+    note_en: Saveliev says studies show dreams correlate very strongly with material reality; the hub claim is about forecasting
+      events from dreams. The interview names no study and does not speak of forecasts, so the link is by topic only (downgraded
+      from qualifies).
+    note_ru: Савельев говорит, что исследования показывают очень сильную корреляцию снов с материальной реальностью; claim
+      хаба — о прогнозе событий по снам. Интервью не называет исследований и о прогнозах не говорит, связь только тематическая
+      (понижена с qualifies).
+    finding: f-saveliev-dreams-correlate-with-reality
+  links_other_hubs:
+  - target: 'organisation: ASRP (Banchenko; Saveliev as scientific assistant)'
+    relation: mentions
+    note_en: 'Line 103: Saveliev describes himself as scientific assistant to Denis Banchenko and the ASRP company.'
+    note_ru: 'Строка 103: Савельев называет себя научным ассистентом Дениса Банченко и компании ASRP.'
+  - target: 'external: dnaresonance.org (DNA-resonance articles with M. Rempel)'
+    relation: cites
+    note_en: Line 19.
+    note_ru: Строка 19.
+  open_questions_en:
+  - Which published articles with Rempel and which ASRP dream article does Saveliev mean (lines 19, 53, 101)? Identify titles,
+    years and DOIs.
+  - Which studies stand behind 'dreams correlate very strongly with material reality' (line 171)?
+  - Reconcile 7-11% (line 85) and 92% (line 165) of DNA code understood; check against current genomics literature.
+  - The statement that unfolded DNA of every cell reaches from the Moon to the Earth (line 93) and that DNA moves like a train
+    is a physical claim to check.
+  - Lead (line 1) quotes 'Information fills pre-prepared forms...' as if from the interview, but the sentence is not found
+    in the answers; confirm with the Russian text and the author.
+  - Check the dates 2016 / 2018 / end of 2017 for the start of work with Rempel (lines 19, 51).
+  origin: agent:2026-12-09:run-media-documents-0101
+  open_questions_ru:
+  - Какие опубликованные статьи с Ремпелем и какую статью ASRP о снах имеет в виду Савельев (строки 19, 53, 101)? Определить
+    названия, годы и DOI.
+  - Какие исследования стоят за фразой «сны очень сильно коррелируют с материальной реальностью» (строка 171)?
+  - Согласовать 7-11% (строка 85) и 92% (строка 165) понятого кода ДНК; сверить с современной литературой по геномике.
+  - Утверждение, что развёрнутая ДНК каждой клетки достигает от Луны до Земли (строка 93) и что ДНК движется как поезд, —
+    физическое утверждение, требующее проверки.
+  - Лид (строка 1) приводит «Information fills pre-prepared forms...» как слова интервью, но в ответах этой фразы нет; сверить
+    с русским текстом и автором.
+  - Проверить даты 2016 / 2018 / конец 2017 для начала работы с Ремпелем (строки 19, 51).
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    notes: '[assemble] links_other_hubs relation ''affiliation'' → ''mentions'' (closed list) for target ''organisation: ASRP
+      (Banchenko; Saveliev as scientific assistant)''.'

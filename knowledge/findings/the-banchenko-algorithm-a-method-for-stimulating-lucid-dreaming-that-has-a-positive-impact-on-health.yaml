@@ -1,0 +1,870 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-banch-alg-effect-duration-depth
+  claim_en: The article says that the Banchenko Algorithm includes methods that help increase the duration and depth of lucid
+    dreams.
+  claim_ru: Статья говорит, что Алгоритм Банченко включает методы, помогающие увеличить продолжительность и глубину осознанных
+    сновидений.
+  type: causal
+  polarity: null
+  scope_en: A statement of effect with no data, measure or comparison; the study behind it is not named.
+  scope_ru: Утверждение об эффекте без данных, меры и сравнения; исследование за ним не названо.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: banch-study-implicit
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:1
+    quote: help increase the duration and depth of lucid dreams
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled comparison with measured duration and depth of lucid dreams (for example EEG or timed eye
+    signals) in which practitioners of the algorithm show no longer or deeper lucid dreams than a control group.
+  falsifiable_by_ru: Контролируемое сравнение с измеренной продолжительностью и глубиной осознанных снов (например ЭЭГ или
+    сигналы глазами), в котором практикующие алгоритм не показывают более долгих или глубоких осознанных снов, чем контроль.
+  alternatives_en:
+  - Expectation and suggestion in motivated volunteers
+  - Attention to dreams through the dream diary alone
+  - Self-report bias in judging duration and depth
+  alternatives_ru:
+  - Ожидание и внушение у мотивированных добровольцев
+  - Внимание к снам, вызванное одним дневником снов
+  - Смещение самоотчёта при оценке длительности и глубины
+  assumptions_en:
+  - Duration and depth of lucid dreams can be measured reliably
+  - The seven practices are performed as the article describes
+  assumptions_ru:
+  - Длительность и глубину осознанных снов можно надёжно измерить
+  - Семь практик выполняются так, как описано в статье
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-codeveloped-shishkin
+  claim_en: The article says that the methods were developed in collaboration with Lev Konstantinovich Shishkin.
+  claim_ru: Статья говорит, что методы разработаны совместно со Львом Константиновичем Шишкиным.
+  type: observation
+  polarity: null
+  scope_en: An attribution of authorship in one sentence; no reference.
+  scope_ru: Указание на соавторство одним предложением; ссылки нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: banch-shishkin-codeveloper
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:1
+    quote: These methods were developed in collaboration with Lev Konstantinovich Shishkin
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-seven-components
+  claim_en: 'The article lists seven components of the algorithm: special diet, day mode, breathing practices, special motor
+    activity, exercises for hands and visual practices, a dream diary, and repeating 10 unreal actions with reality checks.'
+  claim_ru: 'Статья перечисляет семь компонентов алгоритма: специальную диету, режим дня, дыхательные практики, специальную
+    двигательную активность, упражнения для рук и зрительные практики, дневник сновидений, повторение 10 нереальных действий
+    с проверкой реальности.'
+  type: method
+  polarity: null
+  scope_en: A list of names with one sentence each; no quantities, schedules, diet contents or exercise descriptions are given.
+  scope_ru: Список названий с одним предложением на каждое; количеств, расписаний, состава диеты и описаний упражнений нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:3
+    quote: Special diet.
+    relation: supports
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:4
+    quote: Day Mode
+    relation: supports
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:5
+    quote: Breathing practices
+    relation: supports
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:6
+    quote: Special Motor Activity
+    relation: supports
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:7
+    quote: Exercises for hands and visual practices.
+    relation: supports
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:8
+    quote: Dream Diary
+    relation: supports
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:9
+    quote: Repeating 10 unreal actions and checking for reality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the seven components are not listed in the article.
+  falsifiable_by_ru: Запись неверна, если семь компонентов в статье не перечислены.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-diet
+  claim_en: The article says that proper nutrition plays an important role in achieving lucid dreams and that the algorithm
+    offers specific dietary recommendations that promote mental alertness.
+  claim_ru: Статья говорит, что правильное питание играет важную роль в достижении осознанных сновидений и что алгоритм предлагает
+    определённые рекомендации по питанию, способствующие бодрости ума.
+  type: teaching
+  polarity: null
+  scope_en: The recommendations themselves are not stated in the article.
+  scope_ru: Сами рекомендации в статье не приведены.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:3
+    quote: Proper nutrition plays an important role in achieving lucid dreams.
+    relation: supports
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:3
+    quote: The algorithm offers specific dietary recommendations that promote mental alertness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-day-mode
+  claim_en: The article says that keeping a specific daily routine, including sleep and wake times, can help create favourable
+    conditions for lucid dreaming.
+  claim_ru: Статья говорит, что соблюдение определённого режима дня, включая время сна и пробуждения, может помочь создать
+    благоприятные условия для осознанных сновидений.
+  type: teaching
+  polarity: null
+  scope_en: The routine is not specified (no clock times).
+  scope_ru: Режим не указан (времён нет).
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:4
+    quote: can help create favorable conditions for lucid dreaming
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-breathing
+  claim_en: The article says that special breathing exercises promote deeper sleep and increased awareness in dreams.
+  claim_ru: Статья говорит, что особые дыхательные упражнения способствуют более глубокому сну и большей осознанности во сне.
+  type: causal
+  polarity: null
+  scope_en: No exercise described, no measure of sleep depth or awareness.
+  scope_ru: Упражнение не описано, мер глубины сна и осознанности нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:5
+    quote: Special breathing exercises promote deeper sleep and increased awareness in dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-motor-activity
+  claim_en: The article says that physical activity plays a role and that the algorithm includes special exercises to prepare
+    the body for lucid dreaming.
+  claim_ru: Статья говорит, что физическая активность играет роль и что алгоритм включает особые упражнения для подготовки
+    тела к осознанным сновидениям.
+  type: teaching
+  polarity: null
+  scope_en: One statement in the text; no data, references or method shown.
+  scope_ru: Одно утверждение в тексте; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:6
+    quote: The algorithm includes special exercises to prepare your body for lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-hands-visual
+  claim_en: The article says that exercises for the hands and visual practices strengthen the ability to recognise that one
+    is dreaming while asleep.
+  claim_ru: Статья говорит, что упражнения для рук и зрительные практики укрепляют способность распознавать во сне, что ты
+    спишь.
+  type: causal
+  polarity: null
+  scope_en: One statement in the text; no data, references or method shown.
+  scope_ru: Одно утверждение в тексте; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:7
+    quote: These exercises will help you strengthen your ability to recognize that you are dreaming when you are asleep.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-diary
+  claim_en: The article says that keeping a dream journal helps track dreams and learn their peculiarities.
+  claim_ru: Статья говорит, что ведение дневника сновидений помогает отслеживать сны и узнавать их особенности.
+  type: teaching
+  polarity: null
+  scope_en: One statement in the text; no data, references or method shown.
+  scope_ru: Одно утверждение в тексте; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:8
+    quote: Keeping a dream journal helps track your dreams and learn their peculiarities.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-diary-pointer
+  claim_en: The article refers the reader to an ASRP.media article on the Dream Dictionary of the 21st century for how to
+    keep a dream journal and for dream statistics.
+  claim_ru: Статья отсылает читателя к статье ASRP.media о Словаре снов XXI века о том, как вести дневник снов, и о статистике
+    снов.
+  type: observation
+  polarity: null
+  scope_en: A pointer to another ASRP article; the article does not retell its content.
+  scope_ru: Отсылка к другой статье ASRP; её содержание не пересказывается.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: banch-dream-dictionary-article
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:8
+    quote: Read more about how to keep a dream journal and dream statistics in the article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-ten-actions
+  claim_en: The article calls the repetition of 10 short unreal actions at a specific time interval, with reality checks,
+    a key moment of the algorithm that strengthens lucidity in dreams.
+  claim_ru: Статья называет повторение 10 коротких нереальных действий через определённый интервал времени с проверкой реальности
+    ключевым моментом алгоритма, укрепляющим осознанность во сне.
+  type: causal
+  polarity: null
+  scope_en: The interval is not stated; no data on effect.
+  scope_ru: Интервал не указан; данных об эффекте нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:9
+    quote: This is a key moment in the algorithm. You will repeat 10 short actions with a specific interval of time, which
+      helps strengthen your lucidity in dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A comparison in which participants who do the 10 unreal actions with reality checks become lucid no more
+    often than matched participants who do not.
+  falsifiable_by_ru: Сравнение, в котором участники, выполняющие 10 нереальных действий с проверкой реальности, осознают себя
+    во сне не чаще сопоставимых участников, которые их не выполняют.
+  alternatives_en:
+  - Reality checks alone, without the 10-action routine, produce the effect
+  - Expectation and increased attention to dreaming
+  alternatives_ru:
+  - Эффект даёт одна проверка реальности, без серии из 10 действий
+  - Ожидание и повышенное внимание к сновидениям
+  assumptions_en:
+  - Lucidity can be recorded reliably
+  - The interval and form of the actions are as intended
+  assumptions_ru:
+  - Осознанность можно надёжно зафиксировать
+  - Интервал и форма действий соответствуют замыслу
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-reality-check-pointer
+  claim_en: The article says that the reality-check method is described in an ASRP.media article on Stephen LaBerge.
+  claim_ru: Статья говорит, что метод проверки реальности описан в статье ASRP.media о Стивене Лабердже.
+  type: observation
+  polarity: null
+  scope_en: A pointer to another ASRP article; the content is not retold here.
+  scope_ru: Отсылка к другой статье ASRP; содержание здесь не пересказано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: banch-laberge-article
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:9
+    quote: You can read about the reality check method in the article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-expands-research
+  claim_en: The article says that the algorithm expands the possibilities for scientific research in lucid dreaming and points
+    to an ASRP.media article on the history of that research.
+  claim_ru: Статья говорит, что алгоритм расширяет возможности научных исследований осознанных сновидений, и отсылает к статье
+    ASRP.media об истории таких исследований.
+  type: opinion
+  polarity: null
+  scope_en: One statement in the text; no data, references or method shown.
+  scope_ru: Одно утверждение в тексте; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:13
+    quote: The use of this algorithm allows for expanding the possibilities for scientific research in the field of lucid
+      dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-history-pointer
+  claim_en: The article refers to the ASRP.media article on the history of lucid dreaming research.
+  claim_ru: Статья отсылает к статье ASRP.media об истории исследований осознанных сновидений.
+  type: observation
+  polarity: null
+  scope_en: A pointer only.
+  scope_ru: Только отсылка.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: banch-history-article
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:13
+    quote: You can learn about the history of scientific research in the field of lucid dreaming in the article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-quick-prep-no-inclination
+  claim_en: The article says that the algorithm gives quick preparation for both small and large groups, does not require
+    a special inclination towards lucid dreaming, and can be used without prior training.
+  claim_ru: Статья говорит, что алгоритм обеспечивает быструю подготовку малых и больших групп, не требует особой склонности
+    к осознанным снам и может применяться без предварительной подготовки.
+  type: causal
+  polarity: null
+  scope_en: Universal-applicability claim; no number of participants, success rate or comparison is given.
+  scope_ru: Утверждение об универсальной применимости; числа участников, доли успеха и сравнения нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: banch-study-implicit
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:13
+    quote: It provides quick preparation for both small and large groups of participants, does not require a special inclination
+      towards lucid dreaming, and can be used without prior training.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Participants without prior inclination or training who follow the algorithm do not reach lucid dreams,
+    or need a long preparation, in a counted group trial.
+  falsifiable_by_ru: Участники без склонности и подготовки, следующие алгоритму, не достигают осознанных снов или нуждаются
+    в долгой подготовке в групповом испытании с подсчётом.
+  alternatives_en:
+  - Volunteers who joined were already inclined to lucid dreaming
+  - Dropouts removed the unsuccessful (the hub records 11 of 18 dropped out)
+  - Self-report of success
+  alternatives_ru:
+  - Пришедшие добровольцы уже были склонны к осознанным снам
+  - Выбывшие исключили неуспешных (хаб фиксирует 11 выбывших из 18)
+  - Самоотчёт об успехе
+  assumptions_en:
+  - Success is counted over all who started
+  - Lucidity is judged by a defined criterion
+  assumptions_ru:
+  - Успех считается по всем начавшим
+  - Осознанность оценивается по заданному критерию
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-participants-experience
+  claim_en: The article says that the personal experience of the study participants confirms that the algorithm can be applied
+    without disconnecting from everyday responsibilities, and points to an article on one participant's experience.
+  claim_ru: Статья говорит, что личный опыт участников исследования подтверждает возможность применять алгоритм без отрыва
+    от повседневных обязанностей, и отсылает к статье об опыте одной участницы.
+  type: personal-account
+  polarity: null
+  scope_en: Participants' reported experience, retold in one sentence; number of participants and method not stated.
+  scope_ru: Опыт участников в одном предложении; число участников и метод не указаны.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  voice: author
+  evidence:
+  - source: banch-budanova-participant-article
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:15
+    quote: The personal experience of the study participants confirms the possibility of applying this algorithm without the
+      need to disconnect from everyday responsibilities.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the article does not state this; the participants' experience itself is not shown
+    in the text.
+  falsifiable_by_ru: Запись неверна, если статья этого не утверждает; сам опыт участников в тексте не показан.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-integrate-daily-life
+  claim_en: The article concludes that the practice of lucid dreaming can be integrated into everyday life, increasing mindfulness
+    and balance.
+  claim_ru: Статья заключает, что практику осознанных сновидений можно встроить в повседневную жизнь, повышая осознанность
+    и равновесие.
+  type: causal
+  polarity: null
+  scope_en: Follows from the previous claim; no measure of mindfulness or balance.
+  scope_ru: Следует из предыдущего утверждения; мер осознанности и равновесия нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:15
+    quote: you can integrate the practice of lucid dreaming into your everyday life, increasing mindfulness and balance
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-unique-approach
+  claim_en: The article calls the Banchenko Algorithm a unique approach to achieving lucid dreams and improving health.
+  claim_ru: Статья называет Алгоритм Банченко уникальным подходом к достижению осознанных снов и улучшению здоровья.
+  type: opinion
+  polarity: null
+  scope_en: Evaluative claim; no comparison with other methods.
+  scope_ru: Оценочное утверждение; сравнения с другими методами нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:17
+    quote: The Banchenko Algorithm is a unique approach to achieving lucid dreams and improving health.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: none - evaluative statement; the record is wrong only if the article does not say it.
+  falsifiable_by_ru: нет - оценочное высказывание; запись неверна, только если статьи нет такого утверждения.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-banch-alg-health-benefits
+  claim_en: The article says that the methods and practices can help the reader enter the world of lucid dreaming and gain
+    benefits for physical and psychological well-being.
+  claim_ru: Статья говорит, что методы и практики помогут войти в мир осознанных снов и получить пользу для физического и
+    психологического благополучия.
+  type: causal
+  polarity: null
+  scope_en: Health claim of the title; no health measure, data or study is shown.
+  scope_ru: Утверждение о здоровье из заголовка; ни показателей здоровья, ни данных, ни исследования нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:17
+    quote: can help you enter the world of lucid dreaming and gain amazing experiences and benefits for your physical and
+      psychological well-being
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled follow-up with defined physical and psychological measures in which practitioners show no
+    benefit compared with a control group.
+  falsifiable_by_ru: Контролируемое наблюдение с заданными физическими и психологическими мерами, в котором практикующие не
+    показывают пользы по сравнению с контролем.
+  alternatives_en:
+  - General effects of a regular sleep and activity routine
+  - Placebo and expectation effects
+  - Self-selected health-conscious participants
+  alternatives_ru:
+  - Общие эффекты регулярного режима сна и активности
+  - Плацебо и ожидание
+  - Самоотбор участников, заботящихся о здоровье
+  assumptions_en:
+  - Health outcomes are measured with defined instruments
+  - Benefit is attributable to the lucid-dreaming practices rather than the routine
+  assumptions_ru:
+  - Результаты здоровья измеряются заданными инструментами
+  - Польза связана с практиками осознанных снов, а не с режимом
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308

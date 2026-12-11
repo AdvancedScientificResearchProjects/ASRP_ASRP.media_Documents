@@ -1,0 +1,793 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-neurophys-mri-method
+  claim_en: The article says that MRI allows detailed imaging of the structure and activity of the brain.
+  claim_ru: Статья говорит, что МРТ позволяет детально отображать структуру и активность мозга.
+  type: method
+  polarity: null
+  scope_en: The article's own statement; no data shown.
+  scope_ru: Собственное утверждение статьи; данных не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:3
+    quote: MRI allows for detailed imaging of the structure and activity of the brain.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-mri-regions-activated
+  claim_en: The article says that, using MRI, researchers have discovered activation of various brain regions during lucid
+    dreaming.
+  claim_ru: Статья говорит, что с помощью МРТ исследователи обнаружили активацию разных областей мозга во время осознанного
+    сна.
+  type: observation
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: neurophys-literature-implicit
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:3
+    quote: Using it, researchers have discovered activation of various brain regions during lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-planning-regions-logic
+  claim_en: The article says that brain parts responsible for planning and decision-making can be activated during lucid dreaming,
+    which it takes to confirm that a person is capable of logical thinking and self-control in dreams.
+  claim_ru: Статья говорит, что участки мозга, отвечающие за планирование и принятие решений, могут активироваться во время
+    осознанного сна, и считает это подтверждением способности к логическому мышлению и самоконтролю во сне.
+  type: observation
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: neurophys-literature-implicit
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:3
+    quote: parts of the brain responsible for planning and decision-making can be activated during lucid dreaming, confirming
+      the idea that a person is capable of logical thinking and self-control in their dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-state-determined-by-activity
+  claim_en: The picture caption says that the state of lucid dreaming can be determined by brain activity.
+  claim_ru: Подпись к иллюстрации говорит, что состояние осознанного сна можно определить по активности мозга.
+  type: opinion
+  polarity: null
+  scope_en: The article's own statement; no data shown.
+  scope_ru: Собственное утверждение статьи; данных не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:7
+    quote: The state of lucid dreaming can be determined by brain activity.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-fnirs-method
+  claim_en: The article says that fNIRS measures changes in blood flow and activity in different areas of the brain.
+  claim_ru: Статья говорит, что фНИРС измеряет изменения кровотока и активности в разных областях мозга.
+  type: method
+  polarity: null
+  scope_en: The article's own statement; no data shown.
+  scope_ru: Собственное утверждение статьи; данных не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:11
+    quote: This method allows researchers to measure changes in blood flow and activity in different areas of the brain.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-fnirs-awareness-attention
+  claim_en: The article says that studies using fNIRS have shown increased brain activity during lucid dreaming in areas associated
+    with awareness and attention.
+  claim_ru: Статья говорит, что исследования с фНИРС показали повышение активности мозга во время осознанного сна в областях,
+    связанных с осознанностью и вниманием.
+  type: observation
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: neurophys-literature-implicit
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:11
+    quote: Studies using fNIRS have shown that during lucid dreaming, brain activity can increase in areas associated with
+      awareness and attention.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-fnirs-link-hedged
+  claim_en: 'The article says that the fNIRS results support the idea that lucid dreaming may be linked to changes in brain
+    activity (hedged: ''may'').'
+  claim_ru: Статья говорит, что результаты фНИРС поддерживают идею, что осознанные сны могут быть связаны с изменениями активности
+    мозга (осторожная формулировка «могут»).
+  type: hypothesis
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: neurophys-literature-implicit
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:11
+    quote: This supports the idea that lucid dreaming may be linked to changes in brain activity.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-emg-method
+  claim_en: The article says that EMG measures muscle activity during sleep and shows when a sleeper moves limbs or makes
+    other motor acts.
+  claim_ru: Статья говорит, что ЭМГ измеряет мышечную активность во сне и показывает, когда спящий двигает конечностями или
+    совершает другие двигательные акты.
+  type: method
+  polarity: null
+  scope_en: The article's own statement; no data shown.
+  scope_ru: Собственное утверждение статьи; данных не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:15
+    quote: This method is used to measure muscle activity during sleep. It allows researchers to determine when a person moves
+      their limbs or performs other motor acts while asleep.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-emg-spontaneous-limb-movement
+  claim_en: The article says that in lucid dreams a person can spontaneously move their limbs, which may indicate attempts
+    to interact with the dream world.
+  claim_ru: Статья говорит, что в осознанных снах человек может спонтанно двигать конечностями, что может указывать на попытки
+    взаимодействовать с миром сна.
+  type: hypothesis
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: neurophys-literature-implicit
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:15
+    quote: a person can spontaneously move their limbs, which may indicate their attempts to interact with the dream world.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-fmri-method
+  claim_en: The article says that fMRI measures changes in blood flow and brain activity with high spatial resolution.
+  claim_ru: Статья говорит, что фМРТ измеряет изменения кровотока и активности мозга с высоким пространственным разрешением.
+  type: method
+  polarity: null
+  scope_en: The article's own statement; no data shown.
+  scope_ru: Собственное утверждение статьи; данных не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:19
+    quote: This method allows measuring changes in blood flow and brain activity with high spatial resolution.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-fmri-varies-with-awareness
+  claim_en: The article says that fMRI studies found brain activity in certain areas varying with the level of self-awareness
+    and control a person has in the dream.
+  claim_ru: Статья говорит, что исследования с фМРТ обнаружили, что активность в некоторых областях мозга меняется в зависимости
+    от уровня самосознания и контроля человека во сне.
+  type: correlation
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: neurophys-literature-implicit
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:19
+    quote: it has been found that brain activity in certain areas can vary depending on the level of self-awareness and control
+      a person has in the dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: fMRI of lucid dreamers showing no difference in activity of the relevant areas between dreams of high
+    and low self-awareness and control, or the same comparison failing to replicate.
+  falsifiable_by_ru: фМРТ осознанно видящих сны, где активность соответствующих областей не различается между снами с высокой
+    и низкой осознанностью и контролем, или тот же результат не воспроизводится.
+  alternatives_en:
+  - Differences in activity come from sleep stage, arousal or movement, not from awareness or control.
+  - The reported areas reflect task or report effects after waking.
+  alternatives_ru:
+  - Различия активности вызваны стадией сна, возбуждением или движением, а не осознанностью и контролем.
+  - Выявленные области отражают эффекты задачи или отчёта после пробуждения.
+  assumptions_en:
+  - Awareness and control in the dream can be graded reliably.
+  - The fMRI contrasts compare dreams of the same type.
+  assumptions_ru:
+  - Осознанность и контроль во сне можно надёжно градуировать.
+  - Контрасты фМРТ сравнивают сны одного типа.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-ecog-method
+  claim_en: The article says that ECoG involves placing electrodes on the 'core' of the brain (wording as printed; ECoG electrodes
+    sit on the cortex).
+  claim_ru: Статья говорит, что ЭКоГ предполагает размещение электродов на «ядре» мозга (формулировка как напечатана; электроды
+    ЭКоГ располагают на коре).
+  type: method
+  polarity: null
+  scope_en: The article's own statement; no data shown.
+  scope_ru: Собственное утверждение статьи; данных не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:23
+    quote: This method involves placing electrodes on the core of the brain.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-ecog-wake-like-activity
+  claim_en: The article says that ECoG studies confirm that during lucid dreams the brain can show activity similar to wakefulness,
+    especially in areas responsible for consciousness and self-awareness.
+  claim_ru: 'Статья говорит, что исследования с ЭКоГ подтверждают: во время осознанных снов мозг может проявлять активность,
+    подобную бодрствованию, особенно в областях сознания и самосознания.'
+  type: observation
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: neurophys-literature-implicit
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:23
+    quote: Studies conducted using it confirm that during lucid dreams, the brain can exhibit activity similar to wakefulness,
+      especially in areas responsible for consciousness and self-awareness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-methods-advanced-understanding
+  claim_en: The article concludes that modern neurophysiological methods have significantly advanced the understanding of
+    lucid dreaming.
+  claim_ru: Статья заключает, что современные нейрофизиологические методы существенно продвинули понимание осознанных снов.
+  type: review-statement
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: author
+  speaker: null
+  evidence:
+  - source: neurophys-literature-implicit
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:27
+    quote: Modern neurophysiological methods have significantly advanced our understanding of lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-unique-state-like-wakefulness
+  claim_en: The article concludes that these methods confirm that in lucid dreams the brain can be in a unique state similar
+    to wakefulness with a high level of awareness.
+  claim_ru: 'Статья заключает, что методы подтверждают: во время осознанных снов мозг может находиться в особом состоянии,
+    подобном бодрствованию, с высоким уровнем осознанности.'
+  type: review-statement
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: author
+  speaker: null
+  evidence:
+  - source: neurophys-literature-implicit
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:27
+    quote: They confirm that during such dreams, the brain can be in a unique state similar to wakefulness and maintain a
+      high level of awareness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-methods-locate-areas
+  claim_en: The article says that the methods let researchers see which brain areas are involved in lucid dreaming and how
+    awareness and control over sleep are implemented in the brain.
+  claim_ru: Статья говорит, что методы позволяют понять, какие области мозга участвуют в осознанном сне и как в мозге реализуются
+    сознание и контроль над сном.
+  type: review-statement
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: author
+  speaker: null
+  evidence:
+  - source: neurophys-literature-implicit
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:27
+    quote: These methods also allow us to better understand which areas of the brain are involved in the process of lucid
+      dreaming and how consciousness and control over sleep are implemented within the brain.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-practical-applications
+  claim_en: The article says that these discoveries can have practical applications in dream research and in the treatment
+    of certain mental disorders.
+  claim_ru: Статья говорит, что эти открытия могут иметь практическое применение в исследованиях снов и лечении некоторых
+    психических расстройств.
+  type: hypothesis
+  polarity: null
+  scope_en: The article's own statement; no data shown.
+  scope_ru: Собственное утверждение статьи; данных не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:27
+    quote: can also have practical applications in the field of dream research and the treatment of certain mental disorders.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307
+- id: f-neurophys-dreams-as-medicine
+  claim_en: The article says that in the future dreams may be prescribed as medicine, and points to an interview with Chinese
+    scientists on the effect of lucid dreams on health.
+  claim_ru: Статья говорит, что в будущем сны можно будет назначать как лекарство, и отсылает к интервью с китайскими учёными
+    о влиянии осознанных снов на здоровье.
+  type: prediction
+  polarity: null
+  scope_en: The text names or leans on a source; the source was not opened in this run.
+  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: author
+  speaker: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:27
+    quote: For example, in the future, dreams may be prescribed as medicine.
+    relation: supports
+  - source: chinese-scientists-interview-asrp
+    locator: documents/lucid-dreams-neurophysiological-research-methods/content.en.md:27
+    quote: Read an interview about what Chinese scientists say about the impact of lucid dreams on human health.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges a prediction (dreams may be prescribed as medicine) with a pointer to an interview; the quote at
+      line 27 does not say the interview supports the prediction, and the second quote only tells the reader to read an interview.
+      Two statements in one claim; the ''study-text'' basis and independence (1, asrp no) are not supported. [assemble] independence.asrp_affiliated
+      → yes: rests on asrp-affiliated source(s) [''chinese-scientists-interview-asrp''] (K10).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0307

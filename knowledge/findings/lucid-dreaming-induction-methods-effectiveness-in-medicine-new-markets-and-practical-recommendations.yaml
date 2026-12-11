@@ -1,0 +1,319 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-induct-title-promises-scope
+  claim_en: The title announces that the piece covers induction methods of lucid dreams, their effectiveness in medicine,
+    the formation of new markets and practical recommendations.
+  claim_ru: Заголовок объявляет, что материал охватывает методы индукции осознанных снов, их эффективность в медицине, формирование
+    новых рынков и практические рекомендации.
+  type: observation
+  polarity: null
+  scope_en: A title; the body printed on the page is a caption to a video and does not itself address medicine, markets or
+    recommendations.
+  scope_ru: Заголовок; напечатанное тело страницы это подпись к видео, и в нём нет ни медицины, ни рынков, ни рекомендаций.
+  tier: core
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.en.md:1
+    quote: 'Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-induct-video-interview-caption
+  claim_en: The page body is a caption announcing a video interview, "Lucid dreams and their possibilities"; the interview
+    itself is not in the text.
+  claim_ru: Тело страницы это подпись к видеоинтервью «Осознанные сны и их возможности»; самого интервью в тексте нет.
+  type: observation
+  polarity: null
+  scope_en: The English page body is only a link card; the Russian text is a two-sentence caption. The video was not transcribed.
+  scope_ru: Английское тело страницы лишь карточка-ссылка; русский текст это подпись из двух предложений. Видео не расшифровывалось.
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.ru.md:8
+    quote: 'Видео-интервью: Осознанные сны и их возможности'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim adds that "the interview itself is not in the text", an inference from absence; the quote holds only
+      the caption heading "Видео-интервью: Осознанные сны и их возможности".'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-induct-founder-reveals-method
+  claim_en: The caption says that Denis Banchenko, founder of ASRP, reveals the secrets of his unique method of inducing lucid
+    dreams in the video.
+  claim_ru: Подпись говорит, что Денис Банченко, основатель компании ASRP, раскрывает в видео секреты своей уникальной методики
+    индукции осознанных сновидений.
+  type: observation
+  polarity: null
+  scope_en: The method is called "unique" and is not named or described in the text; whether it is the Banchenko algorithm
+    is not stated.
+  scope_ru: Методика названа «уникальной», но не названа по имени и не описана; является ли она алгоритмом Банченко, не сказано.
+  tier: core
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: banchenko-induction-method
+    locator: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.ru.md:10
+    quote: Денис Банченко, основатель компании ASRP, раскрывает секреты своей уникальной методики индукции осознанных сновидений.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-induct-developed-method-izvestia
+  claim_en: The page description says Denis Banchenko developed a method for inducing lucid dreams, in an interview with Denis
+    Gritsenko from "Izvestia".
+  claim_ru: Описание страницы говорит, что Денис Банченко разработал методику индукции осознанных сновидений, в интервью с
+    Денисом Гриценко из «Известий».
+  type: observation
+  polarity: null
+  scope_en: The page names an Izvestia interviewer; no link to an Izvestia publication is printed, and the page itself calls
+    the video an ASRP.media item.
+  scope_ru: Страница называет интервьюера из «Известий»; ссылка на публикацию «Известий» не напечатана, а сама страница относит
+    видео к ASRP.media.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E1
+  design: null
+  evidence:
+  - source: izvestia-gritsenko-banchenko-video
+    locator: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.en.md:4
+    quote: Learn how Denis Banchenko developed a method for inducing lucid dreams in an interview with Denis Gritsenko from
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim names "Izvestia"; the quote ends at "from" and does not contain the outlet. The outlet attribution is
+      also unconfirmed (see meta.yaml: no matching Izvestia piece found).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-induct-research-confirms-effectiveness
+  claim_en: The description says scientific research confirms the effectiveness of lucid dreams in psychotherapy, sports and
+    education.
+  claim_ru: Описание говорит, что научные исследования подтверждают эффективность осознанных снов в психотерапии, спорте и
+    образовании.
+  type: review-statement
+  polarity: null
+  scope_en: No study, author or number is named in the text of the page; the statement stands as an unreferenced summary of
+    unnamed research.
+  scope_ru: В тексте страницы не названо ни исследование, ни автор, ни число; утверждение остаётся сводкой неназванных исследований
+    без ссылки.
+  tier: core
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: induct-literature-implicit
+    locator: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.en.md:5
+    quote: scientific research confirming the effectiveness of lucid dreams in psychotherapy, sports, and education
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-induct-future-role-technology
+  claim_en: The description invites the reader to look at the future of lucid dreaming and its role in technological advancements.
+  claim_ru: Описание приглашает читателя взглянуть на будущее осознанных сновидений и их роль в развитии технологий.
+  type: opinion
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.en.md:5
+    quote: Immerse yourself in the future of lucid dreaming and its role in technological advancements.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-induct-approach-can-change-life
+  claim_en: The caption says the approach can help the viewer enter new worlds during sleep and change their life.
+  claim_ru: Подпись говорит, что подход может помочь зрителю погрузиться в новые миры во время сна и изменить свою жизнь.
+  type: causal
+  polarity: null
+  scope_en: A promotional statement with no data, user count or outcome measure.
+  scope_ru: Рекламное утверждение без данных, числа пользователей и меры результата.
+  tier: core
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: banchenko-induction-method
+    locator: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.ru.md:10
+    quote: Узнайте, как его подход может помочь вам погрузиться в новые миры во время сна и изменить вашу жизнь.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Viewers who apply the approach show no more lucid dreaming or reported life change than a comparison
+    group given no method or a placebo method. The caption gives no data.
+  falsifiable_by_ru: Зрители, применяющие подход, не показывают больше осознанных снов или заявленных изменений в жизни, чем
+    группа сравнения без методики или с плацебо-методикой. В подписи данных нет.
+  alternatives_en:
+  - Expectation and placebo effects from promotional wording.
+  - Interest in lucid dreaming itself changes how people sleep and report dreams.
+  alternatives_ru:
+  - Эффекты ожидания и плацебо от рекламной формулировки.
+  - Сам интерес к осознанным снам меняет сон и отчёты о снах.
+  assumptions_en:
+  - The method in the video works as described.
+  - '"Change your life" can be observed or reported.'
+  assumptions_ru:
+  - Методика в видео работает так, как описано.
+  - «Изменить жизнь» можно наблюдать или фиксировать.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801

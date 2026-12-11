@@ -1,0 +1,987 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-gadgets-expected-accessible
+  claim_en: The article expects that gadgets for lucid-dream stimulation will become more accessible and part of everyday
+    life as technology and research advance, as personal devices or parts of sleep systems.
+  claim_ru: Статья ожидает, что гаджеты для стимуляции осознанных снов станут доступнее и войдут в повседневную жизнь по мере
+    развития технологий и исследований, как личные устройства или часть систем сна.
+  type: prediction
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:3
+    quote: it is expected that gadgets for lucid dream stimulation will become increasingly accessible and integrated into
+      everyday life.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence that such gadgets stay niche or disappear from the market, or that the article text does not
+    make this prediction.
+  falsifiable_by_ru: Данные о том, что такие гаджеты остаются нишевыми или исчезают с рынка, либо отсутствие этого прогноза
+    в тексте статьи.
+  alternatives_en:
+  - Adoption stays limited because induction effects are weak or unproven.
+  alternatives_ru:
+  - Распространение остаётся ограниченным, потому что эффекты индукции слабы или не доказаны.
+  assumptions_en:
+  - Technology keeps improving and research deepens, as the article states.
+  assumptions_ru:
+  - Технологии развиваются, исследования углубляются, как сказано в статье.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-better-understand-psychology
+  claim_en: The article says that such gadgets can let people both experience dream adventures and better understand their
+    own psychology.
+  claim_ru: Статья говорит, что такие гаджеты позволят не только переживать приключения во сне, но и лучше понимать собственную
+    психологию.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:3
+    quote: providing the opportunity not only to experience thrilling adventures in the world of dreams but also to better
+      understand one's own psychology.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-based-on-research
+  claim_en: The article says the gadgets it surveys are based on research in the field of dreams, psychology and brain activity;
+    it names none of that research.
+  claim_ru: Статья говорит, что описываемые гаджеты основаны на исследованиях о снах, психологии и активности мозга; сами
+    исследования не названы.
+  type: review-statement
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  evidence:
+  - source: gadgets-literature-implicit
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:7
+    quote: based on research in the field of dreams, psychology, and brain activity.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-new-horizons
+  claim_en: The article claims these technologies open new horizons of consciousness and promise to change how we perceive
+    dreams and interact with them.
+  claim_ru: Статья заявляет, что эти технологии открывают новые горизонты сознания и обещают изменить восприятие снов и взаимодействие
+    с ними.
+  type: opinion
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:7
+    quote: promise to change our perception of what dreams are and how we can interact with them.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-masks-year
+  claim_en: The article dates lucid-dream masks to the beginning of the 2000s.
+  claim_ru: Статья относит маски для осознанных снов к началу 2000-х.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:15
+    quote: 'Year: beginning of the 2000s.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-masks-history-laberge
+  claim_en: The article says that development of masks for lucid-dream stimulation began in the 1980s, inspired by the works
+    of LaBerge.
+  claim_ru: Статья говорит, что разработка масок для стимуляции осознанных снов началась в 1980-х под влиянием работ ЛаБержа.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: laberge-works
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:17
+    quote: The development of masks for lucid dream stimulation began in the 1980s, inspired by the works of LaBerge.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-masks-signals
+  claim_en: The article says such masks use light or sound signals to 'awaken' consciousness in a dream, with footnote [1]
+    and no reference list.
+  claim_ru: Статья говорит, что такие маски используют световые или звуковые сигналы, чтобы «пробудить» сознание во сне; сноска
+    [1] без списка литературы.
+  type: mechanism
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gadgets-footnotes-unlisted
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:17
+    quote: Such masks use light or sound signals to 'awaken' consciousness in a dream. [1].
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled test in which light or sound cues delivered in sleep do not raise lucid dreaming, or the
+    unlisted footnote [1] not saying this.
+  falsifiable_by_ru: Контролируемая проверка, в которой световые или звуковые сигналы во сне не повышают осознанность, либо
+    то, что неуказанная сноска [1] этого не говорит.
+  alternatives_en:
+  - Cues wake the sleeper or are noticed by chance rather than awakening consciousness inside the dream.
+  alternatives_ru:
+  - Сигналы будят спящего или замечаются случайно, а не пробуждают сознание внутри сна.
+  assumptions_en:
+  - Cues reach the sleeper during REM and are incorporated into the dream.
+  assumptions_ru:
+  - Сигналы доходят до спящего в фазе REM и включаются в сон.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-eeg-headbands
+  claim_en: The article says EEG headsets were developed in the 2010s on the basis of years of research on brain activity
+    in sleep; they detect REM sleep and use signals to stimulate lucid dreaming (footnote [2]).
+  claim_ru: 'Статья говорит, что ЭЭГ-повязки созданы в 2010-х на основе многолетних исследований активности мозга во сне:
+    они определяют REM-фазу и подают сигналы для стимуляции осознанных снов (сноска [2]).'
+  type: mechanism
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gadgets-footnotes-unlisted
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:23
+    quote: The devices detect the REM sleep phase and use signals to stimulate lucid dreaming. [2]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence that consumer EEG headsets do not reliably detect REM sleep or that cues sent on detection do
+    not stimulate lucid dreaming; or footnote [2] not saying this.
+  falsifiable_by_ru: Данные о том, что потребительские ЭЭГ-повязки ненадёжно определяют REM или что сигналы при обнаружении
+    не стимулируют осознанность; либо то, что сноска [2] этого не говорит.
+  alternatives_en:
+  - Detection is too noisy for useful cueing; reported lucidity comes from expectation.
+  alternatives_ru:
+  - Определение слишком шумное для полезной подачи сигналов; осознанность объясняется ожиданием.
+  assumptions_en:
+  - Headset signals are accurate enough to identify REM.
+  assumptions_ru:
+  - Сигналы повязки достаточно точны для определения REM.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-eeg-headbands-year
+  claim_en: The article dates EEG headbands to the 2010s, resting on years of research on brain activity during sleep.
+  claim_ru: Статья относит ЭЭГ-повязки к 2010-м, ссылаясь на многолетние исследования активности мозга во сне.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gadgets-literature-implicit
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:23
+    quote: They are based on years of research on brain activity during sleep.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-audio-devices
+  claim_en: The article says audio stimulation devices use sound signals to activate lucid dreaming and rest on research on
+    the impact of sounds on dream content (footnote [3]).
+  claim_ru: Статья говорит, что устройства звуковой стимуляции используют звуковые сигналы для активации осознанных снов и
+    опираются на исследования влияния звуков на содержание снов (сноска [3]).
+  type: mechanism
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gadgets-footnotes-unlisted
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:33
+    quote: These devices use sound signals to activate lucid dreaming. [3]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-apps-journal
+  claim_en: The article says dream-recording mobile apps (2010s) let users keep electronic dream journals, which can help
+    improve lucidity in sleep (footnote [4]).
+  claim_ru: Статья говорит, что мобильные приложения для записи снов (2010-е) позволяют вести электронные дневники снов, что
+    может помочь повысить осознанность во сне (сноска [4]).
+  type: causal
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gadgets-footnotes-unlisted
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:39
+    quote: Users can keep electronic dream journals, which can help improve their lucidity in sleep. [4]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-apps-research-basis
+  claim_en: The article says dream apps are based on research in dream psychology and lucidity.
+  claim_ru: Статья говорит, что приложения для снов основаны на исследованиях психологии снов и осознанности.
+  type: review-statement
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  evidence:
+  - source: gadgets-literature-implicit
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:39
+    quote: They are based on research in the field of dream psychology and lucidity.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-trackers-detect-phases
+  claim_en: The article says sleep trackers detect sleep phases and moments for lucid-dream stimulation, resting on research
+    on physiological changes in sleep; this section has no footnote.
+  claim_ru: Статья говорит, что трекеры сна определяют фазы сна и моменты для стимуляции осознанных снов на основе исследований
+    физиологических изменений во сне; у раздела нет сноски.
+  type: mechanism
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gadgets-literature-implicit
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:45
+    quote: Such devices detect sleep phases and moments for lucid dream stimulation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-smart-masks
+  claim_en: The article says smart sleep masks rest on research showing that visual and audio signals can influence dream
+    content and promote lucid dreaming (footnote [6]).
+  claim_ru: Статья говорит, что умные маски для сна опираются на исследования, показывающие, что зрительные и звуковые сигналы
+    влияют на содержание снов и способствуют осознанным снам (сноска [6]).
+  type: causal
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gadgets-footnotes-unlisted
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:51
+    quote: research showing that visual and audio signals can influence dream content and promote lucid dreaming. [6]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-vr
+  claim_en: The article says virtual reality, from the 2010s, stimulates lucid dreams with visual and auditory signals (footnote
+    [7]).
+  claim_ru: Статья говорит, что виртуальная реальность с 2010-х используется для стимуляции осознанных снов зрительными и
+    слуховыми сигналами (сноска [7]).
+  type: mechanism
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gadgets-footnotes-unlisted
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:57
+    quote: The technology utilizes visual and auditory signals to stimulate lucid dreams. [7]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-dream-manipulation
+  claim_en: The article says devices for manipulating dreams rest on research showing consciousness in dreams can be influenced,
+    and use signals to activate specific dream scenarios (footnote [8]).
+  claim_ru: Статья говорит, что устройства для манипуляции снами опираются на исследования, показывающие, что сознанием во
+    сне можно управлять, и подают сигналы для активации определённых сюжетов снов (сноска [8]).
+  type: causal
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: gadgets-footnotes-unlisted
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:63
+    quote: The devices use signals to activate specific scenarios in dreams. [8]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-bot-release
+  claim_en: The article says ASRP released the Arcanum12thBot Telegram bot for lucid dreaming in 2023, developed by Mikhail
+    Kapustin.
+  claim_ru: Статья говорит, что в 2023 году ASRP выпустила Telegram-бота Arcanum12thBot для осознанных снов, разработанного
+    Михаилом Капустиным.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
+    quote: In 2023, ASRP released the Arcanum12thBot telegram bot for lucid dreaming, developed by Mikhail Kapustin
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-bot-based-on-banchenko
+  claim_en: The article says the bot is based on the research of Denis Banchenko and points to the article on the Banchenko
+    Algorithm, described as a method that stimulates lucid dreaming and benefits health.
+  claim_ru: Статья говорит, что бот основан на исследованиях Дениса Банченко, и отсылает к статье об Алгоритме Банченко как
+    методе стимуляции осознанных снов с пользой для здоровья.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: banchenko-research
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
+    quote: 'based on the research of Denis Banchenko. (You can read about the research in the articles: "Banchenko Algorithm:
+      a method for stimulating lucid dreaming that has a positive impact on health.")'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-bot-functions
+  claim_en: The article says the bot works as a dream journal, analyses and deciphers dreams, finds similarities between users'
+    dreams and keeps statistics of such matches; no accuracy or data are given.
+  claim_ru: Статья говорит, что бот работает как дневник снов, анализирует и расшифровывает сны, находит сходства между снами
+    пользователей и ведёт статистику таких совпадений; точность и данные не приведены.
+  type: observation
+  polarity: null
+  scope_en: One statement in a media article; no data, product names or references shown.
+  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
+    quote: The bot functions as a dream journal, analyzing and deciphering dreams, as well as finding similarities between
+      users' dreams and keeping statistics of such matches.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-inconsistent-masks-date
+  claim_en: The article dates lucid-dream masks to the beginning of the 2000s and also says their development began in the
+    1980s.
+  claim_ru: Статья относит маски для осознанных снов к началу 2000-х и одновременно говорит, что их разработка началась в
+    1980-х.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Two places in the same article give different dates for the same device class.
+  scope_ru: Два места в одной статье дают разные даты для одного класса устройств.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:15
+    quote: 'Year: beginning of the 2000s.'
+    relation: supports
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:17
+    quote: The development of masks for lucid dream stimulation began in the 1980s
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The two statements are compatible (a "Year" for the device class versus when development began), so the record
+      type internal-inconsistency is wrong; nothing in the quotes shows a contradiction.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-inconsistent-audio-date
+  claim_en: The article gives the year of audio stimulation devices as the 2010s and also says their development began in
+    the 2000s.
+  claim_ru: Статья указывает год устройств звуковой стимуляции как 2010-е и одновременно говорит, что их разработка началась
+    в 2000-х.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Two places in the same article give different dates for the same device class.
+  scope_ru: Два места в одной статье дают разные даты для одного класса устройств.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:31
+    quote: 'Year: 2010s'
+    relation: supports
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:33
+    quote: Audio stimulation devices began to be developed in the 2000s
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The two statements are compatible (a "Year" for the device class versus when development began), so the record
+      type internal-inconsistency is wrong; nothing in the quotes shows a contradiction.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-inconsistent-trackers-date
+  claim_en: The article gives the year of sleep trackers as the 2010s and also says their development began in the 2000s.
+  claim_ru: Статья указывает год трекеров сна как 2010-е и одновременно говорит, что их разработка началась в 2000-х.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Two places in the same article give different dates for the same device class.
+  scope_ru: Два места в одной статье дают разные даты для одного класса устройств.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:43
+    quote: 'Year: 2010s.'
+    relation: supports
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:45
+    quote: The development of sleep trackers began in the 2000s
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The two statements are compatible (a "Year" for the device class versus when development began), so the record
+      type internal-inconsistency is wrong; nothing in the quotes shows a contradiction.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304
+- id: f-gadgets-footnote-5-missing
+  claim_en: The article numbers footnotes [1]-[4] and [6]-[8] but has no marker [5] (the sleep trackers section) and no reference
+    list for any of them, so no device claim can be traced to a named work.
+  claim_ru: В статье есть сноски [1]-[4] и [6]-[8], но нет маркера [5] (раздел о трекерах сна) и ни для одной нет списка литературы,
+    поэтому ни одно утверждение об устройствах не привязано к названной работе.
+  type: observation
+  polarity: negative
+  scope_en: Absence of a reference at one place and of a reference list in the whole article.
+  scope_ru: Отсутствие ссылки в одном месте и списка литературы во всей статье.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:45
+    quote: Such devices detect sleep phases and moments for lucid dream stimulation.
+    relation: supports
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:51
+    quote: '[6]'
+    relation: supports
+  - source: self
+    locator: documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:39
+    quote: '[4]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0601v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim is an absence (no marker [5], no reference list) that no quote states; the quotes show only fragments
+      ("[6]", "[4]") and the conclusion that no claim can be traced is the writer's inference.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0304

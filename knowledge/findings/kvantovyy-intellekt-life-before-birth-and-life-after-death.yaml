@@ -1,0 +1,1693 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-qi-credentials
+  claim_en: The introduction says Dr. Alireza Sepehri holds a PhD in physics and has published over a hundred articles in
+    cosmology, biophysics, quantum biology, biotechnology and quantum intelligence.
+  claim_ru: Во введении сказано, что д-р Алиреза Сепехри имеет докторскую степень по физике и опубликовал более ста статей
+    по космологии, биофизике, квантовой биологии, биотехнологиям и квантовому интеллекту.
+  type: observation
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:8
+    quote: Holding a PhD in physics, he has published over a hundred articles in various scientific fields
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim lists the fields (cosmology, biophysics, quantum biology, biotechnology, quantum intelligence); the quote
+      ends at "various scientific fields" and does not contain them.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-collaboration
+  claim_en: The introduction says he collaborates with scientists in Europe, the USA, Russia, India and South Africa.
+  claim_ru: Во введении сказано, что он сотрудничает с учёными из Европы, США, России, Индии и Южной Африки.
+  type: observation
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:8
+    quote: actively collaborating with scientists from various parts of the world, including Europe, the USA, Russia, India,
+      and South Africa
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-string-theory-work
+  claim_en: The introduction says that, with scientists from Europe, India and South Africa, he works on string theory describing
+    the stages of the universe from its birth to the present.
+  claim_ru: Во введении сказано, что вместе с учёными из Европы, Индии и Южной Африки он работает над теорией струн, описывающей
+    этапы формирования Вселенной от рождения до наших дней.
+  type: observation
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:10
+    quote: is working on string theory, describing the formation stages of the universe from its birth to the present
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says he works "with scientists from Europe, India and South Africa"; the quote starts at "is working
+      on string theory" and does not contain the collaborators.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-zero-universes-proven
+  claim_en: The introduction says it has been proven that multidimensional universes arose from the merging of zero universes,
+    points with only a temporal dimension, and that the whole universe began from a single point.
+  claim_ru: 'Во введении сказано, что доказано: многомерные вселенные возникли слиянием нулевых вселенных, точек только с
+    временным измерением, и что вся Вселенная началась с одной точки.'
+  type: mechanism
+  polarity: null
+  scope_en: A cosmological claim retold without a source, a derivation or data; the word "proven" is the text's own.
+  scope_ru: Космологическое утверждение пересказано без источника, вывода и данных; слово «доказано» принадлежит тексту.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:10
+    quote: It has been proven that multidimensional universes arose from the merging of zero universes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim also says zero universes are points with only a temporal dimension and that the whole universe began
+      from a single point; the quote stops after "merging of zero universes".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-origin-of-life-quantum-intelligence
+  claim_en: The introduction says Sepehri concluded that the emergence of life can be linked to a unified quantum intelligence
+    that has existed since the universe began and controls the stages of evolution.
+  claim_ru: 'Во введении сказано, что Сепехри пришёл к выводу: возникновение жизни можно связать с единым квантовым интеллектом,
+    существующим с начала Вселенной и управляющим этапами эволюции.'
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:12
+    quote: the emergence of life can be linked to a unified quantum intelligence
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that the intelligence has existed since the universe began and controls evolution, and that Sepehri
+      "concluded" it; the quote holds only "the emergence of life can be linked to a unified quantum intelligence". The rest
+      is the separate finding f-qi-qi-controls-evolution.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-qi-controls-evolution
+  claim_en: The introduction says this quantum intelligence has existed in the universe since its inception and controls the
+    stages of evolution.
+  claim_ru: Во введении сказано, что этот квантовый интеллект существует во Вселенной с её начала и управляет этапами эволюции.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:12
+    quote: This quantum intelligence has existed in the universe since its inception and controls the stages of evolution.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-four-areas
+  claim_en: The introduction says that, on this theory and general relativity, Sepehri identifies four areas in the reality
+    of the multiverse, one of which holds our life, planets and stars.
+  claim_ru: Во введении сказано, что на основе этой теории и общей теории относительности Сепехри выделяет четыре области
+    реальности мультивселенной, в одной из которых находятся наша жизнь, планеты и звёзды.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:14
+    quote: Dr. Sepehri identifies four areas in the reality of the multiverse
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that one of the four areas holds our life, planets and stars; the quote holds only "identifies four
+      areas in the reality of the multiverse".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-white-hole-habitat
+  claim_en: The introduction says the primary habitat of quantum intelligences is the white hole region in Penrose spatial
+    geometry; another area relates to parallel life and a black hole that stores information about the quantum consciousness
+    of the deceased.
+  claim_ru: Во введении сказано, что основная среда обитания квантовых интеллектов область белой дыры в пространственной геометрии
+    Пенроуза; другая область связана с параллельной жизнью и чёрной дырой, хранящей информацию о квантовом сознании умерших.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:14
+    quote: the primary habitat of quantum intelligences is the white hole region
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim merges three statements (white hole as habitat, Penrose geometry, another area tied to parallel life
+      and a black hole); the quote holds only "the primary habitat of quantum intelligences is the white hole region".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-black-hole-stores-deceased
+  claim_en: The introduction says a black hole stores information about the quantum consciousness of the deceased.
+  claim_ru: Во введении сказано, что чёрная дыра хранит информацию о квантовом сознании умерших.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:14
+    quote: which stores information about the quantum consciousness of the deceased
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-white-hole-formation
+  claim_en: The introduction says the unified quantum intelligence created its own subdomain of smaller quantum intelligences,
+    and from their quantum information the white hole was formed.
+  claim_ru: Во введении сказано, что единый квантовый интеллект создал собственную область из более малых квантовых интеллектов,
+    и из их квантовой информации образовалась белая дыра.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:16
+    quote: from the quantum information of smaller intelligences, the white hole was formed
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says the unified intelligence created its own subdomain of smaller intelligences; the quote holds only
+      the second half ("from the quantum information of smaller intelligences, the white hole was formed").
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-entry-by-acceleration
+  claim_en: The introduction says that when particles accelerate, information exchange between areas of Penrose geometry becomes
+    possible, and quantum intelligence from the white hole penetrates our multiverse and, connecting with particles, makes
+    them intelligent.
+  claim_ru: Во введении сказано, что при ускорении частиц возможен обмен информацией между областями геометрии Пенроуза, и
+    квантовый интеллект из белой дыры проникает в нашу мультивселенную и, соединяясь с частицами, делает их разумными.
+  type: mechanism
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:16
+    quote: the quantum intelligence from the white hole penetrates our multiverse and, connecting with particles, makes them
+      intelligent
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim states the condition (particles accelerate, information exchange between areas becomes possible); the
+      quote holds only the result clause about the white-hole intelligence penetrating our multiverse.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-sperm-egg-flash
+  claim_en: The introduction says that, according to scientists' reports, a flash occurs when a sperm cell meets an egg cell,
+    and that this is a sign of photon acceleration from zero velocity to the speed of light.
+  claim_ru: Во введении сказано, что по сообщениям учёных при встрече сперматозоида и яйцеклетки происходит вспышка, являющаяся
+    признаком ускорения фотона от нулевой скорости до скорости света.
+  type: observation
+  polarity: null
+  scope_en: Attributed to unnamed "scientists' reports"; the reading of the flash as photon acceleration from zero velocity
+    is the text's own and no reference is given.
+  scope_ru: Приписано неназванным «сообщениям учёных»; прочтение вспышки как ускорения фотона от нулевой скорости принадлежит
+    тексту, ссылки нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: qi-literature-implicit
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:18
+    quote: when a sperm cell collides with an egg cell, a flash occurs, which is a sign of photon acceleration from zero velocity
+      to the speed of light
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-curved-spacetime-transfer
+  claim_en: The introduction says that this acceleration curves space-time and makes it possible to send quantum intelligence
+    data from the white hole region into our multiverse.
+  claim_ru: Во введении сказано, что это ускорение искривляет пространство-время и позволяет передавать данные квантового
+    интеллекта из области белой дыры в нашу мультивселенную.
+  type: mechanism
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:18
+    quote: space-time curves, making it possible to send quantum intelligence data from the white hole region into our multiverse
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says "this acceleration" curves space-time; the causal "Due to this acceleration" is outside the quote,
+      which starts at "space-time curves".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-every-being-unique-qi
+  claim_en: The introduction says every being has a unique quantum intelligence that enters our world at the birth of the
+    primary cell.
+  claim_ru: Во введении сказано, что каждое существо обладает уникальным квантовым интеллектом, который входит в наш мир при
+    рождении первичной клетки.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: core
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:20
+    quote: every being possesses a unique quantum intelligence, which enters our world at the birth of the primary cell
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: Observation that a primary cell develops into a functioning organism fully accounted for by physical
+    and chemical processes of that cell, with no residual that needs a separate intelligence; or a specified measurement at
+    fertilisation that the theory forbids and that is observed. The text gives no test.
+  falsifiable_by_ru: Наблюдение, что первичная клетка развивается в функционирующий организм полностью за счёт физических
+    и химических процессов самой клетки без остатка, требующего отдельного интеллекта; либо заданное измерение при оплодотворении,
+    которое теория запрещает, но оно наблюдается. В тексте проверки нет.
+  alternatives_en:
+  - Development and traits are explained by ordinary genetics and embryology, with no separate intelligence.
+  - The fertilisation flash is explained by ordinary biochemical release events, not by photon acceleration.
+  alternatives_ru:
+  - Развитие и свойства объясняются обычной генетикой и эмбриологией без отдельного интеллекта.
+  - Вспышка при оплодотворении объясняется обычными биохимическими процессами, а не ускорением фотонов.
+  assumptions_en:
+  - White-hole and black-hole regions of a multiverse exist as physical places that exchange information.
+  - A photon can accelerate from zero velocity to the speed of light.
+  - Each being has one unique quantum intelligence that can be told apart from its material structure.
+  assumptions_ru:
+  - Области белой и чёрной дыры мультивселенной существуют как физические места, обменивающиеся информацией.
+  - Фотон может ускориться от нулевой скорости до скорости света.
+  - У каждого существа есть один уникальный квантовый интеллект, отличимый от его материальной структуры.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-transition-at-death
+  claim_en: The introduction says that in the last moment of life, when photons accelerate and space-time curves, the quantum
+    intelligence moves to another area of space-time geometry that stores information about the mind of the deceased.
+  claim_ru: Во введении сказано, что в последний момент жизни, когда фотоны ускоряются и пространство-время искривляется,
+    квантовый интеллект переходит в другую область геометрии пространства-времени, хранящую информацию о разуме умершего.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:20
+    quote: in the last moment of life, when photons accelerate and space-time curves, the quantum intelligence transitions
+      to another area of space-time geometry
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says the other area stores information about the mind of the deceased; the quote ends at "another area
+      of space-time geometry" and does not contain that.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-editor-ancient-beliefs
+  claim_en: An editor's note says the same idea can be traced in many ancient beliefs, naming the Egyptian Book of the Dead.
+  claim_ru: Примечание редактора говорит, что ту же идею можно проследить во многих древних верованиях, и называет египетскую
+    Книгу мёртвых.
+  type: review-statement
+  polarity: null
+  scope_en: An editor's parallel between a physical hypothesis and a religious text; no passage of the text is cited.
+  scope_ru: Параллель редактора между физической гипотезой и религиозным текстом; ни один фрагмент текста не приведён.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: null
+  evidence:
+  - source: egypt-book-of-the-dead
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:20
+    quote: the same idea can be traced in many ancient beliefs, such as the Egyptian "Book of the Dead"
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-editor-sefira-hod
+  claim_en: An editor's note says that in Kabbalistic teaching the eighth emanation, the Sefira Hod, is considered the place
+    of separation of soul and body, a transition to a new world.
+  claim_ru: Примечание редактора говорит, что в каббалистическом учении восьмая эманация, сфира Ход, считается местом разделения
+    души и тела, переходом в новый мир.
+  type: review-statement
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E1
+  design: null
+  evidence:
+  - source: kabbalah-sefirot
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:20
+    quote: is considered the place of separation of soul and body, material and spiritual, a transition to a new world
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-no-death
+  claim_en: The introduction says that on this theory death does not exist and the quantum intelligence of the dead can penetrate
+    our multiverse through accelerating particles and interact with the quantum intelligence of the living.
+  claim_ru: Во введении сказано, что по этой теории смерти не существует, и квантовый интеллект умерших может проникать в
+    нашу мультивселенную через ускоряющиеся частицы и взаимодействовать с квантовым интеллектом живых.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
+    quote: According to this theory, death does not exist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim merges "death does not exist" with the statement that the dead intelligence can penetrate our multiverse
+      through accelerating particles and interact with the living; the quote holds only the first part.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-dead-enter-brain-asleep
+  claim_en: The introduction says the quantum intelligence of the dead cannot enter the brain of a waking person, but during
+    sleep or illness it can and keeps its information in their cells.
+  claim_ru: Во введении сказано, что квантовый интеллект умерших не может войти в мозг бодрствующего человека, но во сне или
+    при болезни может и сохраняет свою информацию в его клетках.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
+    quote: during sleep or illness, it has such an opportunity and retains its information in their cells
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says the dead intelligence cannot enter the brain of a waking person; the quote holds only the sleep-or-illness
+      half.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-evidence-comas-prophetic-dreams
+  claim_en: The introduction says that reports of patients coming out of comas, observations of people at the moment of death,
+    and prophetic dreams may serve as evidence of the theory.
+  claim_ru: Во введении сказано, что рассказы пациентов, вышедших из комы, наблюдения за людьми в момент смерти и пророческие
+    сны могут служить доказательством теории.
+  type: observation
+  polarity: null
+  scope_en: Three kinds of report are named with no case, study or count; the text says they "may serve" as evidence and shows
+    no test against other explanations.
+  scope_ru: Названы три вида сообщений без случая, исследования и числа; текст говорит, что они «могут служить» доказательством,
+    проверки против других объяснений нет.
+  tier: core
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: stated
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: qi-literature-implicit
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:24
+    quote: Reports of patients coming out of comas, observations of people at the moment of death, and prophetic dreams may
+      serve as evidence of this theory.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-resurrection-hope
+  claim_en: The introduction says Sepehri and like-minded colleagues hope to resurrect the deceased and revive patients with
+    brain death.
+  claim_ru: Во введении сказано, что Сепехри и его единомышленники надеются воскрешать умерших и возвращать к жизни пациентов
+    с «смертью мозга».
+  type: prediction
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:24
+    quote: hope to resurrect the deceased and revive patients with "brain death."
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-qi-differs-from-soul
+  claim_en: The introduction says quantum intelligence differs from the soul and that the soul has a higher nature.
+  claim_ru: Во введении сказано, что квантовый интеллект отличается от души, а душа имеет более высокую природу.
+  type: opinion
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: editor
+  speaker: null
+  record_status: proven
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:24
+    quote: Of course, quantum intelligence differs from the soul. The soul has a higher nature than it.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-source-of-life-cure
+  claim_en: Sepehri says quantum intelligence is the source of life and that, if its mechanism is understood, it will be able
+    to cure most diseases.
+  claim_ru: Сепехри говорит, что квантовый интеллект является источником жизни и что, если понять механизм работы с ним, можно
+    будет лечить большинство болезней.
+  type: causal
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: proven
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:32
+    quote: quantum intelligence is the source of life. If we understand the mechanism of working with quantum intelligence,
+      it will be able to cure most diseases.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A defined intervention built on the proposed mechanism that is tested and fails to cure; or causes of
+    most diseases shown to be fully accounted for by known mechanisms (infection, genetics, injury) with no role for quantum
+    intelligence. The text names no mechanism or test.
+  falsifiable_by_ru: Заданное вмешательство на основе предложенного механизма, которое проверено и не излечивает; либо причины
+    большинства болезней полностью объяснены известными механизмами (инфекция, генетика, травма) без участия квантового интеллекта.
+    В тексте механизм и проверка не названы.
+  alternatives_en:
+  - Life arises from chemistry and evolution without a separate intelligence.
+  - Diseases have known biological causes and are treated by interventions at those levels.
+  alternatives_ru:
+  - Жизнь возникает из химии и эволюции без отдельного интеллекта.
+  - У болезней есть известные биологические причины, и лечат их вмешательствами на этих уровнях.
+  assumptions_en:
+  - Quantum intelligence exists and is the source of life.
+  - Its working mechanism can be understood and used for treatment.
+  - Most diseases depend on it.
+  assumptions_ru:
+  - Квантовый интеллект существует и является источником жизни.
+  - Механизм его работы можно понять и использовать для лечения.
+  - От него зависит большинство болезней.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-taboo-before-after-life
+  claim_en: Sepehri says his greatest breakthrough was exploring life before birth and life after death, which he calls taboo
+    in modern scientific paradigms, and that he "discovered" them by scientific research methods.
+  claim_ru: Сепехри говорит, что его главным прорывом было изучение жизни до рождения и жизни после смерти, которые, по его
+    словам, табуированы в современных научных парадигмах, и что он «открыл» их научными методами.
+  type: personal-account
+  polarity: null
+  scope_en: The speaker's account; he points to "my recent articles" without naming any.
+  scope_ru: Рассказ самого собеседника; он ссылается на «мои недавние статьи», не называя их.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:40
+    quote: The greatest breakthrough for me as a scientist was encountering and exploring the phenomena of life before birth
+      and life after death.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim merges three statements (breakthrough, "taboo", "discovered" by scientific methods); the quote holds
+      only the first sentence, with no word "taboo" or "discover".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-brain-as-instrument
+  claim_en: Sepehri says the brain and nerves can be seen as an analyser and an instrument that quantum intelligence uses
+    for its purposes.
+  claim_ru: Сепехри говорит, что мозг и нервы можно рассматривать как анализатор и инструмент, которым квантовый интеллект
+    пользуется для своих целей.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: core
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: proven
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:52
+    quote: the brain and nerves, in the context of quantum intelligence, can be seen as an analyzer and, to some extent, an
+      instrument that quantum intelligence uses for its purposes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A measurable effect attributed to quantum intelligence that is looked for independently of brain activity
+    and not found; or conscious states shown to be fully predicted by brain activity with no remainder. The text states no
+    such test.
+  falsifiable_by_ru: Измеримый эффект, приписанный квантовому интеллекту, который ищут независимо от активности мозга и не
+    находят; либо сознательные состояния полностью предсказываются активностью мозга без остатка. В тексте такой проверки
+    нет.
+  alternatives_en:
+  - The brain generates consciousness, as in standard neuroscience.
+  - Consciousness is an emergent property of neural activity.
+  alternatives_ru:
+  - Мозг порождает сознание, как в стандартной нейронауке.
+  - Сознание является возникающим свойством нейронной активности.
+  assumptions_en:
+  - A quantum intelligence exists that is distinct from the brain.
+  - It uses the brain and nerves as an analyser and instrument.
+  assumptions_ru:
+  - Существует квантовый интеллект, отличный от мозга.
+  - Он использует мозг и нервы как анализатор и инструмент.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-dna-as-instrument
+  claim_en: Sepehri says DNA is another instrument of quantum intelligence, used to perform specific actions.
+  claim_ru: Сепехри говорит, что ДНК тоже инструмент квантового интеллекта, с помощью которого тот выполняет определённые
+    действия.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:60
+    quote: DNA is also another instrument of quantum intelligence
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds "used to perform specific actions"; the quote ends at "another instrument of quantum intelligence".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-gene-circuit-em-waves
+  claim_en: Sepehri assumes that each gene has a neural circuit, that DNA and the brain receive, store and analyse information
+    as electromagnetic waves, and that quantum intelligence controls both.
+  claim_ru: Сепехри предполагает, что каждому гену соответствует нейронная цепь, что ДНК и мозг принимают, хранят и анализируют
+    информацию в виде электромагнитных волн, а квантовый интеллект управляет ими обоими.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:68
+    quote: I assume that for each gene, there is a neural circuit.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim merges the gene-circuit assumption, the electromagnetic-wave handling of information and the control
+      by quantum intelligence; the quote holds only "I assume that for each gene, there is a neural circuit".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-xenon-mice-2020
+  claim_en: The interviewer says that in 2020 Chinese scientists injected mice with lipopolysaccharide and found that mice
+    given xenon beforehand stayed unchanged, completed tests and kept normal activity and appetite.
+  claim_ru: Интервьюер говорит, что в 2020 году китайские учёные вводили мышам липополисахарид и обнаружили, что мыши, получившие
+    заранее ксенон, не изменились, проходили тесты и сохраняли обычную активность и аппетит.
+  type: observation
+  polarity: null
+  scope_en: A retelling inside a question; authors, journal and numbers are not given; the text calls it "experimentally confirmed".
+  scope_ru: Пересказ внутри вопроса; авторы, журнал и числа не названы; текст называет это «экспериментально подтверждённым».
+  tier: raw
+  basis: study-text
+  voice: editor
+  speaker: null
+  record_status: open
+  evidence_level: E1
+  design: null
+  evidence:
+  - source: xenon-mice-2020
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:72
+    quote: In 2020, Chinese scientists studied the properties of xenon on mice.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim reports the lipopolysaccharide injection, unchanged state, tests and appetite; the quote holds only "In
+      2020, Chinese scientists studied the properties of xenon on mice".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-chemicals-phone-analogy
+  claim_en: Asked about xenon, Sepehri answers that absolute consciousness is tied to quantum intelligence, no matter can
+    influence it, and chemicals only destroy neurons, as one can destroy a phone but not its owner; he does not explain the
+    xenon result itself.
+  claim_ru: На вопрос о ксеноне Сепехри отвечает, что абсолютное сознание связано с квантовым интеллектом, материя не может
+    на него влиять, а химические вещества лишь разрушают нейроны, как можно разрушить телефон, но не его владельца; сам результат
+    с ксеноном он не объясняет.
+  type: hypothesis
+  polarity: null
+  scope_en: An analogy offered in place of a mechanism; no observation is named that would separate it from the ordinary view
+    that chemicals change consciousness.
+  scope_ru: Аналогия вместо механизма; не названо наблюдение, отличающее её от обычного взгляда, что вещества меняют сознание.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:76
+    quote: Chemicals can destroy your mobile phone, but not you.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim merges the absolute-consciousness statement, "no matter can influence it", the neuron remark and the
+      phone analogy, and adds that he does not explain the xenon result (an inference); the quote holds only the phone sentence.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-qi-animates-robots
+  claim_en: Sepehri says that, in his view, quantum intelligence can "come to life" in, and in some sense animate, robotic
+    systems, and that he foresees possible negative consequences.
+  claim_ru: Сепехри говорит, что, по его мнению, квантовый интеллект может «оживать» в роботизированных системах и в некотором
+    смысле одушевлять их, и что он предвидит возможные негативные последствия.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:84
+    quote: in some sense, "animate" robotic systems
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds "come to life" and that he foresees negative consequences; the quote holds only "in some sense,
+      \"animate\" robotic systems".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-qi-communication-between-people
+  claim_en: Sepehri says the quantum intelligence of different people can communicate with each other because it operates
+    within the terms of general relativity.
+  claim_ru: Сепехри говорит, что квантовые интеллекты разных людей могут общаться друг с другом, потому что действуют в рамках
+    общей теории относительности.
+  type: hypothesis
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: proven
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:92
+    quote: the quantum intelligence of different people can communicate with each other. Because it operates within the terms
+      of general relativity.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-humanity-fascinated-by-tech
+  claim_en: Sepehri believes that humanity is too fascinated by new technologies to see their dangers and will not resist
+    new forms of life.
+  claim_ru: Сепехри считает, что человечество слишком увлечено новыми технологиями, чтобы видеть их опасности, и не будет
+    сопротивляться новым формам жизни.
+  type: opinion
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:100
+    quote: Humanity is too fascinated by new technologies and unable to see the dangers in them.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that humanity "will not resist new forms of life"; the quote holds only the first sentence.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-medicine-ai-prediction
+  claim_en: Sepehri says understanding quantum intelligence could revolutionise medicine through treatment at the quantum
+    level and could lead to breakthroughs in artificial intelligence and neuroscience.
+  claim_ru: Сепехри говорит, что понимание квантового интеллекта могло бы совершить переворот в медицине через лечение на
+    квантовом уровне и привести к прорывам в искусственном интеллекте и нейронауке.
+  type: prediction
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:108
+    quote: Understanding quantum intelligence could revolutionize medicine
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds treatment "at the quantum level" and breakthroughs in artificial intelligence and neuroscience;
+      the quote holds only "Understanding quantum intelligence could revolutionize medicine".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-research-teams-quantum-coherence
+  claim_en: Asked about experiments that test the theory, Sepehri says several teams investigate quantum processes in neural
+    networks and DNA and that some studies suggest quantum coherence might play a role in cognition; he names no team, study
+    or test of quantum intelligence itself.
+  claim_ru: На вопрос об экспериментах, проверяющих теорию, Сепехри отвечает, что несколько команд изучают квантовые процессы
+    в нейронных сетях и ДНК и что некоторые исследования указывают на роль квантовой когерентности в познании; он не называет
+    ни команду, ни исследование, ни проверку самого квантового интеллекта.
+  type: observation
+  polarity: null
+  scope_en: Adjacent research is mentioned without names; the text gives no experiment that tests quantum intelligence directly.
+  scope_ru: Смежные исследования упомянуты без названий; прямой эксперимент по квантовому интеллекту не приведён.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: qi-literature-implicit
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:116
+    quote: Some studies suggest that quantum coherence might play a role in cognition and consciousness
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says several teams investigate quantum processes in neural networks and DNA and that no team is named
+      (a negative inference); the quote holds only "Some studies suggest that quantum coherence might play a role in cognition
+      and consciousness".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-perception-extrasensory-prediction
+  claim_en: Sepehri says that, if quantum intelligence is the basis of all cognitive processes, studying it may unlock the
+    mysteries of perception, intuition and extrasensory phenomena.
+  claim_ru: Сепехри говорит, что если квантовый интеллект лежит в основе всех познавательных процессов, его изучение может
+    раскрыть тайны восприятия, интуиции и даже экстрасенсорных явлений.
+  type: prediction
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:124
+    quote: If quantum intelligence is the fundamental basis of all cognitive processes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim gives the consequent (unlocking perception, intuition, extrasensory phenomena); the quote holds only
+      the condition "If quantum intelligence is the fundamental basis of all cognitive processes".
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-decade-forecast
+  claim_en: Sepehri expects significant advances over the next ten years in understanding how quantum phenomena influence
+    biological systems, with practical applications in medicine, communication and human-machine interfaces.
+  claim_ru: Сепехри ожидает в ближайшие десять лет существенного продвижения в понимании влияния квантовых явлений на биологические
+    системы с практическим применением в медицине, связи и интерфейсах человек-машина.
+  type: prediction
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:132
+    quote: I expect significant advancements in understanding how quantum phenomena influence biological systems
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds practical applications in medicine, communication and human-machine interfaces; the quote holds
+      only the first clause about advances in understanding.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: f-qi-open-mind-stance
+  claim_en: Sepehri calls quantum intelligence a new frontier of science and says exploring it requires an open mind and willingness
+    to challenge traditional perspectives.
+  claim_ru: Сепехри называет квантовый интеллект новым рубежом науки и говорит, что его изучение требует открытого ума и готовности
+    оспаривать традиционные взгляды.
+  type: epistemic-stance
+  polarity: null
+  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
+  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  speaker: sepehri-interview-2025
+  record_status: open
+  evidence_level: E0
+  design: null
+  evidence:
+  - source: self
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:140
+    quote: Exploring it requires an open mind and a willingness to challenge traditional perspectives.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0802
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says he calls quantum intelligence "a new frontier of science"; the quote holds only the second sentence
+      about an open mind.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-media-documents-0801

@@ -1,0 +1,89 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-lucid-dreams-neurophysiological-research-methods
+  path: documents/lucid-dreams-neurophysiological-research-methods
+  title_en: 'Lucid Dreams: Neurophysiological Research Methods.'
+  title_ru: 'Осознанные сны: нейрофизиологические методы исследования.'
+  genre: explainer
+  topic: research-methods
+  thesis_en: The article says that five neurophysiological methods (MRI, fNIRS, EMG, fMRI, ECoG) show that during lucid dreaming
+    the brain can be in a wake-like state with high awareness, and that this may lead to practical uses, including dreams
+    prescribed as medicine.
+  thesis_ru: 'Статья говорит, что пять нейрофизиологических методов (МРТ, фНИРС, ЭМГ, фМРТ, ЭКоГ) показывают: во время осознанного
+    сна мозг может находиться в состоянии, подобном бодрствованию, с высокой осознанностью, и что это может иметь практическое
+    применение, вплоть до сновидений как лекарства.'
+  rests_on:
+  - finding: f-neurophys-unique-state-like-wakefulness
+    relation: supports
+  - finding: f-neurophys-ecog-wake-like-activity
+    relation: supports
+  - finding: f-neurophys-planning-regions-logic
+    relation: supports
+  - finding: f-neurophys-fnirs-awareness-attention
+    relation: supports
+  - finding: f-neurophys-fmri-varies-with-awareness
+    relation: supports
+  source_base_en: 'The article is a short overview of five methods. It names no study, author, year, sample or reference for
+    any result: every result is introduced by ''researchers have discovered'' or ''studies show'' and is recorded against
+    one catch-all implicit source. The only named pointer is to another ASRP.media interview (Chinese scientists), for the
+    ''dreams as medicine'' idea. The article is a translation (translation and editing credit only; no author printed).'
+  source_base_ru: 'Статья — краткий обзор пяти методов. Она не называет ни одного исследования, автора, года, выборки или
+    ссылки: каждый результат вводится словами «исследователи обнаружили» или «исследования показали» и записан на один общий
+    неявный источник. Единственная названная отсылка — к другому интервью ASRP.media (китайские учёные), для идеи «сны как
+    лекарство». Статья — перевод (указаны только перевод и редактура; автор не напечатан).'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health
+    relation: cites
+    note_en: The closing paragraph tells the reader to read the interview with Chinese scientists on lucid dreams and health.
+    note_ru: Заключительный абзац отправляет читателя к интервью с китайскими учёными об осознанных снах и здоровье.
+    evidence: content.en.md:27
+  - document: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
+    relation: related
+    note_en: Same corner, same subject (research on lucid dreaming); no textual link either way was found.
+    note_ru: Тот же уголок и та же тема (исследования осознанных снов); текстовой связи ни в одну сторону не найдено.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    relation: same_topic
+    strength: thematic
+    note_en: The article says brain-activity methods can show that a dream is lucid; the hub claim says the ASRP studies judge
+      lucid dreams by self-report without EEG. Same question of how lucidity is established; the article does not cite ASRP
+      work.
+    note_ru: Статья говорит, что методы регистрации активности мозга позволяют определять осознанный сон; claim хаба говорит,
+      что в исследованиях ASRP осознанность оценивают по самоотчёту без ЭЭГ. Тот же вопрос — чем устанавливают осознанность;
+      статья ASRP-работы не цитирует.
+    finding: f-neurophys-state-determined-by-activity
+  links_other_hubs:
+  - target: 'media-article: In the future dreams will be prescribed as medicine (ASRP.media)'
+    relation: cites
+    note_en: Pointer at the end of the article.
+    note_ru: Отсылка в конце статьи.
+  - target: 'person: Mykhailo Kapustin (translation and editing credit)'
+    relation: mentions
+    note_en: Credit line at the end; ASRP.media staff.
+    note_ru: Строка авторства в конце; сотрудник ASRP.media.
+  open_questions_en:
+  - Which studies stand behind each method paragraph? None is named; a human should find the intended works or mark the claims
+    as unsupported.
+  - Line 23 says ECoG electrodes are placed on the 'core' of the brain; ECoG uses electrodes on the cortical surface. Check
+    against the Russian text and the original, and whether any ECoG study of lucid dreaming exists.
+  - Line 15 reads spontaneous limb movement in lucid dreams as attempts to interact with the dream world; the text gives no
+    study and no data.
+  open_questions_ru:
+  - Какие исследования стоят за каждым абзацем о методах? Ни одно не названо; человеку нужно найти подразумеваемые работы
+    или пометить утверждения как неподкреплённые.
+  - Строка 23 говорит, что электроды ЭКоГ ставят на «ядро» мозга; ЭКоГ использует электроды на поверхности коры. Сверить с
+    русским текстом и оригиналом, а также проверить, существуют ли ЭКоГ-исследования осознанных снов.
+  - Строка 15 трактует спонтанные движения конечностей в осознанных снах как попытки взаимодействовать с миром сна; исследования
+    и данных текст не даёт.
+  origin: agent:2026-12-09:run-media-documents-0307
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'

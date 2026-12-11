@@ -1,0 +1,2309 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-anna-seminar-2020
+  claim_en: Anna Budanova says that in 2020, before the pandemic, she attended an offline seminar by Denis Banchenko on extrasensory
+    perception.
+  claim_ru: Анна Буданова говорит, что в 2020 году, до пандемии, она была на офлайн-семинаре Дениса Банченко по экстрасенсорике.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: In 2020, before the pandemic, I attended an offline seminar by Denis Banchenko dedicated to extrasensory perception.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-liked-approach
+  claim_en: Anna Budanova says that she liked the systematic and scientific approach to topics that are often placed beyond
+    logic and science.
+  claim_ru: Анна Буданова говорит, что ей понравился системный и научный подход к темам, которые часто выносят за грань логики
+    и науки.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: I liked the systematic and scientific approach to topics that often go beyond the boundaries of logic and science.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-enrolled-2022
+  claim_en: Anna Budanova says that in October 2022, when enrollment for a scientific research within the course 'Art of Lucid
+    Dreaming' was announced, she signed up immediately.
+  claim_ru: Анна Буданова говорит, что в октябре 2022 года, когда объявили набор на научное исследование в рамках курса «Искусство
+    осознанных сновидений», она сразу записалась.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: in October 2022, when enrollment for participation in a scientific research within the "Art of Lucid Dreaming"
+      course was announced, I immediately signed up.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-field-training
+  claim_en: Anna Budanova says that the course was 'field training' in real-life conditions, alongside a job, social contacts
+    and responsibilities.
+  claim_ru: Анна Буданова говорит, что курс был «полевой тренировкой» в реальных условиях, наряду с работой, общением и обязанностями.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: '"field training" in real-life conditions, while having a job, social contacts, and responsibilities.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-discipline-challenge
+  claim_en: Anna Budanova says that setting up inner discipline over daily routine, diet and practice became a real challenge.
+  claim_ru: Анна Буданова говорит, что настройка внутренней дисциплины в распорядке дня, питании и практике стала настоящим
+    вызовом.
+  type: personal-account
+  polarity: negative
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: Setting up inner discipline regarding daily routines, diet, and practicing became a real challenge.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-marathon
+  claim_en: Anna Budanova says that keeping a routine is difficult and setbacks will come, but it is a marathon for a lifetime
+    and one can always return to the chosen path.
+  claim_ru: Анна Буданова говорит, что поддерживать распорядок трудно и откаты будут, но это марафон на всю жизнь, и к выбранному
+    пути всегда можно вернуться.
+  type: teaching
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: Yes, maintaining a routine is difficult, yes, there will be setbacks, but it's not a sprint; it's a marathon for
+      a lifetime.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-boundaries-thankless
+  claim_en: Anna Budanova says that asserting your boundaries and the value of your self-improvement work is a thankless and
+    energy-consuming task.
+  claim_ru: Анна Буданова говорит, что отстаивать свои границы и ценность работы над собой дело неблагодарное и энергозатратное.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: Asserting your boundaries and the value of the self-improvement work you are doing is a thankless and energy-consuming
+      task.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-cut-toxic-ties
+  claim_en: Anna Budanova says that if your environment is unfavourable it may prevail unless you cut toxic ties and choose
+    yourself, and that you may not be forgiven for it.
+  claim_ru: Анна Буданова говорит, что при неблагоприятном окружении оно может победить, если не разорвать токсичные связи
+    и не выбрать себя, и что за это могут не простить.
+  type: teaching
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: unless, of course, you start cutting toxic ties and choose yourself.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-nonsense-practice
+  claim_en: Anna Budanova says that she liked the practice 'Am I doing nonsense?', which she calls very sobering and which
+    lets one reconsider daily routine and life.
+  claim_ru: Анна Буданова говорит, что ей понравилась практика «Не занимаюсь ли я ерундой?», которую она называет отрезвляющей
+    и позволяющей пересмотреть распорядок дня и жизнь.
+  type: teaching
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: I really liked the practice of "Am I doing nonsense?"
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: It is very sobering and allows you to reconsider your daily routine
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-radical-changes
+  claim_en: Anna Budanova says that the practice may have been a stimulus for radical changes for her.
+  claim_ru: Анна Буданова говорит, что эта практика, возможно, стала для неё стимулом для радикальных перемен.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+    quote: Perhaps for me, it became a stimulus for radical changes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-editor-course
+  claim_en: The editor's first question describes the course as an intensive two-month course on lucid dreams and the interviewee's
+    life as busy in the capital city.
+  claim_ru: Первый вопрос редактора описывает курс как насыщенный двухмесячный курс по осознанным снам, а жизнь собеседницы
+    как занятую столичную.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:3
+    quote: the intensive two-month course on lucid dreams
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: null
+- id: f-anna-editor-algorithm-framing
+  claim_en: The editor's question presumes that the practices of the 'Banchenko Algorithm' methodology affected the interviewee's
+    quality of life in the long run.
+  claim_ru: Вопрос редактора предполагает, что практики методики «Алгоритм Банченко» повлияли на качество жизни собеседницы
+    в долгосрочной перспективе.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: banchenko-algorithm-method
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:11
+    quote: how did the practices of the "Banchenko Algorithm" methodology affect your quality of life in the long run?
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '[assemble] record_status proven → stated: a retelling (study-text) does not show what the retold source says (K13).'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-anna-dreams-more-vivid
+  claim_en: 'Anna Budanova says that during the research the nature of her dreams changed: they became more vivid, narrative
+    and longer.'
+  claim_ru: 'Анна Буданова говорит, что во время исследования характер её снов изменился: они стали ярче, сюжетнее и длиннее.'
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:15
+    quote: they became more vivid, narrative, and longer.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-barrier-hard
+  claim_en: Anna Budanova says that crossing the barrier of self-awareness in a dream was quite challenging.
+  claim_ru: Анна Буданова говорит, что преодолеть барьер осознанности во сне было довольно трудно.
+  type: personal-account
+  polarity: negative
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:15
+    quote: crossing the barrier of self-awareness in a dream was quite challenging.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-why-barrier
+  claim_en: Anna Budanova explains the difficulty by saying that in daily life we do not subject the world to reality checks
+    and treat it as real by default, so even in a fantastic dream we do not apply a filter of criticality.
+  claim_ru: Анна Буданова объясняет трудность тем, что в обычной жизни мы не проверяем мир на реальность и считаем его реальным
+    по умолчанию, поэтому даже в самом фантастическом сне не включаем фильтр критичности.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:15
+    quote: we don't subject the surrounding world to reality checks; it is real for us by default.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-reality-check-transfer
+  claim_en: Anna Budanova says that developing the habit of analysing the surrounding world and doing reality checks gradually
+    transfers to dreams and leads to a stage that precedes lucid dreams.
+  claim_ru: Анна Буданова говорит, что привычка анализировать окружающий мир и проверять реальность постепенно переносится
+    в сны и ведёт к стадии, предшествующей осознанным снам.
+  type: causal
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:15
+    quote: Developing the habit of analyzing the surrounding world, performing reality checks, gradually transfers to our
+      dreams
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: People who build the habit of reality checks while awake showing no change in dreaming criticality or
+    no pre-lucid state in dream reports.
+  falsifiable_by_ru: Люди, выработавшие привычку проверок реальности наяву, не показывающие изменений в критичности во сне
+    и не имеющие предлюцидного состояния в отчётах о снах.
+  alternatives_en:
+  - Dream-recall training or expectation produces the same effect
+  - Reality checks may only become a conditioned dream cue, not a transfer of critical thinking
+  alternatives_ru:
+  - Тренировка запоминания снов или ожидание дают тот же эффект
+  - Проверки реальности могут стать лишь условным сигналом во сне, а не переносом критичности
+  assumptions_en:
+  - Waking habits can carry into dream content
+  - The participant's description of states is accurate
+  assumptions_ru:
+  - Привычки наяву могут переноситься в содержание снов
+  - Описание состояний участницей точно
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-pre-lucid-state
+  claim_en: Anna Budanova describes a pre-lucid state in which you understand that the world around you is unreal but cannot
+    yet realise that it is a dream.
+  claim_ru: 'Анна Буданова описывает преддверие осознанного сна: вы понимаете, что мир вокруг нереален, но ещё не осознаёте,
+    что это сон.'
+  type: definition
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:15
+    quote: In this state, you already understand that the world around you is unreal, but you cannot yet realize that it is
+      a dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-laws-differ
+  claim_en: Anna Budanova says that in the pre-lucid state you can already notice that the physical laws of dream worlds differ
+    from what you are used to.
+  claim_ru: Анна Буданова говорит, что в преддверии осознанного сна уже можно заметить, что физические законы миров снов отличаются
+    от привычных.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:15
+    quote: you can already notice that the physical laws of dream worlds differ from what you are used to.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-superhero
+  claim_en: Anna Budanova says that when you realise that what is happening is a dream, you become like a superhero with heightened
+    sensory perception, and everything around becomes brighter and clearer.
+  claim_ru: Анна Буданова говорит, что когда осознаёшь, что происходящее сон, становишься как супергерой с обострённым восприятием,
+    и всё вокруг становится ярче и чётче.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:16
+    quote: When you realize that what is happening is a dream, you become like a superhero with heightened sensory perception
+      of the world.
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:16
+    quote: Everything around becomes brighter and clearer.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-access-impossible
+  claim_en: Anna Budanova says that in a lucid dream you gain access to experiences that are practically impossible in real
+    life, such as levitating or walking through a mirror.
+  claim_ru: Анна Буданова говорит, что в осознанном сне открывается доступ к опыту, практически невозможному в реальной жизни,
+    например полёту или прохождению сквозь зеркало.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:16
+    quote: You gain access to experiences that are practically impossible in real life.
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:16
+    quote: Ever wanted to levitate, move objects with your mind, or walk through a mirror?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-waking-emotions
+  claim_en: Anna Budanova says that the emotions upon waking from a lucid dream are much stronger than the joy of a roller
+    coaster, and that you wake up full of energy and in a great mood.
+  claim_ru: Анна Буданова говорит, что эмоции после пробуждения из осознанного сна намного сильнее радости от американских
+    горок, и что просыпаешься полным энергии и в отличном настроении.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:16
+    quote: Well, the emotions you experience upon waking up are much stronger.
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:16
+    quote: You wake up full of energy and in a great mood.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-priorities-reevaluated
+  claim_en: Anna Budanova says that the main result of her participation in the research was a complete reevaluation of life
+    priorities, with many unnecessary and false thoughts and habits gone.
+  claim_ru: Анна Буданова говорит, что главным итогом её участия стала полная переоценка жизненных приоритетов, многие лишние
+    и ложные мысли и привычки исчезли.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:17
+    quote: Perhaps the main result of my participation in the research was a complete reevaluation of life priorities.
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:17
+    quote: A lot of unnecessary, false, and superfluous thoughts and habits disappeared.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-new-dream-categories
+  claim_en: Anna Budanova says that completely new categories of dreams emerged for her, with reality splitting into several
+    layers.
+  claim_ru: Анна Буданова говорит, что у неё появились совершенно новые категории снов, где реальность расслаивается на несколько
+    слоёв.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:17
+    quote: Completely new categories of dreams emerged, with reality splitting into multiple layers.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-beetle-marker
+  claim_en: Anna Budanova says that she developed her own markers for entering a lucid dream, such as a beetle or cockroach
+    that pixelates and which she calls the 'reality-bug'.
+  claim_ru: Анна Буданова говорит, что выработала собственные маркеры входа в осознанный сон, например жука или таракана,
+    который пикселизуется и который она называет «багом реальности».
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:17
+    quote: almost every time I see a beetle or a cockroach in a dream, I think it's the "reality-bug."
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:17
+    quote: At that moment, it becomes pixelated, and I realize I'm dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-text-marker
+  claim_en: Anna Budanova says that seeing text in a dream triggers the same realisation.
+  claim_ru: Анна Буданова говорит, что та же реакция возникает при виде текста во сне.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:17
+    quote: The same happens when I see text in a dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-first-ld
+  claim_en: Anna Budanova says that her first lucid dream during the course began when letters in a chronicle she was flipping
+    through started to blur, dance and glow.
+  claim_ru: Анна Буданова говорит, что её первый осознанный сон на курсе начался, когда буквы в хронике, которую она листала,
+    стали расплываться, плясать и светиться.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:17
+    quote: I remember my first LD during the course; I was flipping through a chronicle, and the letters started to blur and
+      dance.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-excitement-woke
+  claim_en: Anna Budanova says that the excitement of her first lucid dream almost threw her out of the dream, but later lucid
+    dreams became longer.
+  claim_ru: Анна Буданова говорит, что волнение от первого осознанного сна почти выбросило её из сна, но дальнейшие осознанные
+    сны становились длиннее.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:17
+    quote: The excitement was so intense that I was almost thrown out of the dream, but subsequent LDs became longer.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-energy-after-ld
+  claim_en: Anna Budanova says that after every lucid dream there is an incredible surge of energy and inspiration.
+  claim_ru: Анна Буданова говорит, что после каждого осознанного сна наступает невероятный прилив энергии и вдохновения.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:17
+    quote: every time after a lucid dream, there is an incredible surge of energy and inspiration.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-editor-dream-book
+  claim_en: The editor says the interviewee sometimes shares her dreams in her profile and hopes to see her dream journal
+    published as a book.
+  claim_ru: Редактор говорит, что собеседница иногда делится снами в своём профиле, и надеется увидеть её дневник снов опубликованным
+    книгой.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:21
+    quote: we hope that in the near future, we will see your dream journal as a published book.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-anna-concluding-phase
+  claim_en: Anna Budanova says that the dream she tells about came in the concluding phase of the research under the guidance
+    of Denis Banchenko.
+  claim_ru: Анна Буданова говорит, что рассказываемый сон был на завершающем этапе исследования под руководством Дениса Банченко.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25
+    quote: This was the concluding phase of the research under the guidance of Denis Banchenko.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-two-months-techniques
+  claim_en: Anna Budanova says that for two months the team had practised daily a series of techniques aimed at stimulating
+    entry into lucid dreaming, and by then could see some progress in overcoming the 'First Gates'.
+  claim_ru: Анна Буданова говорит, что два месяца команда ежедневно практиковала серию техник для стимуляции входа в осознанный
+    сон и к тому моменту уже видела некоторый прогресс в преодолении «Первых врат».
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25
+    quote: For two months, our team had been daily practicing a series of techniques aimed at stimulating the process of entering
+      the state of lucid dreaming.
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25
+    quote: we could already see some progress in overcoming the "First Gates."
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-practices-vividness
+  claim_en: Anna Budanova says that one particular effect of these practices is an increase in the vividness and duration
+    of realistic dreams.
+  claim_ru: Анна Буданова говорит, что один из особых эффектов этих практик увеличение яркости и длительности реалистичных
+    снов.
+  type: causal
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25
+    quote: One of the particular effects of these practices is the increase in the vividness and duration of realistic dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Dreamers who do the daily practices for two months showing no gain in dream vividness or duration compared
+    with before or with a control group.
+  falsifiable_by_ru: Участники, делающие практики ежедневно два месяца, не показывающие роста яркости или длительности снов
+    по сравнению с исходным уровнем или контролем.
+  alternatives_en:
+  - Growing attention to dreams and dream recall may raise reported vividness
+  - Expectation and suggestion within the course
+  alternatives_ru:
+  - Рост внимания к снам и запоминанию может повысить сообщаемую яркость
+  - Ожидания и внушение в рамках курса
+  assumptions_en:
+  - The participant's self-report is accurate
+  - The change is due to the practices and not to other life changes
+  assumptions_ru:
+  - Самоотчёт участницы точен
+  - Изменение вызвано практиками, а не другими переменами в жизни
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-vivid-without-lucidity
+  claim_en: Anna Budanova says that even without the energy to become aware within the dream, the practices give a chance
+    to have a unique and very vivid experience.
+  claim_ru: Анна Буданова говорит, что даже без сил осознать себя во сне практики дают возможность пережить уникальный и очень
+    яркий опыт.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25
+    quote: even if you don't have the energy to become aware within the dream
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-near-gates-dreams
+  claim_en: Anna Budanova says that approaching the 'First Gates' changes the nature of dreams, which become so real that
+    at times they seem more real than ordinary life.
+  claim_ru: Анна Буданова говорит, что приближение к «Первым вратам» меняет природу снов, они становятся настолько реальными,
+    что порой кажутся реальнее обычной жизни.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:26
+    quote: The nature of dreams changes significantly as you approach the "First Gates."
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:26
+    quote: These dreams are so real that at times they seem much more real than our familiar life.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-sensory-richness
+  claim_en: Anna Budanova says that sounds, smells, sensations and tastes in such dreams are so vivid that you become fully
+    immersed, and compares the depth of perception to meditation in nature.
+  claim_ru: Анна Буданова говорит, что звуки, запахи, ощущения и вкусы в таких снах так ярки, что полностью погружаешься,
+    и сравнивает глубину восприятия с медитацией на природе.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:26
+    quote: The sounds, smells, sensations, and tastes are so vivid that you get fully immersed in the world you see in the
+      dream.
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:26
+    quote: Anyone who has ever practiced meditation in nature will understand the depth of perception
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-dream-plan
+  claim_en: In her account of the dream, Anna Budanova says that the mentor told a team member about an unusual place of power
+    he had visited before, and they decided to go there together.
+  claim_ru: В своём рассказе о сне Анна Буданова говорит, что наставник рассказал участнику команды о необычном месте силы,
+    где бывал, и они решили пойти туда вместе.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: Denis, our mentor, told him about an unusual place of power that he had visited before, and we decided to go there
+      together.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-places-of-power
+  claim_en: Anna Budanova says that places of power are locations with special energy that can influence us and our perception
+    of reality.
+  claim_ru: Анна Буданова говорит, что места силы это места с особой энергией, способные влиять на нас и наше восприятие реальности.
+  type: definition
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: castaneda-art-of-dreaming
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: places of power are locations with special energy that can influence us and our perception of reality.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-places-examples
+  claim_en: Anna Budanova says that places of power can be temples, iconic locations or natural anomalies, or, as Castaneda
+    would describe them, places able to shift our assemblage point.
+  claim_ru: Анна Буданова говорит, что местами силы могут быть храмы, знаковые места или природные аномалии либо, по Кастанеде,
+    места, способные сдвинуть нашу точку сборки.
+  type: definition
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: castaneda-art-of-dreaming
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: places of power can be temples, iconic locations, unique natural anomalies, or, as Castaneda would describe them,
+      places capable of shifting our assemblage point under certain conditions.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-assemblage-needed
+  claim_en: Anna Budanova says that shifting the assemblage point is precisely what is needed to master the art of lucid dreaming.
+  claim_ru: Анна Буданова говорит, что именно сдвиг точки сборки нужен для овладения искусством осознанных сновидений.
+  type: teaching
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: castaneda-art-of-dreaming
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: And that's precisely what is needed to master the art of lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: 'none — normative: a teaching from Castaneda''s tradition; the record would be wrong only if the text
+    did not say it.'
+  falsifiable_by_ru: 'нет — нормативное: учение из традиции Кастанеды; запись неверна лишь если текста такого нет.'
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-film-comparison
+  claim_en: Anna Budanova compares the empty small town in her dream to the first scenes of the film '28 Days Later'.
+  claim_ru: Анна Буданова сравнивает пустой городок из сна с первыми сценами фильма «28 дней спустя».
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: 28-days-later-film
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: Do you remember the first scenes of "28 Days Later" when the protagonist stepped out onto the deserted city streets?
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-shadow-emissary
+  claim_en: Anna Budanova says that the Shadow is a voice-guide that answers any questions and that Carlos Castaneda, in 'The
+    Art of Dreaming', called it the Emissary.
+  claim_ru: Анна Буданова говорит, что Тень это голос-проводник, отвечающий на любые вопросы, и что Карлос Кастанеда в «Искусстве
+    сновидения» называл её Эмиссаром.
+  type: definition
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: castaneda-art-of-dreaming
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: The Shadow is the voice-guide, occasionally taking on the blurry outlines of a tall male shadow standing nearby,
+      providing answers to any questions.
+    relation: supports
+  - source: castaneda-art-of-dreaming
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: Or, as Carlos Castaneda called it in "The Art of Dreaming" – the Emissary.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-emissaries-truth
+  claim_en: Anna Budanova says that the Emissaries always tell the truth, but how we interpret it depends on us.
+  claim_ru: Анна Буданова говорит, что Эмиссары всегда говорят правду, но как мы её истолкуем, зависит от нас.
+  type: teaching
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: castaneda-art-of-dreaming
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: One of the peculiarities of the Emissaries is that they always tell the truth, but how we interpret it depends
+      on us.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-dream-not-known
+  claim_en: Anna Budanova says that the walk to the place of power happened in a dream and that at the time she did not know
+    it was a dream.
+  claim_ru: Анна Буданова говорит, что поход к месту силы происходил во сне и что в тот момент она этого не знала.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: Oh, I forgot to mention, all of this happened in a dream; at that time, I still didn't know that.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-guide-prediction
+  claim_en: In her dream account, Anna Budanova says that the Shadow told her she would enter a lucid dream immediately on
+    reaching the place, without falling asleep, because her assemblage point would shift.
+  claim_ru: В рассказе о сне Анна Буданова говорит, что Тень сказала ей, что на месте она сразу войдёт в осознанный сон, не
+    засыпая, потому что сдвинется её точка сборки.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: You will enter a lucid dream immediately; you won't need to fall asleep. Your assemblage point will shift, and
+      you will become aware in the dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-guide-declines-hallucination
+  claim_en: Asked in the dream whether this would be like hallucinations, with alpha waves as in REM sleep and wakefulness,
+    the Shadow does not confirm it and answers that she will not be awake but will become aware in the dream.
+  claim_ru: На вопрос во сне, будет ли это похоже на галлюцинации с альфа-волнами как в REM-фазе при бодрствовании, Тень этого
+    не подтверждает и отвечает, что она не будет бодрствовать, а осознает себя во сне.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: my brain will start generating alpha waves as in the rapid eye movement (REM) sleep phase
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: You won't be awake; you will become aware in the dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-fear-sleepiness
+  claim_en: In her dream account, Anna Budanova says that near the ridge top she felt panic, distorted sense of distance and
+    a strong urge to sleep, and fell asleep on the path into another dream while the guide urged her to keep going.
+  claim_ru: В рассказе о сне Анна Буданова говорит, что у вершины гряды почувствовала панику, потерю чувства расстояний и
+    сильное желание спать и уснула на тропе, перейдя в другой сон, пока проводник советовал идти дальше.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: Keep going, don't stop, - advised the Emissary.
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: Losing the last sense of reality and unable to resist the desire to sleep, I lay down on the path, closed my eyes,
+      and sank into another dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-assemblage-shift-felt
+  claim_en: Anna Budanova says that she felt on her own skin an abrupt shift of the assemblage point and realised that the
+    world is much more malleable than we imagine, being the result of rigid perceptions fixed in one position.
+  claim_ru: Анна Буданова говорит, что на собственной коже ощутила резкий сдвиг точки сборки и поняла, что мир гораздо податливее,
+    чем мы думаем, и что видимое это результат жёстко зафиксированного в одном положении восприятия.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: castaneda-art-of-dreaming
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: I felt on my own skin what it's like when the assemblage point shifts abruptly, and you realize that the world
+      is much more malleable than we imagine
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-place-real-question
+  claim_en: Anna Budanova says that she often remembers this dream and each time asks whether that place was actually real.
+  claim_ru: Анна Буданова говорит, что часто вспоминает этот сон и каждый раз спрашивает себя, было ли то место на самом деле
+    реальным.
+  type: personal-account
+  polarity: negative
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: 'I often remember this dream, and every time, I ask myself the same question: was that place actually real?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-sketches
+  claim_en: Anna Budanova says that on waking she immediately recorded the dream and sketched the place, and that sharing
+    the sketches with the team raised the idea of checking whether the place exists.
+  claim_ru: Анна Буданова говорит, что проснувшись сразу записала сон и зарисовала место, и что после показа зарисовок команде
+    возникла идея проверить, существует ли оно.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: Upon waking up, I immediately recorded this dream and made sketches of the place.
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: the idea arose to check if this place exists in reality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: anna-budanova-speaker
+- id: f-anna-nft-depiction
+  claim_en: The text says that an artist, working from the sketches and descriptions, created an accurate depiction of the
+    location, now available as an NFT.
+  claim_ru: Текст говорит, что художник по зарисовкам и описаниям создал точное изображение места, которое теперь доступно
+    как NFT.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: author
+  evidence:
+  - source: rarible-nft-dream-place
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: an artist created an accurate depiction of this location, which is now available as an NFT
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-anna-no-check-result
+  claim_en: The text reports the idea of checking whether the place exists but gives no result of such a check; it only says
+    that an artist made a depiction, so whether the place exists is left open.
+  claim_ru: Текст сообщает об идее проверить, существует ли место, но не приводит результата проверки; он говорит лишь о том,
+    что художник сделал изображение, так что существование места остаётся открытым.
+  type: null-result
+  polarity: negative
+  scope_en: Reading of the absence of a result in one text.
+  scope_ru: Прочтение отсутствия результата в одном тексте.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: author
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: the idea arose to check if this place exists in reality.
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
+    quote: 'I often remember this dream, and every time, I ask myself the same question: was that place actually real?'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-anna-author-credit
+  claim_en: The text credits the material to Tatiana Burilova and the translation and editing to Mykhailo Kapustin, although
+    the interview answers and the dream narrative are written in Anna Budanova's first person.
+  claim_ru: Текст указывает автором материала Татьяну Бурилову, а перевод и редактуру Михаила Капустина, хотя ответы и рассказ
+    о сне написаны от первого лица Анны Будановой.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:32
+    quote: 'Author of the material: Tatiana Burilova'
+    relation: supports
+  - source: self
+    locator: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:34
+    quote: 'Translation and editing: Mykhailo Kapustin'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505

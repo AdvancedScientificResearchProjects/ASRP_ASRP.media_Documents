@@ -1,0 +1,4150 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-stress-eeg-objective-analysis
+  claim_en: Grivtsova says that her centre uses EEG monitoring as objective analysis at all stages of diagnosis and neurotraining.
+  claim_ru: Гривцова говорит, что в её центре на всех этапах диагностики и нейротренинга применяется ЭЭГ-мониторинг как объективный
+    анализ.
+  type: method
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:3
+    quote: we use objective analysis at all stages of diagnosis and the formation of neurotraining
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-eeg-interpretation-expertise
+  claim_en: Grivtsova says that interpreting the norm and pathology of EEG is possible only with precise knowledge of the
+    variation of normal EEG and of specific differences in background EEG.
+  claim_ru: Гривцова говорит, что интерпретация нормы и патологии ЭЭГ возможна только при точном знании вариантов нормальной
+    ЭЭГ и особенностей фоновой ЭЭГ.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:5
+    quote: The interpretation of the norm and pathology of EEG is only possible with a precise knowledge of the variation
+      of normal EEG
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-neuroplasticity
+  claim_en: Grivtsova says that neuroplasticity is the brain's property of recovering neurons anatomically and functionally
+    and creating new synaptic connections, and that it lets the brain recover after injuries and disorders.
+  claim_ru: Гривцова говорит, что нейропластичность это свойство мозга восстанавливать нейроны анатомически и функционально
+    и создавать новые синаптические связи, позволяющее мозгу восстанавливаться после травм и расстройств.
+  type: definition
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:13
+    quote: Neuroplasticity is the property of the brain that allows neurons to recover both anatomically and functionally
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:15
+    quote: allows the brain to recover after injuries and disorders
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-method-binaural-stress
+  claim_en: Grivtsova says that her centre proposes an alternative method of recovery from any type of stress through rehabilitation
+    of emotional-affective disorders using binaural rhythms.
+  claim_ru: Гривцова говорит, что её центр предлагает альтернативный метод восстановления после любого вида стресса через
+    реабилитацию эмоционально-аффективных расстройств с помощью бинауральных ритмов.
+  type: method
+  polarity: null
+  scope_en: The claim covers 'any type of stress'; no data or limits are given at this point.
+  scope_ru: Утверждение охватывает «любой вид стресса»; данных и границ здесь не приводится.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:17
+    quote: propose an alternative method of recovery from any type of stress through the rehabilitation of emotional-affective
+      disorders in humans using binaural rhythms
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    underlying claim is not tested here.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемой; само утверждение здесь
+    не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-effective-any-addiction
+  claim_en: Grivtsova says that the method is effective for overcoming any types of addiction and depressive states, relieving
+    anxiety and correcting emotional burnout.
+  claim_ru: Гривцова говорит, что метод эффективен для преодоления любых видов зависимости и депрессивных состояний, снятия
+    тревоги и коррекции эмоционального выгорания.
+  type: causal
+  polarity: null
+  scope_en: Broad efficacy claim over several clinical conditions; no sample, control or outcome measure is given.
+  scope_ru: Широкое утверждение об эффективности при нескольких клинических состояниях; выборки, контроля и меры исхода нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:19
+    quote: The proposed method is effective for overcoming any types of addiction, depressive states, relieving anxiety, and
+      correcting emotional burnout.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A controlled study with defined outcome measures in which people with addiction, depression, anxiety
+    or burnout who receive alpha binaural-rhythm training improve no more than a sham or no-treatment control.
+  falsifiable_by_ru: Контролируемое исследование с заданными мерами исхода, в котором люди с зависимостью, депрессией, тревогой
+    или выгоранием, получающие альфа-тренинг бинауральными ритмами, улучшаются не больше, чем при имитации или без лечения.
+  alternatives_en:
+  - Placebo and expectation effects of a novel sound procedure
+  - Spontaneous remission or regression to the mean
+  - Concurrent treatments the clients receive
+  - Selective recall of successful cases
+  alternatives_ru:
+  - Эффекты плацебо и ожидания у новой звуковой процедуры
+  - Спонтанное улучшение или регрессия к среднему
+  - Сопутствующее лечение клиентов
+  - Избирательное запоминание успешных случаев
+  assumptions_en:
+  - Outcomes are measured with defined instruments before and after
+  - '''Any type'' of addiction and depression is meant literally'
+  assumptions_ru:
+  - Исходы измеряются заданными инструментами до и после
+  - «Любые виды» зависимости и депрессии понимаются буквально
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-beta-dominance-alpha-deficit
+  claim_en: Grivtsova says that numerous studies have established that the brain functions at about 20 Hz (beta rhythms) when
+    a person is actively thinking, and that many people have very high fast-beta activity and very low alpha power (8 to 13
+    Hz).
+  claim_ru: 'Гривцова говорит, что многочисленные исследования установили: мозг работает на частоте около 20 Гц (бета-ритмы),
+    когда человек активно думает, и что у многих людей очень высока активность быстрых бета-волн и очень мала мощность альфа-диапазона
+    (8-13 Гц).'
+  type: observation
+  polarity: null
+  scope_en: Presented as established by unnamed studies; the claim that 'many people' have high beta and low alpha gives no
+    proportion.
+  scope_ru: Подаётся как установленное безымянными исследованиями; утверждение о «многих людях» с высокой бета-активностью
+    и низкой альфа-активностью не даёт доли.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:21
+    quote: Numerous studies have established that the human brain functions at a frequency of 20 Hz
+    relation: supports
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:21
+    quote: very low power of relaxation waves in the alpha range with a frequency of 8 to 13 Hz
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-alpha-protects-from-stress
+  claim_en: Grivtsova says it is known that alpha rhythms create conditions for normal mental and emotional activity and that
+    the alpha rhythm is, figuratively, a powerful protection against stress.
+  claim_ru: 'Гривцова говорит, что известно: альфа-ритмы создают условия для нормальной психической и эмоциональной деятельности,
+    а альфа-ритм образно это мощная защита от стресса.'
+  type: causal
+  polarity: null
+  scope_en: '''It is known'' with no source; the protective role is given as a figure of speech.'
+  scope_ru: «Известно» без источника; защитная роль дана как образное выражение.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:23
+    quote: It is known that alpha rhythms create conditions in the body for normal mental and emotional activity
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Controlled EEG and stress-measure studies in which higher alpha power or alpha stimulation is not associated
+    with, and does not produce, lower stress responses.
+  falsifiable_by_ru: Контролируемые исследования ЭЭГ и стресса, в которых более высокая альфа-мощность или альфа-стимуляция
+    не связана с меньшей реакцией на стресс и не вызывает её.
+  alternatives_en:
+  - Alpha power is a marker of relaxation rather than a cause of stress resistance
+  - Individual differences in baseline alpha
+  alternatives_ru:
+  - Альфа-мощность это маркёр расслабления, а не причина стрессоустойчивости
+  - Индивидуальные различия исходного альфа-ритма
+  assumptions_en:
+  - The unnamed studies exist and report what the interviewee says
+  - Correlation of alpha and calm is causal
+  assumptions_ru:
+  - Безымянные исследования существуют и говорят то, что утверждает собеседница
+  - Связь альфа-ритма и спокойствия причинная
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-alpha-auditory-improves-brain
+  claim_en: Grivtsova says that alpha neurotraining acts through the auditory analysers (headphones) and that alpha stimulation
+    improves brain function, increases the body's potential, removes thinking stereotypes and widens the perception of life's
+    opportunities.
+  claim_ru: Гривцова говорит, что нейротренинг альфа-ритмом действует через слуховые анализаторы (в наушниках), а альфа-стимуляция
+    улучшает работу мозга, повышает потенциал организма, снимает стереотипы мышления и расширяет восприятие жизненных возможностей.
+  type: causal
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:25
+    quote: Neurotraining with the alpha rhythm affects the auditory analyzers (during listening through headphones).
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:25
+    quote: resulting in the removal of thinking stereotypes and expanding the horizons of perception of life opportunities
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-society-brain-strategy
+  claim_en: Grivtsova says that the strategy of society should take into account knowledge of brain mechanisms and that healing
+    society can be initiated by various forces, including planned actions from above.
+  claim_ru: Гривцова говорит, что стратегия общества должна учитывать знания о механизмах мозга, а оздоровление общества могут
+    начинать разные силы, в том числе по плану сверху.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:27
+    quote: the strategy of society should take into account the acquired knowledge of the mechanisms of the brain
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:33
+    quote: The healing of society can be initiated by various forces, including based on planned actions from above.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'merges separate statements from different paragraphs in one claim; the quotes do not each state the whole claim:
+      line 27 (strategy of society should take brain knowledge into account) and line 33 (healing of society can be initiated
+      by various forces) are two unrelated statements.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-prolonged-stress-pathological-mode
+  claim_en: Grivtsova says that a prolonged stressful situation with complex adaptive consequences switches the brain-organism
+    into a new, pathological mode of operation.
+  claim_ru: Гривцова говорит, что длительная стрессовая ситуация со сложными адаптивными последствиями переключает мозг-организм
+    на новый, патологический режим работы.
+  type: mechanism
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:31
+    quote: this leads to the brain-organism switching to a new (pathological) mode of operation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-no-addiction-effect-grows
+  claim_en: Grivtsova says that alpha stimulation does not cause addiction and that the longer it is done, the more stable
+    the effect.
+  claim_ru: Гривцова говорит, что альфа-стимуляция не вызывает привыкания, и чем дольше её проводят, тем устойчивее эффект.
+  type: causal
+  polarity: null
+  scope_en: Safety and durability claim; no follow-up data are given.
+  scope_ru: Утверждение о безопасности и устойчивости; данных наблюдения нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:37
+    quote: This method of correction does not cause addiction. On the contrary, the longer you perform stimulation with alpha
+      rhythms, the more stable the effect.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-restore-in-30-40-min
+  claim_en: Grivtsova says that after work or intense activity one can listen to neurotraining and after 30-40 minutes regain
+    vigour, good mood and brain performance as the excitation-inhibition balance is restored.
+  claim_ru: Гривцова говорит, что после работы или напряжённой деятельности можно послушать нейротренинг и уже через 30-40
+    минут вернуть бодрость, хорошее настроение и работоспособность мозга, поскольку восстанавливается баланс «возбуждение-торможение».
+  type: causal
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:37
+    quote: you can listen to neurotraining and already after 30-40 minutes regain vigor, good mood, and increased brain performance
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-ex1-st-petersburg
+  claim_en: 'Grivtsova reports as an example from her practice: example 1 (St. Petersburg): a child left with a diagnosis
+    of mental development delay after a car accident at 11 months, brought to the centre at 11 years, after a four-month course
+    memorises a poem in seven minutes with two repetitions instead of four days and takes up sport, reading and writing music.'
+  claim_ru: 'Гривцова приводит пример из своей практики: пример 1 (Санкт-Петербург): ребёнок с диагнозом задержки психического
+    развития после аварии в 11 месяцев, приведённый в центр в 11 лет, после четырёхмесячного курса запоминает стихотворение
+    за семь минут с двумя повторениями вместо четырёх дней, занимается спортом, читает и пишет музыку.'
+  type: personal-account
+  polarity: null
+  scope_en: One case told by the practitioner; no records, dates, tests, controls or independent confirmation; the case is
+    anonymous and cannot be traced.
+  scope_ru: Один случай со слов практика; нет записей, дат, тестов, контроля и независимого подтверждения; случай анонимен
+    и не проверяем.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:47
+    quote: Now the child remembers the poem in seven minutes with two repetitions (it used to take four days).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    underlying claim is not tested here.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемой; само утверждение здесь
+    не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-ex2-tomsk-5-5-years
+  claim_en: 'Grivtsova reports as an example from her practice: example 2 (Tomsk): a 5.5-year-old with developmental delay
+    after prenatal exposure to toxic substances had no change in the first six months, then by age seven attended a regular
+    school with fully restored functions and became the best student; the family did not contact the centre again.'
+  claim_ru: 'Гривцова приводит пример из своей практики: пример 2 (Томск): ребёнок 5,5 лет с задержкой развития после пренатального
+    воздействия токсичных веществ за первые полгода не изменился, к семи годам пошёл в обычную школу с полностью восстановленными
+    функциями и стал лучшим учеником; семья больше не обращалась в центр.'
+  type: personal-account
+  polarity: null
+  scope_en: One case told by the practitioner; no records, dates, tests, controls or independent confirmation; the case is
+    anonymous and cannot be traced.
+  scope_ru: Один случай со слов практика; нет записей, дат, тестов, контроля и независимого подтверждения; случай анонимен
+    и не проверяем.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:51
+    quote: By the age of seven, the child went to a regular school with fully restored functions and became the best student
+      in the class.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-ex3-tomsk-clinical-death
+  claim_en: 'Grivtsova reports as an example from her practice: example 3 (Tomsk): a 6-year-old girl who had clinical death
+    in her first year spoke after four days of listening to the neurotrack, and after two months was, in Grivtsova''s words,
+    fully restored.'
+  claim_ru: 'Гривцова приводит пример из своей практики: пример 3 (Томск): девочка 6 лет, пережившая клиническую смерть на
+    первом году жизни, заговорила после четырёх дней прослушивания нейротрека, а через два месяца, по словам Гривцовой, была
+    полностью восстановлена.'
+  type: personal-account
+  polarity: null
+  scope_en: One case told by the practitioner; no records, dates, tests, controls or independent confirmation; the case is
+    anonymous and cannot be traced.
+  scope_ru: Один случай со слов практика; нет записей, дат, тестов, контроля и независимого подтверждения; случай анонимен
+    и не проверяем.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:55
+    quote: After four days of listening to the neurotrack, the girl spoke.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    underlying claim is not tested here.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемой; само утверждение здесь
+    не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-ex4-khakassia-autism
+  claim_en: 'Grivtsova reports as an example from her practice: example 4 (Khakassia): a boy diagnosed with autism began doing
+    mental arithmetic in four languages after listening to the neurotrack, though nobody had taught him; Grivtsova calls it
+    practically incredible.'
+  claim_ru: 'Гривцова приводит пример из своей практики: пример 4 (Хакасия): мальчик с диагнозом «аутизм» после прослушивания
+    нейротрека стал считать в уме на четырёх языках, хотя его этому не учили; Гривцова называет случай практически невероятным.'
+  type: personal-account
+  polarity: null
+  scope_en: One case told by the practitioner; no records, dates, tests, controls or independent confirmation; the case is
+    anonymous and cannot be traced.
+  scope_ru: Один случай со слов практика; нет записей, дат, тестов, контроля и независимого подтверждения; случай анонимен
+    и не проверяем.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:59
+    quote: began to do mental arithmetic in four languages after listening to the neurotrack.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-ex5-kemerovo-foster
+  claim_en: 'Grivtsova reports as an example from her practice: example 5 (Kemerovo): a hyperactive foster boy with aggressive
+    behaviour, unable to sit for three minutes, after a month of listening to the neurotrack had a normalised psyche, went
+    to kindergarten gladly and began composing poetry.'
+  claim_ru: 'Гривцова приводит пример из своей практики: пример 5 (Кемерово): гиперактивный мальчик из приёмной семьи с агрессивным
+    поведением, не способный усидеть и трёх минут, после месяца прослушивания нейротрека обрёл нормализованную психику, охотно
+    пошёл в детский сад и начал сочинять стихи.'
+  type: personal-account
+  polarity: null
+  scope_en: One case told by the practitioner; no records, dates, tests, controls or independent confirmation; the case is
+    anonymous and cannot be traced.
+  scope_ru: Один случай со слов практика; нет записей, дат, тестов, контроля и независимого подтверждения; случай анонимен
+    и не проверяем.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:63
+    quote: After a month of listening to the neurotrack, the child's psyche normalized
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-ex6-moscow-autism
+  claim_en: 'Grivtsova reports as an example from her practice: example 6 (Moscow): a boy diagnosed with autism, receiving
+    neurocorrection every month for a long time, now adapts well to his surroundings, understands speech, studies musical
+    notation, sings and has recorded a preventive neurotrack for about a year.'
+  claim_ru: 'Гривцова приводит пример из своей практики: пример 6 (Москва): мальчик с диагнозом «аутизм», получавший нейрокоррекцию
+    ежемесячно в течение долгого времени, теперь хорошо адаптируется к окружению, понимает речь, учит нотную грамоту, поёт
+    и около года записывает профилактический нейротрек.'
+  type: personal-account
+  polarity: null
+  scope_en: One case told by the practitioner; no records, dates, tests, controls or independent confirmation; the case is
+    anonymous and cannot be traced.
+  scope_ru: Один случай со слов практика; нет записей, дат, тестов, контроля и независимого подтверждения; случай анонимен
+    и не проверяем.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:67
+    quote: As a result, the child adapts well to the surrounding space
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-neurophysiological-wifi
+  claim_en: Grivtsova concludes the examples by saying that her method neutralises all electrical 'breakdowns' with the help
+    of what she calls neurophysiological wifi.
+  claim_ru: Гривцова завершает примеры словами, что её метод позволяет нейтрализовать все электрические «поломки» с помощью
+    того, что она называет нейрофизиологическим wifi.
+  type: opinion
+  polarity: null
+  scope_en: A figurative summary claim; 'neurophysiological wifi' is not defined.
+  scope_ru: Образное итоговое утверждение; «нейрофизиологический wifi» не определён.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:69
+    quote: our method allows to neutralize all electrical
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-highly-effective-no-contraindications
+  claim_en: Asked about limitations, Grivtsova says that neurotraining with alpha rhythm is a highly effective method that
+    restores the psyche without medication or surgery and has no contraindications and no negative consequences.
+  claim_ru: Отвечая на вопрос об ограничениях, Гривцова говорит, что нейротренинг альфа-ритмом высокоэффективен, восстанавливает
+    психику без лекарств и операций и не имеет противопоказаний и негативных последствий.
+  type: causal
+  polarity: null
+  scope_en: The interviewer asked 'Are there any limitations?'; the answer names none. No safety data are given.
+  scope_ru: Интервьюер спросил «есть ли ограничения?»; в ответе их нет. Данных о безопасности не приведено.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:77
+    quote: is a highly effective method that allows restoring the psyche of people without medication and surgical intervention,
+      it has no contraindications and negative consequences
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Documented harm, adverse effect or a contraindication (for example in epilepsy or psychosis) in people
+    receiving binaural-rhythm neurotraining, or no benefit against a control group.
+  falsifiable_by_ru: Задокументированный вред, побочный эффект или противопоказание (например при эпилепсии или психозе) у
+    людей, получающих нейротренинг бинауральными ритмами, либо отсутствие пользы против контроля.
+  alternatives_en:
+  - Benefit is placebo or expectation
+  - Harms were not looked for or not recorded
+  - Self-selected clients who respond
+  alternatives_ru:
+  - Польза это плацебо или ожидание
+  - Вред не искали или не фиксировали
+  - Самоотбор откликающихся клиентов
+  assumptions_en:
+  - Absence of reported harm means absence of harm
+  - The method was tested without medication or surgery as a comparison
+  assumptions_ru:
+  - Отсутствие сообщений о вреде означает отсутствие вреда
+  - Метод проверялся в сравнении без лекарств и операций
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-four-rhythms
+  claim_en: Grivtsova says that the brain constantly generates electromagnetic waves and that there are four main rhythms
+    (delta, theta, alpha, beta), all of which determine different states of the psyche.
+  claim_ru: Гривцова говорит, что мозг постоянно генерирует электромагнитные волны и что существует четыре основных ритма
+    (дельта, тета, альфа, бета), определяющих разные состояния психики.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:81
+    quote: 'There are four main rhythms: delta, theta, alpha, and beta rhythms.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-alpha-eyes-closed-endorphins
+  claim_en: Grivtsova says that the alpha rhythm occurs when we close our eyes and relax, and that in this state the brain
+    produces more beta-endorphins and enkephalins, which are responsible for joy, stress resistance and pain reduction.
+  claim_ru: Гривцова говорит, что альфа-ритм возникает, когда мы закрываем глаза и расслабляемся, и что в этом состоянии мозг
+    вырабатывает больше бета-эндорфинов и энкефалинов, отвечающих за радость, стрессоустойчивость и обезболивание.
+  type: mechanism
+  polarity: null
+  scope_en: Mechanistic claim without reference or measurement.
+  scope_ru: Механистическое утверждение без ссылки и измерений.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:83
+    quote: Alpha rhythm occurs when we close our eyes and begin to relax
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:83
+    quote: the human brain produces more beta-endorphins and enkephalins
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-alpha-activates-healing
+  claim_en: Grivtsova says that alpha rhythms activate healing processes, bring complete self-regulation and self-restoration
+    of the nervous system, and raise attention, performance and readiness for future actions.
+  claim_ru: Гривцова говорит, что альфа-ритмы запускают процессы исцеления, приводят к полной саморегуляции и самовосстановлению
+    нервной системы и повышают внимание, работоспособность и готовность к действиям.
+  type: causal
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:85
+    quote: Alpha rhythms activate the healing processes in the human body, complete self-regulation and self-restoration of
+      the nervous system occur
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-indications-adults
+  claim_en: Grivtsova lists conditions for which correction is recommended in adults, including constant fatigue, memory deterioration,
+    speech, movement, vision and hearing disorders, geomagnetic and weather dependence, depression, unexplained anxiety and
+    weakened stress resistance.
+  claim_ru: 'Гривцова перечисляет состояния, при которых коррекция рекомендована взрослым: постоянная усталость, ухудшение
+    памяти, нарушения речи, движения, зрения и слуха, метеозависимость, депрессия, беспричинная тревога и сниженная стрессоустойчивость.'
+  type: teaching
+  polarity: null
+  scope_en: A list of indications covering many conditions; no evidence for any of them is given.
+  scope_ru: Список показаний, охватывающий множество состояний; доказательств ни для одного нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:87
+    quote: 'Correction is recommended if you have:'
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:91
+    quote: speech, movement, vision, hearing disorders;
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:94
+    quote: depression, uncaused anxiety;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-indications-children
+  claim_en: 'Grivtsova lists indications in children: delays and deviations in mental development (including autism and cerebral
+    palsy), speech and writing disorders, stuttering, low interest in learning, hyperactivity, behavioural deviations, frequent
+    headaches and enuresis.'
+  claim_ru: 'Гривцова перечисляет показания у детей: задержки и отклонения психического развития (включая аутизм и ДЦП), нарушения
+    речи и письма, заикание, низкий интерес к учёбе, гиперактивность, отклонения поведения, частые головные боли и энурез.'
+  type: teaching
+  polarity: null
+  scope_en: A list of indications for children; no evidence is given.
+  scope_ru: Список показаний для детей; доказательств нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:97
+    quote: 'Indications for correction in children:'
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:99
+    quote: delays and deviations in mental development (including autism and cerebral palsy);
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:104
+    quote: frequent headaches, enuresis.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-quick-reboot
+  claim_en: Grivtsova describes neurotraining with alpha rhythm as a compact process of quick brain reboot wherever a person
+    is.
+  claim_ru: Гривцова описывает нейротренинг альфа-ритмом как компактный процесс быстрой перезагрузки мозга там, где человек
+    находится.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:112
+    quote: Neurotraining with alpha rhythm is a compact process of quick brain reboot wherever a person may be at the moment.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-adv-relaxation-creativity
+  claim_en: Grivtsova says that alpha waves relax body and mind and define a creative state of consciousness seen in artists,
+    musicians and creative thinkers, so stimulating them can enhance creativity at work.
+  claim_ru: Гривцова говорит, что альфа-волны расслабляют тело и ум и определяют творческое состояние сознания, свойственное
+    художникам, музыкантам и творческим мыслителям, поэтому их стимуляция может повысить творческие способности на работе.
+  type: causal
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:116
+    quote: Alpha waves define a relaxed state of the body and mind.
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:118
+    quote: Alpha waves generally define a creative state of consciousness. It is demonstrated by artists, musicians, and creative
+      thinkers.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'merges separate statements from different paragraphs in one claim; the quotes do not each state the whole claim:
+      relaxation (line 116) and creative state (line 118) are two separate advantages, and the causal ''so stimulating them
+      can enhance creativity at work'' is not in either quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-adv-unblock-problem-solving
+  claim_en: Grivtsova says that long concentration pushes the brain towards beta patterns and a mental block, and that alpha
+    stimulation can bring it quickly to a working state and so unlock it.
+  claim_ru: Гривцова говорит, что долгая концентрация смещает мозг к бета-паттернам и вызывает умственный блок, а альфа-стимуляция
+    может быстро вернуть его в рабочее состояние и снять блок.
+  type: causal
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:120
+    quote: You can unlock your brain by stimulating it with alpha waves
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-adv-emotional-stability
+  claim_en: Grivtsova says that the alpha state defines a balanced emotional state with stable mood, and that hyperactive
+    and emotionally unstable people can balance their state by increasing alpha activity.
+  claim_ru: Гривцова говорит, что альфа-состояние определяет уравновешенное эмоциональное состояние с устойчивым настроением
+    и что гиперактивные и эмоционально неустойчивые люди могут уравновесить своё состояние, повышая альфа-активность.
+  type: causal
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:122
+    quote: Hyperactive and emotionally unstable people get a great opportunity to balance their state by increasing alpha
+      wave activity.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-athletes-alpha-before-shot
+  claim_en: Grivtsova says that it is published that elite athletes such as basketball players or golfers increase alpha activity
+    before a key shot, and that the EEG of professional athletes usually shows an alpha state while beginners show low or
+    no alpha.
+  claim_ru: 'Гривцова говорит, что опубликованы факты: элитные спортсмены, например баскетболисты или гольфисты, повышают
+    альфа-активность перед решающим броском, а ЭЭГ профессионалов обычно показывает альфа-состояние, тогда как у новичков
+    альфа мала или отсутствует.'
+  type: correlation
+  polarity: null
+  scope_en: '''They are published'' with no publication named; a correlation between skill and alpha does not show that stimulating
+    alpha improves performance.'
+  scope_ru: «Опубликованы» без указания публикаций; связь мастерства и альфа не показывает, что стимуляция альфа улучшает
+    результат.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:124
+    quote: There are facts, they are published, that elite athletes, such as basketball players or golfers, increase alpha
+      activity before making their super shot.
+    relation: supports
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:126
+    quote: the EEG of professional athletes usually shows an alpha state, while beginners or mediocre athletes demonstrate
+      low levels or absence of alpha waves
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-athletes-10hz-recommendation
+  claim_en: Grivtsova says that the most suitable frequency for peak sports performance is 10 Hz and recommends athletes to
+    try alpha synchronisation before important competitions.
+  claim_ru: Гривцова говорит, что наиболее подходящая частота для пикового результата в спорте 10 Гц, и рекомендует спортсменам
+    пробовать альфа-синхронизацию перед важными соревнованиями.
+  type: teaching
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:126
+    quote: The most suitable frequency for achieving peak performance in sports is 10 Hz (10 cycles per second).
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:126
+    quote: I recommend athletes try alpha synchronization before important competitions and see if it helps them get
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-adv-anxiety-magic-drug
+  claim_en: Grivtsova says that alpha stimulation gives a sharp drop in tension, fear, stress, nervousness and anxiety, so
+    that after a session one feels as if one had taken a magic drug.
+  claim_ru: Гривцова говорит, что альфа-стимуляция даёт резкое снижение напряжения, страха, стресса, нервозности и тревоги,
+    так что после сеанса чувствуешь себя как будто принял волшебное лекарство.
+  type: causal
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:128
+    quote: By enhancing alpha waves, you will feel a sharp drop in tension, feelings of fear, stress, nervousness, and anxiety.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-adv-super-learning
+  claim_en: Grivtsova says that the alpha state is recognised as optimal for effortless learning ('super learning') and that
+    little effort is needed to learn a foreign language or a new science.
+  claim_ru: Гривцова говорит, что альфа-состояние признано оптимальным для обучения без усилий («суперобучение») и что не
+    нужно больших усилий, чтобы выучить язык или освоить новую науку.
+  type: causal
+  polarity: null
+  scope_en: '''Is recognized'' with no source; ease of learning a language or science is asserted without data.'
+  scope_ru: «Признано» без источника; лёгкость освоения языка или науки заявлена без данных.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:132
+    quote: The alpha state is recognized as optimal for an effective and enjoyable learning process without much effort.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-adv-immune-system
+  claim_en: Grivtsova says that enhancing alpha waves leads to healing and disease prevention, because they reduce stress
+    and enhance relaxation, and stress harms the immune system through adrenaline and cortisol.
+  claim_ru: Гривцова говорит, что усиление альфа-волн ведёт к исцелению и профилактике болезней, потому что снижает стресс
+    и усиливает расслабление, а стресс вредит иммунитету через адреналин и кортизол.
+  type: causal
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:134
+    quote: Enhancing alpha waves leads to healing and disease prevention.
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:134
+    quote: Stress and anxiety harm the immune system as they release harmful chemicals such as adrenaline and cortisol.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-adv-positive-thinking
+  claim_en: Grivtsova says that recent studies have shown that relaxation achieved by enhancing alpha activity leads to positive
+    thinking and positive emotions.
+  claim_ru: 'Гривцова говорит, что недавние исследования показали: расслабление, достигаемое усилением альфа-активности, ведёт
+    к позитивному мышлению и положительным эмоциям.'
+  type: causal
+  polarity: null
+  scope_en: '''Recent studies'' with no source.'
+  scope_ru: «Недавние исследования» без источника.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:136
+    quote: Recent studies have shown that relaxation achieved by enhancing alpha wave activity leads to positive thinking
+      and positive emotions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-teams-psychohygiene
+  claim_en: Grivtsova says that her centre works with different teams and collectives, and that psychological hygiene in a
+    team is achieved by rebooting the brain; the answer names no school, clinic or company.
+  claim_ru: Гривцова говорит, что её центр работает с разными командами и коллективами, а психогигиена в коллективе достигается
+    перезагрузкой мозга; в ответе не названо ни школы, ни клиники, ни компании.
+  type: personal-account
+  polarity: null
+  scope_en: Asked about education, medical and corporate use, the answer gives no named institution, number of clients or
+    result.
+  scope_ru: На вопрос о применении в образовании, медицине и бизнесе ответ не называет ни учреждения, ни числа клиентов, ни
+    результата.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E1
+  design: case
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:144
+    quote: We work with different teams and collectives.
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:150
+    quote: Psych hygiene in a team is achieved by rebooting the brain.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'merges separate statements from different paragraphs in one claim; the quotes do not each state the whole claim:
+      ''we work with different teams'' (line 144) and ''psych hygiene is achieved by rebooting the brain'' (line 150) are
+      separate statements; the added remark that the answer names no school, clinic or company is an inference from absence,
+      not stated in the text.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-prevention-priority
+  claim_en: Grivtsova says that preventive self-care is still poorly developed and that nerves, mental state and brain function
+    should be supported first, because the atmosphere and productivity of a collective depend on emotional state and the speed
+    of brain reaction.
+  claim_ru: Гривцова говорит, что профилактика и забота о себе всё ещё слабо развиты и что в первую очередь нужно поддерживать
+    нервы, психическое состояние и функции мозга, так как атмосфера и продуктивность коллектива зависят от эмоционального
+    состояния и скорости реакции мозга.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:146
+    quote: the preventive aspect of self-care, so-called preventive medicine, is still poorly developed here
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:148
+    quote: the top priority is nerves, mental state, and brain functions
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-plan-popularisation
+  claim_en: Grivtsova says that the centre's main plan is the scientific popularisation of this direction, and that so far
+    it meets misunderstanding from practitioners and doctors because restoring stress with sound is a new topic.
+  claim_ru: Гривцова говорит, что главный план центра это научная популяризация направления и что пока центр сталкивается
+    с непониманием практиков и врачей, поскольку восстановление после стресса звуком новая тема.
+  type: personal-account
+  polarity: negative
+  scope_en: Self-reported reception by practitioners and doctors; no named critic or objection is quoted.
+  scope_ru: Самоотчёт о реакции практиков и врачей; ни одного названного критика или возражения не приведено.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:158
+    quote: Our main plan for the future is the scientific popularization of this direction.
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:160
+    quote: we are facing misunderstanding from practitioners and doctors
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-russian-scientists-vein
+  claim_en: Grivtsova says that the Russian scientists Pavlov, Sechenov, Bekhtereva, Bekhterev, Anokhin and Chernigovskaya
+    all worked in this vein, that Western brain institutes have been created, and that neurostimulation is a very popular
+    topic.
+  claim_ru: Гривцова говорит, что российские учёные Павлов, Сеченов, Бехтерева, Бехтерев, Анохин и Черниговская работали в
+    этом ключе, что на Западе созданы институты мозга и что нейростимуляция очень популярная тема.
+  type: observation
+  polarity: null
+  scope_en: The names are used as general support; no work of any named scientist is cited, and the text does not say that
+    any of them studied alpha or binaural stimulation.
+  scope_ru: Имена использованы как общая опора; ни одна работа названных учёных не указана, и текст не говорит, что кто-либо
+    из них изучал альфа- или бинауральную стимуляцию.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-ru-neuroscience-names
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:160
+    quote: all worked in this vein. In the West, brain institutes have been created. Neurostimulation is a very popular topic.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-electrochemical-life
+  claim_en: Grivtsova says that what makes a person alive is electrochemical activity, and that in intensive care a patient
+    is connected to an electroencephalograph and a cardiograph.
+  claim_ru: Гривцова говорит, что человека делает живым электрохимическая активность и что в реанимации пациента подключают
+    к электроэнцефалографу и кардиографу.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:162
+    quote: if we talk about what makes a person alive, it is precisely electrochemical activity
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:162
+    quote: he is connected to two important devices - an electroencephalograph and a cardiograph
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-doubts-from-ignorance
+  claim_en: Grivtsova says that all doubts and objections come from ignorance and that a patient who receives a detailed analysis
+    is amazed at how simple and brilliant everything is.
+  claim_ru: Гривцова говорит, что все сомнения и возражения идут от незнания и что пациент, получивший подробный разбор, поражается,
+    как всё просто и гениально.
+  type: epistemic-stance
+  polarity: null
+  scope_en: The statement treats objections as a lack of knowledge, so doubts cannot count against the method; no objection
+    is examined.
+  scope_ru: Утверждение трактует возражения как недостаток знания, так что сомнения не могут говорить против метода; ни одно
+    возражение не рассматривается.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:164
+    quote: All doubts and objections come from ignorance.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    underlying claim is not tested here.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемой; само утверждение здесь
+    не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-neurophysiologist-anecdote
+  claim_en: Grivtsova says that a neurophysiologist from a brain institute, met at a concert, asked her whether it is true
+    that she can overcome migraine, memory impairment and insomnia, and that she replied she was surprised he could not.
+  claim_ru: Гривцова рассказывает, что нейрофизиолог из института мозга, встреченный на концерте, спросил, правда ли, что
+    она справляется с мигренью, нарушениями памяти и бессонницей, а она ответила, что удивлена, что он этого не может.
+  type: personal-account
+  polarity: null
+  scope_en: A conversation told by one party; the neurophysiologist is unnamed and unconfirmed, and the text does not say
+    that he accepted her results.
+  scope_ru: Разговор в изложении одной стороны; нейрофизиолог не назван и не подтверждён, и текст не говорит, что он принял
+    её результаты.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:174
+    quote: I met a neurophysiologist at a concert yesterday
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:174
+    quote: I am surprised that you cannot do this.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-question-brilliant-simple
+  claim_en: The interviewer's question calls the method 'brilliant and simple' and asks why great minds do not illuminate
+    it.
+  claim_ru: Вопрос интервьюера называет метод «блестящим и простым» и спрашивает, почему великие умы его не освещают.
+  type: opinion
+  polarity: null
+  scope_en: The premise that the method is brilliant is the editor's, not demonstrated; the interviewee does not examine it
+    and answers with names of scientists and an anecdote.
+  scope_ru: Посылка о «блестящем» методе принадлежит редактору и не показана; собеседница её не разбирает и отвечает именами
+    учёных и анекдотом.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:168
+    quote: So why don't great minds illuminate this brilliant and simple method?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-great-scientists-not-enough
+  claim_en: 'Grivtsova says that Chernigovskaya and Dubynin do a lot, but that knowing brain anatomy and lecturing is not
+    enough: one needs to know what to do.'
+  claim_ru: 'Гривцова говорит, что Черниговская и Дубынин много делают, но знать анатомию мозга и читать лекции недостаточно:
+    нужно знать, что делать.'
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-ru-neuroscience-names
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:172
+    quote: knowing about brain anatomy and handling the material in lectures is not enough; you need to know what to do
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-negative-emotions-chain
+  claim_en: Grivtsova advises paying close attention to emotional states because negative emotions trigger a series of negative
+    changes in the body.
+  claim_ru: Гривцова советует внимательно следить за эмоциональными состояниями, потому что негативные эмоции запускают цепочку
+    негативных изменений в организме.
+  type: teaching
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:182
+    quote: negative emotions trigger a series of negative changes in the body
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-hormones-thought-chemistry
+  claim_en: Grivtsova says that the hormonal system is 'essentially a conductor', that mood depends on any thought, that a
+    thought immediately triggers chemical reactions in the adrenal glands, thyroid and pancreas, and that the hormonal background
+    of a person with depression leans towards stress hormones.
+  claim_ru: Гривцова говорит, что гормональная система это, по сути, дирижёр, что настроение зависит от любой мысли, что мысль
+    сразу запускает химические реакции в надпочечниках, щитовидной железе и поджелудочной железе, а гормональный фон при депрессии
+    смещён к гормонам стресса.
+  type: mechanism
+  polarity: null
+  scope_en: General physiological claims without reference.
+  scope_ru: Общие физиологические утверждения без ссылок.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:190
+    quote: Our hormonal system is essentially a conductor.
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:190
+    quote: A thought arises - immediately chemical reactions in the body are activated.
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:190
+    quote: The hormonal background of a person with depression is constant and leans towards stress hormones.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-jouvet-sleep-brain-saying
+  claim_en: Grivtsova cites sleep expert Michel Jouvet as saying that whoever understands the mystery of sleep understands
+    the mystery of the brain, and says that scientists have not fully deciphered why humans need sleep.
+  claim_ru: 'Гривцова ссылается на эксперта по сну Мишеля Жуве: кто понимает тайну сна, понимает тайну мозга, и говорит, что
+    учёные до конца не расшифровали, зачем человеку сон.'
+  type: observation
+  polarity: negative
+  scope_en: A saying attributed to Jouvet with no work cited; the second sentence is the interviewee's own acknowledgement
+    of a gap.
+  scope_ru: Высказывание, приписываемое Жуве, без указания работы; второе предложение это признание пробела самой собеседницей.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-jouvet
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:198
+    quote: whoever understands the mystery of sleep understands the mystery of the brain
+    relation: supports
+  - source: stress-jouvet
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:198
+    quote: Scientists still have not fully deciphered why humans need sleep
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-berger-1928-sleep-eeg
+  claim_en: Grivtsova says that the study of sleep began with the EEG of a sleeping person made by H. Berger in 1928.
+  claim_ru: Гривцова говорит, что изучение сна началось с ЭЭГ спящего человека, выполненной Г. Бергером в 1928 году.
+  type: observation
+  polarity: null
+  scope_en: A historical date with no citation; not checked against Berger's publications.
+  scope_ru: Историческая дата без ссылки; с публикациями Бергера не сверялась.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-berger-1928
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:198
+    quote: The study of this began with the EEG of a sleeping person, which was done by H. Berger in 1928.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-sleep-cycles-five-phases
+  claim_en: Grivtsova says that night sleep is cyclical, each cycle of about one and a half hours consists of five consecutive
+    phases, there are 4-6 cycles a night, the first four phases are slow sleep and the fifth is rapid sleep.
+  claim_ru: Гривцова говорит, что ночной сон цикличен, каждый цикл около полутора часов состоит из пяти последовательных фаз,
+    за ночь бывает 4-6 циклов, первые четыре фазы это медленный сон, пятая быстрый.
+  type: observation
+  polarity: null
+  scope_en: Textbook-style description given without a source.
+  scope_ru: Описание в учебниковом стиле без источника.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:200
+    quote: Night sleep is cyclical, with each cycle consisting of five consecutive phases with a total duration of one and
+      a half hours.
+    relation: supports
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:200
+    quote: The first four constitute slow sleep, in which slow-wave oscillations prevail.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-sleep-phases-1-2
+  claim_en: Grivtsova describes phase 1 as drowsiness, with decreasing alpha and spreading theta waves and half-asleep dreams,
+    and phase 2 as the appearance of 'sleep spindles' that she calls alpha waves of 12-14 Hz and which indicate disconnection
+    of consciousness.
+  claim_ru: Гривцова описывает фазу 1 как дрёму со снижением альфа и распространением тета-волн и полусонными грёзами, а фазу
+    2 как появление «сонных веретён», которые она называет альфа-волнами 12-14 Гц и которые указывают на отключение сознания.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:202
+    quote: Here, a decrease in alpha waves and the spread of theta waves is noted.
+    relation: supports
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:204
+    quote: '''sleep spindles'' appear on the EEG - alpha waves of 12-14 Hz, which indicate the disconnection of consciousness'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-sleep-phases-3-4
+  claim_en: Grivtsova describes phase 3 as the preparation for deep sleep with high-amplitude delta waves, and phase 4 as
+    deep sleep with delta waves of 2 Hz in which a person is hard to wake and dreams may occur that are not remembered.
+  claim_ru: Гривцова описывает фазу 3 как подготовку к глубокому сну с высокоамплитудными дельта-волнами, а фазу 4 как глубокий
+    сон с дельта-волнами 2 Гц, в котором человека трудно разбудить и могут быть сны, которые не запоминаются.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:206
+    quote: High-amplitude delta waves begin to dominate
+    relation: supports
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:208
+    quote: Delta waves of 2 Hz prevail. It is difficult to wake a person, dreams may occur, which are not remembered after
+      awakening.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-rem-third-state
+  claim_en: Grivtsova says that in the fifth phase (rapid sleep) EEG activity is almost the same as in wakefulness but wakefulness
+    and rapid sleep are provided by different brain areas, and that the discoverer of rapid sleep, Michel Jouvet, called it
+    a third state of the organism.
+  claim_ru: Гривцова говорит, что в пятой фазе (быстрый сон) ЭЭГ почти такая же, как при бодрствовании, но бодрствование и
+    быстрый сон обеспечиваются разными областями мозга, и что первооткрыватель быстрого сна Мишель Жуве назвал его третьим
+    состоянием организма.
+  type: observation
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-jouvet
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:210
+    quote: Brain activity on the EEG is almost the same as during wakefulness. However, wakefulness and rapid sleep are provided
+      by different areas of the brain.
+    relation: supports
+  - source: stress-jouvet
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:210
+    quote: As the discoverer of rapid sleep Michel Jouvet said, this is a third state of the organism
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-sleep-function-open
+  claim_en: Grivtsova says that the belief that the body rests during sleep is not entirely correct, that scientists still
+    disagree on the main function of sleep, and that sleep is apparently needed first of all to restore hormone and neurotransmitter
+    levels required for wakefulness.
+  claim_ru: Гривцова говорит, что представление об отдыхе тела во сне не вполне верно, что учёные до сих пор расходятся во
+    мнениях о главной функции сна и что сон, по-видимому, нужен прежде всего для восстановления уровней гормонов и нейромедиаторов,
+    необходимых для бодрствования.
+  type: review-statement
+  polarity: negative
+  scope_en: Admits an open scientific question; 'apparently' marks the hormone claim as tentative.
+  scope_ru: Признаёт открытый научный вопрос; «по-видимому» делает утверждение о гормонах предположительным.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:212
+    quote: Scientists still disagree on the main function of sleep - there are many different theories on this matter.
+    relation: supports
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:212
+    quote: Apparently, it is primarily necessary for restoring the levels of hormones and neurotransmitters required to maintain
+      wakefulness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-reboot-with-binaural
+  claim_en: Grivtsova concludes her answer on sleep by saying that the brain is rhythmic activity and that, after a failure
+    due to stress, binaural rhythms can reboot the brain to restore the sequential rhythm of life; the answer does not address
+    combining the method with lucid-dream induction that the question asked about.
+  claim_ru: Гривцова завершает ответ о сне словами, что мозг это ритмическая активность и что после сбоя из-за стресса бинауральными
+    ритмами можно перезагрузить мозг и восстановить последовательный ритм жизни; ответ не касается сочетания метода с индукцией
+    осознанных снов, о котором спрашивал вопрос.
+  type: causal
+  polarity: null
+  scope_en: Asked about lucid dreaming, the speaker answers about sleep phases; the link to lucid dreaming appears only in
+    a later answer (line 292).
+  scope_ru: На вопрос об осознанных снах собеседница отвечает о фазах сна; связь с осознанными снами появляется только в более
+    позднем ответе (строка 292).
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:214
+    quote: As you can see, the brain is rhythmic activity, a sequence of actions.
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:216
+    quote: we are capable of rebooting the brain with binaural rhythms, in order to restore the sequential rhythm of life
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-theoretical-basis-ru-school
+  claim_en: Grivtsova says that the theoretical basis of her research was well-known provisions of Russian psychological and
+    physiological science on the systemic structure of psychophysiological phenomena and the evolutionary-systemic approach.
+  claim_ru: Гривцова говорит, что теоретической основой её исследования стали известные положения отечественной психологической
+    и физиологической науки о системной структуре психофизиологических явлений и эволюционно-системном подходе.
+  type: observation
+  polarity: null
+  scope_en: No author or work is named; the paragraph (lines 224-230) is written in the register of a dissertation abstract
+    and gives no result.
+  scope_ru: Ни автор, ни работа не названы; абзац (строки 224-230) написан в стиле автореферата диссертации и не содержит
+    результата.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-ru-psychophys-school
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:224
+    quote: The theoretical basis of the research we conducted was the well-known provisions of the theory and methodology
+      of psychological science about the systemic structure of psychophysiological phenomena
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-audio-stimulation-ancient-roots
+  claim_en: Grivtsova says that audio stimulation goes back to ancient times, that Pythagoras treated patients with photostimulation
+    from a spoked wheel turning between fire and patient, and that shamans act rhythmically with drum and fire.
+  claim_ru: Гривцова говорит, что аудиостимуляция уходит в глубокую древность, что Пифагор лечил пациентов фотостимуляцией
+    вращающимся колесом со спицами между огнём и пациентом, а шаманы действуют ритмично бубном вокруг огня.
+  type: review-statement
+  polarity: null
+  scope_en: Historical claim with no source; the Pythagoras example is about light, not sound.
+  scope_ru: Историческое утверждение без источника; пример с Пифагором о свете, а не о звуке.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-pythagoras-shamans
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:232
+    quote: The origins of audio stimulation go back to ancient times.
+    relation: supports
+  - source: stress-pythagoras-shamans
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:232
+    quote: Even Pythagoras treated patients with photostimulation created by rotating a wheel with spokes at different speeds
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-natural-stimuli-alpha-spectrum
+  claim_en: Grivtsova says that natural stimuli such as campfire flicker, crackling wood and the noise of a waterfall have
+    a spectral composition similar to the brain rhythm of calm relaxation, the alpha state with frequencies of 8 to 12 Hz.
+  claim_ru: Гривцова говорит, что природные стимулы, такие как мерцание костра, треск дров и шум водопада, по спектру близки
+    к ритму мозга в спокойном расслабленном состоянии, альфа-состоянию с частотами 8-12 Гц.
+  type: observation
+  polarity: null
+  scope_en: A spectral similarity claim with no measurement or source.
+  scope_ru: Утверждение о спектральном сходстве без измерений и источника.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:236
+    quote: The spectral composition of these influences is similar to the rhythm of the brain, which is in a calm, relaxed
+      state
+    relation: supports
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:236
+    quote: the so-called 'alpha state' with a dominance of frequencies in the range of 8 to 12 Hz
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-alpha-unparalleled-control
+  claim_en: Grivtsova says that alpha neurotraining gives an unparalleled opportunity to control the psycho-emotional state
+    without medication, without external suggestion and without forming dependence.
+  claim_ru: Гривцова говорит, что нейротренинг альфа-ритмом даёт непревзойдённую возможность управлять психоэмоциональным
+    состоянием без лекарств, без внешнего внушения и без формирования зависимости.
+  type: causal
+  polarity: null
+  scope_en: A superlative efficacy and safety claim; no comparison with other methods is shown.
+  scope_ru: Превосходное утверждение об эффективности и безопасности; сравнения с другими методами не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:240
+    quote: provides an unparalleled opportunity to control the psycho-emotional state without medications, without the influence
+      of external suggestions and without forming dependence
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A comparison showing that alpha neurotraining changes psycho-emotional state no more than suggestion
+    or a sham sound, or that clients become dependent on it.
+  falsifiable_by_ru: Сравнение, показывающее, что альфа-нейротренинг меняет психоэмоциональное состояние не больше, чем внушение
+    или имитация звука, либо что у клиентов возникает зависимость.
+  alternatives_en:
+  - Suggestion and expectation
+  - Relaxation from lying quietly with headphones
+  - Other relaxation or meditation methods work as well or better
+  alternatives_ru:
+  - Внушение и ожидание
+  - Расслабление от спокойного лежания в наушниках
+  - Другие методы расслабления или медитации работают так же или лучше
+  assumptions_en:
+  - Psycho-emotional state can be measured objectively
+  - Suggestion can be excluded by design
+  assumptions_ru:
+  - Психоэмоциональное состояние можно измерить объективно
+  - Внушение можно исключить дизайном
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-mind-machines
+  claim_en: Grivtsova says that portable light-sound stimulation devices (mind machines) allow targeted choice of intensity
+    and frequency to achieve effects from light relaxation to a state similar to years of meditative practice, or activation
+    and improved memory.
+  claim_ru: Гривцова говорит, что портативные светозвуковые стимуляторы (mind machines) позволяют целенаправленно выбирать
+    интенсивность и частоту воздействия для эффектов от лёгкой релаксации до состояния, подобного многолетней медитативной
+    практике, или активации и улучшения памяти.
+  type: causal
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:242
+    quote: to a state similar to that achieved through years of meditative practices
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-half-of-healthy-need-correction
+  claim_en: Grivtsova says that there is a well-founded opinion that 50% of healthy people need to correct their psycho-emotional
+    state and that personal-regulation violations underlie psychoneurological pathology and many somatic diseases.
+  claim_ru: 'Гривцова говорит, что есть обоснованное мнение: 50% здоровых людей нуждаются в коррекции психоэмоционального
+    состояния, а нарушения личностной регуляции лежат в основе психоневрологической патологии и многих соматических болезней.'
+  type: observation
+  polarity: null
+  scope_en: A prevalence figure attributed to an unnamed 'opinion'; no source or definition of need.
+  scope_ru: Показатель распространённости приписан безымянному «мнению»; источника и определения потребности нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:244
+    quote: there is a well-founded opinion that 50% of healthy people experience a need to correct their psycho-emotional
+      state
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-comprehensive-therapy-required
+  claim_en: Grivtsova says that a stable therapeutic effect can be achieved only through comprehensive therapy that includes
+    symptomatic treatment of somatic pathology together with therapy for psycho-emotional disorders.
+  claim_ru: Гривцова говорит, что устойчивый терапевтический эффект достигается только комплексной терапией, включающей симптоматическое
+    лечение соматической патологии вместе с терапией психоэмоциональных расстройств.
+  type: opinion
+  polarity: null
+  scope_en: Qualifies the earlier claim of treatment without medication (line 77).
+  scope_ru: Уточняет ранее заявленное лечение без лекарств (строка 77).
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:246
+    quote: a stable therapeutic effect of rehabilitation of these states can only be achieved through comprehensive therapy,
+      which includes, along with symptomatic treatment of somatic pathology
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-not-higher-mental-processes
+  claim_en: Grivtsova says that, unlike other psychotherapeutic methods including autogenic training, alpha neurotraining
+    does not affect higher mental processes but creates conditions for a conscious choice of the optimal behavioural response
+    by optimising nerve processes in the cortex.
+  claim_ru: Гривцова говорит, что в отличие от других психотерапевтических методов, включая аутогенную тренировку, нейротренинг
+    альфа-ритмом не влияет на высшие психические процессы, а создаёт условия для осознанного выбора оптимального поведенческого
+    ответа, оптимизируя нервные процессы в коре.
+  type: mechanism
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:248
+    quote: neurotraining with alpha rhythm does not affect higher mental processes, but only creates conditions for making
+      a conscious choice of the optimal behavioral response
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-alpha-stimulation-pathways
+  claim_en: Grivtsova says that alpha stimulation affects the emotional component of psychosomatic disease through the auditory
+    analysers, involving cortical and limbic structures and the reticular formation, and so indirectly the neurohumoral regulation,
+    and can be used as prevention, during extreme impacts and in rehabilitation of psychosomatic patients.
+  claim_ru: Гривцова говорит, что альфа-стимуляция влияет на эмоциональную составляющую психосоматических болезней через слуховые
+    анализаторы, вовлекая корковые и лимбические структуры и ретикулярную формацию, и тем самым косвенно на нейрогуморальную
+    регуляцию, и может применяться для профилактики, при экстремальных воздействиях и в реабилитации психосоматических больных.
+  type: mechanism
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:250
+    quote: it to be used both as a preventive measure that increases the adaptive reserve
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:252
+    quote: Alpha stimulation allows for an impact on the emotional component of psychosomatic disease, acting through auditory
+      analyzers, involving cortical, limbic structures, and the reticular formation of the brain
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'merges separate statements from different paragraphs in one claim; the quotes do not each state the whole claim:
+      the neural pathways (line 252) and the uses as prevention, in extreme impacts and in rehabilitation (line 250) are different
+      statements.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-session-protocol-reproducing-trauma
+  claim_en: Grivtsova says that neurotraining is conducted either in passive wakefulness or while the client reproduces psychotraumatic
+    situations, and that restoring the emotional level of response to the stimulus is a prerequisite for a long-term effect.
+  claim_ru: Гривцова говорит, что нейротренинг проводят либо в состоянии пассивного бодрствования, либо на фоне воспроизведения
+    клиентом психотравмирующих ситуаций, и что восстановление эмоционального уровня реакции на стимул это условие долговременного
+    эффекта.
+  type: method
+  polarity: null
+  scope_en: A procedural description; exposure to trauma cues during sessions is described without any safety or supervision
+    criteria.
+  scope_ru: Описание процедуры; воздействие травматических стимулов во время сеансов описано без критериев безопасности и
+    надзора.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:254
+    quote: Neurotraining with alpha rhythm is usually conducted either while the person is in a state of passive wakefulness
+      or against the background of the patient reproducing psychotraumatic situations
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:254
+    quote: Restoring the emotional level of response  to the stimulus is a prerequisite for the long-term effect of alpha
+      stimulation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-yerkes-dodson
+  claim_en: Grivtsova cites the Yerkes-Dodson law, that maximum performance is ensured by an optimal level of activation,
+    with drowsiness and excessive excitation as the extremes (in sport, pre-start apathy and pre-start fever).
+  claim_ru: 'Гривцова ссылается на закон Йеркса-Додсона: максимальная результативность обеспечивается оптимальным уровнем
+    активации, а крайности это сонливость и чрезмерное возбуждение (в спорте предстартовая апатия и предстартовая лихорадка).'
+  type: observation
+  polarity: null
+  scope_en: The law is cited by name; the link given is a popular glossary, not the original paper.
+  scope_ru: Закон назван по имени; ссылка ведёт на популярный глоссарий, а не на оригинальную работу.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-yerkes-dodson
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:262
+    quote: maximum performance is ensured by an optimal level of activation.
+    relation: supports
+  - source: stress-yerkes-dodson
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:262
+    quote: These extreme states are also associated with the greatest decrease in the effectiveness of activity
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-entrainment-range
+  claim_en: Grivtsova says that EEG studies have established that the brain follows rhythmic stimuli (weak electric current,
+    light flashes, sound clicks) within its natural range of 0.5-42 Hz, most easily at 10-25 Hz, and that training can widen
+    this to the whole range; she presents this as the basis of an effective brain-training system.
+  claim_ru: 'Гривцова говорит, что ЭЭГ-исследования установили: мозг следует за ритмическими стимулами (слабый ток, вспышки
+    света, щелчки) в пределах естественного диапазона 0,5-42 Гц, легче всего в диапазоне 10-25 Гц, и что тренировкой это можно
+    расширить на весь диапазон; она считает это основой эффективной системы тренировки мозга.'
+  type: mechanism
+  polarity: null
+  scope_en: Frequency-following is stated as established by unnamed EEG studies; the step from following a stimulus to treating
+    stress is not shown.
+  scope_ru: Следование частоте заявлено как установленное безымянными ЭЭГ-исследованиями; переход от следования стимулу к
+    лечению стресса не показан.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:266
+    quote: Electroencephalographic studies have established that the brain is capable of following various rhythmic stimuli
+    relation: supports
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:266
+    quote: The brain follows stimuli most easily in the frequency range of 10-25 Hz
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: EEG recordings showing that brain activity does not follow rhythmic stimuli at 0.5-42 Hz, or does not
+    follow them most easily at 10-25 Hz, or that training does not widen the range.
+  falsifiable_by_ru: Записи ЭЭГ, показывающие, что мозг не следует за ритмическими стимулами 0,5-42 Гц, или не следует легче
+    всего на 10-25 Гц, или что тренировка не расширяет диапазон.
+  alternatives_en:
+  - Evoked responses are passive sensory responses rather than entrainment of brain rhythms
+  - Binaural-beat effects on EEG are small and inconsistent
+  alternatives_ru:
+  - Вызванные ответы это пассивные сенсорные реакции, а не захват ритмов мозга
+  - Эффекты бинауральных ритмов на ЭЭГ малы и непостоянны
+  assumptions_en:
+  - The unnamed EEG studies exist as described
+  - Following a stimulus implies a useful change of state
+  assumptions_ru:
+  - Безымянные исследования ЭЭГ существуют как описано
+  - Следование стимулу означает полезное изменение состояния
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-no-panacea-limits
+  claim_en: Grivtsova says that theoretical pathological physiology and clinical psychology indicate there are no universal
+    drugs or methods suitable for any client regardless of individual characteristics, and that each method has its limitations.
+  claim_ru: 'Гривцова говорит, что теоретическая патологическая физиология и клиническая психология указывают: универсальных
+    лекарств и методов, подходящих любому клиенту независимо от особенностей, нет, и у каждого метода есть ограничения.'
+  type: review-statement
+  polarity: negative
+  scope_en: A general limit stated as established; it is not applied to her own method in the text.
+  scope_ru: Общее ограничение, заявленное как установленное; к собственному методу в тексте не применяется.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:268
+    quote: there are no universal drugs and methods (panaceas) suitable for any client regardless of their individual characteristics
+      and psychophysiological state, as each method has its limitations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-others-effectiveness-unknown
+  claim_en: Grivtsova says that in the works of the founders of holotropic and personality-oriented psychocorrection the diversity
+    of personality types is not taken into account, so it remains unknown to what extent the effectiveness of those methods
+    manifests.
+  claim_ru: Гривцова говорит, что в работах основателей холотропного и личностно-ориентированного психокоррекционного подходов
+    не учитывается разнообразие типов личности, поэтому неизвестно, в какой мере проявляется эффективность этих методов.
+  type: review-statement
+  polarity: negative
+  scope_en: A criticism of other methods with no works named.
+  scope_ru: Критика других методов без указания работ.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-literature-implicit
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:268
+    quote: it remains unknown to what extent the effectiveness of all these methods is manifested
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-monroe-1975-binaural
+  claim_en: Grivtsova says that in 1975 R. A. Monroe proposed brain stimulation with binaural rhythms to change the state
+    of the psyche, and that the EEG responds at a frequency identical to the binaural rhythm, with a resonant response in
+    the parietal lobes recorded in many EEG studies.
+  claim_ru: Гривцова говорит, что в 1975 году Р. А. Монро предложил стимуляцию мозга бинауральными ритмами для изменения состояния
+    психики, а ЭЭГ отвечает на частоте, совпадающей с бинауральным ритмом, причём резонансный ответ в теменных долях зафиксирован
+    во многих ЭЭГ-исследованиях.
+  type: observation
+  polarity: null
+  scope_en: Monroe is named with a year but no work; the 'many EEG studies' are not named.
+  scope_ru: Монро назван с годом, но без работы; «многие ЭЭГ-исследования» не названы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-monroe-1975
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:272
+    quote: In 1975, R.A. Monroe proposed a method of brain stimulation using binaural rhythms
+    relation: supports
+  - source: stress-monroe-1975
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:272
+    quote: This presence of a resonant response in the parietal lobes of the brain in response to acoustic stimulation has
+      been recorded in many EEG studies.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-monroe-methods-raise-excitation
+  claim_en: Grivtsova says that Monroe-type methods raise excitation of the brain's electrical activity, which negatively
+    affects the patient's emotional state.
+  claim_ru: Гривцова говорит, что методы типа Монро повышают возбуждение электрической активности мозга, что негативно влияет
+    на эмоциональное состояние пациента.
+  type: causal
+  polarity: null
+  scope_en: A criticism of the earlier approach; no data are shown for it or for how her version differs in effect.
+  scope_ru: Критика предшествующего подхода; ни для неё, ни для различия в эффекте с её вариантом данных не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:272
+    quote: However, these methods contribute to an increase in the growth of excitation of the patient's brain electrical
+      activity
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-own-version-individual-frequencies
+  claim_en: Grivtsova says that her centre uses its own version of binaural-rhythm rehabilitation, with rhythms chosen to
+    match the individual's own brain frequency characteristics and the typology of negative changes of functional state, with
+    frequency chosen manually.
+  claim_ru: Гривцова говорит, что её центр применяет собственный вариант реабилитации бинауральными ритмами, где ритмы подбираются
+    под индивидуальные частотные характеристики мозга и типологию негативных изменений функционального состояния, а частота
+    выбирается вручную.
+  type: method
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:274
+    quote: We have proposed our own version of a method for rehabilitating emotional-affective disorders in a person using
+      binaural rhythms
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    underlying claim is not tested here.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемой; само утверждение здесь
+    не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-manual-selection-ai-limit
+  claim_en: Grivtsova says that frequency selection is done manually because the actual state of the body and its reaction
+    at the moment must be considered, and that artificial intelligence has not yet coped with this task.
+  claim_ru: Гривцова говорит, что частоту подбирают вручную, так как нужно учитывать актуальное состояние организма и его
+    реакцию в момент подбора, и что искусственный интеллект с этой задачей пока не справился.
+  type: observation
+  polarity: negative
+  scope_en: 'A self-stated limit of the method: it depends on a specialist''s manual judgement.'
+  scope_ru: 'Заявленное самой собеседницей ограничение метода: он зависит от ручного решения специалиста.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:274
+    quote: The frequency selection is done manually
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:274
+    quote: artificial intelligence has not yet coped with this task
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-alpha-occipital-protocol
+  claim_en: Grivtsova says that for the first type of EEG pathology (no alpha rhythm registered) it is proposed to increase
+    alpha power in the occipital leads with sinusoidal binaural rhythms of individually selected frequencies.
+  claim_ru: Гривцова говорит, что при первом типе ЭЭГ-патологии (альфа-ритм не регистрируется) предлагается повышать мощность
+    альфа-ритма в затылочных отведениях синусоидальными бинауральными ритмами индивидуально подобранных частот.
+  type: method
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:276
+    quote: it is proposed to increase the power of the alpha rhythm in the occipital leads using binaural rhythms of sinusoidal
+      shape with individually selected frequencies
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-session-dose-30-60
+  claim_en: Grivtsova says that exposure lasts 30 minutes and that the number of sessions depends on the client's objective
+    state and the complexity of the disorders, from 30 to 60 or more.
+  claim_ru: Гривцова говорит, что длительность воздействия 30 минут, а число сеансов зависит от объективного состояния клиента
+    и сложности расстройств и составляет от 30 до 60 и более.
+  type: method
+  polarity: null
+  scope_en: Dose stated; compare the 30-40 minutes to regain vigour (line 37) and the examples with results after four days
+    or one month.
+  scope_ru: Доза названа; сравнить с 30-40 минутами для восстановления бодрости (строка 37) и примерами с результатом через
+    четыре дня или месяц.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:278
+    quote: The duration of exposure is 30 minutes
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:278
+    quote: The number of sessions can range from 30 to 60 or more times.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-fifteen-years-effective
+  claim_en: Grivtsova says that a 15-year research period shows that the proposed rehabilitation method is effective in reducing
+    anxiety and stress states, and that clinical status, psychophysiological indicators and mental well-being of clients improve.
+  claim_ru: 'Гривцова говорит, что 15-летний период исследований показывает: предложенный метод реабилитации эффективен в
+    снижении тревоги и стрессовых состояний, у клиентов улучшаются клинический статус и психофизиологические показатели и
+    возникает выраженное психическое благополучие.'
+  type: observation
+  polarity: null
+  scope_en: 'The research is not shown: no number of clients, measures, controls, effect sizes or publication; the statement
+    is the interviewee''s summary of her own work.'
+  scope_ru: 'Исследование не показано: нет числа клиентов, мер, контроля, размеров эффекта и публикации; утверждение это резюме
+    собеседницы о собственной работе.'
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: gr-method-research
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:280
+    quote: A 15-year research period shows that the proposed method of rehabilitation is effective in reducing anxiety and
+      stress states.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    underlying claim is not tested here.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемой; само утверждение здесь
+    не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-pre-eeg-and-no-contraindications
+  claim_en: Grivtsova says that preliminary EEG diagnostics determine the individual main frequency, amplitude and spatial-temporal
+    characteristics and the typology of pathological changes, that normal EEG activity is enhanced and pathological activity
+    weakened, and that the method has no contraindications for use with other rehabilitation methods.
+  claim_ru: Гривцова говорит, что предварительная ЭЭГ-диагностика определяет индивидуальную основную частоту, амплитуду и
+    пространственно-временные характеристики и типологию патологических изменений, что нормальная ЭЭГ-активность усиливается,
+    а патологическая ослабляется, и что у метода нет противопоказаний к сочетанию с другими методами реабилитации.
+  type: method
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:282
+    quote: preliminary EEG diagnostics are conducted
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:282
+    quote: This method has no contraindications for use in conjunction with other rehabilitation methods.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-any-kind-of-stress-today
+  claim_en: Grivtsova says that in the modern world it has become possible to work with any kind of stress and that technology
+    creates solutions that were fantastic 100 years ago.
+  claim_ru: Гривцова говорит, что в современном мире стало возможно работать с любым видом стресса и что технологии создают
+    решения, которые 100 лет назад были фантастикой.
+  type: opinion
+  polarity: null
+  scope_en: A statement by the interviewee in a published interview; no data, reference or method shown.
+  scope_ru: Высказывание собеседницы в опубликованном интервью; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:284
+    quote: In the modern world, it has become possible to work with any kind of stress
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-banchenko-includes-grivtsova-method
+  claim_en: Grivtsova says that the Banchenko algorithm includes her methodology, aimed at achieving lucid dreams through
+    sequential stages of preparation including work with attention, visualisation and cognitive processes; a link tooltip
+    adds that the algorithm was developed and researched by Denis Banchenko for twenty years.
+  claim_ru: Гривцова говорит, что в Алгоритм Банченко входит её методика, направленная на достижение осознанных снов через
+    последовательные этапы подготовки, включая работу с вниманием, визуализацию и когнитивные процессы; подсказка ссылки добавляет,
+    что алгоритм развивается и исследуется Денисом Банченко двадцать лет.
+  type: observation
+  polarity: null
+  scope_en: Claim of inclusion made by the interviewee; the corner's article on the Banchenko Algorithm lists seven components
+    and does not name her method.
+  scope_ru: Утверждение о включении сделано собеседницей; статья уголка об Алгоритме Банченко перечисляет семь компонентов
+    и её метод не называет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-banchenko-algorithm
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:292
+    quote: aimed at achieving lucid dreams through sequential stages of preparation, including work with attention, visualization,
+      and cognitive processes
+    relation: supports
+  - source: stress-banchenko-algorithm
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:292
+    quote: has been developed and researched by Denis Yurievich Banshenko for twenty years
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    underlying claim is not tested here.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемой; само утверждение здесь
+    не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-stress-hinders-lucid-awareness
+  claim_en: Grivtsova says that stress management is an important part of preparing for lucid dreams because excessive tension
+    can hinder the level of awareness needed during sleep, and that her methodology and the Banchenko algorithm are connected
+    through a comprehensive approach to preparing mind and body where stress management is a key component.
+  claim_ru: Гривцова говорит, что управление стрессом важная часть подготовки к осознанным снам, поскольку чрезмерное напряжение
+    может мешать достижению нужного уровня осознанности во сне, и что её методика и Алгоритм Банченко связаны комплексным
+    подходом к подготовке ума и тела, в котором управление стрессом ключевой компонент.
+  type: hypothesis
+  polarity: null
+  scope_en: Stated as fact; no data or study is given for stress hindering lucidity.
+  scope_ru: Подано как факт; данных или исследования о том, что стресс мешает осознанности, нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:292
+    quote: excessive tension can hinder the achievement of the necessary level of awareness during sleep
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:294
+    quote: are connected through a comprehensive approach to preparing the mind and body for lucid dreams, where stress management
+      is a key component
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-centres-in-every-city
+  claim_en: Grivtsova says that the number of requests for the service is growing and the centre cannot cope, that it plans
+    to train specialists with transfer of authority, and that she would like a neuro-office in every city where specialists
+    translate a person's brain state from stress to alpha state.
+  claim_ru: Гривцова говорит, что число обращений растёт и центр не справляется, что планируется обучать специалистов с передачей
+    полномочий и что она хотела бы видеть нейро-офис в каждом городе, где специалисты переводят состояние мозга человека из
+    стресса в альфа-состояние.
+  type: opinion
+  polarity: null
+  scope_en: A vision and plan; no timeline, funding or training programme is described.
+  scope_ru: Видение и план; сроков, финансирования и программы обучения нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:302
+    quote: The number of requests for the service is growing, and despite all our wishes, we cannot cope.
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:304
+    quote: in every city there would be a neuro-office where specialists would translate a person's brain state from stress
+      to alpha state
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'merges separate statements from different paragraphs in one claim; the quotes do not each state the whole claim:
+      growing demand the centre cannot meet (line 302), a plan to train specialists (line 304) and a wish for a neuro-office
+      in every city are three separate statements; the training plan is not covered by any quote.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-aligned-people-creative-world
+  claim_en: Grivtsova predicts that all people, once aligned, will begin to create unique products without repetition, copying,
+    competition or conflict.
+  claim_ru: Гривцова предсказывает, что все люди, придя в равновесие, начнут создавать уникальные продукты без повторов, копирования,
+    конкуренции и конфликтов.
+  type: prediction
+  polarity: null
+  scope_en: A visionary prediction with no mechanism or evidence.
+  scope_ru: Визионерское предсказание без механизма и доказательств.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:304
+    quote: All people, having aligned themselves, will begin to create unique products - without repetition, without copying,
+      without competition, without conflict.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-dalai-lama-peacemakers
+  claim_en: Grivtsova cites the Dalai Lama as saying that the planet needs peacemakers, healers, restorers, storytellers and
+    lovers rather than a large number of 'successful people'.
+  claim_ru: 'Гривцова ссылается на Далай-ламу: планете нужны миротворцы, целители, восстановители, рассказчики и влюблённые,
+    а не множество «успешных людей».'
+  type: opinion
+  polarity: null
+  scope_en: A paraphrase attributed to a named person with no source.
+  scope_ru: Пересказ, приписанный названному человеку, без источника.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: stress-dalai-lama-attributed
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:306
+    quote: As the Dalai Lama said, the planet desperately needs peacemakers, healers, restorers, storytellers, and lovers.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-incons-alpha-range
+  claim_en: 'The interview gives different frequencies for the alpha band: 8 to 13 Hz in one answer, 8 to 12 Hz in another,
+    and calls 12-14 Hz sleep spindles ''alpha waves''.'
+  claim_ru: 'В интервью для альфа-диапазона даны разные частоты: 8-13 Гц в одном ответе, 8-12 Гц в другом, а 12-14 Гц «сонных
+    веретён» названы «альфа-волнами».'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Different boundaries of one band in one interview; the passages are probably drawn from different sources.
+  scope_ru: Разные границы одной полосы в одном интервью; фрагменты, вероятно, взяты из разных источников.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:21
+    quote: alpha range with a frequency of 8 to 13 Hz
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:236
+    quote: the range of 8 to 12 Hz
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:204
+    quote: alpha waves of 12-14 Hz
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-incons-no-medication-vs-comprehensive
+  claim_en: The interview says both that the method restores the psyche without medication or surgery with no contraindications,
+    and that a stable effect can only be achieved through comprehensive therapy that includes treatment of somatic pathology.
+  claim_ru: В интервью сказано и что метод восстанавливает психику без лекарств и операций без противопоказаний, и что устойчивый
+    эффект достигается только комплексной терапией, включающей лечение соматической патологии.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: One statement in the text; no data, references or method shown.
+  scope_ru: Одно утверждение в тексте; данных, ссылок и методики не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:77
+    quote: restoring the psyche of people without medication and surgical intervention
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:246
+    quote: can only be achieved through comprehensive therapy
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    underlying claim is not tested here.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемой; само утверждение здесь
+    не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-incons-no-panacea-vs-any-stress
+  claim_en: The interview says that no method suits every client and each has limitations, yet also says that the method works
+    for any type of stress, any addiction, and has no contraindications or negative consequences.
+  claim_ru: В интервью сказано, что ни один метод не подходит каждому клиенту и у каждого есть ограничения, и в то же время
+    что метод помогает при любом виде стресса и любых зависимостях и не имеет противопоказаний и негативных последствий.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: One statement in the text; no data, references or method shown.
+  scope_ru: Одно утверждение в тексте; данных, ссылок и методики не показано.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:17
+    quote: recovery from any type of stress
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:77
+    quote: it has no contraindications and negative consequences
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:268
+    quote: each method has its limitations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the interview does not contain this statement in the interviewee's voice; the
+    underlying claim is not tested here.
+  falsifiable_by_ru: Запись неверна, если в интервью нет этого высказывания в голосе интервьюируемой; само утверждение здесь
+    не проверено.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-incons-thinking-stereotypes-vs-higher-processes
+  claim_en: The interview says that alpha stimulation removes thinking stereotypes, and also that it does not affect higher
+    mental processes.
+  claim_ru: В интервью сказано, что альфа-стимуляция снимает стереотипы мышления, и одновременно что она не влияет на высшие
+    психические процессы.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: One statement in the text; no data, references or method shown.
+  scope_ru: Одно утверждение в тексте; данных, ссылок и методики не показано.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:25
+    quote: removal of thinking stereotypes
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:248
+    quote: does not affect higher mental processes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-incons-hyperventilation-topic
+  claim_en: One answer on the research behind the method says that the topic of the research was chosen because of the effectiveness
+    of anxiety psychocorrection by hyperventilation training, while the method discussed everywhere else is binaural-rhythm
+    alpha stimulation.
+  claim_ru: В одном из ответов о исследовании за методом сказано, что тема исследования выбрана из-за эффективности психокоррекции
+    тревоги методом гипервентиляционного тренинга, тогда как во всём остальном интервью речь о бинауральной альфа-стимуляции.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The passage (lines 268-270) reads like text taken from a different (dissertation-style) source about hyperventilation
+    training; the text does not say so.
+  scope_ru: Фрагмент (строки 268-270) выглядит как текст из другого (диссертационного) источника о гипервентиляционном тренинге;
+    текст этого не говорит.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  speaker: gr-interview
+  evidence:
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:270
+    quote: the effectiveness of anxiety psychocorrection by the method of hyperventilation training
+    relation: supports
+  - source: self
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:17
+    quote: using binaural rhythms
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308

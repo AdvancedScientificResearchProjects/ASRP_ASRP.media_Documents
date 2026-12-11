@@ -1,0 +1,3207 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-blokhin-ar-enthusiasts-russia
+  claim_en: Asked why only enthusiasts seriously study dreams in academic science, Ilya Blokhin says that in Russia the study
+    of dreams still mainly relies on enthusiasts from various fields, while elsewhere the topic is seen as a promising direction
+    in neurophysiology.
+  claim_ru: На вопрос, почему сны всерьёз изучают лишь энтузиасты, Илья Блохин говорит, что в России изучение снов по-прежнему
+    держится в основном на энтузиастах из разных областей, тогда как научное сообщество видит в теме перспективное направление
+    нейрофизиологии.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:7
+    quote: However, in Russia, the study of dreams is still mainly reliant on enthusiasts from various fields.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:7
+    quote: Today, the scientific community regards this topic not as esoteric or metaphysical, but as a promising direction
+      in neurophysiology
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim adds "elsewhere": the quote says "the scientific community", not a place other than Russia, so the contrast
+      is inferred; two statements merged.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-publications-growth
+  claim_en: Blokhin says that the annual growth in the number of scientific publications on lucid dreaming exceeds 5%, and
+    that where there were a few per decade there are now several dozen per year; no source is named.
+  claim_ru: Блохин говорит, что ежегодный рост числа научных публикаций об осознанных сновидениях превышает 5%, и что вместо
+    нескольких за десятилетие теперь выходит несколько десятков в год; источник не назван.
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: blokhin-literature-implicit
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:7
+    quote: The annual growth in the number of scientific publications on lucid dreaming exceeds 5%.
+    relation: supports
+  - source: blokhin-literature-implicit
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:7
+    quote: now there are several dozen per year
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-specialists-scarce
+  claim_en: Blokhin gives as the first reason that there is a scarcity of specialists, among whom it is still necessary to
+    find those who have even heard of lucid dreaming.
+  claim_ru: Блохин называет первой причиной нехватку специалистов, среди которых ещё надо найти тех, кто вообще слышал об
+    осознанных сновидениях.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:8
+    quote: Firstly, there is a scarcity of specialists, among whom it is still necessary to find those who have even heard
+      of lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-experiments-costly
+  claim_en: Blokhin says that experiments on lucid dreaming are difficult and costly because they require expensive equipment
+    and special conditions.
+  claim_ru: Блохин говорит, что эксперименты по осознанным сновидениям сложны и дороги, так как требуют дорогого оборудования
+    и особых условий.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:9
+    quote: Secondly, the difficulty and cost of conducting experiments.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:9
+    quote: And these experiments require expensive equipment and special conditions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-hearne-worsley-basis
+  claim_en: Blokhin says that all lucid-dreaming experiments so far have mainly been based on the 1972 work of Keith Hearne
+    and Alan Worsley on tracking the eye movements of a sleeping person.
+  claim_ru: Блохин говорит, что все эксперименты по осознанным сновидениям пока в основном опираются на работу Кита Хирна
+    и Алана Уорсли 1972 года по отслеживанию движений глаз спящего.
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: hearne-worsley-1972
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:9
+    quote: all experiments have mainly been based on the work of Dr. Keith Hearne and Alan Worsley (1972) on tracking the
+      eye movements of a sleeping person during lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-wires-performance
+  claim_en: Blokhin says that not every practitioner can demonstrate their skills with thirty wires fixed on them, which he
+    gives as a third obstacle to laboratory study.
+  claim_ru: Блохин говорит, что не каждый практик способен показать своё умение, когда на нём закреплено тридцать проводов;
+    это третье препятствие лабораторного изучения.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:10
+    quote: Thirdly, not every practitioner will be able to demonstrate their skills when you have thirty wires fixed on you.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-methodology-unclear
+  claim_en: Blokhin says that it is not entirely clear what needs to be researched, and that without a formulated methodology
+    a researcher is only an enthusiast who moves science by subjective discretion.
+  claim_ru: Блохин говорит, что не вполне ясно, что именно исследовать, и что без сформулированной методологии исследователь
+    лишь энтузиаст, двигающий науку по субъективному усмотрению.
+  type: opinion
+  polarity: negative
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:11
+    quote: Fourthly, it is not entirely clear what needs to be researched.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:11
+    quote: And without a formulated methodology, you are just that enthusiast who moves science according to their subjective
+      discretion.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-army-digest-report
+  claim_en: The interviewer states that in April 2019 the outlet RBC, citing the Ministry of Defense magazine Army Digest,
+    published an article 'Super Soldier for the Warrior of the Future' about military use of combat parapsychology developments.
+  claim_ru: Интервьюер сообщает, что в апреле 2019 года РБК со ссылкой на журнал Минобороны «Армейский сборник» опубликовал
+    статью «Суперсолдат для воина будущего» об использовании военными наработок боевой парапсихологии.
+  type: observation
+  polarity: null
+  scope_en: Statement in the interviewer's question or in the article's own voice; no data shown.
+  scope_ru: Утверждение в вопросе интервьюера или от лица самой статьи; данных нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: army-digest-rbc-2019
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:15
+    quote: in April 2019, the Russian media outlet RBC, citing the official publication of the Ministry of Defense of the
+      Russian Federation, the magazine 'Army Digest', published an article 'Super Soldier for the Warrior of the Future'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+- id: f-blokhin-ar-dual-use-no
+  claim_en: Asked whether lucid dreams can be dual-use technologies, Blokhin answers 'more likely no than yes', and says his
+    own experience with lucid dreaming tells him no.
+  claim_ru: На вопрос, могут ли осознанные сновидения быть технологиями двойного назначения, Блохин отвечает «скорее нет,
+    чем да» и говорит, что его собственный опыт осознанных сновидений подсказывает ответ «нет».
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
+    quote: More likely no than yes. In any case, my experience with lucid dreaming tells me no.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-games-no-benefit
+  claim_en: Blokhin says that lucid dreaming at the level of games and entertainment cannot bring enough benefit to the real
+    world.
+  claim_ru: Блохин говорит, что осознанные сновидения на уровне игры и развлечения не способны принести достаточной пользы
+    реальному миру.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
+    quote: Lucid dreaming at the level of games and entertainment is not capable of bringing enough benefits to the 'real'
+      world.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-dream-censorship
+  claim_en: Blokhin says that deeper in lucid dreaming one meets a very strict 'censorship' of permissible actions, and that
+    serious results are impossible without 'assistance' from within the dream; intention and motivation come to the foreground.
+  claim_ru: Блохин говорит, что глубже в осознанном сновидении сталкиваешься с очень строгой «цензурой» допустимых действий,
+    и что серьёзных результатов нельзя достичь без «помощи» изнутри самого сна; на первый план выходят намерение и мотивация.
+  type: personal-account
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
+    quote: you encounter a very strict 'censorship' of permissible actions, including without 'assistance' from within the
+      dream itself, it is impossible to achieve serious results.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
+    quote: the intention with which you come, the motivation that drives you, comes to the forefront
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The source sentence is syntactically unclear ("including without assistance from within the dream itself, it is
+      impossible to achieve serious results"); the claim resolves the ambiguity into "impossible without assistance", which
+      is an interpretation.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-us-soldiers-trauma
+  claim_en: Blokhin says that in the United States lucid dreaming has been used to correct psychological traumas of soldiers
+    involved in combat; no work is named.
+  claim_ru: Блохин говорит, что в США осознанные сновидения применяли для коррекции психологических травм военных, участвовавших
+    в боях; работа не названа.
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: blokhin-literature-implicit
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
+    quote: in the United States, lucid dreaming has been used to correct psychological traumas suffered by soldiers involved
+      in combat.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-practice-motor-skills
+  claim_en: Blokhin says that in lucid dreaming one can practise special skills and motor skills.
+  claim_ru: Блохин говорит, что в осознанном сновидении можно отрабатывать особые навыки и моторные умения.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
+    quote: Also, in lucid dreaming, you can practice special skills, motor skills.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-commanders-dream-battles
+  claim_en: Blokhin thinks that hundreds of battles were won by brilliant commanders who played out battle scenarios in their
+    dreams.
+  claim_ru: Блохин считает, что сотни сражений были выиграны блестящими полководцами, проигрывавшими сценарии боёв во сне.
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
+    quote: I think that hundreds of battles were won by brilliant commanders with the help of what they 'played out' battle
+      scenarios in their dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-only-personal-growth
+  claim_en: Blokhin says he would not even want to think that abilities in lucid dreaming will ever be applied beyond personal
+    growth and development.
+  claim_ru: Блохин говорит, что не хотел бы даже допускать применения способностей в осознанных сновидениях за пределами личного
+    роста и развития.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
+    quote: I wouldn't even want to think about the fact that human abilities in lucid dreaming will ever be attempted to be
+      applied beyond personal growth and development.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-practice-unclear
+  claim_en: Blokhin says that lucid dreaming is a practice whose mechanism is not clear for now, and that it is impossible
+    today to look into the dream 'beyond' wakefulness.
+  claim_ru: Блохин говорит, что осознанные сновидения это практика, механизм которой пока неясен, и что сегодня нельзя заглянуть
+    «за» бодрствование, то есть внутрь сна.
+  type: observation
+  polarity: negative
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: Lucid dreaming is a practice that, for now, is not clear how it works.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: Today, it is impossible to peek 'beyond' wakefulness, that is, into the dream.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-reports-not-scientific-data
+  claim_en: Blokhin says that dreamers' reports of what they saw in dreams cannot be treated as scientific data or used to
+    build theories because they do not meet Popper's criterion of falsification.
+  claim_ru: Блохин говорит, что отчёты сновидцев о увиденном во сне нельзя считать научными данными и строить на них теории,
+    поскольку они не удовлетворяют критерию фальсификации Поппера.
+  type: epistemic-stance
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  evidence:
+  - source: popper-falsifiability
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: Reports from dreamers about what they saw in their dreams cannot be considered scientific data and used to build
+      scientific theories. They simply do not meet Popper's criterion for falsification of data.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-no-dream-theories-soon
+  claim_en: Blokhin predicts that theories about the inner structure of dreams will not appear within academic science anytime
+    soon.
+  claim_ru: Блохин предсказывает, что теории о внутреннем устройстве снов в академической науке в ближайшее время не появятся.
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: we will not see theories about the inner structure of dreams within the walls of the temple of science anytime
+      soon.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-dream-cell-model
+  claim_en: 'Blokhin says he formulated a hypothetical model of dream structure: one person can ''hold'' only a few objects
+    in perception, so large vivid dream ''locations'' need several people consolidating their perceptual abilities, like computers
+    joined in a network.'
+  claim_ru: 'Блохин говорит, что сформулировал гипотетическую модель устройства снов: один человек удерживает в восприятии
+    мало объектов, поэтому большие яркие «локации» требуют участия нескольких людей, объединяющих способности восприятия,
+    как компьютеры в сети.'
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: 'In my time, I formulated a hypothetical model describing the structure of dreams: one person in their perception
+      can ''hold'' a small number of objects.'
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: it is necessary for several people to be involved, consolidating their perceptual abilities.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A comparison in which dream scenes reported by several linked dreamers are no larger or richer than those
+    of single dreamers, or in which no per-person limit on how many objects can be held in dream perception is found, would
+    count against it. The interview says no such test can yet be built.
+  falsifiable_by_ru: Сравнение, в котором сцены снов нескольких связанных сновидцев не крупнее и не богаче, чем у одиночных,
+    или в котором не найден предел числа объектов, удерживаемых в восприятии сна одним человеком, говорило бы против модели.
+    В интервью сказано, что такую проверку пока построить нельзя.
+  alternatives_en:
+  - Dream scenes are produced by one brain; their richness depends on attention, memory and recall, not on how many people
+    take part.
+  alternatives_ru:
+  - Одна голова создаёт сцену сна; её богатство зависит от внимания, памяти и припоминания, а не от числа участников.
+  assumptions_en:
+  - One person's dream perception holds only a small number of objects.
+  - Several people can combine their perception in a dream by some mechanism that is not known.
+  assumptions_ru:
+  - Восприятие сна одного человека вмещает лишь небольшое число объектов.
+  - Несколько людей могут объединять восприятие во сне по неизвестному механизму.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-ants-anthill-analogy
+  claim_en: 'Blokhin compares dreamers to ants building an anthill or bees building a hive: dreamers together construct a
+    ''dream world'', and every sleeper can join this ''anthill'' at night.'
+  claim_ru: 'Блохин сравнивает сновидцев с муравьями, строящими муравейник, или пчёлами, строящими улей: сновидцы вместе строят
+    «мир снов», и каждый спящий может ночью стать частью этого «муравейника».'
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: Just like ants unite into a single 'mind' and build an anthill, or bees have their hive, dreamers also construct
+      a 'dream world'.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: And every sleeper has the opportunity to become part of this 'anthill' at night.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-cell-roles-sleep-phases
+  claim_en: Blokhin says that a 'cell' of dreamers divides roles between those who build and those who dream at a given moment,
+    and that on a polysomnogram this appears as orthodox (slow) and paradoxical (fast) sleep.
+  claim_ru: Блохин говорит, что «ячейка» сновидцев распределяет роли между теми, кто «строит», и теми, кто «видит сон» в данный
+    момент, и что на полисомнограмме это видно как медленный и быстрый сон.
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: In the polysomnogram of a sleeping person, we see this as orthodox (slow) and paradoxical (fast) sleep.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: helps to distribute "roles" between those who "build" ("sprite") and those who "dream" ("adept") at the moment.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-cell-model-not-testable-yet
+  claim_en: Blokhin says that to test the cell model by Popper's criterion one would need to know by what mechanisms people
+    could 'unite', which is not known, so the way must still be paved.
+  claim_ru: Блохин говорит, что для проверки модели ячеек по критерию Поппера нужно знать, какими механизмами люди могут «объединяться»,
+    а это неизвестно, поэтому путь ещё предстоит проложить.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  evidence:
+  - source: popper-falsifiability
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: But in order to conduct an experiment and develop a methodology that could prove or refute this model (Popper's
+      criterion), we lack knowledge of how and by what mechanisms people could "unite".
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-cell-model-works-in-practice
+  claim_en: Blokhin says that in practice the principles of the cell model 'work perfectly' and help the dreamer navigate
+    inside the dream and structure the practice.
+  claim_ru: Блохин говорит, что на практике принципы модели ячеек «прекрасно работают» и помогают сновидцу ориентироваться
+    внутри сна и структурировать практику.
+  type: personal-account
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: In practice, all these principles work perfectly and help the dreamer to navigate "inside" the dream, organize
+      and structure the practice.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-model-valid-by-usefulness
+  claim_en: 'Blokhin says the model stays valuable as long as it is beneficial, as the Rutherford planetary atom is, though
+    electrons are not planets: a convenient model that yields good results in practice, not a claim of literal truth.'
+  claim_ru: 'Блохин говорит, что модель остаётся ценной, пока она полезна, как планетарная модель атома Резерфорда, хотя электроны
+    не планеты: удобная модель, дающая практические результаты, а не утверждение о буквальной истине.'
+  type: epistemic-stance
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: As long as this model is beneficial, just like the planetary model of the Rutherford atom is beneficial, although
+      everyone understands that electrons are not planets and the nucleus is not the Sun.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: It's just a convenient mathematical model that produces good results in practice.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-theory-practice-joke
+  claim_en: Blokhin twice quotes the saying that theory is when everything is understood but nothing works, and practice is
+    when everything works but it is not clear how, using it for lucid dreaming and for weak electromagnetic fields.
+  claim_ru: 'Блохин дважды приводит поговорку: теория это когда всё понятно, но ничего не работает, а практика это когда всё
+    работает, но непонятно почему; он применяет её к осознанным сновидениям и к слабым электромагнитным полям.'
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
+    quote: '''Theory is when everything is understood, but nothing works. Practice is when everything works, but it''s not
+      clear how.'''
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: '''Theory is when everything is understood, but nothing works. Practice is when everything works, but it is not
+      understood.'''
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-weak-fields-paradox
+  claim_en: Blokhin says that in theory weak electromagnetic fields should not affect biological objects (calculations require
+    external influence tens of times above natural fields), yet in practice weak rather than strong fields have a biological
+    effect; no calculation or source is named.
+  claim_ru: Блохин говорит, что в теории слабые электромагнитные поля не должны влиять на биообъекты (расчёты требуют внешнего
+    воздействия в десятки раз выше естественных полей), но на практике биологический эффект дают именно слабые, а не сильные
+    поля; расчёт или источник не названы.
+  type: review-statement
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  evidence:
+  - source: blokhin-literature-implicit
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: In theory, weak electromagnetic fields should not have an impact on biological objects. Calculations show that
+      the magnitude of external electromagnetic influence on biological systems should exceed natural fields by tens of times.
+    relation: supports
+  - source: blokhin-literature-implicit
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: However, in practice, the situation is different - it is the weak fields that have a biological effect, not the
+      strong ones.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-em-sleep-since-2015
+  claim_en: Blokhin says he has studied the effects of weak electromagnetic fields on human sleep since 2015.
+  claim_ru: Блохин говорит, что изучает влияние слабых электромагнитных полей на сон человека с 2015 года.
+  type: personal-account
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: I have been studying the effects of weak electromagnetic fields on human sleep since 2015.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-ar-index-dream-correlation
+  claim_en: Blokhin says his team found a qualitative correlation between the Ar-index of geomagnetic activity and the quality
+    and nature of participants' dreams; he cites a 2015 Bulletin of the National Academy of Sciences of Kazakhstan paper on
+    Schumann resonances and sleep brain rhythms.
+  claim_ru: Блохин говорит, что его группа выявила качественную корреляцию между Ar-индексом геомагнитной активности и качеством
+    и характером снов участников; он ссылается на статью 2015 года в Вестнике НАН РК о резонансах Шумана и ритмах мозга во
+    сне.
+  type: correlation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: open
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: blokhin-2015-schumann
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: We have investigated the relationship between the quality of participants' dreams and the Ar-index of geomagnetic
+      activity, and have identified a qualitative correlation between the behavior of the geomagnetic environment and the
+      nature of participants' dreams.
+    relation: supports
+  - source: blokhin-2015-schumann
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: THE INFLUENCE OF ELECTROMAGNETIC SCHUMANN RESONANCES ON THE BRAIN RHYTHMS DURING SLEEP
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote says the team studied the link with the quality of dreams and found a qualitative correlation with the
+      nature of dreams; the claim says correlation with "quality and nature", which overstates. The cited paper stands after
+      the following sentence about the hypothesis.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-geomagnetic-influence-hypothesis
+  claim_en: Blokhin says the dream-geomagnetism work became the basis of the hypothesis that sleep and dreams in humans can
+    be influenced by electromagnetic fields of geomagnetic origin.
+  claim_ru: Блохин говорит, что работа о снах и геомагнетизме стала основой гипотезы о возможности влиять на сон и сновидения
+    человека электромагнитными полями геомагнитного происхождения.
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: This work formed the basis of the hypothesis that it is possible to influence sleep and dreams in humans using
+      electromagnetic fields of geomagnetic origin
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A controlled, preregistered comparison of weak geomagnetic-range field exposure with sham that shows
+    no change in sleep or dream reports beyond chance would count against it. The interview shows no such test.
+  falsifiable_by_ru: Контролируемое предварительно зарегистрированное сравнение воздействия слабого поля геомагнитного диапазона
+    с имитацией, не показывающее изменения сна или отчётов о снах сверх случайного, говорило бы против гипотезы. В интервью
+    такой проверки нет.
+  alternatives_en:
+  - The reported qualitative correlation with the Ar-index arises by chance, season or lifestyle, and dream reports are subjective.
+  alternatives_ru:
+  - Заявленная качественная корреляция с Ar-индексом возникает случайно, из-за сезона или образа жизни, а отчёты о снах субъективны.
+  assumptions_en:
+  - Geomagnetic-origin fields of about 10 pT can act on the brain during sleep.
+  - Dream reports reflect a real change in dreaming.
+  assumptions_ru:
+  - Поля геомагнитного происхождения около 10 пТл могут действовать на мозг во сне.
+  - Отчёты о снах отражают реальное изменение сновидений.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-geomagnetic-field-intensity
+  claim_en: Blokhin states that the typical intensity of the electric and magnetic components of such fields rarely exceeds
+    1 pW/cm2 and 10 pT; no measurement is cited.
+  claim_ru: Блохин утверждает, что типичная интенсивность электрической и магнитной составляющих таких полей редко превышает
+    1 пВт/см2 и 10 пТл; измерение не приведено.
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: blokhin-literature-implicit
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: The typical intensity of the electric and magnetic components of such fields rarely exceeds 1 pW/cm2 and 10 pT,
+      respectively.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-sleep-cube-device
+  claim_en: Blokhin says that, based on these studies, his team developed a device (here called 'Sleep Cube') that helps with
+    falling asleep, deep sleep and even lucid dreaming; no data on the device are shown.
+  claim_ru: Блохин говорит, что на основе этих исследований его группа разработала устройство (здесь «Sleep Cube»), помогающее
+    засыпать, глубоко спать и даже видеть осознанные сны; данные об устройстве не приведены.
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: we have developed a device called the 'Sleep Cube' that helps with falling asleep, deep sleep, and even lucid dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-cube-frequency-ranges
+  claim_en: 'Blokhin says the device works with weak electromagnetic impulses of 1 to 40 Hz: 1-2 Hz stimulates deep sleep
+    and 32-40 Hz can stimulate lucid dreaming, citing Voss et al. 2014 (Nature Neuroscience) for the lucid range.'
+  claim_ru: 'Блохин говорит, что устройство работает на слабых электромагнитных импульсах 1-40 Гц: 1-2 Гц стимулируют глубокий
+    сон, 32-40 Гц могут стимулировать осознанные сны; для осознанного диапазона он ссылается на Voss и др., 2014 (Nature Neuroscience).'
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: voss-2014-gamma
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: At 1-2 Hz, it stimulates deep sleep, while at 32-40 Hz, it can stimulate lucid dreaming
+    relation: supports
+  - source: voss-2014-gamma
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: Induction of self-awareness in dreams through frontal low current stimulation of gamma activity
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-pemf-western-name
+  claim_en: Blokhin says that a similar technology of influence is called PEMF (Pulsed Electromagnetic Field) in the West.
+  claim_ru: Блохин говорит, что похожая технология воздействия на Западе называется PEMF (импульсное электромагнитное поле).
+  type: definition
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: In the West, a similar technology of influence is called PEMF (Pulsed Electromagnetic Field).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-elf-pemf-sleep-quality
+  claim_en: Blokhin says that his own studies with Dorokhov and colleagues demonstrated the effectiveness of weak extremely
+    low-frequency pulsed electromagnetic field exposure in improving sleep quality, citing a Journal of Sleep Research abstract-issue
+    item and a 2019 Sleep Medicine Research paper.
+  claim_ru: Блохин говорит, что его исследования с Дорохова и коллегами показали эффективность слабого импульсного электромагнитного
+    поля сверхнизкой частоты для улучшения качества сна; он ссылается на материал Journal of Sleep Research и статью Sleep
+    Medicine Research 2019.
+  type: causal
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: blokhin-dorokhov-jsr-sleep-quality
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: have demonstrated the effectiveness of this method in improving sleep quality
+    relation: supports
+  - source: blokhin-dorokhov-jsr-sleep-quality
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: Impact of weak extremely low-frequency pulsed electromagnetic field on subjective assessment of sleep quality
+    relation: supports
+  - source: blokhin-dorokhov-smr-2019
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: Effects of Exposure to a Weak Extremely Low-Frequency Electromagnetic Field on Daytime Sleep Architecture and Length
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim calls the Journal of Sleep Research item an "abstract-issue item"; the text only gives Volume 27, Issue
+      S1, so the item type is inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-magnetosensitivity-fresh-look
+  claim_en: Blokhin says the results prompt a fresh look at magnetosensitivity processes in living cells of the body.
+  claim_ru: Блохин говорит, что эти результаты побуждают по-новому взглянуть на процессы магниточувствительности в живых клетках
+    организма.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: which prompts us to take a fresh look at the processes of magnetosensitivity in living cells of the body.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-microtubule-calculation
+  claim_en: Blokhin says that in his student years he calculated the optical conductivity of microtubules of the cell cytoskeleton.
+  claim_ru: Блохин говорит, что в студенческие годы рассчитал оптическую проводимость микротрубочек цитоскелета клетки.
+  type: personal-account
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: In my student years, I calculated the optical conductivity of microtubules in the cellular cytoskeleton
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-microtubules-optical-fibers
+  claim_en: Blokhin says microtubules are excellent candidates for cellular and intercellular communication, acting as optical
+    fibres in the short-wavelength optical range.
+  claim_ru: Блохин говорит, что микротрубочки отличные кандидаты на клеточную и межклеточную связь, действуя как оптические
+    волокна в коротковолновом оптическом диапазоне.
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: they are excellent candidates for cellular and intercellular communication as optical fibers in the short-wavelength
+      optical range.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-neuron-uv-radiation
+  claim_en: Blokhin says a coronal discharge with ultraviolet radiation of 150-400 nm can be observed in neuronal synapses
+    during a nerve impulse, citing Blokhin, Kasymbayev et al. (2015).
+  claim_ru: Блохин говорит, что в синапсах нейронов при прохождении нервного импульса можно наблюдать коронный разряд с ультрафиолетовым
+    излучением 150-400 нм; он ссылается на Блохин, Касымбаев и др. (2015).
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: blokhin-kasymbayev-2015
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: a coronal discharge with the generation of characteristic radiation in the ultraviolet range of the spectrum with
+      a wavelength of 150-400 nm can be observed
+    relation: supports
+  - source: blokhin-kasymbayev-2015
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: Investigation of electromagnetic radiation generation by neurons of the central nervous system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-dna-coherent-radiation
+  claim_en: Blokhin says the DNA molecule can generate coherent radiation under external visible or short-wavelength radiation
+    through two-photon absorption, citing Agaltsov and Garyaev (1996).
+  claim_ru: Блохин говорит, что молекула ДНК способна генерировать когерентное излучение под действием внешнего видимого или
+    коротковолнового излучения за счёт двухфотонного поглощения; он ссылается на Агальцов и Гаряев (1996).
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: agaltsov-garyaev-1996
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: the DNA molecule itself is capable of generating coherent radiation under the influence of external radiation in
+      the visible and short-wavelength spectrum due to the mechanism of two-photon absorption
+    relation: supports
+  - source: agaltsov-garyaev-1996
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: Two-photon-excited luminescence in genetic structures
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-complete-intercellular-glow
+  claim_en: Blokhin says that combining these cellular and intercellular phenomena gives complete intercellular communication
+    with all living biological structures 'glowing', and that electromagnetic communication between cells can exist only in
+    the far visible and ultraviolet ranges.
+  claim_ru: Блохин говорит, что сочетание этих клеточных и межклеточных явлений даёт полную межклеточную связь, при которой
+    все живые структуры «светятся», и что электромагнитная связь между клетками возможна лишь в дальнем видимом и ультрафиолетовом
+    диапазонах.
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: If you combine these cellular and intercellular phenomena, you will achieve complete intercellular communication,
+      with all living biological structures literally "glowing".
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: it can only exist in the far visible and ultraviolet ranges of the spectrum.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A measurement showing no coherent ultraviolet or visible emission carrying signals between cells of living
+    tissue, or showing that such emission exists in other ranges, would count against it.
+  falsifiable_by_ru: Измерение, не показывающее когерентного ультрафиолетового или видимого излучения, передающего сигналы
+    между клетками живой ткани, или показывающее такое излучение в других диапазонах, говорило бы против утверждения.
+  alternatives_en:
+  - Cells communicate by chemical, electrical and mechanical signals; the weak emissions are by-products without an information
+    role.
+  alternatives_ru:
+  - Клетки общаются химическими, электрическими и механическими сигналами; слабые излучения побочные и не несут информации.
+  assumptions_en:
+  - Emissions from microtubules, synapses and DNA can be combined into one communication channel.
+  - The cited results hold.
+  assumptions_ru:
+  - Излучения микротрубочек, синапсов и ДНК можно объединить в один канал связи.
+  - Цитируемые результаты верны.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-no-em-telepathy
+  claim_en: Blokhin says this intercellular glow is very weak and does not go beyond the body, so there is no need to talk
+    about 'telepathic' processes, at least not with electromagnetic processes as the basis.
+  claim_ru: Блохин говорит, что это межклеточное свечение очень слабое и не выходит за пределы тела, поэтому говорить о «телепатических»
+    процессах не нужно, по крайней мере на основе электромагнитных процессов.
+  type: opinion
+  polarity: negative
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: But it is very weak, it does not go beyond the body - you cannot see it with your eyes. Therefore, there is no
+      need to talk about any kind of 'telepathic' processes, at least not with the help of electromagnetic processes taken
+      as a basis.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-kaznacheev-1981-discovery
+  claim_en: The interviewer states that USSR research on biological communication systems began with a 1966 publication, was
+    registered as a scientific discovery and was published in 1981 in Kaznacheev and Mikhailova's book 'Weak Radiations in
+    Intercellular Interactions'.
+  claim_ru: Интервьюер сообщает, что исследования биологических систем связи в СССР начались с публикации 1966 года, были
+    зарегистрированы как научное открытие и опубликованы в 1981 году в книге Казначеева и Михайловой «Слабые излучения в межклеточных
+    взаимодействиях».
+  type: observation
+  polarity: null
+  scope_en: Statement in the interviewer's question or in the article's own voice; no data shown.
+  scope_ru: Утверждение в вопросе интервьюера или от лица самой статьи; данных нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kaznacheev-mikhailova-1981
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:39
+    quote: The results of these studies were registered as a scientific discovery and published in 1981 in the book "Weak
+      Radiations in Intercellular Interactions" by V.P. Kaznacheev and L.P. Mikhailova.
+    relation: supports
+  - source: kaznacheev-mikhailova-1981
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:39
+    quote: the first publication on biological communication systems in the USSR dates back to 1966
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim says research "began with" a 1966 publication; the text says only that the first publication dates to
+      1966, so the start of the research is inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+- id: f-blokhin-ar-krasnogorskaya-rabbit-publication
+  claim_en: The interviewer states that results of electromagnetic-biological experiments with rabbits as inductors and recipients
+    of a biological communication system were published in 1978 and 1984 in volume 1 of 'Electromagnetic Fields in the Biosphere'
+    edited by N.V. Krasnogorskaya.
+  claim_ru: Интервьюер сообщает, что результаты электромагнитно-биологических экспериментов с кроликами как индукторами и
+    реципиентами биологической системы связи опубликованы в 1978 и 1984 годах в первом томе «Электромагнитных полей в биосфере»
+    под редакцией Н.В. Красногорской.
+  type: observation
+  polarity: null
+  scope_en: Statement in the interviewer's question or in the article's own voice; no data shown.
+  scope_ru: Утверждение в вопросе интервьюера или от лица самой статьи; данных нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: krasnogorskaya-em-fields-biosphere
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:39
+    quote: were published in 1978 and 1984 - in the first volume of the book "Electromagnetic Fields in the Biosphere" edited
+      by Dr. N.V. Krasnogorskaya
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+- id: f-blokhin-ar-perov-rabbit-experiments
+  claim_en: The interviewer states that the rabbit experiments were conducted from 1965 to 1967 by a team under V.P. Perov.
+  claim_ru: Интервьюер сообщает, что эксперименты с кроликами проводились с 1965 по 1967 год командой под руководством В.П.
+    Перова.
+  type: observation
+  polarity: null
+  scope_en: Statement in the interviewer's question or in the article's own voice; no data shown.
+  scope_ru: Утверждение в вопросе интервьюера или от лица самой статьи; данных нет.
+  tier: raw
+  basis: study-text
+  voice: editor
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: perov-rabbit-experiments-1965
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:39
+    quote: Experiments on rabbits were conducted from 1965 to 1967 by a team of specialists under the guidance of Dr. V.P.
+      Perov
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+- id: f-blokhin-ar-chernobrov-unfamiliar
+  claim_en: Asked about Vadim Chernobrov's research, Blokhin says he is not familiar with Chernobrov specifically and has
+    not been interested in his research, so he gives no assessment of it.
+  claim_ru: На вопрос об исследованиях Вадима Чернобров Блохин отвечает, что лично с ним не знаком и его исследованиями не
+    интересовался, поэтому оценки не даёт.
+  type: personal-account
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:53
+    quote: I am not familiar with Vadim Chernobrov specifically and have not been interested in his research.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-ufology-reserved
+  claim_en: Blokhin says he has a reserved attitude towards ufology, but is a supporter of many conspiracy theories (ancient
+    highly developed civilizations, the Multiverse, 'gray' little people), which he treats as vectors for scientific exploration
+    and not as established facts.
+  claim_ru: Блохин говорит, что относится к уфологии сдержанно, но поддерживает многие теории заговора (древние высокоразвитые
+    цивилизации, мультивселенная, «серые» человечки), считая их векторами научного поиска, а не установленными фактами.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:53
+    quote: In general, I have a reserved attitude towards ufology.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:53
+    quote: I am a supporter of many conspiracy theories and do not hide it.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:53
+    quote: But all these topics are vectors for scientific exploration, not a statement of the fact of their existence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-unusual-things-reticular
+  claim_en: Blokhin says that if one tunes the brain's reticular formation to unexplained phenomena, one can see unusual things
+    even on the way to work.
+  claim_ru: Блохин говорит, что если настроить ретикулярную формацию мозга на необъяснённые явления, необычное можно увидеть
+    даже по дороге на работу.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:53
+    quote: If you tune your brain's reticular formation to them, you can see unusual things even on your way to work every
+      day.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-pictograms-clues-caution
+  claim_en: 'Blokhin says pictograms in fields are like clues left at a crime scene: one can identify the culprit or accuse
+    the innocent, and this must be clearly understood.'
+  claim_ru: 'Блохин говорит, что пиктограммы на полях подобны уликам на месте преступления: можно найти виновного, а можно
+    обвинить невиновного, и это нужно чётко понимать.'
+  type: epistemic-stance
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:67
+    quote: we can identify the 'culprit', or we can accuse the 'innocent'. This needs to be clearly understood.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-pictograms-observed-since-2010
+  claim_en: Blokhin says he has observed the pictogram phenomenon since 2010 and that in most cases it is not hedgehogs or
+    boards on ropes.
+  claim_ru: Блохин говорит, что наблюдает феномен пиктограмм с 2010 года и что в большинстве случаев это не «ёжики» и не доски
+    на верёвках.
+  type: personal-account
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:67
+    quote: I have been observing this phenomenon since 2010 and can say that in most cases, it is not 'hedgehogs' or boards
+      on ropes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-dreams-are-augmented-reality
+  claim_en: Asked whether pictograms connect to lucid dreaming, Blokhin does not state a direct connection; he says it seems
+    to him that lucid dreams, like ordinary dreams, are like augmented reality through which we can see more than is available
+    in reality.
+  claim_ru: На вопрос о связи пиктограмм с осознанными сновидениями Блохин прямой связи не утверждает; ему кажется, что осознанные
+    сны, как и обычные, подобны дополненной реальности, через которую можно увидеть больше, чем доступно в реальности.
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: open
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:67
+    quote: It seems to me that lucid dreams, like ordinary dreams, are like augmented reality. Through them, we can see more
+      than is available to us in reality.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim adds that the speaker "does not state a direct connection" between pictograms and lucid dreaming; the
+      text later puts pictograms "in this light" with dream reality, so this negative framing is not stated and is partly
+      contradicted. The core statement (dreams like augmented reality) stands in the quote but the claim as worded cannot
+      be passed.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-raduga-ufo-rem-claim
+  claim_en: Blokhin says that Mikhail Raduga claims all experiments on contact with UFOs (UAP) and other paranormal evidence
+    occur in lucid dreams, out-of-body experiences, sleep paralysis and false awakenings, citing a 2021 paper by Raduga, Shashkov
+    and Zhunusova.
+  claim_ru: Блохин говорит, что Михаил Радуга утверждает, что все опыты контакта с НЛО (UAP) и прочие свидетельства паранормального
+    происходят в осознанных снах, внетелесных переживаниях, сонном параличе и ложных пробуждениях; он ссылается на статью
+    2021 года Радуги, Шашкова и Жунусовой.
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: raduga-2021-ufo-rem
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:67
+    quote: Mikhail Raduga claims that all experiments with contact with UFOs (UAP) and other evidence of paranormal phenomena
+      occur in lucid dreams, out-of-body experiences, sleep paralysis, and false awakenings
+    relation: supports
+  - source: raduga-2021-ufo-rem
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:67
+    quote: Emulating alien and UFO encounters in REM sleep
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-reality-equals-dream-perception
+  claim_en: Blokhin says that if the perception of reality is equated with the perception of dreams, reality is equated with
+    dreams, and all paranormal phenomena should be considered only together with 'dream reality'; he adds religious and spiritual
+    experiences to the list.
+  claim_ru: Блохин говорит, что если приравнять восприятие реальности к восприятию снов, то реальность приравнивается ко снам,
+    и все паранормальные явления следует рассматривать только вместе со «сновиденческой реальностью»; он добавляет к списку
+    религиозные и духовные переживания.
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:67
+    quote: if we equate the perception of reality with the perception of dreams (the key is perception, not ephemeral objectivity),
+      then we equate reality with dreams, and all paranormal phenomena can and should only be considered in conjunction with
+      the 'dream reality'.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:67
+    quote: I would also add various religious and spiritual experiences here.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-pictograms-iceberg-unification
+  claim_en: Blokhin says pictograms in fields are the tip of the iceberg and an important milestone in human history, and
+    he does not exclude that they may be a step toward a 'great unification' of the fundamental types of human perception
+    rather than of the interactions in physics; their origin is not yet known.
+  claim_ru: Блохин говорит, что пиктограммы на полях лишь верхушка айсберга и важная веха истории человечества, и не исключает,
+    что они станут шагом к «великому объединению» фундаментальных видов человеческого восприятия, а не физических взаимодействий;
+    их происхождение пока неизвестно.
+  type: hypothesis
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:67
+    quote: Pictograms in the fields in this light are the tip of the iceberg and a very important milestone in human history.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:67
+    quote: I do not exclude that this will be one of the important steps towards the 'great unification'
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:67
+    quote: This phenomenon is something we have to come to terms with until we figure out its origin.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-book-dream-published
+  claim_en: Blokhin says his book 'Dream' (also 'Stalker of Dreams') was published at the end of 2014 in several editions
+    and has not been reprinted since, because the effort and resources went into the Dream Cube project.
+  claim_ru: Блохин говорит, что его книга «Сон» (также «Сталкер снов») вышла в конце 2014 года несколькими изданиями и с тех
+    пор не переиздавалась, так как силы и ресурсы ушли на проект Dream Cube.
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: blokhin-dream-book-2014
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:79
+    quote: The book "Dream" (also known as "Stalker of Dreams") was published at the end of 2014 and was released in several
+      editions. Since then, it has not been reprinted.
+    relation: supports
+  - source: blokhin-dream-book-2014
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:79
+    quote: This required too much effort and resources from me, which were directed towards the "Dream Cube" project that
+      I am still working on.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-book-reprint-plan
+  claim_en: Blokhin says that at the end of 2023 he plans to reprint the book under the brand 'deep', with a different title.
+  claim_ru: Блохин говорит, что в конце 2023 года планирует переиздать книгу под брендом «deep» с другим названием.
+  type: prediction
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:79
+    quote: However, at the end of 2023, I plan to reprint it under the brand "deep". However, it will have a different name.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-dream-answers-future
+  claim_en: 'Blokhin thinks the study of dreams will answer many questions: about life and death, the origin of man, the metaphysics
+    of the multiverse and the potential of man himself.'
+  claim_ru: 'Блохин считает, что изучение снов даст ответы на многие вопросы: о жизни и смерти, происхождении человека, метафизике
+    мультивселенной и потенциале самого человека.'
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:87
+    quote: 'I think that a dream will provide answers to many questions: about life and death, the origin of man, the metaphysics
+      of the multiverse, and, of course, the potential of man himself.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-afterimage-waking
+  claim_en: Blokhin says that after looking at a bright light and looking away, the light spot appears because retinal rods
+    and cones cannot instantly release the tension from the bright source and keep sending signals to the visual cortex; no
+    source is named.
+  claim_ru: Блохин говорит, что после взгляда на яркий свет светлое пятно возникает потому, что палочки и колбочки сетчатки
+    не могут мгновенно снять «напряжение» от яркого источника и продолжают посылать сигналы в зрительную кору; источник не
+    назван.
+  type: mechanism
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: blokhin-literature-implicit
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:87
+    quote: which is formed because the rods and cones in the retina of the eye cannot instantly release the 'tension' from
+      contact with a bright source of light and continue to send signals to the visual cortex of the brain.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-afterimage-dream
+  claim_en: Blokhin says that if one looks at a light source in a dream and wakes up, a 'light bunny' stays before the eyes
+    for seconds to a minute even though the eyelids were closed, and he asks where it comes from; he gives no data and no
+    answer.
+  claim_ru: Блохин говорит, что если во сне посмотреть на источник света и проснуться, то «зайчик» остаётся перед глазами
+    от секунд до минуты, хотя веки были закрыты, и спрашивает, откуда он берётся; данных и ответа он не даёт.
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:87
+    quote: 'Now repeat this same experiment in a dream: look at any light source and wake up. You will have a ''light bunny''
+      in front of your eyes for several seconds to a minute.'
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:87
+    quote: The question is - where did it come from?
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-augustine-letter-in-laberge
+  claim_en: Blokhin says that Stephen LaBerge, in his book 'Lucid Dreaming' (ch. 2), quotes a letter of Augustine written
+    in 415 AD, which tells of the doctor Gennadius of Carthage and his dream.
+  claim_ru: Блохин говорит, что Стивен ЛаБерж в книге «Lucid Dreaming» (гл. 2) цитирует письмо Августина, написанное в 415
+    году, в котором рассказано о враче Геннадии из Карфагена и его сне.
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: laberge-lucid-dreaming-book
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:87
+    quote: Stephen LaBerge, in his book 'Lucid Dreaming' [Ch. 2. 'History and Origins of Lucid Dreaming'], quotes a letter
+      from Blessed Augustine, written in 415 AD.
+    relation: supports
+  - source: augustine-letter-415
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:87
+    quote: a letter from Blessed Augustine, written in 415 AD
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-gennadius-eyes-argument
+  claim_en: Blokhin retells that in the dream the guide asked Gennadius with whose eyes he saw him while his body lay with
+    closed eyelids, and concluded that perception will continue after death when the eyes are blind.
+  claim_ru: Блохин пересказывает, что во сне проводник спросил Геннадия, чьими глазами тот его видит, пока тело лежит с закрытыми
+    веками, и заключил, что восприятие сохранится и после смерти, когда глаза ослепнут.
+  type: observation
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  voice: speaker
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: laberge-lucid-dreaming-book
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:87
+    quote: Then with whose eyes do you see me?
+    relation: supports
+  - source: laberge-lucid-dreaming-book
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:87
+    quote: even after death, when your eyes are completely blind, there will still be life in you
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-letter-shows-doors
+  claim_en: Blokhin says he believes the Augustine letter is evidence of the ancient question of studying lucid dreams and
+    shows what doors such study opens.
+  claim_ru: Блохин говорит, что считает письмо Августина свидетельством древности вопроса об изучении осознанных снов и показателем
+    того, какие двери это изучение открывает.
+  type: opinion
+  polarity: null
+  scope_en: Statement by the interviewee in a published interview; no data shown.
+  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  voice: speaker
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:87
+    quote: I believe that this letter is not only evidence of the ancient question of studying lucid dreams but also indicates
+      "what doors it opens".
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507
+  speaker: blokhin-interview-2023
+- id: f-blokhin-ar-cube-name-inconsistent
+  claim_en: 'The piece names the device differently: a heading calls it the ''Dream Cube'' and the answer text calls it the
+    ''Sleep Cube''; the later answer on the book again says ''Dream Cube''.'
+  claim_ru: 'В материале устройство названо по-разному: заголовок называет его «Dream Cube», а текст ответа «Sleep Cube»;
+    в ответе о книге снова «Dream Cube».'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Statement in the interviewer's question or in the article's own voice; no data shown.
+  scope_ru: Утверждение в вопросе интервьюера или от лица самой статьи; данных нет.
+  tier: raw
+  basis: own-text
+  voice: author
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:35
+    quote: The Dream Cube is a device that helps you fall asleep, sleep deeply, and experience lucid dreams.
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+    quote: we have developed a device called the 'Sleep Cube'
+    relation: supports
+  - source: self
+    locator: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:79
+    quote: the "Dream Cube" project
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0607x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0507

@@ -1,0 +1,111 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-its-as-if-you-become-a-superhuman-anna-budanova
+  path: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research
+  title_en: '"It''s as if you become a superhuman with super vision and a sense of the world." An unusual dream during scientific
+    research.'
+  title_ru: «Вы как будто становитесь супер-человеком со сверхзрением и чувствованием мира». Необычное сновидение во время
+    научного исследования.
+  genre: interview
+  topic: lucid-dreaming
+  author_en: 'Tatiana Burilova (author of the material); translation and editing: Mykhailo Kapustin'
+  series: null
+  thesis_en: Anna Budanova, a participant in an ASRP two-month lucid-dreaming research course, describes in her own words
+    how the practices made her dreams more vivid and led to a first lucid dream and a reevaluation of life priorities, and
+    retells one unusual dream framed in Castaneda's terms; it is a personal account with no data.
+  thesis_ru: Анна Буданова, участница двухмесячного исследования ASRP по осознанным снам, своими словами рассказывает, как
+    практики сделали её сны ярче и привели к первому осознанному сну и переоценке приоритетов, и пересказывает необычный сон
+    в терминах Кастанеды; это личный рассказ без данных.
+  rests_on:
+  - finding: f-anna-two-months-techniques
+    relation: supports
+  - finding: f-anna-practices-vividness
+    relation: supports
+  - finding: f-anna-dreams-more-vivid
+    relation: supports
+  - finding: f-anna-reality-check-transfer
+    relation: hypothesis_source
+  - finding: f-anna-first-ld
+    relation: supports
+  - finding: f-anna-priorities-reevaluated
+    relation: supports
+  - finding: f-anna-barrier-hard
+    relation: qualifies
+  - finding: f-anna-assemblage-needed
+    relation: hypothesis_source
+  - finding: f-anna-assemblage-shift-felt
+    relation: supports
+  - finding: f-anna-no-check-result
+    relation: qualifies
+  source_base_en: 'First-person interview answers by a course participant: personal experience throughout, one oral seminar,
+    a named course and methodology of ASRP, Castaneda''s terms (a book named by title), and a film comparison. No data, counts
+    or measurements appear; the algorithm is named only in the editor''s question. The dream narrative is a personal account
+    whose claim to describe a real place is not checked in the text.'
+  source_base_ru: 'Ответы от первого лица участницы курса: личный опыт везде, один устный семинар, названные курс и методика
+    ASRP, термины Кастанеды (книга названа), сравнение с фильмом. Данных, подсчётов и измерений нет; алгоритм назван лишь
+    в вопросе редактора. Рассказ о сне это личный опыт, утверждение о реальном месте в тексте не проверено.'
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: That article names this interview as the story of one participant of the algorithm; this piece names the methodology
+      only in the question.
+    note_ru: Та статья называет это интервью историей одной из участниц алгоритма; здесь методика названа лишь в вопросе.
+    evidence: thematic
+  - document: documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel
+    relation: related
+    note_en: Another ASRP.media interview where Anna Budanova speaks; it also discusses Castaneda.
+    note_ru: Другое интервью ASRP.media, где говорит Анна Буданова; там тоже обсуждается Кастанеда.
+    evidence: thematic
+  - document: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas
+    relation: related
+    note_en: Also presents dream-derived images as NFTs on the same marketplace.
+    note_ru: Тоже представляет образы из снов как NFT на той же площадке.
+    evidence: thematic
+  - document: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke
+    relation: related
+    note_en: Written by the same named author, Anna Budanova, and links lucid dreaming to NFTs; no textual link.
+    note_ru: Написана тем же названным автором, Анной Будановой, и связывает осознанные сны с NFT; текстовой связи нет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: qualifies
+    strength: direct
+    finding: f-anna-editor-algorithm-framing
+    note_en: The editor names the Banchenko Algorithm; the participant reports vivid dreams and one first lucid dream but
+      says crossing into awareness was hard. The hub claim reports 18 volunteers, 11 dropouts, 7 completers, success by self-report.
+    note_ru: 'Редактор называет Алгоритм Банченко; участница сообщает о ярких снах и одном первом осознанном сне, но говорит,
+      что осознанность давалась трудно. Утверждение хаба: 18 добровольцев, 11 выбыли, 7 завершили, успех по самоотчёту.'
+  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    relation: same_topic
+    strength: thematic
+    finding: f-anna-first-ld
+    note_en: Lucidity here rests on the participant's own report of realising she dreams, without recording.
+    note_ru: Осознанность здесь опирается на рассказ участницы о том, что она поняла, что спит, без записи.
+  links_other_hubs:
+  - target: 'course: Art of Lucid Dreaming'
+    relation: mentions
+    note_en: The scientific research was run within this course.
+    note_ru: Научное исследование проводилось в рамках этого курса.
+  - target: 'product: NFT of the dream place (Rarible)'
+    relation: mentions
+    note_en: An artist's depiction of the dream place offered as an NFT.
+    note_ru: Изображение места из сна работы художника, предложенное как NFT.
+  open_questions_en:
+  - Was the place of the dream ever checked against a real location, and with what result?
+  - Is the participant's first-person account in the interview the author's wording or a translation of Anna Budanova's words,
+    given the credit to a different author?
+  - The question mentions the Banchenko Algorithm, but the answers speak of 'a series of techniques'; which methodology was
+    used is not stated.
+  open_questions_ru:
+  - Проверялось ли место из сна по реальной местности и с каким результатом?
+  - Слова от первого лица в интервью это формулировки автора или перевод слов Анны Будановой, учитывая указание другого автора?
+  - В вопросе назван Алгоритм Банченко, а в ответах говорится о «серии техник»; какая методика применялась, не сказано.
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'

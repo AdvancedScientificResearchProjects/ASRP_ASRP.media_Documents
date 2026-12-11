@@ -1,0 +1,72 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0605x
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao
+  sha256: null
+- path: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo
+  sha256: null
+- path: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research
+  sha256: null
+outputs:
+- path: knowledge/findings/innovating-at-blockjam-2025-an-interview-with-chang-cao.yaml
+  sha256: null
+- path: knowledge/findings/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo.yaml
+  sha256: null
+- path: knowledge/findings/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research.yaml
+  sha256: null
+counts:
+  findings_checked: 86
+  passed: 83
+  failed: 3
+  promoted_core: 21
+  sources_added: 0
+  links_removed: 1
+documents:
+- path: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao
+  findings_checked: 20
+  passed: 19
+  failed: 1
+  failed_ids:
+  - f-chang-wording-inconsistent
+  promoted_core: 5
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Interview: all substantive statements are the guest speaking (own-text, voice speaker); host lines are editor
+    voice. 19 of 20 passed; the inconsistency finding was failed for an inferred second figure. Link "contradicts" to the
+    Siamon interview downgraded to related (the evidence line does not name that document, the claim is hedged). Core promoted
+    for the five supporting statements the thesis names; the Edge Cloud non-answer stays in rests_on as raw qualifier. No
+    sources added.'
+- path: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo
+  findings_checked: 14
+  passed: 12
+  failed: 2
+  failed_ids:
+  - f-siamon-first-hackathon
+  - f-siamon-host-closing
+  promoted_core: 6
+  sources_added: 0
+  links_removed: 0
+  notes_en: 'Interview: statements are the guest speaking (own-text, voice speaker). Two findings failed (merged claims, one
+    garbled). Link "contradicts" to the Chang Cao interview downgraded to related. Core: five-days, incubator-after, incubator-prize,
+    project-to-startup, edge-cloud-goal, double-participants; falsifiability fields filled for the three predictions. No sources
+    added.'
+- path: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research
+  findings_checked: 52
+  passed: 52
+  failed: 0
+  failed_ids: []
+  promoted_core: 10
+  sources_added: 0
+  links_removed: 1
+  notes_en: 'Personal-account interview; 52 findings, all pass semantically. Fixes: editor-voice finding f-anna-editor-algorithm-framing
+    rests on the recorded Banchenko Algorithm source, so it became study-text with that source id; speaker field removed from
+    an editor finding; voice of one speaker finding corrected. Research link to the dream-sync pilot removed (the article
+    does not concern group synchronisation). Internal links checked: all targets exist and the stated relations hold. Core:
+    10, all in rests_on; falsifiability filled for the two causal findings and the Castaneda teaching. No sources added.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

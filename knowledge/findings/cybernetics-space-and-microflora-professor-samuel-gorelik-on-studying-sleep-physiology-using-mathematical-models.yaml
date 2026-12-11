@@ -1,0 +1,3432 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-gor-editor-since-1960s
+  claim_en: The interviewer says that the speaker told earlier that he has studied sleep and dreams since the 1960s.
+  claim_ru: Интервьюер говорит, что собеседник ранее сказал, что изучает сон и сны с 1960-х годов.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:5
+    quote: You said that you have been studying sleep and dreams since the 1960s.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-gor-editor-dorokhov-interview
+  claim_en: The interviewer says that Professor Vladimir Dorokhov recently discussed the phenomenon of shared dreaming in
+    an interview with the same publication.
+  claim_ru: Интервьюер говорит, что профессор Владимир Дорохов недавно рассказал о феномене совместных снов в интервью тому
+    же изданию.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: gorelik-ref-dorokhov-interview
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:17
+    quote: Professor Vladimir Dorokhov discussed the fascinating phenomenon of shared dreaming.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-gor-editor-astrology-premise
+  claim_en: The interviewer says that the speaker earlier suggested that astrology, as a pseudoscience, may be transformed
+    by modern science into an academic discipline.
+  claim_ru: Интервьюер говорит, что собеседник ранее предположил, что астрология, как псевдонаука, может быть преобразована
+    современной наукой в академическую дисциплину.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: gorelik-prior-remarks-astrology
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:36
+    quote: You mentioned that astrology, as a pseudoscience, may potentially undergo a completely new transformation through
+      a modern scientific lens.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote attributes to the speaker only a "new transformation through a modern scientific lens"; that astrology
+      may become an academic discipline is the interviewer's own next sentence ("It is possible that it could evolve into..."),
+      not something the speaker is quoted as saying, so the attribution in the claim is inferred.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-gor-editor-perelman-practical
+  claim_en: The interviewer says that the speaker earlier said that the Poincare conjecture, proved by Grigori Perelman, has
+    practical significance for many processes.
+  claim_ru: Интервьюер говорит, что собеседник ранее сказал, что гипотеза Пуанкаре, доказанная Григорием Перельманом, имеет
+    практическое значение для многих процессов.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: editor
+  evidence:
+  - source: gorelik-perelman-poincare-proof
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:61
+    quote: You mentioned that the Poincaré conjecture, proven by the St. Petersburg mathematician Grigori Perelman, has practical
+      significance for many processes in this world.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-gor-editor-600-publications
+  claim_en: The interviewer says that the speaker has more than 600 scientific publications and has achieved significant success
+    in fighting aging; neither is documented in the piece.
+  claim_ru: Интервьюер говорит, что у собеседника более 600 научных публикаций и значительные успехи в борьбе со старением;
+    ни то ни другое в материале не подтверждено.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:78
+    quote: judging by your extensive scientific publications, of which there are more than 600, you have achieved significant
+      success in this field.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+- id: f-gor-not-studying-since-1960s
+  claim_en: 'Asked about progress since the 1960s, the speaker says that it is not accurate that he has studied dreams since
+    the 1960s: like everyone, he has experienced dreams since early life.'
+  claim_ru: 'На вопрос о прогрессе с 1960-х собеседник говорит, что неверно, будто он изучает сны с 1960-х: как и все, он
+    переживает сны с первых дней жизни.'
+  type: personal-account
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:9
+    quote: The statement that I have been studying dreams since the 1960s is not accurate.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: the part "like everyone, he has experienced dreams since early life" is the
+      next sentence. This is a separate statement in another sentence that the quote does not contain, so the quote alone
+      does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-science-6th-century-bc
+  claim_en: The speaker says, citing historians, that science emerged as a phenomenon that influenced ordinary life around
+    the 6th century BC when rational thinking replaced mythological thinking.
+  claim_ru: Собеседник говорит со ссылкой на историков, что наука как явление, влиявшее на обычную жизнь, возникла около VI
+    века до н. э., когда рациональное мышление сменило мифологическое.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:9
+    quote: According to historians, science emerged as a phenomenon that influenced ordinary life around the 6th century BC
+      when rationalistic thinking replaced mythological thinking.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-early-sleep-study-passive
+  claim_en: The speaker says that the early study of sleep and dreams was passive because there was no conscious understanding
+    of how thinking and perception work.
+  claim_ru: Собеседник говорит, что раннее изучение сна и снов было пассивным, потому что не было осознанного понимания работы
+    мышления и восприятия.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:9
+    quote: The study of sleep and dreams began back then, but it was passive in nature because there was no conscious understanding
+      of how human thinking works and how perception of the external environment occurs.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-somnology-claims-science
+  claim_en: The speaker says that somnology began to claim the status of a science in about the first quarter of the 20th
+    century and has developed especially actively in the last three decades as a branch of medicine.
+  claim_ru: Собеседник говорит, что сомнология стала претендовать на статус науки примерно в первой четверти XX века и особенно
+    активно развивается последние три десятилетия как отрасль медицины.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:10
+    quote: Somnology began to claim to be called a science, approximately in the first quarter of the 20th century, but has
+      been particularly actively developing in the last three decades as one of the branches of medicine.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-sceptical-traditional-medicine
+  claim_en: The speaker says he is very sceptical of many achievements of traditional medicine on deviations from average
+    indicators, which he calls purely speculative and descriptive.
+  claim_ru: Собеседник говорит, что очень скептически относится ко многим достижениям традиционной медицины в изучении отклонений
+    от средних показателей, которые он называет чисто умозрительными и описательными.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: I am very skeptical of many achievements of traditional medicine regarding the study of deviations from average
+      indicators, which in classical medicine are purely speculative and descriptive.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-sleep-study-linked-to-cybernetics
+  claim_en: The speaker asserts that the study of sleep is inseparably linked to the scientific work that began after cybernetics
+    emerged.
+  claim_ru: Собеседник утверждает, что изучение сна неразрывно связано с научными работами, начавшимися после появления кибернетики.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: Therefore, I can assert that the study of sleep is inseparably linked to the scientific works that began after
+      the emergence of cybernetics.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not assert this link. The opinion would be undercut by an account
+    of sleep science whose main advances do not draw on cybernetic or control-theory ideas.
+  falsifiable_by_ru: Запись неверна, если собеседник не утверждал этой связи. Мнение подорвал бы обзор науки о сне, где главные
+    достижения не опираются на идеи кибернетики и теории управления.
+  alternatives_en:
+  - Sleep research has also advanced through neurophysiology and clinical medicine without cybernetics.
+  alternatives_ru:
+  - Исследования сна продвигались и через нейрофизиологию и клиническую медицину без кибернетики.
+  assumptions_en:
+  - '"Therefore" follows from his stated scepticism about descriptive medicine.'
+  assumptions_ru:
+  - «Поэтому» следует из его скепсиса к описательной медицине.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-wiener-definition-cybernetics
+  claim_en: The speaker says that Norbert Wiener defined cybernetics, the science of managing complex dynamic systems, as
+    control and communication in the animal and the machine, and dates this to the 1950s.
+  claim_ru: Собеседник говорит, что Норберт Винер определил кибернетику, науку об управлении сложными динамическими системами,
+    как управление и связь в животном и машине, и датирует это 1950-ми годами.
+  type: definition
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: gorelik-wiener-cybernetics
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: Control and communication in the animal world and machines. This is how its founder Norbert Wiener defined this
+      science in the 1950s.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-thaw-cybernetics-pseudoscience
+  claim_en: The speaker says that in the 1960s, during the Khrushchev Thaw, cybernetics and genetics became available and
+    stopped being called "pseudo-sciences".
+  claim_ru: Собеседник говорит, что в 1960-е, во время хрущёвской оттепели, кибернетика и генетика стали доступны и перестали
+    называться «лженауками».
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: In the 1960s, when during the Khrushchev Thaw, such "pseudo-sciences" as "cybernetics and genetics" became available
+      and stopped being called "prostitutes of imperialism".
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-teacher-tsukkerman-book
+  claim_en: The speaker says that his first and main teacher was Ilya Tsukkerman, who wrote "Information and Vision" in the
+    1960s with Professor Vadim Glezer, and that he then studied phenomena from a cybernetic perspective.
+  claim_ru: Собеседник говорит, что его первым и главным учителем был Илья Цуккерман, написавший в 1960-е «Информацию и зрение»
+    с профессором Вадимом Глезером, и после этого он стал изучать явления с кибернетической точки зрения.
+  type: personal-account
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: gorelik-tsukkerman-glezer-book
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: And later, when I met my first and main teacher in my life, Ilya Tsukkerman, who wrote the book "Information and
+      Vision" in the 1960s, together with the outstanding physiologist Professor Vadim Glezer.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: that he then began to study phenomena from a cybernetic perspective. This is
+      a separate statement in another sentence that the quote does not contain, so the quote alone does not state the whole
+      claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-math-fundamental-language
+  claim_en: The speaker says that mathematics is the fundamental language for describing phenomena.
+  claim_ru: Собеседник говорит, что математика это фундаментальный язык описания явлений.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: In my opinion, mathematics is the fundamental language for describing phenomena.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not state this opinion. The opinion is normative and cannot be
+    refuted by one observation.
+  falsifiable_by_ru: Запись неверна, если собеседник не высказывал этого мнения. Мнение нормативное и не опровергается одним
+    наблюдением.
+  alternatives_en:
+  - Qualitative description and experiment can also found a science without a mathematical language.
+  alternatives_ru:
+  - Качественное описание и эксперимент тоже могут основать науку без математического языка.
+  assumptions_en:
+  - '"Phenomena" means natural phenomena in general.'
+  assumptions_ru:
+  - «Явления» означает явления природы вообще.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-math-laws-for-prediction
+  claim_en: The speaker says that the laws of physics and biology, written as mathematical statements, are needed to predict
+    future events and to adjust behaviour and the parameters of the system.
+  claim_ru: Собеседник говорит, что законы физики и биологии, записанные как математические утверждения, нужны для предсказания
+    будущих событий и своевременной корректировки поведения и параметров системы.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: The laws of physics and biology, formulated as mathematical statements, are necessary for predicting future events
+      based on facts and timely adjusting our behavior and the parameters of the system in which we exist.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-any-science-begins-with-math
+  claim_en: The speaker says he is confident that any science begins with a mathematical language for its description and,
+    before that, consists of unorganised facts and hypotheses in free form.
+  claim_ru: 'Собеседник говорит, что уверен: любая наука начинается с математического языка описания, а до этого состоит из
+    неупорядоченных фактов и гипотез в свободной форме.'
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: I am confident that any science begins with the mathematical language for its description.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: "before that, consists of unorganised facts and hypotheses in free form" is
+      the following sentence. This is a separate statement in another sentence that the quote does not contain, so the quote
+      alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-own-article-evolution-of-sciences
+  claim_en: The speaker says he described the evolution of sciences from this mathematical perspective in detail in one of
+    his articles; the article is not named.
+  claim_ru: Собеседник говорит, что подробно описал эволюцию наук с этой математической точки зрения в одной из своих статей;
+    статья не названа.
+  type: personal-account
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: gorelik-own-evolution-of-sciences-article
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: In one of my articles, I have described in detail the process of the evolution of sciences from this perspective.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-no-one-approached-scientifically
+  claim_en: The speaker says he clearly understands that no one has ever approached the study of sleep and dreams from a scientific
+    point of view, only descriptions of observed facts.
+  claim_ru: 'Собеседник говорит, что ясно понимает: никто никогда не подходил к изучению сна и снов с научной точки зрения,
+    были лишь описания наблюдаемых фактов.'
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: Therefore, I understand clearly that no one has ever approached the study of sleep and dreams from a scientific
+      point of view. Only descriptions of observed facts.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not say this. The statement would be refuted by hypothesis-testing
+    studies of sleep and dreams older than the speaker's own, which he overlooks.
+  falsifiable_by_ru: Запись неверна, если собеседник этого не говорил. Утверждение опровергли бы проверяющие гипотезы исследования
+    сна и сновидений, предшествующие работам самого собеседника и им игнорируемые.
+  alternatives_en:
+  - Sleep science has used experiment and measurement, which many would count as scientific.
+  alternatives_ru:
+  - Наука о сне использует эксперимент и измерение, что многие сочли бы научным подходом.
+  assumptions_en:
+  - '"Scientific" means expressed in a mathematical language, as he defines it.'
+  assumptions_ru:
+  - «Научный» означает выраженный на математическом языке, как он это определяет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-inconsistency-science-studied-dreams
+  claim_en: The speaker says that science has studied dreams since its inception, and also that no one has ever approached
+    the study of sleep and dreams from a scientific point of view; the text does not reconcile the two (the first may mean
+    the "passive" study).
+  claim_ru: Собеседник говорит и что наука изучала сны с самого возникновения, и что никто никогда не подходил к изучению
+    сна и снов с научной точки зрения; текст эти два утверждения не согласует (первое может означать «пассивное» изучение).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:9
+    quote: Science also started studying dreams from its inception.
+    relation: supports
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
+    quote: no one has ever approached the study of sleep and dreams from a scientific point of view
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-dorokhov-renowned-psychophysiology
+  claim_en: The speaker says that Professor Vladimir Dorokhov is a renowned scientist in the psychophysiology of sleep and
+    that he knows the work of his team.
+  claim_ru: Собеседник говорит, что профессор Владимир Дорохов известный учёный в области психофизиологии сна и что ему знакома
+    работа его команды.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:21
+    quote: Professor Vladimir Dorokhov is a renowned scientist, specializing in the field of psychophysiology of sleep.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: "he knows the work of his team" is the following sentence. This is a separate
+      statement in another sentence that the quote does not contain, so the quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-dorokhov-railway-fatigue
+  claim_en: The speaker says that Dorokhov's recent research on fatigue factors among railway drivers is particularly interesting.
+  claim_ru: Собеседник говорит, что недавнее исследование Дорохова о факторах усталости у железнодорожных машинистов особенно
+    интересно.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: gorelik-dorokhov-railway-fatigue
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:22
+    quote: His recent research on studying fatigue factors among railway transport drivers is particularly interesting.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-own-driver-studies
+  claim_en: The speaker says he works on a similar topic and has recently published several studies on drivers of motor vehicles;
+    none is named.
+  claim_ru: Собеседник говорит, что занимается похожей темой и недавно опубликовал несколько исследований о водителях автотранспорта;
+    ни одно не названо.
+  type: personal-account
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: gorelik-own-driver-studies
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:22
+    quote: I am also engaged in a similar topic and have recently published several studies on these issues, examining drivers
+      of motor vehicles.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-shared-dreams-not-understood
+  claim_en: Asked about the nature of shared dreaming, the speaker does not endorse the phenomenon and says he does not quite
+    understand how shared dreams can be exactly as described in Dorokhov's interviews and other sources.
+  claim_ru: На вопрос о природе совместных снов собеседник феномен не поддерживает и говорит, что не совсем понимает, как
+    совместные сны могут быть именно такими, как описано в интервью Дорохова и других источниках.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: gorelik-ref-dorokhov-interview
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23
+    quote: I don't quite understand how shared dreams can be exactly as described in V. B. Dorokhov's interviews and other
+      sources.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not say he does not understand how shared dreams can be as described.
+    The stance would be revised if a tested hypothesis and replicated experiments on shared dreams were shown.
+  falsifiable_by_ru: Запись неверна, если собеседник не говорил, что не понимает, как совместные сны могут быть такими, как
+    описано. Позицию пересмотрели бы при наличии проверенной гипотезы и воспроизведённых экспериментов о совместных снах.
+  alternatives_en:
+  - He may not have read the primary reports and rely on the interviews only.
+  alternatives_ru:
+  - Он мог не читать первичные отчёты и опираться лишь на интервью.
+  assumptions_en:
+  - The reference is to the earlier ASRP.media interview with Dorokhov.
+  assumptions_ru:
+  - Имеется в виду прежнее интервью ASRP.media с Дороховым.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-academic-vote-not-proof
+  claim_en: The speaker says that a vote at an Academic Council is not yet proof of the shared-dreaming phenomenon, let alone
+    an explanation, and that the dissertation is only a step in an interesting direction.
+  claim_ru: Собеседник говорит, что голосование Учёного совета ещё не доказательство феномена совместных снов, тем более не
+    объяснение, а диссертация лишь шаг в интересном направлении.
+  type: opinion
+  polarity: negative
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: gorelik-dorokhov-dissertation-vote
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23
+    quote: A vote at the Academic Council, even of a highly respected university, is not yet proof of the phenomenon, let
+      alone its explanation.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: "the dissertation is only a step in an interesting direction" is the following
+      sentence. This is a separate statement in another sentence that the quote does not contain, so the quote alone does
+      not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-conclusions-premature
+  claim_en: The speaker says that, even taking the reported conversation of two sleeping people as a basis, it is very premature
+    to draw any conclusions.
+  claim_ru: Собеседник говорит, что даже если взять за основу описанный разговор двух «спящих», делать какие-либо выводы пока
+    очень рано.
+  type: opinion
+  polarity: negative
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:24
+    quote: then it is still very premature to talk about any conclusions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-stance-test-hypothesis-first
+  claim_en: The speaker says that until a hypothesis is objectively formulated and its consequences tested and confirmed by
+    direct or indirect experiment, the topic should be approached with great caution.
+  claim_ru: Собеседник говорит, что пока гипотеза не сформулирована объективно, а её следствия не проверены и не подтверждены
+    прямыми или косвенными экспериментами, к теме нужно относиться с большой осторожностью.
+  type: epistemic-stance
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:24
+    quote: until a hypothesis is objectively formulated, and the consequences derived from it are tested and confirmed by
+      direct or indirect experiments, one should approach this topic with great caution to avoid making mistakes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not set this condition. The stance itself would be dropped if
+    untested claims were accepted as knowledge in his own field.
+  falsifiable_by_ru: Запись неверна, если собеседник не ставил этого условия. Саму позицию отвергли бы, если бы в его собственной
+    области непроверенные утверждения принимались как знание.
+  alternatives_en:
+  - Exploratory work may legitimately proceed on loosely formulated hypotheses.
+  alternatives_ru:
+  - Поисковая работа может законно идти и на нестрого сформулированных гипотезах.
+  assumptions_en:
+  - The stance covers shared-dream claims, as the paragraph states.
+  assumptions_ru:
+  - Позиция относится к утверждениям о совместных снах, как сказано в абзаце.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-external-rhythms-influence-sleep
+  claim_en: The speaker says that the effect of external rhythmic influences on sleep phases, their duration and intensity
+    is a scientific conclusion derived from proven statements and facts, not a raw hypothesis; no source is named.
+  claim_ru: Собеседник говорит, что влияние внешних ритмических воздействий на фазы сна, их длительность и интенсивность это
+    научный вывод из доказанных положений и фактов, а не сырая гипотеза; источник не назван.
+  type: causal
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:25
+    quote: However, the impact of external rhythmic influences on sleep phases, their duration, and intensity is not just
+      a raw hypothesis, but a scientific conclusion derived from already proven scientific statements and confirmed facts.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the speaker did not say this. The claim itself would be refuted by controlled
+    studies showing no change in sleep phases, duration or intensity under external rhythmic stimulation.
+  falsifiable_by_ru: Запись была бы неверна, если бы собеседник этого не говорил. Само утверждение опровергли бы контролируемые
+    исследования, не показывающие изменений фаз, длительности и интенсивности сна при внешней ритмической стимуляции.
+  alternatives_en:
+  - Observed effects may come from arousal, noise or expectation rather than rhythm itself.
+  alternatives_ru:
+  - Наблюдаемые эффекты могут быть следствием возбуждения, шума или ожиданий, а не самого ритма.
+  assumptions_en:
+  - '"Proven scientific statements" exist that the speaker does not cite.'
+  assumptions_ru:
+  - «Доказанные научные утверждения», на которые он опирается, существуют, хотя он их не называет.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-em-resonance-cellular
+  claim_en: The speaker says that electromagnetic waves influence sleep through resonant effects on the microstructure at
+    the cellular level and in the visual and other major sensory systems.
+  claim_ru: Собеседник говорит, что электромагнитные волны влияют на сон через резонансные эффекты на микроструктуру на клеточном
+    уровне и в зрительной и других основных сенсорных системах.
+  type: mechanism
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:25
+    quote: The influence occurs through resonant effects on the microstructure at the cellular level, at the level of the
+      visual and other major sensory systems of the body.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-circadian-cosmic-factors
+  claim_en: The speaker says that the circadian sleep rhythm results from the constant influence of circadian rhythms on the
+    body, caused by cosmic factors.
+  claim_ru: Собеседник говорит, что циркадный ритм сна результат постоянного воздействия циркадных ритмов на организм, вызванных
+    космическими факторами.
+  type: causal
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:27
+    quote: The circadian sleep rhythm is a result of the constant influence of circadian rhythms on the body, caused by cosmic
+      factors.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-resonance-effects-not-understood
+  claim_en: The speaker says that when external influences match the body's own resonant frequencies in frequency and phase,
+    psychological consequences can arise that are not yet fully understood.
+  claim_ru: Собеседник говорит, что когда внешние воздействия совпадают с собственными резонансными частотами организма по
+    частоте и фазе, могут возникать психологические последствия, которые ещё не вполне поняты.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:29
+    quote: In this case, psychological consequences can arise, which are not yet fully understood.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-bermuda-alpha-hypothesis
+  claim_en: The speaker states, as his own long-standing unconfirmed hypothesis, that in the "Bermuda Triangle" sound vibrations
+    occur at alpha-range frequencies (12-14 Hz) and their multiples.
+  claim_ru: Собеседник излагает как собственную давнюю неподтверждённую гипотезу, что в «Бермудском треугольнике» возникают
+    звуковые колебания с частотами альфа-диапазона (12-14 Гц) и кратными им.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:30
+    quote: For example, according to my (unconfirmed) long-standing hypothesis, in the 'Bermuda Triangle', sound vibrations
+      occur with frequencies in the alpha range (12-14 Hz) and their multiples.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the speaker did not state this as his unconfirmed hypothesis. The hypothesis
+    would be refuted by acoustic measurements in the region showing no vibrations at 12-14 Hz and multiples above background.
+  falsifiable_by_ru: Запись была бы неверна, если бы собеседник не высказал это как свою неподтверждённую гипотезу. Гипотезу
+    опровергли бы акустические измерения в районе, не показывающие колебаний 12-14 Гц и кратных выше фона.
+  alternatives_en:
+  - Incidents in the region are explained by weather, navigation errors and heavy traffic, with no acoustic cause.
+  alternatives_ru:
+  - Происшествия в районе объясняются погодой, навигационными ошибками и интенсивным движением, без акустической причины.
+  assumptions_en:
+  - Infrasound and low-frequency sound are present in the region.
+  assumptions_ru:
+  - В районе присутствуют инфразвук и низкочастотные звуки.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-bermuda-whole-body-panic
+  claim_en: The speaker says that these frequencies are dangerous because they are proportional to the sizes of our organs,
+    act as whole-body vibrations at resonance and cause panic because they cannot be quickly recognised.
+  claim_ru: Собеседник говорит, что эти частоты опасны, потому что соразмерны размерам наших органов, действуют как вибрации
+    всего тела при резонансе и вызывают панику, так как их нельзя быстро распознать.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:30
+    quote: This occurs through 'whole-body vibrations', which, when resonant effects occur, are perceived by the body and
+      cause panic, as they cannot be quickly recognized.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: that the frequencies are dangerous because they are proportional to the sizes
+      of our organs is the preceding sentence. This is a separate statement in another sentence that the quote does not contain,
+      so the quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-bell-ringing-observation
+  claim_en: The speaker says he observed a similar process when bell ringing, which also involves low frequencies, affects
+    people.
+  claim_ru: Собеседник говорит, что наблюдал похожий процесс, когда колокольный звон, тоже содержащий низкие частоты, действует
+    на людей.
+  type: personal-account
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:30
+    quote: I observed a similar process when bell ringing (which also involves low frequencies) similarly affects humans
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-stance-repeat-tests-before-confidence
+  claim_en: The speaker says that such facts must be tested repeatedly and under different conditions, and only after that
+    can one speak confidently.
+  claim_ru: Собеседник говорит, что такие факты нужно проверять многократно и в разных условиях, и только после этого можно
+    говорить уверенно.
+  type: epistemic-stance
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:30
+    quote: So, if such facts can be explained within the framework of existing scientific theories, they should be repeatedly
+      and under different conditions tested. Only after that, can we speak confidently.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record is wrong if the speaker did not set this condition. The stance would be dropped if single
+    observations were enough for confident claims in his field.
+  falsifiable_by_ru: Запись неверна, если собеседник не ставил этого условия. Позицию отвергли бы, если бы для уверенных утверждений
+    в его области хватало единичных наблюдений.
+  alternatives_en:
+  - One carefully controlled experiment may suffice in some cases.
+  alternatives_ru:
+  - В отдельных случаях может хватить одного хорошо контролируемого эксперимента.
+  assumptions_en:
+  - '"Such facts" are the Bermuda Triangle and bell-ringing observations just described.'
+  assumptions_ru:
+  - «Такие факты» это наблюдения про Бермудский треугольник и колокольный звон, описанные выше.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-astro-rhythms-forecasting
+  claim_en: The speaker says he is even more confident that studying life cycles through their correlation with astronomical
+    rhythms can boost new forecasting methods that are much better substantiated than astrology.
+  claim_ru: 'Собеседник говорит, что стал ещё увереннее: изучение жизненных циклов по их корреляции с астрономическими ритмами
+    может дать толчок новым методам прогнозирования, гораздо более обоснованным, чем астрология.'
+  type: hypothesis
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-prior-remarks-astrology
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:40
+    quote: I have become even more confident that modern study of life cycles based on their correlation with astronomical
+      rhythms can provide a boost to new forecasting methods that are much more substantiated than astrology.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-astrology-not-worth-reviving
+  claim_en: Asked about astrology becoming an academic discipline, the speaker does not endorse it and says astrology is a
+    scholastic question that should stay in historical memory and is not worth reviving artificially.
+  claim_ru: На вопрос о превращении астрологии в академическую дисциплину собеседник это не поддерживает и говорит, что астрология
+    схоластический вопрос, который должен остаться в исторической памяти, и искусственно её возрождать не стоит.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:55
+    quote: Regarding astrology and its prospects, it is a scholastic question. May it be preserved in historical memories.
+      But artificially reviving it is not worth it.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-biorhythm-range
+  claim_en: The speaker says that biorhythms range from high-frequency rhythms in the thousands of hertz to yearly rhythms,
+    the most commonly observed being daily (circadian).
+  claim_ru: Собеседник говорит, что биоритмы простираются от высокочастотных в тысячи герц до годовых, а чаще всего наблюдаются
+    суточные (циркадные).
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:41
+    quote: There are different types of biorhythms, ranging from high-frequency rhythms in the thousands of Hertz to yearly
+      rhythms.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: "the most commonly observed being daily (circadian)" is the following sentence.
+      This is a separate statement in another sentence that the quote does not contain, so the quote alone does not state
+      the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-mairan-1729-mimosa
+  claim_en: The speaker says that circadian rhythms were studied by the French astronomer Jean-Jacques d'Ortous de Mairan
+    in 1729, who noticed the daily movement of mimosa leaves.
+  claim_ru: Собеседник говорит, что циркадные ритмы изучал французский астроном Жан-Жак д'Ортус де Меран в 1729 году, заметивший
+    суточное движение листьев мимозы.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: gorelik-de-mairan-1729
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:41
+    quote: They were studied by the French astronomer Jean-Jacques d'Ortous de Mairan in 1729 when he noticed the daily movement
+      of mimosa leaves.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-mairan-plant-mechanism
+  claim_en: The speaker says that de Mairan hypothesised that plants have their own mechanism similar to the human sleep-wake
+    cycle.
+  claim_ru: Собеседник говорит, что де Меран предположил, что у растений есть собственный механизм, подобный человеческому
+    циклу сна и бодрствования.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  voice: speaker
+  evidence:
+  - source: gorelik-de-mairan-1729
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:41
+    quote: He hypothesized that plants have their own mechanism similar to the sleep-wake cycle of humans.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-light-main-signal
+  claim_en: The speaker lists as scientific facts that light is the most effective signal supporting circadian rhythms and
+    that special retinal cells react to light and send signals directly to the behaviour control system.
+  claim_ru: Собеседник перечисляет как научные факты, что свет наиболее эффективный сигнал, поддерживающий циркадные ритмы,
+    и что особые клетки сетчатки реагируют на свет и посылают сигналы прямо в систему управления поведением.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:43
+    quote: Light is the most effective signal that supports circadian rhythms.
+    relation: supports
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:43
+    quote: Special cells of the human eye's retina, reacting to light, send signals directly to the human behavior control
+      system.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-cycles-remembered-no-light
+  claim_en: The speaker says that daily cycles in the human body are remembered even without natural light.
+  claim_ru: Собеседник говорит, что суточные циклы в организме человека запоминаются даже без естественного света.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:45
+    quote: Even in the absence of natural light, the daily cycles in the human body are remembered.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-genetic-memory-hypothesis
+  claim_en: The speaker suggests that this is likely due to evolution that fixed these rhythm frequencies in long-term memory,
+    possibly even genetic memory.
+  claim_ru: Собеседник предполагает, что это, вероятно, связано с эволюцией, закрепившей частоты этих ритмов в долговременной
+    памяти, возможно даже в генетической.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:45
+    quote: This is likely associated with evolutionary processes during which the frequencies corresponding to these rhythms
+      were consolidated in long-term memory (possibly even in genetic memory).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-sync-adapts-metabolism
+  claim_en: The speaker says that living in sync with these rhythms adapts all vital processes to them, from sleep to metabolism
+    and hormonal activity.
+  claim_ru: Собеседник говорит, что жизнь в согласии с этими ритмами подстраивает под них все жизненные процессы, от сна до
+    обмена веществ и гормональной активности.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:46
+    quote: 'If we live in sync with these rhythms, then all vital processes adapt to them: from sleep to metabolism and hormonal
+      activity of other regulatory systems in the human body.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-isolation-24h-cycle
+  claim_en: The speaker says that experiments isolating people from natural light and clocks showed a roughly 24-hour cycle
+    that the body keeps without external light signals; the experiments are not named.
+  claim_ru: Собеседник говорит, что эксперименты с изоляцией людей от естественного света и часов показали примерно 24-часовой
+    цикл, который организм сохраняет без внешних световых сигналов; эксперименты не названы.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:47
+    quote: Experiments in which people were isolated from natural light and clocks showed that they developed a roughly 24-hour
+      cycle, which the body maintains even in the absence of external synchronization through light signals.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-duration-answer-not-found
+  claim_en: The speaker says he did not find in the literature how long the cycle lasts without external influences.
+  claim_ru: Собеседник говорит, что не нашёл в литературе ответа, как долго держится цикл без внешних воздействий.
+  type: observation
+  polarity: negative
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:48
+    quote: I didn't find the answer in the literature.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-other-senses-support-rhythms
+  claim_en: 'The speaker says that daily and hourly rhythms are supported by senses other than vision: temperature, street
+    noise and tides also affect them.'
+  claim_ru: 'Собеседник говорит, что суточные и часовые ритмы поддерживаются и другими сенсорными системами, не только зрением:
+    на них влияют температура, уличный шум и приливы.'
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:49
+    quote: The thing is, daily and hourly (within the daily) rhythms are supported by other sensory systems, not just vision.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: that temperature, street noise and tides also affect the rhythms are the following
+      sentences. This is a separate statement in another sentence that the quote does not contain, so the quote alone does
+      not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-microflora-synchronised
+  claim_en: The speaker states as his own view that the microflora has adapted and synchronised with daily rhythms, responding
+    not to light but to chemical processes tied to feeding cycles.
+  claim_ru: Собеседник высказывает как собственное мнение, что микрофлора приспособилась и синхронизировалась с суточными
+    ритмами, отзываясь не на свет, а на химические процессы, связанные с циклами питания.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:50
+    quote: I think that our microflora has also adapted and synchronized with the daily rhythms.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: that the microflora does not respond to light but to chemical processes tied
+      to feeding cycles is the following sentence. This is a separate statement in another sentence that the quote does not
+      contain, so the quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-microflora-maintains-rhythm-darkness
+  claim_en: The speaker suggests that microflora could be the factor that let the circadian rhythm persist for long in complete
+    darkness and isolation, so the purity of isolation experiments needs checking.
+  claim_ru: Собеседник предполагает, что микрофлора может быть фактором, позволившим циркадному ритму долго сохраняться в
+    полной темноте и изоляции, поэтому чистоту экспериментов с изоляцией нужно проверить.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:51
+    quote: This could be a factor that allowed the circadian rhythm to be maintained for a long time even in complete darkness
+      and isolation. In other words, the purity of the experiment needs to be verified.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the speaker did not suggest this. The hypothesis would be refuted if germ-free
+    or microflora-depleted people (or animals) kept the same free-running rhythm in isolation as controls do.
+  falsifiable_by_ru: Запись была бы неверна, если бы собеседник этого не предполагал. Гипотезу опровергло бы, если бы люди
+    (или животные) без микрофлоры или с подавленной микрофлорой сохраняли в изоляции тот же свободный ритм, что и контроль.
+  alternatives_en:
+  - The free-running rhythm is generated by the internal clock (suprachiasmatic nucleus) without any microflora contribution.
+  alternatives_ru:
+  - Свободный ритм создают внутренние часы (супрахиазматическое ядро) без вклада микрофлоры.
+  assumptions_en:
+  - Microflora keep their own daily rhythm independent of light.
+  assumptions_ru:
+  - У микрофлоры есть собственный суточный ритм, не зависящий от света.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-25h-experiment-reported
+  claim_en: The speaker reports an experiment in a dark room where the measured daily rhythm was 25 hours, which the organisers
+    explained by artificial lighting used at will and concluded that artificial light lengthens the circadian rhythm; the
+    experiment is not named.
+  claim_ru: Собеседник сообщает об эксперименте в тёмной комнате, где измеренный суточный ритм составил 25 часов; организаторы
+    объяснили это произвольным использованием искусственного света и заключили, что он удлиняет циркадный ритм; эксперимент
+    не назван.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:52
+    quote: The organizers explained this as the influence of artificial lighting, which people used at their discretion. And
+      they concluded that artificial light increases the circadian rhythm.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The quote gives only the organisers' explanation and conclusion; the experiment itself (dark room, measured rhythm
+      of 25 hours) is stated in the preceding sentence and is not in the quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-25h-conclusion-disputed
+  claim_en: The speaker calls the organisers' conclusion very controversial and thinks other factors, such as microflora,
+    were more likely at work.
+  claim_ru: Собеседник называет вывод организаторов весьма спорным и считает более вероятным действие других факторов, таких
+    как микрофлора.
+  type: opinion
+  polarity: negative
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:52
+    quote: But, in my opinion, this is a very controversial statement.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: that other factors "such as microflora" were more likely at work is inferred
+      from "other factors mentioned by me" in the following sentence. This is a separate statement in another sentence that
+      the quote does not contain, so the quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-desync-causes-disorders
+  claim_en: The speaker says that disruption of synchronisation between internal and external rhythms is one of the most important
+    factors in disturbed sleep, behaviour and, as a result, illness.
+  claim_ru: Собеседник говорит, что нарушение синхронизации внутренних и внешних ритмов один из важнейших факторов нарушения
+    сна, поведения и, как следствие, болезни.
+  type: causal
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:54
+    quote: Thus, the disruption of synchronization between internal and external rhythms is one of the most important factors
+      in the disturbance of not only sleep but also all behavioral functions and, as a result, the state of the body up to
+      illness.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The record would be wrong if the speaker did not say this. The claim would be refuted by studies where
+    experimentally induced desynchronisation of internal and external rhythms does not worsen sleep or behaviour.
+  falsifiable_by_ru: Запись была бы неверна, если бы собеседник этого не говорил. Утверждение опровергли бы исследования,
+    где экспериментальная десинхронизация внутренних и внешних ритмов не ухудшает сон и поведение.
+  alternatives_en:
+  - Sleep and behaviour disturbances come first and cause the desynchronisation.
+  alternatives_ru:
+  - Нарушения сна и поведения возникают первыми и вызывают десинхронизацию.
+  assumptions_en:
+  - Internal and external rhythms can be measured and compared.
+  assumptions_ru:
+  - Внутренние и внешние ритмы можно измерить и сопоставить.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-desync-immune-link
+  claim_en: The speaker says he thinks this is related to the immune system and its individual characteristics.
+  claim_ru: Собеседник говорит, что, по его мнению, это связано с иммунной системой и её индивидуальными особенностями.
+  type: hypothesis
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:54
+    quote: By the way, I think this is related to the immune system and its individual characteristics in each person.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-perelman-proved-poincare-hypothesis
+  claim_en: The speaker says that what Perelman did was a proof of one of Poincare's most important hypotheses, which modern
+    mathematicians took a hundred years to understand and prove.
+  claim_ru: Собеседник говорит, что Перельман доказал одну из важнейших гипотез Пуанкаре, на понимание и доказательство которой
+    современным математикам понадобилось сто лет.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: gorelik-perelman-poincare-proof
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:65
+    quote: What Perelman did was a proof of one of Poincaré's most important hypotheses.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: that modern mathematicians took a hundred years to understand and prove it
+      is the preceding sentence. This is a separate statement in another sentence that the quote does not contain, so the
+      quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-confirms-practical-significance
+  claim_en: Asked about the practical significance of the Poincare conjecture, the speaker confirms that he spoke of the practical
+    significance of Poincare's theorem and his works in general.
+  claim_ru: На вопрос о практическом значении гипотезы Пуанкаре собеседник подтверждает, что говорил о практическом значении
+    теоремы Пуанкаре и его работ вообще.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:65
+    quote: Yes, I was talking about the practical significance of Poincaré's theorem and, in general, about his brilliant
+      works.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-single-point-world-probability
+  claim_en: The speaker says that the essence of the hypothesis is a finite probability that the world was created from a
+    single point in a multidimensional space, so any complex system can be compressed into a point.
+  claim_ru: Собеседник говорит, что суть гипотезы в конечной вероятности того, что мир создан из одной точки многомерного
+    пространства, а значит любая сложная система может быть сжата в точку.
+  type: mechanism
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-perelman-poincare-proof
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:66
+    quote: The essence of it is that there is a finite probability that the world was created from a single point in some
+      multidimensional space.
+    relation: supports
+  - source: gorelik-perelman-poincare-proof
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:66
+    quote: In other words, any complex system can be compressed into a point in multidimensional space.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-ergodic-theory-definition
+  claim_en: The speaker defines ergodic theory as a branch of mathematics that studies the statistical properties of deterministic
+    dynamic systems.
+  claim_ru: Собеседник определяет эргодическую теорию как раздел математики, изучающий статистические свойства детерминированных
+    динамических систем.
+  type: definition
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:67
+    quote: There is a so-called ergodic theory - a branch of mathematics that studies the statistical properties of deterministic
+      dynamic systems.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-recurrence-theorem-conservative
+  claim_en: The speaker says that Poincare's recurrence theorem applies to conservative systems that can return to their initial
+    state.
+  claim_ru: Собеседник говорит, что теорема Пуанкаре о возвращении относится к консервативным системам, способным вернуться
+    в исходное состояние.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  voice: speaker
+  evidence:
+  - source: gorelik-poincare-recurrence-theorem
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:69
+    quote: Systems for which Poincaré's theorem holds are those that can, at some point in time, return to their initial state,
+      where their history of existence began (or more precisely, their numerical description).
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-conservative-systems-imaginary
+  claim_en: The speaker says that conservative systems exist only as an imaginary concept, because their state would have
+    to be measured with infinite precision at every moment.
+  claim_ru: Собеседник говорит, что консервативные системы существуют лишь как воображаемое понятие, так как их состояние
+    пришлось бы измерять с бесконечной точностью в каждый момент.
+  type: observation
+  polarity: negative
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: theoretical
+  voice: speaker
+  evidence:
+  - source: gorelik-poincare-recurrence-theorem
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:69
+    quote: They only exist as an imaginary concept, as it would be necessary to measure all parameters of their state with
+      infinite precision at every moment, which is impossible.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-theorem-does-not-prove-single-origin
+  claim_en: The speaker says that the Poincare theorem does not prove a single point of origin of the world and does not exclude
+    it either, and that he thinks it unlikely.
+  claim_ru: Собеседник говорит, что теорема Пуанкаре не доказывает единой точки возникновения мира и не исключает её, а сам
+    он считает это маловероятным.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:70
+    quote: In other words, the Poincaré theorem does not prove the existence of a single point of origin of our world
+    relation: supports
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:70
+    quote: I'm just saying that it is unlikely.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-theorem-value-for-random-processes
+  claim_en: The speaker says that the theorem can have practical value for understanding how continuous random processes are
+    predicted.
+  claim_ru: Собеседник говорит, что теорема может иметь практическую ценность для понимания механизмов предсказания непрерывных
+    случайных процессов.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  voice: speaker
+  evidence:
+  - source: gorelik-poincare-recurrence-theorem
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:71
+    quote: But there is an area of human activity where this theorem can have practical value for understanding the mechanisms
+      of predicting continuous random processes
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-casino-stock-ergodic
+  claim_en: The speaker says that roulette and stock-market operations are well described by ergodic theory, for which Poincare's
+    theorem is one of the basic ones.
+  claim_ru: Собеседник говорит, что рулетка и операции на фондовом рынке хорошо описываются эргодической теорией, для которой
+    теорема Пуанкаре одна из базовых.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-ergodicity-popular-article
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:71
+    quote: All these processes are well described by ergodic theory, for which the Poincaré theorem is one of the basic ones.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-link-promised-not-printed
+  claim_en: The speaker promises a link to a popular article on ergodicity in investments; the published text contains no
+    link or title.
+  claim_ru: Собеседник обещает ссылку на научно-популярную статью об эргодичности в инвестициях; в опубликованном тексте нет
+    ни ссылки, ни названия.
+  type: observation
+  polarity: negative
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-ergodicity-popular-article
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:71
+    quote: I will provide a link to a brilliant popular article.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-do-not-gamble-or-trade
+  claim_en: The speaker concludes jokingly that one should not gamble or trade on the stock exchange because "it won't work".
+  claim_ru: Собеседник в шутливой форме заключает, что не следует играть в азартные игры и торговать на бирже, потому что
+    «ничего не выйдет».
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:72
+    quote: Do not gamble and do not trade on the stock exchange - it won't work!
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-not-his-discovery-entropy
+  claim_en: Asked about aging as growing entropy, the speaker does not claim the connection as his own and says he did not
+    discover it.
+  claim_ru: На вопрос о старении как росте энтропии собеседник не присваивает эту связь и говорит, что не он её открыл.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:82
+    quote: I did not discover this connection.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-zero-entropy-is-death
+  claim_en: The speaker says that zero entropy is death and absolute zero temperature, calling it a fact from thermodynamics.
+  claim_ru: Собеседник говорит, что нулевая энтропия это смерть и абсолютный нуль температуры, называя это фактом термодинамики.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:82
+    quote: Zero entropy is death. Absolute zero temperature. This is a fact from thermodynamics.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-open-system-caution
+  claim_en: The speaker says that the body is an open system, so the relation between entropy and growth or decrease is ambiguous,
+    and one must be cautious with the concepts used.
+  claim_ru: Собеседник говорит, что организм открытая система, поэтому связь энтропии с ростом или убыванием неоднозначна,
+    и с используемыми понятиями нужно быть осторожным.
+  type: epistemic-stance
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:83
+    quote: But we are dealing with an open system. Therefore, the relationship between entropy and growth or decrease is ambiguous.
+      It is necessary to be cautious with the concepts used.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-informational-entropy-image
+  claim_en: The speaker says that a person is also what they create around themselves, which is informational and not thermodynamic
+    entropy, and that a scientist's image can become more ambiguous after their death.
+  claim_ru: Собеседник говорит, что человек это ещё и то, что он создаёт вокруг себя, это информационная, а не термодинамическая
+    энтропия, и что образ учёного после смерти может стать более неоднозначным.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:84
+    quote: Here, it is not thermodynamic entropy, but informational entropy.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: "a person is also what they create around themselves" and the point about a
+      scientist''s image becoming more ambiguous after death are other sentences. This is a separate statement in another
+      sentence that the quote does not contain, so the quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-bio-it-analogy
+  claim_en: The speaker says he supports an analogy between biological and information-technology systems, united by information
+    connections.
+  claim_ru: Собеседник говорит, что поддерживает аналогию между биологическими и информационно-технологическими системами,
+    объединёнными информационными связями.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:85
+    quote: I am a supporter of a wonderful and very useful analogy between biological systems and information technology systems.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: "united by information connections" is the following sentences. This is a separate
+      statement in another sentence that the quote does not contain, so the quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-same-laws-all-systems
+  claim_en: The speaker says that biological, social and technological systems live by the same laws and that control theory
+    is cybernetic and universal for all, including a unified life-cycle concept.
+  claim_ru: Собеседник говорит, что биологические, социальные и технические системы живут по одним законам, а теория управления
+    кибернетическая наука, универсальная для всех, с единым понятием жизненного цикла.
+  type: opinion
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:86
+    quote: Biological, social, and technological systems also live by the same laws and are governed by the same rules.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: that control theory is cybernetic and universal for all, including a unified
+      life-cycle concept, is the following sentences. This is a separate statement in another sentence that the quote does
+      not contain, so the quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-aging-slowed-by-external-work
+  claim_en: The speaker says that aging is gradual evolution of an open biological system in which external and internal counteraction
+    slows the growth of entropy, and that physiological death can be delayed by proper self-attitude and reducing negative
+    external factors.
+  claim_ru: Собеседник говорит, что старение это постепенная эволюция открытой биологической системы, в которой внешнее и
+    внутреннее противодействие замедляет рост энтропии, а физиологическую смерть можно отсрочить правильным отношением к себе
+    и снижением негативных внешних факторов.
+  type: causal
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:92
+    quote: Physiological death can be delayed by having a proper attitude towards oneself, reducing the influence of negative
+      factors in the external environment, and other similar actions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: that aging is gradual evolution of an open system with external and internal
+      counteraction slowing entropy growth is the preceding sentences; the quote gives only the last one. This is a separate
+      statement in another sentence that the quote does not contain, so the quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-technological-solution-slows-aging
+  claim_en: The speaker says that, based on scientific knowledge, his team creates a technological solution that helps slow
+    aging with minimal risk and cost; no description or data is given.
+  claim_ru: Собеседник говорит, что на основе научных знаний его команда создаёт технологическое решение, помогающее замедлить
+    старение с минимальными рисками и затратами; описания и данных нет.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:92
+    quote: Based on scientific knowledge, we create a technological solution that helps slow down aging with minimal risks
+      to the organism and expenses for its implementation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-donozology-definition
+  claim_en: The speaker defines donozology as the field of preventive medicine that studies unstable borderline states between
+    health and disease.
+  claim_ru: Собеседник определяет донозологию как область профилактической медицины, изучающую неустойчивые пограничные состояния
+    между здоровьем и болезнью.
+  type: definition
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:102
+    quote: This is the field of preventive medicine that studies unstable borderline states between health and disease.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-prenosological-to-disease
+  claim_en: The speaker says that balance in such systems is held by multiple feedback regulatory mechanisms and that the
+    transition from a prenosological state to disease is a loss of organism stability.
+  claim_ru: Собеседник говорит, что равновесие в таких системах поддерживается множеством регуляторных механизмов с обратной
+    связью, а переход от преднозологического состояния к болезни это потеря устойчивости организма.
+  type: definition
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:102
+    quote: The transition from a prenosological state to a disease is a loss of organism stability, in other words, a pathological
+      condition that needs to be treated externally.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: that balance in such systems is held by multiple feedback regulatory mechanisms
+      is the preceding sentence. This is a separate statement in another sentence that the quote does not contain, so the
+      quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-predict-risks-monitoring
+  claim_en: The speaker says his team practically predicts possible disease risks at very early stages using monitoring of
+    metabolism, motor functions and gait in everyday life or at work, for example driving; no data is given.
+  claim_ru: Собеседник говорит, что его команда на практике предсказывает возможные риски заболеваний на очень ранних стадиях,
+    используя мониторинг обмена веществ, двигательных функций и походки в повседневной жизни или на работе, например при вождении;
+    данных нет.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-prenosology-monitoring-works
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:103
+    quote: In our work, we practically predict possible disease risks at very early stages in the everyday or work conditions
+      of ordinary life.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim is wider than the quote: the monitoring of metabolism, motor functions and gait, for example when driving,
+      is the following sentence. This is a separate statement in another sentence that the quote does not contain, so the
+      quote alone does not state the whole claim.'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker
+- id: f-gor-written-patented-implementing
+  claim_en: The speaker says his team has written a lot about this, patented it and is implementing it; no patent number,
+    applicant or status is given.
+  claim_ru: Собеседник говорит, что его команда много об этом писала, запатентовала это и внедряет; номера патента, заявителя
+    и статуса нет.
+  type: observation
+  polarity: null
+  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
+  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: gorelik-prenosology-monitoring-works
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:103
+    quote: We have written a lot about this, patented it, and are currently implementing it.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
+  speaker: gorelik-speaker

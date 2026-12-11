@@ -1,0 +1,116 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-dubna-element-115-jinr-interview
+  path: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e
+  title_en: Dubna against or together with Area S4 (EG & G and its successors), as one of the elements of the global project
+    on UAP reverse engineering, predicted by Bob Lazar "Element - 115", later actually discovered and the search for its stable
+    isotope at the superheavy elements factory
+  title_ru: Дубна против или вместе с Area S4 (EG&G и её преемники) как один из элементов глобального проекта по обратному
+    инжинирингу НЛО, предсказанный Бобом Лазаром «Элемент 115», позднее действительно открытый, и поиск его стабильного изотопа
+    на заводе сверхтяжёлых элементов
+  genre: interview
+  topic: uap-and-cosmology
+  thesis_en: The article frames an interview with a JINR Dubna representative on superheavy elements with Bob Lazar's element-115
+    story; the speaker says these elements are made as single short-lived atoms and have no practical use, while an editorial
+    note reads his restrained reply to the Lazar question as indirect evidence of classified work.
+  thesis_ru: Статья обрамляет интервью с представителем ОИЯИ о сверхтяжёлых элементах историей Боба Лазара об элементе 115;
+    собеседник говорит, что эти элементы получают единичными короткоживущими атомами и практической пользы у них нет, а редакционная
+    заметка читает его сдержанный ответ на вопрос о Лазаре как косвенное свидетельство закрытых работ.
+  rests_on:
+  - finding: f-dub-no-practical-application
+    relation: supports
+  - finding: f-dub-lazar-question-declined
+    relation: qualifies
+  - finding: f-dub-single-atoms
+    relation: supports
+  - finding: f-dub-exam-indirect-evidence
+    relation: hypothesis_source
+  - finding: f-dub-exam-speech-shift
+    relation: supports
+  - finding: f-dub-lazar-1989-claim
+    relation: supports
+  - finding: f-dub-2010-synthesis
+    relation: supports
+  source_base_en: Two layers. The interview itself is one unnamed JINR representative's statements on the synthesis of elements
+    114-118, the new factory and the uses of the research; these are assertions with no references, though the facts are checkable
+    in nuclear-physics literature. The framing and the editorial note rest on Lazar's claims (two web pages linked), game
+    mentions, an unpublished 2021 recording and an unpublished psychological-linguistic examination; the examination's interpretation
+    is an ASRP.media reading, not shown data. No author is credited.
+  source_base_ru: Два слоя. Само интервью — утверждения одного неназванного представителя ОИЯИ о синтезе элементов 114-118,
+    новом заводе и пользе исследований; ссылок нет, хотя факты проверяемы по литературе по ядерной физике. Обрамление и редакционная
+    заметка опираются на заявления Лазара (две веб-страницы по ссылкам), упоминания игр, неопубликованную запись 2021 года
+    и неопубликованную психолого-лингвистическую экспертизу; её трактовка — прочтение ASRP.media, а не показанные данные.
+    Автор не указан.
+  author_en: null
+  series: null
+  shielding_en: The editorial note counts the interviewee's restrained or non-committal reply to the Lazar question as evidence
+    of classified involvement, so a non-answer cannot count against the editors' thesis.
+  shielding_ru: Редакционная заметка засчитывает сдержанный или уклончивый ответ на вопрос о Лазаре как свидетельство причастности
+    к закрытым работам, поэтому отсутствие подтверждения не может говорить против тезиса редакции.
+  links_internal:
+  - document: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+    relation: related
+    note_en: That interview also discusses Lazar and the company EG&G (its line 258); this article does not cite it.
+    note_ru: Это интервью тоже обсуждает Лазара и компанию EG&G (его строка 258); статья на него не ссылается.
+    evidence: thematic
+  - document: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space
+    relation: related
+    note_en: Same topic file (UAP and cosmology), same interview genre; no textual link.
+    note_ru: Тот же тематический раздел (UAP и космология), тот же жанр интервью; текстовой связи нет.
+    evidence: thematic
+  links_research:
+  - target: uap-reverse-engineering:p-archives-record-not-validate
+    relation: same_topic
+    strength: thematic
+    finding: f-dub-exam-indirect-evidence
+    note_en: The study treats the Lazar and Dubna/Element 115 archive tracks as claims recorded but not validated; the article's
+      examination note offers only indirect, unshown evidence for classified work, which fits that limit. The article names
+      no study.
+    note_ru: Исследование считает треки Лазара и Дубны/Element 115 записанными, но не подтверждёнными заявлениями; заметка
+      об экспертизе даёт лишь косвенное, не показанное свидетельство закрытых работ, что согласуется с этим пределом. Статья
+      не называет исследование.
+  - target: uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed
+    relation: same_topic
+    strength: thematic
+    finding: f-dub-lazar-antigravity-claim
+    note_en: The study says no anomalous gravitational behaviour has been observed for element 115; the article only reports
+      Lazar's antigravity claim and the speaker sees no practical use. Same subject; the article names no study.
+    note_ru: Исследование говорит, что для элемента 115 не наблюдалось аномальной гравитации; статья лишь передаёт заявление
+      Лазара об антигравитации, а собеседник не видит практического применения. Та же тема; статья не называет исследование.
+  links_other_hubs:
+  - target: 'person: Bob Lazar (public claimant, 1989 statements)'
+    relation: mentions
+    note_en: The framing and one question rest on his claims.
+    note_ru: На его заявлениях построены вводная часть и один из вопросов.
+  - target: 'organisation: Joint Institute for Nuclear Research (JINR), Dubna'
+    relation: mentions
+    note_en: Employer of the unnamed interviewee.
+    note_ru: Работодатель неназванного собеседника.
+  - target: 'video game: Half-Life 2'
+    relation: mentions
+    note_en: Cited as a pop-culture appearance of element 115 (line 7).
+    note_ru: Приведена как появление элемента 115 в массовой культуре (строка 7).
+  open_questions_en:
+  - The title names Area S4 and EG&G, but the text never mentions them; a human should check whether text was cut.
+  - Line 9 dates the synthesis of element 115 to 2010; the speaker (line 21) says the early 2000s. Line 33 says 'the 155th
+    element, Moscovium'. Check the Russian text and the literature.
+  - '''Unaptanium'' is said to be the name ''in scientific circles'' (line 5); check whether it is Lazar''s own term.'
+  - The psychological-linguistic examination (lines 101-109) has no named examiner, method or data, and no alternative explanation
+    of the speech shift (nerves, discomfort, edits) is considered. The interview audio and the exam report are needed.
+  - The answer after the editorial note (line 115) is not shown to be the direct reply to the Lazar question; check the recording
+    order.
+  open_questions_ru:
+  - Заглавие называет Area S4 и EG&G, но в тексте их нет; человеку стоит проверить, не вырезан ли текст.
+  - Строка 9 относит синтез элемента 115 к 2010 году; собеседник (строка 21) говорит о начале 2000-х. Строка 33 называет «155-й
+    элемент, московий». Сверить русский текст и литературу.
+  - «Unaptanium» названо именем «в научных кругах» (строка 5); проверить, не термин ли это самого Лазара.
+  - У психолого-лингвистической экспертизы (строки 101-109) нет названного эксперта, метода и данных, и не рассмотрены иные
+    объяснения сдвига речи (волнение, неловкость, монтаж). Нужны аудиозапись интервью и отчёт экспертизы.
+  - Не показано, что ответ после редакционной заметки (строка 115) — прямой ответ на вопрос о Лазаре; сверить порядок по записи.
+  origin: agent:2026-12-09:run-media-documents-0503
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'

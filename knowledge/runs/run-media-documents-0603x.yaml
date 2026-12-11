@@ -1,0 +1,81 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0603x
+date: '2026-12-09'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective
+  sha256: null
+- path: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e
+  sha256: null
+- path: documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel
+  sha256: null
+outputs:
+- path: knowledge/findings/dreams-in-ancient-greek-philosophy-aristotles-perspective.yaml
+  sha256: null
+- path: knowledge/findings/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e.yaml
+  sha256: null
+- path: knowledge/findings/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel.yaml
+  sha256: null
+counts:
+  findings_checked: 96
+  passed: 88
+  failed: 8
+  promoted_core: 19
+  sources_added: 0
+  links_removed: 0
+  normalised_fields: 6
+documents:
+- path: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective
+  findings_checked: 22
+  passed: 19
+  failed: 3
+  failed_ids:
+  - f-arist-health-dreams
+  - f-arist-enypnion-controllable-state
+  - f-arist-enypnion-gloss-inconsistent
+  promoted_core: 5
+  sources_added: 0
+  links_removed: 0
+  normalised_fields: 2
+  notes_en: 'Nineteen of twenty-two passed. Failed: health-dreams (claim wider than quote), enypnion-controllable-state (own
+    caption filed as study-text of Aristotle), enypnion-gloss-inconsistent (merged, contradiction not shown). Types of two
+    findings corrected to review-statement. Five core (physiology, four types, enypnion awareness, prophetic dreams, predictive
+    dreams). Open: the Greek title and the enypnion reading look wrong against Aristotle; recorded only as what the article
+    says.'
+- path: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e
+  findings_checked: 40
+  passed: 36
+  failed: 4
+  failed_ids:
+  - f-dub-names-ununpentium-unaptanium
+  - f-dub-atoms-per-gram
+  - f-dub-exam-epistemic-stance
+  - f-dub-application-conflict
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 0
+  normalised_fields: 4
+  notes_en: 'Interview with an unnamed JINR speaker and an editorial note. Four failed: names-ununpentium (quote empty of
+    the names), atoms-per-gram (number not in quote, garbled), exam-epistemic-stance (writer interpretation), application-conflict
+    (inferred). Two ASRP-source findings set to asrp_affiliated yes. Two research links downgraded from qualifies to same_topic.
+    Seven core, falsifiability filled for the prediction and the hypothesis. Several facts printed in the article (2010, 155th
+    element) are wrong against the literature; recorded as what is said.'
+- path: documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel
+  findings_checked: 34
+  passed: 33
+  failed: 1
+  failed_ids:
+  - f-nel-speaker-label-mismatch
+  promoted_core: 7
+  sources_added: 0
+  links_removed: 0
+  normalised_fields: 0
+  notes_en: Interview; answers are labelled with the wrong name, but the questions address Dmitry and the title names Nelin,
+    so speaker findings are kept with that attribution flagged in the document. One finding failed (title not in the quotes).
+    Seven core; the causal reason-for-staying finding got falsifiability fields. Visited-locations dropped from rests_on (not
+    what the thesis stands on).
+notes: Strict default-reject semantic verifier; not the writer of the records.

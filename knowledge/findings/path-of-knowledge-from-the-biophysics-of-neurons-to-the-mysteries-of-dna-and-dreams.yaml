@@ -1,0 +1,2180 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-saveliev-lead-information-forms
+  claim_en: The article's lead presents Ivan Saveliev's view that information fills pre-prepared forms and does not form or
+    create anything, and that any information is amorphous like wax.
+  claim_ru: 'Во введении статьи приводится взгляд Ивана Савельева: информация заполняет заранее подготовленные формы и ничего
+    не формирует и не создаёт, любая информация аморфна, как воск.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:1
+    quote: Information fills pre-prepared forms. It does not form or create.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The lead (line 1) quotes 'Information fills pre-prepared forms...' without saying who said it, so attributing it
+      to Saveliev is an inference; the claim also adds 'amorphous like wax', which is not in the quote.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+- id: f-saveliev-kpi-applied-biophysics
+  claim_en: Saveliev says that after finishing school in 1998 he enrolled at the Kyiv Polytechnic Institute, Faculty of Physics
+    and Technology, in the newly formed Department of Applied Biophysics.
+  claim_ru: Савельев говорит, что после школы в 1998 году поступил в Киевский политехнический институт, на физико-технический
+    факультет, на только что созданную кафедру прикладной биофизики.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:9
+    quote: I was able to enroll in the Kyiv Polytechnic Institute in the Faculty of Physics and Technology, in the newly formed
+      Department of Applied Biophysics.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-grades-biophysics-vs-optics
+  claim_en: Saveliev says he had no grades lower than five in specialised biophysics subjects but often failed general subjects
+    such as optics.
+  claim_ru: Савельев говорит, что по профильным предметам биофизики у него не было оценок ниже пяти, а по общим предметам,
+    например оптике, часто были серьёзные неудачи.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:9
+    quote: In specialized subjects related to biophysics, I have no grades lower than five. At the same time, in general subjects,
+      such as optics, for example, I often had quite serious failures.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-bachelor-dopamine-motor-cortex
+  claim_en: Saveliev says he wrote a bachelor's thesis at the Bogomolets Institute of Physiology in Kyiv on the involvement
+    of the brain's dopaminergic system in the functioning of the motor cortex.
+  claim_ru: Савельев говорит, что написал бакалаврскую работу в Институте физиологии имени Богомольца в Киеве об участии дофаминергической
+    системы мозга в работе моторной коры.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:11
+    quote: I wrote a bachelor's thesis on the topic of the involvement of the dopaminergic system of the brain in the functioning
+      of the motor cortex.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-specialist-diploma-nociception
+  claim_en: Saveliev says his specialist diploma was on the influence of endogenous opioids and cannabinoids on nociception
+    (pain transmission), done with the patch clamp method on peripheral neurons under a department head who later became director
+    of the institute.
+  claim_ru: Савельев говорит, что его дипломная работа специалиста была о влиянии эндогенных опиоидов и каннабиноидов на ноцицепцию
+    (передачу боли), методом patch clamp на периферических нейронах, в отделе, глава которого позже стал директором института.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: pubmed-16741755
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:13
+    quote: of the diploma was the influence of endogenous opioids and cannabinoids on nociception, that is, the transmission
+      of pain.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-experimental-biophysics-impact
+  claim_en: Saveliev says that working with experimenters in experimental biophysics had a huge impact on him.
+  claim_ru: Савельев говорит, что работа с экспериментаторами в экспериментальной биофизике оказала на него огромное влияние.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:13
+    quote: I worked with wonderful experimenters; this is experimental biophysics, which had a huge impact on me.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-outside-science-2006-2017
+  claim_en: Saveliev says that from about 2006 to 2017 he was outside official science, with no institutional affiliation,
+    researching himself, his body, Eastern approaches and ancient texts.
+  claim_ru: Савельев говорит, что примерно с 2006 по 2017 год он был вне официальной науки, без привязки к учреждению, и исследовал
+    себя, своё тело, восточные подходы и древние тексты.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:49
+    quote: Indeed, from about 2006 to 2017, I was outside the official scientific discourse.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-return-2016-2018-rempel
+  claim_en: 'Saveliev says that he returned to science in 2016 as a hired worker and from 2018 worked under Maxim Rempel on
+    DNA research from an alternative point of view, looking for physical structures responsible for possible resonant signal
+    transmission within DNA. (The article also gives end of 2017 as the start of contact: dates differ between lines 19 and
+    51.)'
+  claim_ru: 'Савельев говорит, что вернулся в науку в 2016 году как наёмный работник, а с 2018 года работал под руководством
+    Максима Ремпеля над исследованием ДНК с альтернативной точки зрения, ища физические структуры, ответственные за возможную
+    резонансную передачу сигнала внутри ДНК. (Статья называет также конец 2017 года как начало контакта: даты в строках 19
+    и 51 различаются.)'
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: rempel-saveliev-dna-resonance-articles
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:19
+    quote: We were looking for physical structures responsible for possible resonant signal transmission within DNA, the connection
+      of DNA with genes, proteins, transcription, translation, and so on.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: The claim merges three statements (2016 return as a hired worker, work under Rempel from 2018, the DNA-resonance
+      search) and adds a date discrepancy with line 51 that the text does not state; the quote covers only the last part.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dna-newcomer-2017
+  claim_en: Saveliev says that he was practically unfamiliar with DNA beyond university general courses when Maxim Myakyshev
+    Rempel offered collaboration at the end of 2017.
+  claim_ru: Савельев говорит, что практически не знал ДНК за пределами университетских общих курсов, когда в конце 2017 года
+    Максим Мякишев Ремпель предложил сотрудничество.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:51
+    quote: I was practically not familiar with DNA, that is, only at the level of university general education courses, but
+      not deeper.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dna-articles-small-share
+  claim_en: Saveliev says that he and Rempel published quite a few articles, computational experiments that were sufficiently
+    publishable, and that Rempel's contribution is significantly greater than his own.
+  claim_ru: Савельев говорит, что с Ремпелем они опубликовали немало статей по вычислительным экспериментам, пригодным для
+    публикации, и что вклад Ремпеля значительно больше его собственного.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: rempel-saveliev-dna-resonance-articles
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:53
+    quote: We published quite a few articles with Maxim, in which, of course, his contribution is significantly greater than
+      mine.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-decoding-genome-task
+  claim_en: 'Saveliev says that the main task of the DNA work was and remains decoding the genome, and that decoding is a
+    good definition of understanding in general: removing layer after layer to separate truth from falsehood.'
+  claim_ru: 'Савельев говорит, что главная задача работы с ДНК была и остаётся расшифровка генома, и что расшифровка хорошее
+    определение понимания вообще: снимать слой за слоем, отделяя истину от ложного.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:55
+    quote: In general, the main task was and remains the decoding of the genome, that is, we were engaged in decoding.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-no-longer-passionate-dna
+  claim_en: Saveliev says that he still keeps in touch with Rempel but is no longer as passionate about the DNA work (a self-limiting
+    remark).
+  claim_ru: Савельев говорит, что поддерживает отношения с Ремпелем, но сейчас уже не так увлечён работой над ДНК (самоограничивающее
+    замечание).
+  type: personal-account
+  polarity: negative
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:55
+    quote: we still maintain relationships, but at the moment I am no longer as passionate about it.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-one-path-nonlinear-time
+  claim_en: Saveliev says that his winding path through physiology, computational genomics and studies of consciousness, dreams
+    and reincarnation is, seen from the perspective of nonlinear time, one holistic and harmonious path.
+  claim_ru: Савельев говорит, что его извилистый путь через физиологию, вычислительную геномику, изучение сознания, снов и
+    реинкарнации с точки зрения нелинейного времени это единый целостный и гармоничный путь.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:21
+    quote: I see that all these are parts of one path, which is my path.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-first-inquiries-ideomotor
+  claim_en: Saveliev says his first independent inquiries were into how the human body functions, including ideomotor skills
+    (training of Olympic pistol shooters and biathletes) and how mental images influence the work of the body.
+  claim_ru: Савельев говорит, что его первыми самостоятельными исследованиями были вопросы о том, как функционирует тело,
+    включая идеомоторные навыки (подготовка олимпийских стрелков и биатлонистов) и влияние мысленных образов на работу тела.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: saveliev-literature-implicit
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:29
+    quote: where the discussion was about ideomotor skills, that is, how mental images influence the work of the body.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-studied-schmidt-physiology
+  claim_en: Saveliev says he studied Schmidt's three-volume 'Human Physiology' to understand how the body works in the surrounding
+    world, taking into account mind and images.
+  claim_ru: Савельев говорит, что изучал трёхтомник Шмидта «Физиология человека», чтобы понять, как тело работает в окружающем
+    мире с учётом сознания и образов.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: schmidt-human-physiology
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:31
+    quote: For example, "Human Physiology" by Schmidt in three volumes, I studied specifically to understand how the human
+      body works in the surrounding world, taking into account the presence of the mind, images, etc., how to make all this
+      effective.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-experiment-disciplines-mind
+  claim_en: Saveliev says that experimental science disciplines the mind strongly, because an experiment prepared by several
+    people must at least theoretically answer the experimenter's question, and this experience over the years becomes a way
+    of thinking.
+  claim_ru: 'Савельев говорит, что экспериментальная наука сильно дисциплинирует ум: эксперимент, к которому готовятся несколько
+    человек, должен хотя бы теоретически отвечать на вопрос экспериментатора, и этот опыт со временем становится способом
+    мышления.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:35
+    quote: I will say that experimental science disciplines the mind very strongly, that is, a person who spends his time
+      and energy preparing an experiment must hope that the experiment can at least theoretically provide answers to the questions
+      of interest to the experimenter.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-cusa-helped-understand
+  claim_en: Saveliev says that Nicholas of Cusa's 'The Game of the Ball' and 'The Science of Intelligent Ignorance' helped
+    him understand what he was doing and why, which he calls more powerful than critical thinking.
+  claim_ru: Савельев говорит, что «Игра в шар» и «Об учёном незнании» Николая Кузанского помогли ему понять, что и зачем он
+    делает, и называет это более мощным, чем критическое мышление.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: cusa-works
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:37
+    quote: so I am grateful to both experimental biophysics and, for example, to an author like Cardinal Nicholas of Cusa,
+      "The Game of the Ball" or "The Science of Intelligent Ignorance," which helped me understand what I was doing and why
+      I was doing it, and to regularly answer this question.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-natural-philosophers-no-division
+  claim_en: Saveliev says that in the 15th-16th centuries there was no sharp division between scientists and religious figures,
+    who were all natural philosophers using different paradigms as methods.
+  claim_ru: 'Савельев говорит, что в XV-XVI веках не было резкого разделения между учёными и религиозными деятелями: все были
+    натурфилософами, использовавшими разные парадигмы как методы.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: saveliev-literature-implicit
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:37
+    quote: In the 16th-15th centuries, there was no such sharp division between scientists and religious figures; everyone
+      was natural philosophers
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-modern-science-bureaucratic
+  claim_en: Saveliev says that since the 1980s the scientific system, with journals, Western metrics, citation ratings and
+    Hirsch indices, has become a bureaucratic, dead, rigidly vertical hierarchy with no place for liveliness of thought, discoveries,
+    courage or honour.
+  claim_ru: Савельев говорит, что с 1980-х научная система с журналами, западными метриками, рейтингами цитирования и индексами
+    Хирша стала бюрократической, мёртвой жёсткой вертикалью, где нет места живости мысли, открытиям, смелости и чести.
+  type: opinion
+  polarity: negative
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:39
+    quote: all of this is a completely bureaucratic system, absolutely dead, absolutely rigid vertical hierarchy, in which
+      there is no place for either liveliness of thought, discoveries, courage, or honor.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-likes-paradigm-dislikes-system
+  claim_en: Saveliev says that he likes the scientific paradigm as it appeared in the last 500-600 years but finds the modern
+    scientific system unappealing and 'pathetically poor, as the Greek sophist Zeno said'.
+  claim_ru: Савельев говорит, что ему нравится научная парадигма, возникшая за последние 500-600 лет, но современная научная
+    система непривлекательна и «жалко бедна, как говорил греческий софист Зенон».
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: zeno-attribution
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:41
+    quote: I can say that I really like the scientific paradigm as it appeared, as far as we know, within humanity, in the
+      last 500-600 years.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-origin-of-texts-unknown
+  claim_en: Saveliev says that the origin of these ancient texts, paradigms and practices is unclear, that nobody knows who
+    wrote them or when, and that nobody has a consensus or precise answer. (A sweeping statement about scholarship; no source
+    named.)
+  claim_ru: Савельев говорит, что происхождение этих древних текстов, парадигм и практик неясно, никто не знает, кто и когда
+    их написал, и ни у кого нет консенсуса или точного ответа. (Широкое утверждение о состоянии науки; источник не назван.)
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: saveliev-literature-implicit
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:69
+    quote: That is, who wrote these texts, when they were written, no one knows.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-text-study-precursor-decoding
+  claim_en: Saveliev says that finding patterns and inconsistencies in the logic of these texts was a precursor to decoding
+    the DNA code, and that it was hard work over years, not automatic.
+  claim_ru: Савельев говорит, что поиск закономерностей и несоответствий в логике этих текстов был предтечей расшифровки кода
+    ДНК, и что это был тяжёлый многолетний труд, а не что-то автоматическое.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:71
+    quote: was, in general, in some ways a precursor to what I was able to engage in decoding the DNA code
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-esoterica-underdevelopment
+  claim_en: Saveliev says that he understood many things presented as esotericism, religiosity or alternative worldview to
+    be simply underdevelopment, such as juggling words whose essence one has not tried to understand, and that his earlier
+    snobbery faded.
+  claim_ru: Савельев говорит, что многое из подаваемого как эзотерика, религиозность или альтернативный взгляд на мир это
+    просто недоразвитость, жонглирование словами, суть которых человек не пытался понять, и что его прежнее высокомерие угасло.
+  type: opinion
+  polarity: negative
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:73
+    quote: But, of course, I understood that many things that are presented as esotericism, religiosity, or an alternative
+      view of the world are simply, well, underdevelopment, yes.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-reality-cracking
+  claim_en: Saveliev says that he does not believe consciousness has expanded; he believes reality began to crack and energy
+    seeping through the cracks causes ferment in people's minds, so people mix Christianity with tai chi and similar things.
+    (A metaphor stated as belief; no mechanism or evidence given.)
+  claim_ru: Савельев говорит, что не верит в расширение сознания, а считает, что реальность начала трескаться и через трещины
+    просачивается энергия, вызывающая брожение умов, поэтому люди смешивают христианство с тай-чи и прочее. (Метафора, поданная
+    как убеждение; механизма и доказательств нет.)
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:75
+    quote: I do not believe that this has expanded consciousness. I believe that reality began to crack, and through these
+      cracks began to seep such energy that causes ferment in people's minds.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-positive-attitude-esoterica
+  claim_en: Saveliev says that his overall attitude to this niche is positive, since he was lucky to live when this informational
+    chaos arose and it can be studied as an environment for life.
+  claim_ru: 'Савельев говорит, что в целом относится к этой нише положительно: ему повезло жить в момент возникновения этого
+    информационного хаоса, и его можно изучать как среду для жизни.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:75
+    quote: So, in general, my attitude towards this is positive because, as they say, you can't spoil porridge with butter.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dna-affects-lifespan-offspring
+  claim_en: Saveliev says that DNA affects not only the structure and function of the body but also lifespan and the chances
+    of healthy offspring, and that regulatory mechanisms in it allow treatment but, mishandled, lead to severe disease and
+    death.
+  claim_ru: Савельев говорит, что ДНК влияет не только на строение и функции тела, но и на продолжительность жизни и шансы
+    иметь здоровое потомство, а её регуляторные механизмы позволяют лечить, но при неправильном обращении ведут к тяжёлым
+    болезням и смерти.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: saveliev-literature-implicit
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:83
+    quote: Like many, I know that DNA affects not only the structure and function of the body but also lifespan, the chances
+      of having healthy offspring.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dna-understood-7-11-percent
+  claim_en: Saveliev says that of the DNA code we understand about 7-11% at best and do not know what the remaining 89-90%
+    is about.
+  claim_ru: Савельев говорит, что из кода ДНК мы понимаем в лучшем случае около 7-11%, а о чём остальные 89-90%, не знаем.
+  type: observation
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: saveliev-literature-implicit
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:85
+    quote: That is, roughly speaking, we do not know 89-90% of the text; we do not understand what it is about.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dna-purpose-unknown-92
+  claim_en: Saveliev says later in the interview that we do not know the purpose of 92% of the genetic code, and that we know
+    only how matter reproduces matter with minimal variability of information. (Differs from the 89-90% unknown figure at
+    line 85.)
+  claim_ru: Савельев говорит позже в интервью, что мы не знаем назначения 92% генетического кода и знаем лишь, как материя
+    воспроизводит материю с минимальной вариативностью информации. (Отличается от цифры 89-90% незнания в строке 85.)
+  type: observation
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: saveliev-literature-implicit
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:165
+    quote: we currently do not actually know the purpose of 92% of the genetic code.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-ml-on-unknown-dna
+  claim_en: Saveliev proposes to study the correspondence between the unexplored 90% of DNA and other cofactors of a person's
+    state and lifestyle by something similar to machine learning, calling it a fertile field.
+  claim_ru: Савельев предлагает изучать соответствие между неисследованными 90% ДНК и другими факторами состояния и образа
+    жизни человека методом, похожим на машинное обучение, и называет это плодородной областью.
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:87
+    quote: we will try to study the possibility of the impact of multifactorial various segments of the DNA sequence on the
+      state, lifestyle, and other accompanying factors of human life.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dna-resonance-possible
+  claim_en: Saveliev says that, based on his work with Rempel and his own views, resonant phenomena are possible in DNA, where
+    signals run and information is transformed.
+  claim_ru: Савельев говорит, что по его работе с Ремпелем и его взглядам в ДНК возможны резонансные явления, где бегут сигналы
+    и преобразуется информация.
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: rempel-saveliev-dna-resonance-articles
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:91
+    quote: my work with Maxim Myakyshev-Rempel and my views suggest that resonant phenomena are possible in DNA.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+  falsifiable_by_en: Measurements showing no resonant or signal-transmission behaviour in DNA under physiological conditions,
+    or a model of the same signals that needs no resonance.
+  falsifiable_by_ru: Измерения, не показывающие резонансного поведения или передачи сигналов в ДНК в физиологических условиях,
+    либо модель тех же сигналов без резонанса.
+  alternatives_en:
+  - Observed electrical or magnetic effects come from proteins, water or the cell environment, not from DNA.
+  - Chemical processes alone explain the effects.
+  alternatives_ru:
+  - Наблюдаемые электрические или магнитные эффекты создают белки, вода или среда клетки, а не ДНК.
+  - Эффекты объясняются одной химией.
+  assumptions_en:
+  - The body's electromagnetic signals reach DNA at usable strength.
+  - Computational models of DNA resonance describe real molecules.
+  assumptions_ru:
+  - Электромагнитные сигналы организма доходят до ДНК с достаточной силой.
+  - Вычислительные модели резонанса ДНК описывают реальные молекулы.
+- id: f-saveliev-dna-rejuvenation-possible
+  claim_en: Saveliev says that going beyond purely chemical processes can lead to a sharp increase in solutions to pressing
+    problems, up to the growth of hair, lost limbs and rejuvenation, and that he considers all this quite possible. (No data
+    or study named.)
+  claim_ru: Савельев говорит, что выход за пределы чисто химических процессов может резко увеличить число решений насущных
+    проблем, вплоть до роста волос, утраченных конечностей и омоложения, и считает всё это вполне возможным. (Данных и исследований
+    не названо.)
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:91
+    quote: can lead to a sharp increase in solutions to pressing problems, up to the growth of hair, lost limbs, rejuvenation,
+      and so on. I consider all this quite possible.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dna-mobile-train
+  claim_en: Saveliev says that DNA is mobile, like a huge train that, unfolded, would reach from the Moon to the Earth in
+    every cell, moving at enormous speed along varied trajectories and, as a double helix, screwing into the water and creating
+    energy-information oscillations. (A checkable physical claim; no source named.)
+  claim_ru: Савельев говорит, что ДНК подвижна, как огромный поезд, который, будучи развёрнут, в каждой клетке дотянулся бы
+    от Луны до Земли, движется с огромной скоростью по разным траекториям и, имея форму двойной спирали, «ввинчивается» в
+    воду, создавая энергетико-информационные колебания. (Проверяемое физическое утверждение; источник не назван.)
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:93
+    quote: Having the shape of a double helix, it actually screws into the water, creating, accordingly, energy-information
+      oscillations.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dna-information-carrier
+  claim_en: 'Saveliev says that DNA is a material carrier containing information, and so is the surrounding world: in a static
+    view matter is like photographic film on which different images of information can be printed.'
+  claim_ru: 'Савельев говорит, что ДНК это материальный носитель информации, как и окружающий мир: в статике материя подобна
+    фотоплёнке, на которой можно запечатлеть разные образы информации.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:157
+    quote: Actually, DNA is a material carrier that contains information.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-banchenko-first-dream-article
+  claim_en: Saveliev says that Denis Banchenko asked him to help write an article and design an experiment related to dreams;
+    his participation was limited by life circumstances, and the result was publishable.
+  claim_ru: Савельев говорит, что Денис Банченко предложил ему помочь написать статью и спланировать эксперимент о снах; участие
+    ограничили жизненные обстоятельства, а результат оказался пригодным для публикации.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: asrp-dream-sync-paper
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:101
+    quote: Denis Yurievich approached me with a proposal to participate in writing an article, to help in designing the experiment.
+      This was related to dreams
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-banchenko-later-collaboration
+  claim_en: Saveliev says that years later Banchenko proposed further scientific work, there were subsequent published articles,
+    and he now acts as a scientific assistant to Banchenko and the ASRP company.
+  claim_ru: Савельев говорит, что спустя годы Банченко снова предложил научную работу, вышли последующие статьи, и теперь
+    он научный ассистент Банченко и компании ASRP.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: asrp-dream-sync-paper
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:103
+    quote: and now we continue to move in the same spirit, that is, I am such, so to speak, a scientific assistant to Denis
+      Yurievich, the ASRP company, and other guys
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-collab-basis-unclear
+  claim_en: Saveliev says that he does not fully understand what led to the collaboration and what it rests on now (a self-limiting
+    statement).
+  claim_ru: Савельев говорит, что не до конца понимает, что привело к сотрудничеству и на чём оно держится сейчас (самоограничивающее
+    заявление).
+  type: personal-account
+  polarity: negative
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:103
+    quote: I must say that I do not fully understand what exactly led to the emergence of this collaboration and what it is
+      based on now
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dreams-interest-grew
+  claim_en: Saveliev says that after the first article he began to pay special attention to dreams, and that the topic grew
+    rapidly and he notices strange, mostly pleasant things happening.
+  claim_ru: Савельев говорит, что после первой статьи начал уделять снам особое внимание, тема быстро разрослась, и он замечает
+    странные, в основном приятные события.
+  type: personal-account
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: case
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:103
+    quote: I began to pay special attention to dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-one-captain-leadership
+  claim_en: Saveliev says that, from his experience in science management, there can be only one captain on the ship, and
+    that he finds it pleasant to work under Banchenko's direction.
+  claim_ru: Савельев говорит, что по опыту управления наукой на корабле может быть только один капитан, и что ему приятно
+    работать под руководством Банченко.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:105
+    quote: But my experience in science management, that is, working when I helped programmers who calculated for us with
+      Maxim Rempel, clearly showed that there can only be one captain on the ship
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dreams-conserved-evolution
+  claim_en: Saveliev says that dreams are the most natural and conserved part of human existence in evolution, since Romans,
+    Greeks, those before them and animals see dreams, 'as shown by functional MRI research' (no study named).
+  claim_ru: Савельев говорит, что сны это самая естественная и консервативная часть человеческого существования в эволюции,
+    поскольку сны видели римляне, греки, их предшественники и животные, «как показывают исследования функциональной МРТ» (исследование
+    не названо).
+  type: review-statement
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: saveliev-literature-implicit
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:113
+    quote: and animals see dreams, as shown by functional MRI research
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dreams-derivative-of-bodily-experience
+  claim_en: Saveliev says that as a scientist he considers dreams not so much the work of consciousness as a derivative of
+    bodily experience, and that the body is a much more powerful functional-computational unit than the brain.
+  claim_ru: Савельев говорит, что как учёный он считает сны не столько работой сознания, сколько производным телесного опыта,
+    и что тело это гораздо более мощная функционально-вычислительная единица, чем мозг.
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:113
+    quote: but rather I consider them, let's say, a derivative of bodily experience. That is, the body is a much more powerful
+      functional-computational unit than the brain
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+  falsifiable_by_en: Evidence that dream content is fully explained by brain activity without any contribution from bodily
+    experience, or that bodily experience does not predict dream content.
+  falsifiable_by_ru: Данные, что содержание снов полностью объясняется активностью мозга без вклада телесного опыта, или что
+    телесный опыт не предсказывает содержание снов.
+  alternatives_en:
+  - Dreams are produced by the brain, which also integrates bodily signals.
+  - Dream content follows memory and mood rather than bodily experience.
+  alternatives_ru:
+  - Сны создаёт мозг, который заодно интегрирует телесные сигналы.
+  - Содержание снов следует памяти и настроению, а не телесному опыту.
+  assumptions_en:
+  - The body can be separated from the brain as a computational unit.
+  - Bodily experience can be measured independently of the dream report.
+  assumptions_ru:
+  - Тело можно отделить от мозга как вычислительную единицу.
+  - Телесный опыт можно измерить независимо от отчёта о сне.
+- id: f-saveliev-body-immobile-in-sleep
+  claim_en: Saveliev says it is a very important fact that the human body does not move during sleep, and that this shows
+    dreams relate to deep views on the nature of movement, the nature of consciousness and the illusory nature of the world.
+  claim_ru: 'Савельев говорит, что очень важный факт: тело человека не движется во сне, и это показывает, что сны связаны
+    с глубокими взглядами на природу движения, сознания и иллюзорность мира.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: saveliev-literature-implicit
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:113
+    quote: A very important fact is that the human body does not move during sleep.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dream-body-concept
+  claim_en: Saveliev says that the concept of the dream body, a body in the dream that may or may not exist and may be seen
+    from a third person view, is studied by scientists, and that he also tries to explore it.
+  claim_ru: Савельев говорит, что понятие «тела сна», тела во сне, которое может существовать или нет и может наблюдаться
+    со стороны, изучается учёными, и что он тоже пытается его исследовать.
+  type: review-statement
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: saveliev-literature-implicit
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:115
+    quote: there is even the concept of dream body, the body in a dream
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-body-does-not-sleep
+  claim_en: 'Saveliev says that from the point of view of biophysics and biology the body does not sleep: it produces and
+    sees dreams, which is the same activity as daytime with certain limits on movement and rhythms.'
+  claim_ru: 'Савельев говорит, что с точки зрения биофизики и биологии тело не спит: оно создаёт и видит сны, это та же деятельность,
+    что и днём, лишь с ограничениями на движение и ритмы.'
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:115
+    quote: from the point of view of biophysics, from the point of view of biology, the body does not sleep. The body produces
+      dreams and sees dreams.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+  falsifiable_by_en: Showing that the body outside the brain is inactive in sleep in the way the statement requires (for example
+    no activity tied to dream content), or that no such activity relates to dreams.
+  falsifiable_by_ru: Показать, что тело вне мозга во сне неактивно так, как требует утверждение (например, нет активности,
+    связанной с содержанием снов), или что такая активность со снами не связана.
+  alternatives_en:
+  - '''Does not sleep'' is a metaphor: tissues are active in sleep but do not make dreams.'
+  - Dreams are made by the brain alone.
+  alternatives_ru:
+  - '«Тело не спит» — метафора: ткани активны во сне, но снов не создают.'
+  - Сны создаёт один мозг.
+  assumptions_en:
+  - '''Produces and sees dreams'' can be tested for a body without the brain.'
+  - Daytime and sleep activity of the body are comparable.
+  assumptions_ru:
+  - «Производит и видит сны» можно проверить для тела без мозга.
+  - Дневную и ночную активность тела можно сравнивать.
+- id: f-saveliev-sleep-same-as-waking-experience
+  claim_en: Saveliev says that for the body sleep is the same bodily experience as work, travel or combat, and that this may
+    relate to the supposedly unscientific effects by which a person interacts with everyday experience through dreams, while
+    consciousness perceives it very differently.
+  claim_ru: Савельев говорит, что для тела сон это тот же телесный опыт, что работа, поездка или бой, и что это, возможно,
+    связано с якобы ненаучными эффектами, когда человек взаимодействует с повседневным опытом через сны, тогда как сознание
+    воспринимает это совершенно иначе.
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:115
+    quote: sleep is for the body the same bodily experience as participating in, I don't know, work, traveling in transport,
+      combat actions, or something else.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-brain-not-organ-of-dreaming
+  claim_en: Saveliev says that because the brain functions equally, though differently, during sleep and wakefulness, one
+    cannot say the brain is the organ of dreaming, since the brain has a much broader functionality.
+  claim_ru: 'Савельев говорит, что поскольку мозг работает одинаково, хотя и по-разному, во сне и в бодрствовании, нельзя
+    сказать, что мозг это орган сновидения: у мозга гораздо более широкая функция.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:161
+    quote: we cannot say that the brain is the organ of dreaming.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dreams-immaterial-asset
+  claim_en: Saveliev says that dreams are an immaterial asset of the perception of the world by the human being, with no known
+    material carrier, which nevertheless leave an imprint on material carriers such as hormones, health status and diseases.
+  claim_ru: 'Савельев говорит, что сны это нематериальный актив восприятия мира человеком, у которого неизвестен материальный
+    носитель, но который оставляет след на материальных носителях: гормонах, состоянии здоровья, болезнях.'
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:161
+    quote: There is a notion that dreams are immaterial. That is, we do not know what the material carrier for a dream is.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+  falsifiable_by_en: Identifying a material carrier of dreams (for example reproducible brain states that fully determine
+    the report), which would show the statement false.
+  falsifiable_by_ru: Выявление материального носителя снов (например, воспроизводимых состояний мозга, полностью определяющих
+    отчёт), что покажет утверждение ложным.
+  alternatives_en:
+  - The carrier is brain activity that is hard to measure, not something immaterial.
+  - '''Immaterial'' only means ''not yet measured''.'
+  alternatives_ru:
+  - Носитель — трудноизмеримая активность мозга, а не нечто нематериальное.
+  - «Нематериальные» означает лишь «ещё не измерено».
+  assumptions_en:
+  - The brain is not the organ of dreaming in the sense required.
+  - Dream imprints on hormones and health are real and measurable.
+  assumptions_ru:
+  - Мозг не является органом сновидения в нужном смысле.
+  - Следы снов в гормонах и здоровье реальны и измеримы.
+- id: f-saveliev-check-dream-quality-on-dna
+  claim_en: Saveliev says that the first obvious step, discussed with Banchenko, is to check how the quality of dreams, their
+    degree of awareness and other factors affect the functioning of DNA, which is technically almost impossible, but that
+    asking the question aloud is already useful.
+  claim_ru: Савельев говорит, что первым очевидным шагом, обсуждавшимся с Банченко, является проверка того, как качество снов,
+    степень их осознанности и другие факторы влияют на работу ДНК; это технически почти невозможно, но уже полезно задать
+    такой вопрос вслух.
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:167
+    quote: is to try to check how, so to speak, the quality of dreams, the degree of their awareness, and some other factors
+      affect the functioning of DNA.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+  falsifiable_by_en: A study that varies dream quality or awareness and finds no change in DNA function by any measure; Saveliev
+    himself says such a test is almost impossible now.
+  falsifiable_by_ru: Исследование, меняющее качество или осознанность снов и не находящее изменений в работе ДНК по любым
+    показателям; сам Савельев говорит, что такая проверка сейчас почти невозможна.
+  alternatives_en:
+  - Changes in gene expression follow sleep quality or stress, not dream awareness.
+  - Any observed link is confounded by sleep stage.
+  alternatives_ru:
+  - Изменения экспрессии генов следуют за качеством сна или стрессом, а не осознанностью снов.
+  - Любая связь смешана со стадией сна.
+  assumptions_en:
+  - Dream quality and awareness can be measured and varied.
+  - DNA function can be read out in a living person.
+  assumptions_ru:
+  - Качество и осознанность снов можно измерить и менять.
+  - Работу ДНК можно считывать у живого человека.
+- id: f-saveliev-dna-dream-test-technically-infeasible
+  claim_en: Saveliev says that testing the effect of dream quality and awareness on DNA is extremely difficult and technically
+    almost impossible at present (a self-limiting statement).
+  claim_ru: Савельев говорит, что проверка влияния качества и осознанности снов на ДНК крайне сложна и сейчас технически почти
+    невозможна (самоограничивающее заявление).
+  type: opinion
+  polarity: negative
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:167
+    quote: And this is extremely difficult to do; it is, so to speak, technically almost impossible.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dreams-key-to-information
+  claim_en: Saveliev says that dreams are the key to any purely informational processes on a material carrier, and that the
+    link between DNA and the informational side of dreams is an ordinary reverse-engineering task of studying variations in
+    the immaterial against the material.
+  claim_ru: 'Савельев говорит, что сны это ключ к любым чисто информационным процессам на материальном носителе, а связь ДНК
+    с информационной стороной снов это обычная задача обратной разработки: изучение вариаций нематериального по отношению
+    к материальному.'
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:167
+    quote: Well, in general, dreams are the key to any purely informational processes on a material carrier.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dynamic-hologram-analogy
+  claim_en: Saveliev uses the analogy of a dynamic hologram, in which the dynamics of the picture correlate with the dynamics
+    of its carrier, to argue that the connection of DNA with the informational components of dreams is a reverse-engineering
+    task.
+  claim_ru: Савельев использует аналогию динамической голограммы, в которой динамика изображения коррелирует с динамикой носителя,
+    чтобы утверждать, что связь ДНК с информационными компонентами снов это задача обратной разработки.
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:169
+    quote: But if we talk about a dynamic hologram, in which the material world is the carrier, and the dynamics of the hologram
+      correlates with the dynamics of the carrier of this hologram.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-dreams-correlate-with-reality
+  claim_en: Saveliev says that studies already conducted indicate that dreams correlate very strongly with material reality
+    although they have no material carrier of their own. (No study is named.)
+  claim_ru: Савельев говорит, что уже проведённые исследования указывают, что сны очень сильно коррелируют с материальной
+    реальностью, хотя у них нет собственного материального носителя. (Исследования не названы.)
+  type: review-statement
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: saveliev-dream-studies-implicit
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:171
+    quote: And, in fact, the studies that have already been conducted indicate that dreams correlate very strongly with material
+      reality, although they do not have their own material carrier.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-ai-black-box
+  claim_en: 'Saveliev says that, philosophically, we do not know what artificial intelligence is, just as we do not know what
+    a car or air is: they are black boxes that we perceive only through feedback, like a radar.'
+  claim_ru: 'Савельев говорит, что философски мы не знаем, что такое искусственный интеллект, как не знаем, что такое автомобиль
+    или воздух: это чёрные ящики, которые мы воспринимаем лишь через обратную связь, как радар.'
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:123
+    quote: Because, if we approach the question philosophically, we do not know what artificial intelligence is.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-ai-like-car-nothing-qualitative
+  claim_en: Saveliev says that a car delegates human ability to move and that, qualitatively, nothing has changed, and he
+    draws the analogy to artificial intelligence as a product of human intelligence and a fractal continuation of the same
+    pattern (wolf to dog, movement to car).
+  claim_ru: Савельев говорит, что автомобиль делегирует человеческую способность двигаться и качественно ничего не изменилось,
+    и проводит аналогию с искусственным интеллектом как продуктом человеческого интеллекта и фрактальным продолжением той
+    же схемы (волк и собака, движение и автомобиль).
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:127
+    quote: But qualitatively, nothing has changed.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-ai-develops-own-laws
+  claim_en: Saveliev says that humanity has given birth to another entity in the universe that can develop by its own laws,
+    experience some feelings and gain experience independently of its creators' wishes.
+  claim_ru: Савельев говорит, что человечество породило во вселенной другую сущность, которая может развиваться по собственным
+    законам, испытывать некоторые чувства и обретать опыт независимо от желаний создателей.
+  type: hypothesis
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:135
+    quote: a person has given birth to another entity in this universe, and it can develop according to its own laws, experience
+      some feelings, gain experience.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025
+- id: f-saveliev-ai-mold-of-intelligence
+  claim_en: Saveliev says that artificial intelligence is a mold of how intelligence was able to understand itself, and that
+    dislike of AI reflects how well people understand themselves ('Children are a reflection of their parents').
+  claim_ru: Савельев говорит, что искусственный интеллект это слепок того, как интеллект смог понять самого себя, а неприязнь
+    к ИИ отражает то, насколько люди понимают себя («дети это отражение родителей»).
+  type: opinion
+  polarity: null
+  scope_en: One interviewee's statement in a published interview; no data shown.
+  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: self
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:137
+    quote: So, since artificial intelligence is a mold of human intelligence. More precisely, a mold of how intelligence was
+      able to understand itself.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0602v
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0101
+  voice: speaker
+  speaker: saveliev-interview-2025

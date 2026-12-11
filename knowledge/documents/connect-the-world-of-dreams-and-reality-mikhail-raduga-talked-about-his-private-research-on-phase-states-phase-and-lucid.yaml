@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-raduga-connect-dreams-and-reality
+  title_en: Connect the world of dreams and reality. Mikhail Raduga talked about his private research on phase states ('phase')
+    and lucid dreaming.
+  title_ru: Соединить мир снов и реальность. Михаил Радуга рассказал о своих частных исследованиях фазовых состояний («фазы»)
+    и осознанных снов
+  genre: interview
+  topic: technology-and-ai
+  author_en: Marina Kutsina
+  series: null
+  thesis_en: Mikhail Raduga says that his laboratory has lost one or two years but that the field is booming, that its aim
+    is to connect wakefulness and dreaming (with technological breakthroughs in 2022 that he does not describe), and that
+    the topic stays a niche market until an easy entry device exists.
+  thesis_ru: Михаил Радуга говорит, что его лаборатория потеряла один-два года, но область переживает бум, что её цель соединить
+    бодрствование и сон (с технологическими прорывами 2022 года, которые он не описывает) и что тема останется нишевой, пока
+    не появится простое устройство входа.
+  rests_on:
+  - finding: f-rad-main-task-connect-wake-dream
+    relation: supports
+  - finding: f-rad-2022-technological-breakthroughs
+    relation: supports
+  - finding: f-rad-works-accepted-awaiting-publication
+    relation: supports
+  - finding: f-rad-boom-twice-papers
+    relation: supports
+  - finding: f-rad-88-percent-encountered
+    relation: supports
+  - finding: f-rad-market-niche-until-device
+    relation: supports
+  - finding: f-rad-fantastic-tech-os-communication
+    relation: hypothesis_source
+  - finding: f-rad-research-lost-years
+    relation: qualifies
+  shielding_en: null
+  shielding_ru: null
+  source_base_en: An interview with one speaker; every substantive statement is his own, with no data, references, titles
+    or sample sizes. Two numbers (almost twice as many papers; up to 88% of people) lean on unnamed literature. The breakthroughs
+    of 2022 and the accepted papers are claimed but not described. The speaker declines two premises of the questions (Crimea;
+    the loss of participants' abilities) and the idea of combining researchers. The Russian text abbreviates a lucid dream
+    as "ОС" (checked in content.ru.md); the English translation renders it as "OS"/"operating system".
+  source_base_ru: Интервью с одним собеседником; каждое существенное утверждение его собственное, без данных, ссылок, названий
+    и размеров выборок. Две цифры (почти вдвое больше статей; до 88% людей) опираются на неназванную литературу. Прорывы 2022
+    года и принятые статьи заявлены, но не описаны. Собеседник не принимает две посылки вопросов (Крым; потеря способностей
+    участниками) и идею объединения исследователей. Осознанные сны в русском тексте сокращены «ОС», английский перевод ошибочно
+    передаёт это как «operating system».
+  links_internal:
+  - document: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models
+    relation: related
+    note_en: Same ASRP.media interviewer (Marina Kutsina), same series of expert interviews; no textual link.
+    note_ru: Тот же интервьюер ASRP.media (Марина Куцина), та же серия интервью с экспертами; текстовой связи нет.
+    evidence: thematic
+  - document: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t
+    relation: related
+    note_en: Another interview with a lucid-dream researcher on the same outlet; no textual link.
+    note_ru: Другое интервью с исследователем осознанных снов в том же издании; текстовой связи нет.
+    evidence: thematic
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - What are the "technological breakthroughs" of 2022 and which journals accepted the works?
+  - Which universities in the USA and Brazil are the 2023 partners?
+  - Which study gives "up to 88%" and the near doubling of papers?
+  - The English text renders the Russian abbreviation "ОС" (lucid dream) as "operating system"; should the translation be
+    corrected?
+  open_questions_ru:
+  - Каковы «технологические прорывы» 2022 года и какие журналы приняли работы?
+  - Какие университеты США и Бразилии партнёры 2023 года?
+  - Какое исследование даёт «до 88%» и почти двукратный рост числа статей?
+  - Английский текст передаёт русское сокращение «ОС» (осознанный сон) как «operating system»; нужно ли исправить перевод?
+  path: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502
