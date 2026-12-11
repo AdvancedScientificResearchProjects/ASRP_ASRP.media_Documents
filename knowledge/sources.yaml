@@ -1379,6 +1379,35 @@ sources:
     note: IIMJ 2024 (ResearchGate 378492219 blocked, matched by title via Crossref).
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+- id: banchenko-induction-method
+  kind: asrp-study
+  title: Banchenko's induction method for lucid dreams (as referred to, unnamed)
+  authors:
+  - Banchenko, D.
+  year: null
+  venue: ASRP
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  attribution: named
+  resolution: probable
+  resolution_note_en: The caption says "his unique method of inducing lucid dreams" without naming it; identified as the Banchenko
+    algorithm from other ASRP material, not stated in this text and not opened.
+  resolution_note_ru: Подпись говорит об «уникальной методике индукции осознанных сновидений» без названия; определена как
+    алгоритм Банченко по другим материалам ASRP, в этом тексте не сказано и не открывалось.
+  asrp_ref: research-hub
+  cited_in:
+  - documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.ru.md:10
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801
 - id: banchenko-lucid-research
   kind: asrp-study
   title: Research on lucid-dream practices under Denis Banchenko ("First Gates" practices)
@@ -2705,6 +2734,33 @@ sources:
       carried over from input: probable'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+- id: egypt-book-of-the-dead
+  kind: book
+  title: Egyptian Book of the Dead (Book of Coming Forth by Day)
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  attribution: named
+  resolution: probable
+  resolution_note_en: Named in an editor's note; identified from background knowledge, not opened. No edition or translation
+    is given.
+  resolution_note_ru: Назван в примечании редактора; определён по общим знаниям, не открывался. Издание или перевод не указаны.
+  asrp_ref: null
+  cited_in:
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:20
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801
 - access: open
   as_of: '2026-12-09'
   asrp_ref: null
@@ -4342,6 +4398,66 @@ sources:
     note: 'page title: Ребис — Барбос и Кокос: время и внутренний ресурс предпринимателя'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+- id: induct-literature-implicit
+  kind: unspecified
+  title: Unnamed research behind "scientific research confirming effectiveness"
+  authors:
+  - unspecified
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Catch-all for the description's statement that research confirms effectiveness in psychotherapy, sports
+    and education; nothing is named.
+  resolution_note_ru: Общий источник для утверждения описания, что исследования подтверждают эффективность в психотерапии,
+    спорте и образовании; ничего не названо.
+  asrp_ref: null
+  cited_in:
+  - documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.en.md:5
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: izvestia-gritsenko-banchenko-video
+  kind: video
+  title: Video interview of Denis Banchenko by Denis Gritsenko (as described on the page)
+  authors:
+  - Gritsenko, D.
+  - Banchenko, D.
+  year: 2025
+  venue: ASRP.media (page says Izvestia)
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The page names the interviewer and the outlet "Izvestia" but prints no link to an Izvestia piece; the
+    video file is hosted on asrp.media and was not opened or transcribed. A search of the outlet site in the run record found
+    no matching video interview.
+  resolution_note_ru: Страница называет интервьюера и издание «Известия», но не приводит ссылки на материал «Известий»; видеофайл
+    размещён на asrp.media и не открывался и не расшифровывался. Поиск по сайту издания в записи прогона не нашёл такого видеоинтервью.
+  asrp_ref: null
+  cited_in:
+  - documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.en.md:4
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801
 - id: jinr-dubna-representative
   kind: interview
   title: 'Interviewee: a representative of the Joint Institute for Nuclear Research in Dubna (name concealed)'
@@ -4486,6 +4602,34 @@ sources:
     note: 'page title: Что успел снять за два года космический телескоп «Джеймс Уэбб» - BBC'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+- id: kabbalah-sefirot
+  kind: tradition
+  title: Kabbalistic teaching on the ten emanations (Sefirot), including Hod
+  authors: []
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  attribution: named
+  resolution: probable
+  resolution_note_en: Named in an editor's note as Kabbalistic teaching; identified from background knowledge, not opened.
+    No text is cited.
+  resolution_note_ru: Названо в примечании редактора как каббалистическое учение; определено по общим знаниям, не открывалось.
+    Текст не процитирован.
+  asrp_ref: null
+  cited_in:
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:20
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801
 - id: kaplan-tibetan-practices
   kind: other
   title: Research on Tibetan practices by A. Ya. Kaplan (MSU)
@@ -6390,6 +6534,37 @@ sources:
       but the modulators are specific: P2X receptors in the sensory neurons are modulated by cannabinoids». Отзыв не проверялся.'
     checked: '2026-12-09'
     record: run/resolved/b2-sources.yaml
+- id: qi-literature-implicit
+  kind: unspecified
+  title: Unnamed "scientists' reports" and "some studies" behind statements of fact
+  authors:
+  - unspecified
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  attribution: implicit
+  resolution: unresolved
+  resolution_note_en: Catch-all for statements that lean on unnamed reports or studies (sperm-egg flash, comas and deathbed
+    observations, quantum coherence in cognition).
+  resolution_note_ru: Общий источник для утверждений, опирающихся на неназванные сообщения или исследования (вспышка при оплодотворении,
+    комы и наблюдения в момент смерти, квантовая когерентность в познании).
+  asrp_ref: null
+  cited_in:
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:18
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:24
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:116
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801
 - id: raduga-2021-ufo-rem
   kind: article
   title: Emulating alien and UFO encounters in REM sleep
@@ -7145,6 +7320,80 @@ sources:
       carried over from input: unresolved'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+- id: sepehri-interview-2025
+  kind: interview
+  title: Interview with Dr. Alireza Sepehri by ASRP.media
+  authors:
+  - Sepehri, A.
+  year: 2025
+  venue: ASRP.media
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  attribution: speaker
+  resolution: resolved
+  resolution_note_en: The interviewee is named in the introduction and in every answer header; the interview is the source
+    of every statement in his voice. Print date 2025-03-05 from meta.yaml.
+  resolution_note_ru: Интервьюируемый назван во введении и в заголовке каждого ответа; интервью является источником всех высказываний
+    его голосом. Дата публикации 2025-03-05 из meta.yaml.
+  asrp_ref: null
+  cited_in:
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:28
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801
+- id: sepehri-qi-publications
+  kind: article
+  title: Sepehri's articles on quantum intelligence (not itemised)
+  authors:
+  - Sepehri, A.
+  year: null
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The text says he has published over a hundred articles and "repeatedly explores" quantum intelligence
+    in them; no title, year or venue is printed. The page links his ResearchGate profile in the original HTML, not in the
+    text body.
+  resolution_note_ru: Текст говорит, что он опубликовал более ста статей и «неоднократно исследует» квантовый интеллект; название,
+    год и издание не напечатаны. Профиль ResearchGate приведён в исходном HTML страницы, но не в теле текста.
+  asrp_ref: null
+  cited_in:
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:8
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:10
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:10
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:12
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:12
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:14
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:14
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:14
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:16
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:16
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:18
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:20
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:20
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:28
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801
 - id: shatseva-illustrators
   kind: web
   title: Profile of the artist Tanya Shatseva on illustrators.ru
@@ -7997,6 +8246,34 @@ sources:
     note: 'page title: Оганесон — Википедия'
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
+- id: xenon-mice-2020
+  kind: article
+  title: 2020 study of xenon and lipopolysaccharide-induced depression-like state in mice (Chinese group)
+  authors: []
+  year: 2020
+  venue: null
+  ids:
+    doi: null
+    url: null
+  peer_review: unknown
+  publisher_affiliation: unknown
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: The question says only "Chinese scientists" and "in 2020"; no authors, journal or title. Not matched
+    to a paper.
+  resolution_note_ru: В вопросе сказано только «китайские учёные» и «в 2020 году»; авторов, журнала и названия нет. С публикацией
+    не сопоставлено.
+  asrp_ref: null
+  cited_in:
+  - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:72
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801
 - id: zeno-attribution
   kind: other
   title: Saying attributed to 'the Greek sophist Zeno' (modern science 'pathetically poor')

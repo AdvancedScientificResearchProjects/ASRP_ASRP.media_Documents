@@ -1,12 +1,12 @@
 # Hub map — media-documents
 Карта хаба — media-documents
 
-Readable map of `knowledge/claims.yaml` (46 hub claims) over 29 ASRP.media documents published 2023-03-10 to 2025-12-09. Every number below is computed from the files of this corner (`documents/*/metadata.yaml` for dates, `knowledge/`); none is estimated. Claims were written by agent:opus:run-media-documents-0701 and checked by a different agent (agent:sonnet:run-media-documents-0702, 2026-12-09): 29 pass the semantic check and stay `stated`; 17 fail it and are marked **open** (record_status open in the registry notes; the reason and the narrower wording that would hold are in each claim's `verification.notes`). Open claims are not to be quoted as stated. The map records what the corpus says and what it rests on; it does not judge whether a teaching is true.
+Readable map of `knowledge/claims.yaml` (46 hub claims) over 31 ASRP.media documents published 2023-03-10 to 2025-12-09. Every number below is computed from the files of this corner (`documents/*/metadata.yaml` for dates, `knowledge/`); none is estimated. Claims were written by agent:opus:run-media-documents-0701 and checked by a different agent (agent:sonnet:run-media-documents-0702, 2026-12-09): 29 pass the semantic check and stay `stated`; 17 fail it and are marked **open** (record_status open in the registry notes; the reason and the narrower wording that would hold are in each claim's `verification.notes`). Open claims are not to be quoted as stated. The map records what the corpus says and what it rests on; it does not judge whether a teaching is true.
 
 ## 1. What the corpus thinks, in short
 Коротко: что думает корпус
 
-- The corpus is mostly interviews about lucid dreaming and consciousness: interview 19, explainer 8, practice-guide 2; 2023: 20, 2024: 3, 2025: 6 by year of publication.
+- The corpus is mostly interviews about lucid dreaming and consciousness: interview 21, explainer 8, practice-guide 2; 2023: 20, 2024: 3, 2025: 8 by year of publication.
 - Its recurring teaching is practical: lucid dreaming is learnable through reality checks, MILD and a dream diary (`c-reality-checks-carry-over-into-dreams` (open), `c-mild-taught-the-same-way-without-source`, `c-dream-diary-as-the-base-tool`); the outside figure it leans on most is LaBerge (`c-laberge-is-the-reference-figure` (open)).
 - ASRP's own programme (Banchenko algorithm, Arcanum12th, dream synchronisation, GMS/GFS, ASRP.art, the Grivtsova method) is retold as working or existing, with no numbers; the research catalogue shows the studies behind it are small, self-reported or design-only (`c-banchenko-algorithm-presented-as-working-method` and the `stronger-than-study` claims).
 - Outside experts hedge and decline premises; two 2025 ASRP pieces (the founder's interview and the Dubna editorial note) assert hidden knowledge as fact or likely (`c-guests-decline-the-questions-premises`, `c-speakers-label-own-ideas-as-untested` (open), `c-official-science-blocks-topics` (open)).
@@ -15,7 +15,7 @@ Readable map of `knowledge/claims.yaml` (46 hub claims) over 29 ASRP.media docum
 ## 2. Themes and claims
 Темы и утверждения
 
-46 claims (29 stated, 17 open after verification); by kind: recurring-idea 15, tension 8, gap 6, chain 4, shared-source 3, stronger-than-study 3, drift 3, presentation-over-time 2, basis 2. They name 281 member links to 216 distinct findings of this corner (148 of them core) from 29 of 29 documents, and 28 links to research ids in 17 claims.
+46 claims (29 stated, 17 open after verification); by kind: recurring-idea 15, tension 8, gap 6, chain 4, shared-source 3, stronger-than-study 3, drift 3, presentation-over-time 2, basis 2. They name 281 member links to 216 distinct findings of this corner (148 of them core) from 29 of 31 documents, and 28 links to research ids in 17 claims.
 
 ### A. Lucid dreaming: practice, induction, evidence
 А. Осознанные сны: практика, индукция, доказательства
@@ -215,7 +215,7 @@ ASRP во времени
 |---|---|---|
 | 2023 | 20 | 10 |
 | 2024 | 3 | 15 |
-| 2025 | 6 | 6 |
+| 2025 | 8 | 6 |
 
 See `c-asrp-self-presentation-shifts-over-time` (open: the shift is confounded by genre and speaker), `c-asrp-art-framing-escalates-over-time`, `c-algorithm-content-drifts-across-documents` and `c-grivtsova-method-attribution-drifts` (open: a difference of emphasis, not a drift).
 
