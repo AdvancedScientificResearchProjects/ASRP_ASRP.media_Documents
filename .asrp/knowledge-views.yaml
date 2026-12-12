@@ -1,0 +1,5 @@
+# Knowledge views visibility (ADR-0006 D13). Read by tools/build_knowledge_views.py.
+# true:  the repository is public (GitHub visibility PUBLIC, checked 2026-12-12) - links to research corners
+#        are shown as the target id only, never the note that retells the study.
+# false: private - the notes are shown too.
+hub_public: true

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 674" width="1200" height="674" role="img" aria-labelledby="t d">
+<title id="t">Темы во времени</title>
+<desc id="d">Карта публикаций: строка на тему, знак на материал в месяц публикации, с 2023-03-10 по 2025-12-09. Строки: Осознанные сновидения 11; Технологии и ИИ 5; История и философия 4; Здоровье и сон 3; UAP и космология 3; BlockJam 2025 2; Искусство и культура 1; Рынки и Web3 1; Методы исследований 1.</desc>
+<style>.f-bg{fill:#fbf8f1}.s-bg{stroke:#fbf8f1}.f-panel{fill:#f2ece0}.s-panel{stroke:#f2ece0}.f-rule{fill:#d6ccb8}.s-rule{stroke:#d6ccb8}.f-ink{fill:#1f1b14}.s-ink{stroke:#1f1b14}.f-muted{fill:#5b5345}.s-muted{stroke:#5b5345}.f-interview{fill:#a63d28}.s-interview{stroke:#a63d28}.f-explainer{fill:#1d6a86}.s-explainer{stroke:#1d6a86}.f-practice-guide{fill:#7a5a00}.s-practice-guide{stroke:#7a5a00}.f-e0{fill:#8c8270}.s-e0{stroke:#8c8270}.f-e1{fill:#1d6a86}.s-e1{stroke:#1d6a86}.f-pass{fill:#2f6b2f}.s-pass{stroke:#2f6b2f}.f-fail{fill:#a63d28}.s-fail{stroke:#a63d28}.f-en{fill:#1d6a86}.s-en{stroke:#1d6a86}.f-ru{fill:#a63d28}.s-ru{stroke:#a63d28}@media (prefers-color-scheme: dark){.f-bg{fill:#17140f}.s-bg{stroke:#17140f}.f-panel{fill:#221e17}.s-panel{stroke:#221e17}.f-rule{fill:#463f32}.s-rule{stroke:#463f32}.f-ink{fill:#f3ede1}.s-ink{stroke:#f3ede1}.f-muted{fill:#bdb39f}.s-muted{stroke:#bdb39f}.f-interview{fill:#f0896b}.s-interview{stroke:#f0896b}.f-explainer{fill:#72c6e4}.s-explainer{stroke:#72c6e4}.f-practice-guide{fill:#e5bf52}.s-practice-guide{stroke:#e5bf52}.f-e0{fill:#9d927c}.s-e0{stroke:#9d927c}.f-e1{fill:#72c6e4}.s-e1{stroke:#72c6e4}.f-pass{fill:#8fd18f}.s-pass{stroke:#8fd18f}.f-fail{fill:#f0896b}.s-fail{stroke:#f0896b}.f-en{fill:#72c6e4}.s-en{stroke:#72c6e4}.f-ru{fill:#f0896b}.s-ru{stroke:#f0896b}}</style>
+<rect class='f-bg s-rule' x='0.5' y='0.5' width='1199' height='673' rx='14' stroke-width='1'/>
+<text x='28.0' y='46.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' font-weight='800' text-anchor='start'>Темы во времени</text>
+<text x='28.0' y='74.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='400' text-anchor='start'>Знак на материал в месяц публикации: материалов 31, тем 9.</text>
+<rect x='330.0' y='132' width='278.7' height='432' class='f-panel'/>
+<text x='338.0' y='120.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' font-weight='700' text-anchor='start'>2023</text>
+<line x1='330.0' y1='132' x2='330.0' y2='140' class='s-rule' stroke-width='1'/>
+<line x1='399.7' y1='132' x2='399.7' y2='140' class='s-rule' stroke-width='1'/>
+<line x1='469.3' y1='132' x2='469.3' y2='140' class='s-rule' stroke-width='1'/>
+<line x1='539.0' y1='132' x2='539.0' y2='140' class='s-rule' stroke-width='1'/>
+<text x='616.7' y='120.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' font-weight='700' text-anchor='start'>2024</text>
+<line x1='608.7' y1='132' x2='608.7' y2='140' class='s-rule' stroke-width='1'/>
+<line x1='678.3' y1='132' x2='678.3' y2='140' class='s-rule' stroke-width='1'/>
+<line x1='748.0' y1='132' x2='748.0' y2='140' class='s-rule' stroke-width='1'/>
+<line x1='817.7' y1='132' x2='817.7' y2='140' class='s-rule' stroke-width='1'/>
+<rect x='887.3' y='132' width='278.7' height='432' class='f-panel'/>
+<text x='895.3' y='120.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' font-weight='700' text-anchor='start'>2025</text>
+<line x1='887.3' y1='132' x2='887.3' y2='140' class='s-rule' stroke-width='1'/>
+<line x1='957.0' y1='132' x2='957.0' y2='140' class='s-rule' stroke-width='1'/>
+<line x1='1026.7' y1='132' x2='1026.7' y2='140' class='s-rule' stroke-width='1'/>
+<line x1='1096.3' y1='132' x2='1096.3' y2='140' class='s-rule' stroke-width='1'/>
+<line x1='28' y1='187.0' x2='1166' y2='187.0' class='s-rule' stroke-width='1'/>
+<text x='28.0' y='169.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>Осознанные сновидения</text>
+<text x='314.0' y='169.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>11</text>
+<circle cx='388.1' cy='164.0' r='7.0' class='f-interview'/>
+<circle cx='403.1' cy='164.0' r='7.0' class='f-interview'/>
+<circle cx='426.3' cy='164.0' r='7.0' class='f-interview'/>
+<circle cx='441.3' cy='164.0' r='7.0' class='f-interview'/>
+<circle cx='464.5' cy='164.0' r='7.0' class='f-interview'/>
+<circle cx='479.5' cy='164.0' r='7.0' class='f-interview'/>
+<path d='M550.6 155.9L558.7 164.0L550.6 172.1L542.6 164.0Z' class='f-practice-guide'/>
+<circle cx='829.3' cy='164.0' r='7.0' class='f-interview'/>
+<circle cx='945.4' cy='164.0' r='7.0' class='f-interview'/>
+<circle cx='1038.3' cy='164.0' r='7.0' class='f-interview'/>
+<circle cx='1061.5' cy='164.0' r='7.0' class='f-interview'/>
+<line x1='28' y1='233.0' x2='1166' y2='233.0' class='s-rule' stroke-width='1'/>
+<text x='28.0' y='215.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>Технологии и ИИ</text>
+<text x='314.0' y='215.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>5</text>
+<circle cx='388.1' cy='210.0' r='7.0' class='f-interview'/>
+<rect x='521.2' y='203.8' width='12.3' height='12.3' class='f-explainer'/>
+<rect x='536.2' y='203.8' width='12.3' height='12.3' class='f-explainer'/>
+<circle cx='573.8' cy='210.0' r='7.0' class='f-interview'/>
+<circle cx='875.7' cy='210.0' r='7.0' class='f-interview'/>
+<line x1='28' y1='279.0' x2='1166' y2='279.0' class='s-rule' stroke-width='1'/>
+<text x='28.0' y='261.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>История и философия</text>
+<text x='314.0' y='261.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>4</text>
+<rect x='521.2' y='249.8' width='12.3' height='12.3' class='f-explainer'/>
+<rect x='536.2' y='249.8' width='12.3' height='12.3' class='f-explainer'/>
+<rect x='551.2' y='249.8' width='12.3' height='12.3' class='f-explainer'/>
+<rect x='566.2' y='249.8' width='12.3' height='12.3' class='f-explainer'/>
+<line x1='28' y1='325.0' x2='1166' y2='325.0' class='s-rule' stroke-width='1'/>
+<text x='28.0' y='307.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>Здоровье и сон</text>
+<text x='314.0' y='307.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>3</text>
+<circle cx='434.5' cy='302.0' r='7.0' class='f-interview'/>
+<circle cx='457.7' cy='302.0' r='7.0' class='f-interview'/>
+<path d='M527.4 293.9L535.4 302.0L527.4 310.1L519.3 302.0Z' class='f-practice-guide'/>
+<line x1='28' y1='371.0' x2='1166' y2='371.0' class='s-rule' stroke-width='1'/>
+<text x='28.0' y='353.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>UAP и космология</text>
+<text x='314.0' y='353.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>3</text>
+<circle cx='945.4' cy='348.0' r='7.0' class='f-interview'/>
+<circle cx='960.4' cy='348.0' r='7.0' class='f-interview'/>
+<circle cx='1154.4' cy='348.0' r='7.0' class='f-interview'/>
+<line x1='28' y1='417.0' x2='1166' y2='417.0' class='s-rule' stroke-width='1'/>
+<text x='28.0' y='399.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>BlockJam 2025</text>
+<text x='314.0' y='399.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>2</text>
+<circle cx='1084.7' cy='394.0' r='7.0' class='f-interview'/>
+<circle cx='1107.9' cy='394.0' r='7.0' class='f-interview'/>
+<line x1='28' y1='463.0' x2='1166' y2='463.0' class='s-rule' stroke-width='1'/>
+<text x='28.0' y='445.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>Искусство и культура</text>
+<text x='314.0' y='445.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>1</text>
+<circle cx='875.7' cy='440.0' r='7.0' class='f-interview'/>
+<line x1='28' y1='509.0' x2='1166' y2='509.0' class='s-rule' stroke-width='1'/>
+<text x='28.0' y='491.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>Рынки и Web3</text>
+<text x='314.0' y='491.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>1</text>
+<rect x='544.5' y='479.8' width='12.3' height='12.3' class='f-explainer'/>
+<line x1='28' y1='555.0' x2='1166' y2='555.0' class='s-rule' stroke-width='1'/>
+<text x='28.0' y='537.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>Методы исследований</text>
+<text x='314.0' y='537.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>1</text>
+<rect x='521.2' y='525.8' width='12.3' height='12.3' class='f-explainer'/>
+<circle cx='35.0' cy='595.0' r='7.0' class='f-interview'/>
+<text x='48.0' y='600.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>интервью · 21</text>
+<rect x='172.5' y='588.8' width='12.3' height='12.3' class='f-explainer'/>
+<text x='191.7' y='600.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>разъясняющая статья · 8</text>
+<path d='M399.3 587.0L407.4 595.0L399.3 603.0L391.3 595.0Z' class='f-practice-guide'/>
+<text x='412.3' y='600.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>практическое руководство · 2</text>
+<text x='28.0' y='630.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>Источник: даты публикации из documents/*/metadata.yaml (экспорт) и</text>
+<text x='28.0' y='649.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>meta.yaml (сайт); тема и жанр из knowledge/documents/*.yaml. Знаки</text>
+<text x='28.0' y='668.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>одного месяца стоят рядом.</text>
+</svg>
