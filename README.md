@@ -1,157 +1,126 @@
 <p align="right"><b>English</b> · <a href="README.ru.md">Русский</a></p>
 
-<p align="center"><img src="guide/assets/banner/hero-banner.en.svg" alt="ASRP Media Documents Knowledge Hub: 29 documents, 9 topics, EN and RU bodies" width="100%"></p>
+<!-- asrp.memory:passport -->
+> **Passport / Паспорт:** `asrp.media-documents` · status `active` · classification `INTERNAL` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/knowledge/media-documents` · machine-readable: [`metadata.yaml`](./metadata.yaml)
 
+<p align="center"><img src="guide/assets/hub/banner.en.svg" alt="ASRP Media Documents Hub: every piece of ASRP.media as a mark on one time line, by genre" width="100%"></p>
+
+<!-- legacy-anchors --><a name="asrp-media-documents-knowledge-hub"></a><a name="хаб-медиа-документов-asrp"></a>
 # ASRP MEDIA DOCUMENTS KNOWLEDGE HUB
 
-**Bilingual navigation hub for migrated ASRP media, SMM, and publication articles (EN / RU).**
-This repository is a media/knowledge catalog. It is **not** an experimental study and holds no protocols, datasets or results.
+**The editorial archive of ASRP.media:** <!--n:docs-->31<!--/n--> interviews, explainers and practice guides about lucid dreaming, sleep, consciousness, BlockJam 2025, Web3 and UAP, published from <!--n:first_date-->2023-03-10<!--/n--> to <!--n:last_date-->2025-12-09<!--/n-->. Each piece is kept in English and in Russian as it was published, together with a record of what it says and what it rests on.
 
-<p align="center">
-<img alt="Documents" src="https://img.shields.io/badge/documents-29-blue"> <img alt="Topics" src="https://img.shields.io/badge/topics-9-informational"> <img alt="Languages" src="https://img.shields.io/badge/languages-EN%20%2B%20RU-brightgreen"> <img alt="Visibility" src="https://img.shields.io/badge/repository-public-lightgrey"> <img alt="Type" src="https://img.shields.io/badge/type-catalog%2C%20not%20a%20study-orange">
-</p>
+This repository is a media/knowledge catalog. It is **not** an experimental study and holds no protocols, datasets or results. Most of what it holds is spoken words: <!--n:genre_interview-->21<!--/n--> of the <!--n:docs-->31<!--/n--> pieces are interviews. So the question this hub answers is **who said it, and what does it rest on**.
 
-| Repository / Репозиторий | Status / Статус |
+| Repository | Status |
 |---|---|
-| `asrp.media-documents` | ACTIVE / АКТИВЕН |
+| `asrp.media-documents` | ACTIVE |
 
-**Organization / Организация:** Advanced Scientific Research Projects (ASRP) · **Part of Advanced Scientific Research Projects (ASRP) Ecosystem / Часть Экосистемы Advanced Scientific Research Projects (ASRP)**
+**Organization:** Advanced Scientific Research Projects (ASRP) · **Part of the Advanced Scientific Research Projects (ASRP) Ecosystem**
 
 [![ASRP](https://img.shields.io/badge/ASRP-Research-blue)](https://github.com/AdvancedScientificResearchProjects)
 [![Language](https://img.shields.io/badge/Language-EN%2F%2FRU-brightgreen)]()
 [![Status](https://img.shields.io/badge/Status-Active-success)]()
 [![Mode](https://img.shields.io/badge/Mode-Hub-informational)]()
 
-[![💛 Support our work / Поддержать](https://img.shields.io/badge/💛%20Support%20our%20work-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge)](https://asrp.tech/en/patrons)
+[![💛 Support our work](https://img.shields.io/badge/💛%20Support%20our%20work-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge)](https://asrp.tech/en/patrons)
 
 > **EN:** **If this work is valuable to you — support us.** 7 patron tiers from Principal Philanthropist to Individual Contributor.
 > **Support:** <https://asrp.tech/en/patrons>
 > **Investment inquiries:** _pending — provide URL when available_
 
-<!-- legacy-anchors --><a name="asrp-media-documents-knowledge-hub"></a><a name="хаб-медиа-документов-asrp"></a>
+<!-- legacy-anchors --><a name="quick-navigation--быстрая-навигация"></a>
+## Start from your question
+
+| | You want to… | Go to |
+|---|---|---|
+| <img src="guide/assets/icons/catalog.svg" width="28" alt=""> | **read a piece**: find what ASRP.media published on a topic, in a year, in your language | [Catalog of all pieces](guide/CATALOG.md) (by topic, numbered by date, links to both texts) |
+| <img src="guide/assets/icons/views.svg" width="28" alt=""> | **check a piece**: what it says, what it rests on, whether you can quote it | [Knowledge views](views/README.md): one brief per piece, evidence map, cross-piece claims, check lists |
+| <img src="guide/assets/icons/contribute.svg" width="28" alt=""> | **add or change something**: a new piece, a record, a picture | [CONTRIBUTING.md](CONTRIBUTING.md) · for AI agents [AGENTS.md](AGENTS.md) · the records in [`knowledge/`](knowledge/README.md) |
+
+More: [Guide](guide/README.md) (how the hub was built, topics, folders, claims, ecosystem, open questions, figures) · [Security](SECURITY.md) · [Previous README, kept byte for byte](archive/README_2026-11-19_pre-showcase.md)
+
+<!-- legacy-anchors --><a name="overview--обзор"></a><a name="english"></a><a name="русский"></a>
 ## At a glance
 
 | | |
 |---|---|
-| **What it is** | a hub of **29 migrated documents**: 18 interviews, 9 articles, 2 research pieces |
-| **Topics** | 9 topics; the biggest is Lucid Dreaming (10 documents) |
-| **Languages** | an English and a Russian body for every document; both together on one `index.md` page |
-| **Source status** | 4 documents `published`, 25 `todo` in the platform export (status as copied, not interpreted) |
-| **Images** | 36 image metadata records, no image files |
+| **Pieces** | <!--n:docs-->31<!--/n-->: <!--n:export_docs-->29<!--/n--> migrated from the platform export, <!--n:live_docs-->2<!--/n--> saved from the live site |
+| **Genres** | <!--n:genre_interview-->21<!--/n--> interviews · <!--n:genre_explainer-->8<!--/n--> explainers · <!--n:genre_guide-->2<!--/n--> practice guides |
+| **Years** | <!--n:years_2023-->20<!--/n--> in 2023 · <!--n:years_2024-->3<!--/n--> in 2024 · <!--n:years_2025-->8<!--/n--> in 2025 |
+| **Topics** | <!--n:topics-->9<!--/n-->; the biggest is lucid dreaming (<!--n:topics_by_slug_lucid_dreaming-->11<!--/n--> pieces) |
+| **Languages** | English and Russian text for every piece: <!--n:words_en-->73,613<!--/n--> and <!--n:words_ru-->61,584<!--/n--> words |
+| **Knowledge corner** | <!--n:corner_findings-->1280<!--/n--> findings, <!--n:corner_sources-->235<!--/n--> cited sources, <!--n:corner_claims-->46<!--/n--> claims across pieces |
 | **Not in this repository** | results, datasets, protocols, patent documents, the source export files |
 | **Visibility** | public |
 
-![Documents per topic](guide/assets/diagrams/topics-map.en.svg)
+Every number on this page is computed from the files by [`tools/build_pages.py`](tools/build_pages.py); the pictures come from [`tools/build_visuals.py`](tools/build_visuals.py).
 
-<!-- legacy-anchors --><a name="quick-navigation--быстрая-навигация"></a>
-## Quick navigation
+<!-- legacy-anchors --><a name="documents-by-topic--документы-по-темам"></a><a name="documents-catalog--каталог-документов"></a>
+## What was published, and when
 
-| | Section | What you get | Page |
-|---|---|---|---|
-| <img src="guide/assets/icons/hub.svg" width="28" alt=""> | What this hub is | origin, migration rules, what was left out | [guide/HUB.md](guide/HUB.md) |
-| <img src="guide/assets/icons/topics.svg" width="28" alt=""> | Documents by topic | 9 topics, source types and statuses | [guide/TOPICS.md](guide/TOPICS.md) |
-| <img src="guide/assets/icons/navigation.svg" width="28" alt=""> | Structure and how to read it | folder tree, one document folder, metadata keys | [guide/NAVIGATION.md](guide/NAVIGATION.md) |
-| <img src="guide/assets/icons/evidence.svg" width="28" alt=""> | Claims and evidence | what the repository shows vs what articles say | [guide/CLAIMS.md](guide/CLAIMS.md) |
-| <img src="guide/assets/icons/ecosystem.svg" width="28" alt=""> | Ecosystem and patent applications | related repositories, application numbers, contacts | [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md) |
-| <img src="guide/assets/icons/open.svg" width="28" alt=""> | Open questions | inconsistencies found in the repository | [guide/OPEN-QUESTIONS.md](guide/OPEN-QUESTIONS.md) |
-| <img src="guide/assets/icons/figures.svg" width="28" alt=""> | Figures | every picture and diagram | [guide/FIGURES.md](guide/FIGURES.md) |
-| <img src="guide/assets/icons/archive.svg" width="28" alt=""> | Previous README | kept byte for byte | [archive/README_2026-11-19_pre-showcase.md](archive/README_2026-11-19_pre-showcase.md) |
+![Topics over time: one mark per piece at its publication month](guide/assets/hub/press-map.en.svg)
 
-Guide index: [guide/README.md](guide/README.md).
+The archive has two bursts: a run of interviews and explainers in 2023 about lucid dreaming, its history and its tools, and a return in 2025 with long interviews, including every UAP and cosmology piece and both BlockJam 2025 interviews. The [catalog](guide/CATALOG.md) lists every piece under its topic. The export-era lists [`documents/README.md`](documents/README.md) and [`topics/README.md`](topics/README.md) are kept as they were; they cover the <!--n:export_docs-->29<!--/n--> export pieces.
 
-<!-- legacy-anchors --><a name="overview--обзор"></a><a name="english"></a><a name="русский"></a>
-## What this hub is
-
-This repository is a **bilingual (EN / RU) navigation hub** for **29 migrated ASRP media, SMM, and publication articles**. It is a media/knowledge catalog, **not** an experimental study — there are no protocols or experimental-design sections here.
-
-Each migrated article lives in its own `documents/<slug>/` folder with a summary-card `README.md`, full bodies as `content.en.md` and/or `content.ru.md`, a traceability `metadata.yaml`, and image-metadata folders. Article bodies are preserved only for English and Russian source content; other languages from the original exports were intentionally not migrated. Image binaries were not present in the export, so image folders record metadata only (source paths and usage context).
-
-Navigation is topic-first: the **Topics index** and the **Documents catalog** are the central entry points. The hub groups the 29 documents across 9 practical themes — from lucid dreaming and sleep physiology to BlockJam 2025, Web3/markets, and UAP/cosmology.
-
-Full page: [guide/HUB.md](guide/HUB.md)
-
-<!-- legacy-anchors --><a name="documents-by-topic--документы-по-темам"></a>
-## Documents by topic
-
-| Topic | Docs | Lead file |
+| Topic | Pieces | Export-era topic page |
 |---|---:|---|
-| Lucid Dreaming | 10 | [`topics/lucid-dreaming.md`](topics/lucid-dreaming.md) |
-| Technology and AI | 5 | [`topics/technology-and-ai.md`](topics/technology-and-ai.md) |
-| History and Philosophy | 4 | [`topics/history-and-philosophy.md`](topics/history-and-philosophy.md) |
-| Health and Sleep | 3 | [`topics/health-and-sleep.md`](topics/health-and-sleep.md) |
-| BlockJam 2025 | 2 | [`topics/blockjam-2025.md`](topics/blockjam-2025.md) |
-| UAP and Cosmology | 2 | [`topics/uap-and-cosmology.md`](topics/uap-and-cosmology.md) |
-| Art and Culture | 1 | [`topics/art-and-culture.md`](topics/art-and-culture.md) |
-| Markets and Web3 | 1 | [`topics/markets-and-web3.md`](topics/markets-and-web3.md) |
-| Research Methods | 1 | [`topics/research-methods.md`](topics/research-methods.md) |
-| **Total** | **29** | [`topics/README.md`](topics/README.md) |
+| Lucid dreaming | <!--n:topics_by_slug_lucid_dreaming-->11<!--/n--> | [`topics/lucid-dreaming.md`](topics/lucid-dreaming.md) |
+| Technology and AI | <!--n:topics_by_slug_technology_and_ai-->5<!--/n--> | [`topics/technology-and-ai.md`](topics/technology-and-ai.md) |
+| History and philosophy | <!--n:topics_by_slug_history_and_philosophy-->4<!--/n--> | [`topics/history-and-philosophy.md`](topics/history-and-philosophy.md) |
+| Health and sleep | <!--n:topics_by_slug_health_and_sleep-->3<!--/n--> | [`topics/health-and-sleep.md`](topics/health-and-sleep.md) |
+| UAP and cosmology | <!--n:topics_by_slug_uap_and_cosmology-->3<!--/n--> | [`topics/uap-and-cosmology.md`](topics/uap-and-cosmology.md) |
+| BlockJam 2025 | <!--n:topics_by_slug_blockjam_2025-->2<!--/n--> | [`topics/blockjam-2025.md`](topics/blockjam-2025.md) |
+| Art and culture | <!--n:topics_by_slug_art_and_culture-->1<!--/n--> | [`topics/art-and-culture.md`](topics/art-and-culture.md) |
+| Markets and Web3 | <!--n:topics_by_slug_markets_and_web3-->1<!--/n--> | [`topics/markets-and-web3.md`](topics/markets-and-web3.md) |
+| Research methods | <!--n:topics_by_slug_research_methods-->1<!--/n--> | [`topics/research-methods.md`](topics/research-methods.md) |
+| **Total** | **<!--n:docs-->31<!--/n-->** | [`topics/README.md`](topics/README.md) |
 
-Open any topic page for the list of articles in that theme, or use the full catalog below for the complete per-document index with source IDs, types, and status.
+<!-- legacy-anchors --><a name="data-classification--классификация-данных"></a>
+## Who is speaking, and how strong is it
 
-Full page: [guide/TOPICS.md](guide/TOPICS.md)
+![Whose words, and how strong: findings by voice and evidence level, and the cross-piece claims](guide/assets/hub/voices.en.svg)
 
-<!-- legacy-anchors --><a name="documents-catalog--каталог-документов"></a>
-## Documents catalog
+Every finding in [`knowledge/`](knowledge/README.md) is a sentence a piece really says, with its quote and line. Two separate questions are recorded for it:
 
-The complete catalog of all **29** migrated documents — each with a summary card and full EN / RU bodies — lives in [`documents/README.md`](documents/README.md). The catalog lists title, source type (`interview` / `article` / `research`), source status (`published` / `todo`), topic, available languages, and source ID.
+- **Is the record right?** <!--n:corner_record_status_proven-->688<!--/n--> are `proven` (a second agent confirmed the piece says it), <!--n:corner_record_status_stated-->492<!--/n--> `stated` (rest on a retelling), <!--n:corner_record_status_open-->100<!--/n--> `open` (rejected by that check, kept for audit). Proven means "the piece says it", not "it is true".
+- **How strong is the claim?** <!--n:corner_evidence_level_e0-->1000<!--/n--> findings are at E0 (said, nothing shown) and <!--n:corner_evidence_level_e1-->280<!--/n--> at E1; <!--n:corner_above_e1-->0<!--/n--> are above E1. No finding is cleared for outward use yet.
 
-- **Interviews:** 18 · **Articles:** 9 · **Research:** 2
-- **Source status `published`:** 4 · **Source status `todo`:** 25
-- **Available translations:** English (EN) and Russian (RU) for every document
+Of the <!--n:corner_claims-->46<!--/n--> claims that join several pieces, <!--n:corner_claims_pass-->29<!--/n--> passed an independent check and <!--n:corner_claims_fail-->17<!--/n--> failed it and count as open. The [knowledge views](views/README.md) list them, with the reason for each failure.
 
-Full page: [guide/TOPICS.md](guide/TOPICS.md)
+## Two languages
+
+![Two languages, piece by piece: English and Russian word counts in date order](guide/assets/hub/language-pairs.en.svg)
+
+Every piece has an English and a Russian text. One live-site piece is a video page: its English page shows only a link card and its Russian page only the video caption; its `meta.yaml` says the video was not transcribed.
 
 <!-- legacy-anchors --><a name="structure--структура"></a>
-## Structure
+## Where things are
 
 ```
 asrp.media-documents/
-├── README.md, README.ru.md       # front pages (EN, RU)
-├── metadata.yaml                 # machine-readable hub metadata
-├── documents/
-│   ├── README.md                 # full documents catalog
-│   └── <slug>/                   # one folder per article (29)
-│       ├── README.md             # summary card
-│       ├── content.en.md         # English body
-│       ├── content.ru.md         # Russian body
-│       ├── index.md              # both languages on one page
-│       ├── metadata.yaml         # source traceability
-│       └── images/<slug>/metadata.yaml   # image metadata only (no binaries)
-├── topics/                       # README.md = topics index, <topic>.md = one page per topic (9)
-├── guide/                        # showcase pages (EN + RU) and generated SVG
-├── archive/                      # the previous README, byte for byte
-├── tools/, tests/                # showcase tooling and the no-loss gate
+├── README.md, README.ru.md          # this page (EN, RU)
+├── documents/<slug>/                # one folder per piece
+│   ├── content.en.md, content.ru.md #   the texts as published
+│   ├── metadata.yaml                #   export pieces: source traceability (+ README.md card, index.md, images/)
+│   └── meta.yaml, raw/              #   live-site pieces: provenance and page copies
+├── knowledge/                       # the knowledge corner: findings, sources, hub claims (records)
+├── views/                           # knowledge views, generated from knowledge/
+├── guide/                           # guide pages, the generated catalog and pictures
+├── topics/, documents/README.md     # export-era lists (kept as they were)
+├── metadata.yaml, .asrp/            # machine-readable hub data and project links
+├── tools/, tests/                   # generators and checks
+└── archive/                         # the earlier README, byte for byte
 ```
 
-Each `documents/<slug>/` folder is self-contained. `README.md` files are summary cards, not full article bodies — full bodies live in `content.en.md` / `content.ru.md`. `metadata.yaml` files preserve source traceability (export filenames, source IDs, language rows). Source exports referenced by traceability: `documents_202606241032.json`, `documents_content_202606241032.json`, `document_draft_contents_202606241032.json`.
+Folder by folder: [guide/NAVIGATION.md](guide/NAVIGATION.md). Source exports referenced by traceability: `documents_202606241032.json`, `documents_content_202606241032.json`, `document_draft_contents_202606241032.json` (not stored here).
 
-![One document folder](guide/assets/diagrams/doc-anatomy.en.svg)
-
-Full page: [guide/NAVIGATION.md](guide/NAVIGATION.md)
-
+<!-- legacy-anchors --><a name="disclaimer--отказ-от-ответственности"></a><a name="english-1"></a><a name="русский-1"></a>
 ## Claims and evidence
 
-The articles are published media texts. What the repository itself shows is its structure and traceability; what the articles say (a patent application, a trademark certificate, health benefits of a method, "classified archives") is attributed to their authors and is not backed by a document in this repository. An application is not a granted patent.
+The pieces are published media texts. What the repository itself shows is its structure and traceability; what the pieces say (a patent application, a trademark certificate, health benefits of a method, "classified archives") is attributed to their authors and speakers and is not backed by a document in this repository. An application is not a granted patent.
 
-![Three layers: shown, said, not here](guide/assets/diagrams/evidence-layers.en.svg)
-
-Full page: [guide/CLAIMS.md](guide/CLAIMS.md)
-
-<!-- legacy-anchors --><a name="security--безопасность"></a><a name="data-classification--классификация-данных"></a>
-## Security
-
-### Data Classification
-
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| **PUBLIC** | Open | GREEN | General information |
-| **RESEARCH** | Team Only | YELLOW | Research data |
-| **RESTRICTED** | Core Team | RED | Sensitive analysis |
-| **INTERNAL** | Director Only | BLACK | Director-level review only |
-
-> **EN:** Migrated article bodies (`content.en.md` / `content.ru.md`) are **PUBLIC** — they are editorial/educational media content cleared for public reading. Source `metadata.yaml` records export traceability only; it contains no personal data beyond source IDs and publication timestamps.
-
-The repository metadata carries `data_classification: INTERNAL`, while the repository itself is public: see [guide/OPEN-QUESTIONS.md](guide/OPEN-QUESTIONS.md).
+Disclaimer: this repository is a media/knowledge catalog of editorial articles. Article content reflects its original authors and publication context; it is presented for documentation and navigation, not as verified scientific claims. Full page: [guide/CLAIMS.md](guide/CLAIMS.md)
 
 <!-- legacy-anchors --><a name="asrp-ecosystem--экосистема-asrp"></a><a name="related-research-repositories--связанные-исследовательские-репозитории"></a><a name="patent-portfolio--патентный-портфель"></a>
 ## ASRP ecosystem
@@ -176,9 +145,14 @@ The repository metadata carries `data_classification: INTERNAL`, while the repos
 | **Fractal Biomedical System** | KZ 2025/1095.1 | [View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 | **Global Forecasting System (GFS)** | KZ 2025/1096.1 | [View](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
 
-Full page: [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md)
+Full page: [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md). Machine-readable links to the ASRP control plane: [`.asrp/project.yaml`](.asrp/project.yaml).
 
 > **Support:** if this work is valuable to you — https://asrp.tech/en/patrons
+
+<!-- legacy-anchors --><a name="security--безопасность"></a>
+## Security
+
+Article texts are public editorial content. How to report a problem, what the classification marks mean and what must never be committed: [SECURITY.md](SECURITY.md). The repository metadata carries `data_classification: INTERNAL`, while the repository itself is public: see [guide/OPEN-QUESTIONS.md](guide/OPEN-QUESTIONS.md).
 
 <!-- legacy-anchors --><a name="contact-information--контактная-информация"></a><a name="corporate-contact--корпоративные-контакты"></a>
 ## Contact
@@ -202,21 +176,13 @@ Full page: [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md)
 
 ## Open questions
 
-Seven open questions are listed in [guide/OPEN-QUESTIONS.md](guide/OPEN-QUESTIONS.md) (classification vs visibility, meaning of `todo`, missing exports and more).
-
-<!-- legacy-anchors --><a name="disclaimer--отказ-от-ответственности"></a><a name="english-1"></a><a name="русский-1"></a>
-## Disclaimer
-
-This repository is a media/knowledge catalog of migrated editorial articles. Article content reflects its original authors and publication context; it is presented for documentation and navigation, not as verified scientific claims.
+Open questions are listed in [guide/OPEN-QUESTIONS.md](guide/OPEN-QUESTIONS.md) (classification vs visibility, meaning of `todo`, missing exports and more). Repository gaps still open (licence, CI) are listed in [`.asrp/project.yaml`](.asrp/project.yaml).
 
 ---
 
-**Last Updated:** July 2026
-**Status:** The hub actively catalogs 29 migrated bilingual articles across 9 topics.
-
-**ASRP RESEARCH STANDARD v2.1**
+**Status:** active. Presentation follows the ASRP repository standard 1.0.0 (see [`.asrp/project.yaml`](.asrp/project.yaml)); the previous front-page footer is kept in [guide/HUB.md](guide/HUB.md#from-the-earlier-front-page).
 
 <!-- legacy-anchors --><a name="navigation-index--навигационный-индекс"></a>
 ## Navigation index
 
-[At a glance](#at-a-glance) · [Quick navigation](#quick-navigation) · [What this hub is](#what-this-hub-is) · [Documents by topic](#documents-by-topic) · [Documents catalog](#documents-catalog) · [Structure](#structure) · [Claims and evidence](#claims-and-evidence) · [Security](#security) · [ASRP ecosystem](#asrp-ecosystem) · [Contact](#contact) · [Disclaimer](#disclaimer) · [Русская версия](README.ru.md)
+[Start from your question](#start-from-your-question) · [At a glance](#at-a-glance) · [What was published, and when](#what-was-published-and-when) · [Who is speaking](#who-is-speaking-and-how-strong-is-it) · [Two languages](#two-languages) · [Where things are](#where-things-are) · [Claims and evidence](#claims-and-evidence) · [ASRP ecosystem](#asrp-ecosystem) · [Security](#security) · [Contact](#contact) · [Open questions](#open-questions) · [Русская версия](README.ru.md)
