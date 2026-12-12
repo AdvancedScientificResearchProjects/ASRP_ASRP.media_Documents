@@ -1,287 +1,464 @@
 #!/usr/bin/env python3
-"""Generates the showcase visuals of asrp.media-documents (never hand-edit the SVG output; edit this file).
+"""Generates the pictures of asrp.media-documents (never hand-edit the SVG output; edit this file).
 
-    python3 tools/build_visuals.py
+    python3 tools/build_visuals.py           # write every picture
+    python3 tools/build_visuals.py --check   # exit 1 if a written picture differs from what this script builds
 
-Output (English and Russian twin for every picture)
-    guide/assets/banner/hero-banner.{en,ru}.svg           generated illustration, not a screenshot
-    guide/assets/diagrams/topics-map.{en,ru}.svg          documents per topic (computed)
-    guide/assets/diagrams/hub-flow.{en,ru}.svg            export -> migration -> document folders -> topics/catalog
-    guide/assets/diagrams/evidence-layers.{en,ru}.svg     what the repository shows / what articles say / what is not here
-    guide/assets/diagrams/doc-anatomy.{en,ru}.svg         the files of one documents/<slug>/ folder
-    guide/assets/icons/*.svg                              navigation icons
+Output (an English and a Russian twin of every picture)
+    guide/assets/hub/banner.{en,ru}.svg          every piece as a mark on one time line, by genre
+    guide/assets/hub/press-map.{en,ru}.svg       topics x publication month, one glyph per piece
+    guide/assets/hub/voices.{en,ru}.svg          whose words the findings are, and at which evidence level;
+                                                 the cross-piece claims and the verifier's result
+    guide/assets/hub/language-pairs.{en,ru}.svg  English and Russian word counts of every piece, in date order
+    guide/assets/icons/*.svg                     navigation icons
 
-Every number comes from tools/facts.py (computed from the repository). Text is measured and must fit
-(the build aborts otherwise); a status is a word paired with a shape, never colour alone.
+Every number comes from tools/facts.py (computed from the repository). Rules kept here:
+  * light paper canvas, dark ink canvas under prefers-color-scheme: dark; the canvas is opaque, so the picture stays
+    legible on either GitHub theme whatever the reader's system setting;
+  * every label is measured (svgkit.fit) and must fit its box; nothing below svgkit.FS_MIN; no label over 70 characters;
+  * text boxes are collected and checked for overlap and for leaving the canvas: the build aborts on the first one;
+  * a status (passed, failed, empty level) is always a word; colour and shape only repeat it.
 """
-import math
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from svgkit import *  # noqa: E402,F401,F403
+from svgkit import FS_MIN, ROOT, esc, fit, text_width, wrap  # noqa: E402
 import facts as factsmod  # noqa: E402
 
 F = factsmod.facts()
+K = F["corner"]
+P = F["pieces"]
+FONT = "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
 
-TOPIC_NAMES = {
-    "lucid-dreaming": ("Lucid Dreaming", "Осознанные сновидения"),
-    "technology-and-ai": ("Technology and AI", "Технологии и ИИ"),
-    "history-and-philosophy": ("History and Philosophy", "История и философия"),
-    "health-and-sleep": ("Health and Sleep", "Здоровье и сон"),
-    "blockjam-2025": ("BlockJam 2025", "BlockJam 2025"),
-    "uap-and-cosmology": ("UAP and Cosmology", "UAP и космология"),
-    "art-and-culture": ("Art and Culture", "Искусство и культура"),
-    "markets-and-web3": ("Markets and Web3", "Рынки и Web3"),
-    "research-methods": ("Research Methods", "Методы исследований"),
+# --- tokens: this hub's own palette (a press archive: paper and ink); name -> (light, dark) ------------------------
+PALETTE = {
+    "bg": ("#fbf8f1", "#17140f"), "panel": ("#f2ece0", "#221e17"), "rule": ("#d6ccb8", "#463f32"),
+    "ink": ("#1f1b14", "#f3ede1"), "muted": ("#5b5345", "#bdb39f"),
+    "interview": ("#a63d28", "#f0896b"), "explainer": ("#1d6a86", "#72c6e4"), "practice-guide": ("#7a5a00", "#e5bf52"),
+    "e0": ("#8c8270", "#9d927c"), "e1": ("#1d6a86", "#72c6e4"), "pass": ("#2f6b2f", "#8fd18f"), "fail": ("#a63d28", "#f0896b"),
+    "en": ("#1d6a86", "#72c6e4"), "ru": ("#a63d28", "#f0896b"),
 }
+FS = {"kicker": 14, "body": 15, "small": 13, "title": 26, "big": 34}
+PAD = 28
 
+GENRES = ("interview", "explainer", "practice-guide")
+GENRE_NAME = {"interview": ("interview", "интервью"), "explainer": ("explainer", "разъясняющая статья"),
+              "practice-guide": ("practice guide", "практическое руководство")}
+GENRE_SHORT = {"interview": ("interview", "интервью"), "explainer": ("explainer", "статья"),
+               "practice-guide": ("guide", "руководство")}
+TOPIC_NAME = {
+    "lucid-dreaming": ("Lucid dreaming", "Осознанные сновидения"),
+    "technology-and-ai": ("Technology and AI", "Технологии и ИИ"),
+    "history-and-philosophy": ("History and philosophy", "История и философия"),
+    "health-and-sleep": ("Health and sleep", "Здоровье и сон"),
+    "blockjam-2025": ("BlockJam 2025", "BlockJam 2025"),
+    "uap-and-cosmology": ("UAP and cosmology", "UAP и космология"),
+    "art-and-culture": ("Art and culture", "Искусство и культура"),
+    "markets-and-web3": ("Markets and Web3", "Рынки и Web3"),
+    "research-methods": ("Research methods", "Методы исследований"),
+}
+VOICE_NAME = {"speaker": ("Interviewees", "Собеседники"), "editor": ("Editor", "Редактор"),
+              "author": ("Author", "Автор"), "none": ("Voice not assigned", "Голос не указан")}
 L = {"en": 0, "ru": 1}
+for _t in F["topics_by_slug"]:
+    if _t not in TOPIC_NAME:
+        raise SystemExit("topic without a display name in build_visuals.TOPIC_NAME: " + _t)
+for _g in F["genres"]:
+    if _g not in GENRE_NAME:
+        raise SystemExit("genre without a display name in build_visuals.GENRE_NAME: " + _g)
+for _v in K["voice"]:
+    if _v not in VOICE_NAME:
+        raise SystemExit("voice without a display name in build_visuals.VOICE_NAME: " + _v)
 
 
-def lang_pick(pair, lang):
-    return pair[L[lang]]
+def nf(n, lang):
+    """Thousands separator: comma in English, no-break space in Russian."""
+    s = "{:,}".format(n)
+    return s if lang == "en" else s.replace(",", "\u00a0")
 
 
-def foot(cv, text_, bottom, color=MUTED):
-    lines = wrap(text_, FS_SMALL, cv.w - 48)
-    y = bottom - 20 * (len(lines) - 1)
+def ru_plural(n, one, few, many):
+    if n % 10 == 1 and n % 100 != 11:
+        return one
+    if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14:
+        return few
+    return many
+
+
+class Svg:
+    """One picture: collects fragments and the box of every text, checks fit, canvas bounds and overlap."""
+
+    def __init__(self, w, h, title, desc):
+        """h=None: the height is set at done() from the lowest text (bottom margin PAD)."""
+        self.auto = h is None
+        self.w, self.h, self.o, self.boxes = w, (h or 10000), [], []
+        w, h = self.w, self.h
+        css = "".join(".f-%s{fill:%s}.s-%s{stroke:%s}" % (k, v[0], k, v[0]) for k, v in PALETTE.items())
+        dark = "".join(".f-%s{fill:%s}.s-%s{stroke:%s}" % (k, v[1], k, v[1]) for k, v in PALETTE.items())
+        self.o.append('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" height="%d" role="img" '
+                      'aria-labelledby="t d">\n<title id="t">%s</title>\n<desc id="d">%s</desc>\n'
+                      "<style>%s@media (prefers-color-scheme: dark){%s}</style>\n"
+                      "<rect class='f-bg s-rule' x='0.5' y='0.5' width='%d' height='%d' rx='14' stroke-width='1'/>"
+                      % (w, h, w, h, esc(title), esc(desc), css, dark, w - 1, h - 1))
+
+    def text(self, x, y, s, size=None, cls="ink", anchor="start", weight=400, box=None):
+        size = size or FS["body"]
+        if size < FS_MIN:
+            raise SystemExit("font below minimum: %r" % s)
+        if len(s) > 70:
+            raise SystemExit("label longer than 70 characters, wrap it: %r" % s)
+        bold = weight >= 600
+        w = fit(s, size, box, bold) if box else text_width(s, size, bold)
+        x0 = x if anchor == "start" else (x - w / 2 if anchor == "middle" else x - w)
+        if x0 < 4 or x0 + w > self.w - 4 or y > self.h - 4 or y - size < 0:
+            raise SystemExit("text leaves the canvas: %r" % s)
+        self.boxes.append((x0, y - size * 0.8, x0 + w, y + size * 0.22, s))
+        self.o.append("<text x='%.1f' y='%.1f' class='f-%s' font-family=\"%s\" font-size='%d' font-weight='%d' "
+                      "text-anchor='%s'>%s</text>" % (x, y, cls, FONT, size, weight, anchor, esc(s)))
+        return w
+
+    def raw(self, frag):
+        self.o.append(frag)
+
+    def glyph(self, genre, cx, cy, r=7):
+        c = "f-%s" % genre
+        if genre == "interview":
+            self.raw("<circle cx='%.1f' cy='%.1f' r='%.1f' class='%s'/>" % (cx, cy, r, c))
+        elif genre == "explainer":
+            self.raw("<rect x='%.1f' y='%.1f' width='%.1f' height='%.1f' class='%s'/>" % (cx - r * .88, cy - r * .88, r * 1.76, r * 1.76, c))
+        else:
+            self.raw("<path d='M%.1f %.1fL%.1f %.1fL%.1f %.1fL%.1f %.1fZ' class='%s'/>"
+                     % (cx, cy - r * 1.15, cx + r * 1.15, cy, cx, cy + r * 1.15, cx - r * 1.15, cy, c))
+
+    def check(self):
+        for i, a in enumerate(self.boxes):
+            for b in self.boxes[i + 1:]:
+                ox = min(a[2], b[2]) - max(a[0], b[0])
+                oy = min(a[3], b[3]) - max(a[1], b[1])
+                if ox > 1 and oy > 1:
+                    raise SystemExit("text overlap: %r and %r" % (a[4], b[4]))
+
+    def done(self):
+        self.check()
+        out = "\n".join(self.o + ["</svg>\n"])
+        if self.auto:
+            h = int(max(b[3] for b in self.boxes) + PAD)
+            out = out.replace('viewBox="0 0 %d 10000" width="%d" height="10000"' % (self.w, self.w),
+                              'viewBox="0 0 %d %d" width="%d" height="%d"' % (self.w, h, self.w, h), 1)
+            out = out.replace("height='9999' rx='14'", "height='%d' rx='14'" % (h - 1), 1)
+        return out
+
+
+def para(svg, x, y, s, size, width, cls="muted", weight=400):
+    """Wrapped paragraph; returns the baseline below its last line."""
+    lead = size + 6
+    lines = wrap(s, size, width, weight >= 600)
     for i, ln in enumerate(lines):
-        cv.label(24, y + 20 * i, ln, FS_SMALL, color, box=cv.w - 48)
+        svg.text(x, y + i * lead, ln, size, cls, "start", weight, width)
+    return y + len(lines) * lead
 
 
-# --- hero banner -----------------------------------------------------------------------------
+def legend_genres(svg, x, y, lang):
+    for g in GENRES:
+        if g not in F["genres"]:
+            continue
+        svg.glyph(g, x + 7, y - 5)
+        w = svg.text(x + 20, y, "%s · %d" % (GENRE_NAME[g][L[lang]], F["genres"][g]), FS["small"], "ink")
+        x += 20 + w + 28
+    return x
+
+
+Y0 = int(F["first_year"])
+MONTHS = (int(F["last_year"]) - Y0 + 1) * 12
+
+
+def month_index(date):
+    return (int(date[:4]) - Y0) * 12 + int(date[5:7]) - 1
+
+
+def _caption_only():
+    """Live-site pieces whose meta.yaml records that the page body is only a video caption."""
+    out = set()
+    for p in P:
+        m = os.path.join(ROOT, "documents", p["slug"], "meta.yaml")
+        if os.path.exists(m) and "body_on_page:" in open(m, encoding="utf-8").read():
+            out.add(p["slug"])
+    return out
+
+
+CAPTION_ONLY = _caption_only()
+
+
+# --- 1. banner ------------------------------------------------------------------------------------------------------
 def banner(lang):
-    t = {
-        "en": ("ASRP Media Documents", "KNOWLEDGE HUB", "PUBLIC REPOSITORY · A CATALOG, NOT A STUDY",
-               ["Migrated media, SMM and publication", "articles, by topic, in EN and RU"],
-               ["{docs} documents · {topics} topics", "EN + RU bodies", "{image_meta} image records, no binaries"],
-               "dot = documents of one topic"),
-        "ru": ("Медиа-документы ASRP", "ХАБ ЗНАНИЙ", "ПУБЛИЧНЫЙ РЕПОЗИТОРИЙ · КАТАЛОГ, НЕ ИССЛЕДОВАНИЕ",
-               ["Мигрированные медиа-, SMM- и публикационные", "статьи по темам, на EN и RU"],
-               ["{docs} документов · {topics} тем", "тексты EN + RU", "{image_meta} записей об изображениях"],
-               "точка = документ темы"),
-    }[lang]
-    desc = {
-        "en": "Generated illustration, not a screenshot. A hub ring with {topics} topic nodes whose dots count the documents of each topic "
-              "({counts}), the title, and three figures computed from the repository: {docs} documents in {topics} topics, English and "
-              "Russian bodies, {image_meta} image metadata records without binaries.",
-        "ru": "Сгенерированная иллюстрация, не скриншот. Кольцо хаба с {topics} узлами-темами, точки показывают число документов темы "
-              "({counts}), заголовок и три числа, посчитанные по репозиторию: {docs} документов в {topics} темах, тексты на английском и "
-              "русском, {image_meta} записей о метаданных изображений без бинарных файлов.",
-    }[lang]
-    items = list(F["topics_by_slug"].items())
-    desc = desc.format(counts=", ".join(str(n) for _, n in items), **F)
-    W, H = 1200, 330
-    o = [svg_open(W, H, t[0], desc)]
-    cx, cy, R = 270, 165, 110
-    cols = [GOLD, TEAL, VIOLET, GREEN, BLUE, AMBER, GOLD, TEAL, VIOLET]
-    o.append("<circle cx='%d' cy='%d' r='%d' fill='none' stroke='%s' stroke-opacity='0.55'/>" % (cx, cy, R, LINE))
-    for i, (slug, n) in enumerate(items):
-        a = math.radians(-90 + 360 * i / len(items))
-        x, y = cx + R * math.cos(a), cy + R * math.sin(a)
-        o.append("<line x1='%d' y1='%d' x2='%.1f' y2='%.1f' stroke='%s' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'>"
-                 "<animate attributeName='stroke-dashoffset' from='24' to='0' dur='%.1fs' repeatCount='indefinite'/></line>"
-                 % (cx, cy, x, y, cols[i], 2.2 + 0.2 * i))
-        o.append("<circle cx='%.1f' cy='%.1f' r='%d' fill='%s' stroke='%s' stroke-width='2.4'/>" % (x, y, 7 + 2 * n if n < 6 else 19, BG0, cols[i]))
-        o.append(text("%.1f" % x, "%.1f" % (y + 5), str(n), FS_SMALL, INK, "middle", 700))
-    o.append("<circle cx='%d' cy='%d' r='34' fill='%s' stroke='%s' stroke-width='2' filter='url(#glow)'/>" % (cx, cy, PANEL, TEAL))
-    o.append(text(cx, cy + 6, "%d" % F["docs"], 20, INK, "middle", 800))
-    tx = 520
-    box = W - tx - 36
-    o.append(text(tx, 66, t[1], FS_KICKER, TEAL, "start", 700, 2, box))
-    o.append(text(W - 36, 36, t[2], FS_SMALL, MUTED, "end", 700, 1, 620))
-    o.append(text(tx, 128, t[0], 46, INK, "start", 800, 0, box))
-    for i, line in enumerate(t[3]):
-        o.append(text(tx, 170 + 28 * i, line, 21, MUTED, "start", 400, 0, box))
-    x = tx
-    for i, chip in enumerate(t[4]):
-        chip = chip.format(**F)
-        w = text_width(chip, FS_KICKER, True) + 28
-        if x + w > W - 30:
-            raise SystemExit("chips overflow the banner: %r" % chip)
-        col = [GOLD, TEAL, GREEN][i]
-        o.append("<rect x='%.1f' y='246' width='%.1f' height='38' rx='19' fill='%s' fill-opacity='0.08' stroke='%s'/>" % (x, w, col, col))
-        o.append(text("%.1f" % (x + w / 2), 271, chip, FS_KICKER, INK, "middle", 700))
-        x += w + 12
-    o.append(text(24, H - 14, t[5], FS_SMALL, MUTED, "start", 400, 0, 460))
-    o.append("</svg>\n")
-    return "\n".join(o)
-
-
-# --- topics map ------------------------------------------------------------------------------
-def topics_map(lang):
-    title = {"en": "Documents per topic", "ru": "Документов по темам"}[lang]
-    sub = {"en": "Bar length = number of documents in the topic", "ru": "Длина полосы = число документов темы"}[lang]
-    items = list(F["topics_by_slug"].items())
-    desc = {"en": "Horizontal bars, one per topic, counted from documents/*/metadata.yaml: %s. Total %d documents."
-                  % ("; ".join("%s %d" % (TOPIC_NAMES[s][0], n) for s, n in items), F["docs"]),
-            "ru": "Горизонтальные полосы по темам, посчитаны по documents/*/metadata.yaml: %s. Всего %d документов."
-                  % ("; ".join("%s %d" % (TOPIC_NAMES[s][1], n) for s, n in items), F["docs"])}[lang]
-    W = 1000
-    H = 120 + 42 * len(items) + 70
-    cv = Canvas(W, H, title, desc, title, sub, {"en": "TOPICS", "ru": "ТЕМЫ"}[lang])
-    maxn = max(n for _, n in items)
-    x0, bw = 290, 560
-    cols = [GOLD, TEAL, VIOLET, GREEN, BLUE, AMBER, GOLD, TEAL, VIOLET]
-    for i, (slug, n) in enumerate(items):
-        y = 100 + 42 * i
-        cv.label(24, y + 22, lang_pick(TOPIC_NAMES[slug], lang), FS_BODY, INK, weight=600, box=250)
-        w = bw * n / maxn
-        cv.add("<rect x='%d' y='%d' width='%.1f' height='28' rx='8' fill='%s' fill-opacity='0.85'/>" % (x0, y, w, cols[i]))
-        cv.label(x0 + w + 12, y + 21, str(n), FS_BODY, INK, weight=700)
-    foot(cv, {"en": "Total: %d documents in %d topics. Source: documents/*/metadata.yaml (topic_slug)." % (F["docs"], F["topics"]),
-              "ru": "Всего: %d документов в %d темах. Источник: documents/*/metadata.yaml (topic_slug)." % (F["docs"], F["topics"])}[lang], H - 18)
-    return "\n".join(cv.o + ["</svg>\n"])
-
-
-# --- hub flow --------------------------------------------------------------------------------
-def hub_flow(lang):
     en = lang == "en"
-    title = "How the hub was made" if en else "Как собран хаб"
-    sub = "From the platform exports to the pages you read" if en else "От экспортов платформы к страницам, которые вы читаете"
-    desc = ("Four stages left to right. Stage 1: three source export files named in metadata.yaml, not stored in this repository (listed "
-            "in .gitignore). Stage 2: migration filter, English and Russian bodies only, image metadata only. Stage 3: %d documents/<slug>/ folders. "
-            "Stage 4: %d topic pages and the documents catalog, entered from README.md." % (F["docs"], F["topic_pages"])
-            if en else
-            "Четыре этапа слева направо. Этап 1: три файла экспорта из metadata.yaml, в репозитории не хранятся (перечислены в .gitignore). "
-            "Этап 2: фильтр миграции, только тексты на английском и русском, для изображений только метаданные. Этап 3: %d папок documents/<slug>/. "
-            "Этап 4: %d страниц тем и каталог документов, вход из README.md." % (F["docs"], F["topic_pages"]))
-    W, H = 1180, 400
-    cv = Canvas(W, H, title, desc, title, sub, "FLOW" if en else "ПОТОК")
-    bw, gap, y = 260, 40, 110
-    xs = [24 + i * (bw + gap) for i in range(4)]
-    st = {"absent": ("✕ NOT IN THIS REPOSITORY", AMBER) if en else ("✕ НЕТ В РЕПОЗИТОРИИ", AMBER),
-          "avail": ("✓ IN THIS REPOSITORY", GREEN) if en else ("✓ ЕСТЬ В РЕПОЗИТОРИИ", GREEN)}
-    boxes = [
-        (("1 · Source exports", ["3 JSON files named in metadata.yaml", "documents, contents, drafts (export stamp 202606241032)"], st["absent"], VIOLET) if en else
-         ("1 · Экспорты источника", ["3 JSON-файла из metadata.yaml", "документы, тексты, черновики (метка 202606241032)"], st["absent"], VIOLET)),
-        (("2 · Migration filter", ["EN and RU bodies only", "image records: metadata only, no binaries"], st["avail"], TEAL) if en else
-         ("2 · Фильтр миграции", ["только тексты EN и RU", "изображения: только метаданные, без бинарных файлов"], st["avail"], TEAL)),
-        (("3 · documents/<slug>/", ["%d folders: card, bodies, index, metadata, images" % F["docs"], "traceability to the source id"], st["avail"], GOLD) if en else
-         ("3 · documents/<slug>/", ["%d папок: карточка, тексты, index, метаданные, изображения" % F["docs"], "трассировка к исходному id"], st["avail"], GOLD)),
-        (("4 · Topics and catalog", ["%d topic pages + documents/README.md" % F["topic_pages"], "entered from README.md"], st["avail"], GREEN) if en else
-         ("4 · Темы и каталог", ["%d страниц тем + documents/README.md" % F["topic_pages"], "вход из README.md"], st["avail"], GREEN)),
-    ]
-    for x, (ttl, lines, status, col) in zip(xs, boxes):
-        cv.box(x, y, bw, ttl, lines, [status], stroke=col, h=190, valign="top")
-    for i in range(3):
-        cv.arrow([(xs[i] + bw, y + 95), (xs[i + 1], y + 95)], color=TEAL)
-    foot(cv, "The exports are named in metadata.yaml (source_exports); the three source export files are not in this repository."
-         if en else "Экспорты названы в metadata.yaml (source_exports); трёх файлов экспорта источника в этом репозитории нет.", H - 18)
-    return "\n".join(cv.o + ["</svg>\n"])
+    W, H = 1200, 360
+    title = "ASRP Media Documents Hub" if en else "Хаб медиа-документов ASRP"
+    desc = ("Banner. %d pieces published by ASRP.media from %s to %s, each a mark on one time line, shaped by genre: "
+            "%d interviews, %d explainers, %d practice guides. Every piece is kept in English and in Russian."
+            % (F["docs"], F["first_date"], F["last_date"], F["genre_interview"], F["genre_explainer"], F["genre_guide"]) if en else
+            "Баннер. %d %s ASRP.media с %s по %s, каждый — отметка на одной линии времени, форма по жанру: "
+            "интервью %d, разъясняющих статей %d, практических руководств %d. Каждый материал хранится на английском и русском."
+            % (F["docs"], ru_plural(F["docs"], "материал", "материала", "материалов"), F["first_date"], F["last_date"],
+               F["genre_interview"], F["genre_explainer"], F["genre_guide"]))
+    s = Svg(W, H, title, desc)
+    s.text(PAD, 48, "ASRP.MEDIA · EDITORIAL ARCHIVE" if en else "ASRP.MEDIA · РЕДАКЦИОННЫЙ АРХИВ", FS["kicker"], "muted", weight=700)
+    s.text(PAD, 92, title, FS["big"], "ink", weight=800, box=W - 2 * PAD)
+    sub = ("%d pieces, %s–%s, in English and Russian, and what each rests on" % (F["docs"], F["first_year"], F["last_year"]) if en else
+           "%d %s, %s–%s, на двух языках, и на что каждый опирается"
+           % (F["docs"], ru_plural(F["docs"], "материал", "материала", "материалов"), F["first_year"], F["last_year"]))
+    s.text(PAD, 124, sub, FS["body"] + 2, "muted", box=W - 2 * PAD)
+    x0, x1, y = PAD + 10, W - PAD - 10, 278
+    step = (x1 - x0) / MONTHS
+    s.raw("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' class='s-rule' stroke-width='2'/>" % (x0, y, x1, y))
+    for k in range(Y0, int(F["last_year"]) + 1):
+        xs = x0 + (k - Y0) * 12 * step
+        s.raw("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' class='s-rule' stroke-width='1'/>" % (xs, y - 118, xs, y + 10))
+        n = F["years"].get(str(k), 0)
+        s.text(xs + 8, y + 30, ("%d · %d pieces" % (k, n)) if en else ("%d · %d %s" % (k, n, ru_plural(n, "материал", "материала", "материалов"))),
+               FS["small"], "muted", weight=600)
+    stack = {}
+    for p in P:
+        m = month_index(p["date"])
+        k = stack.get(m, 0)
+        stack[m] = k + 1
+        s.glyph(p["genre"], x0 + (m + .5) * step, y - 12 - k * 14, 6)
+    if max(stack.values()) * 14 > 118:
+        raise SystemExit("banner: too many pieces in one month for the time line height")
+    legend_genres(s, PAD, H - 26, lang)
+    return s.done()
 
 
-# --- evidence layers -------------------------------------------------------------------------
-def evidence(lang):
+# --- 2. press map ---------------------------------------------------------------------------------------------------
+def press_map(lang):
     en = lang == "en"
-    title = "Three layers, never blended" if en else "Три слоя, которые не смешиваются"
-    sub = "What the repository shows, what articles say, what is not here" if en else "Что показывает репозиторий, что говорят статьи, чего здесь нет"
-    desc = ("Three columns. Left, shown by the repository: %d document folders, %d topics, %d interviews, %d articles, %d research pieces, "
-            "traceability metadata. Middle, said inside articles and attributed to their authors: patent, trademark, health and classified-archive "
-            "statements, none backed by a document here. Right, not in the repository: the export files, image binaries, patent and trademark documents."
-            % (F["docs"], F["topics"], F["interview"], F["article"], F["research"]) if en else
-            "Три колонки. Слева показано репозиторием: %d папок документов, %d тем, %d интервью, %d статей, %d исследовательских текстов, "
-            "метаданные трассировки. В центре сказано внутри статей и приписано их авторам: заявления о патенте, товарном знаке, здоровье и "
-            "засекреченном архиве, ни одно не подтверждено документом здесь. Справа чего нет в репозитории: файлов экспорта, изображений, "
-            "документов о патентах и товарном знаке." % (F["docs"], F["topics"], F["interview"], F["article"], F["research"]))
-    W, H = 1180, 440
-    cv = Canvas(W, H, title, desc, title, sub, "EVIDENCE" if en else "ДОКАЗАТЕЛЬСТВА")
-    bw, gap, y = 350, 40, 105
-    xs = [24 + i * (bw + gap) for i in range(3)]
-    cols = [GREEN, GOLD, AMBER]
-    if en:
-        data = [("✓ Shown by the repository", ["%d document folders in %d topics" % (F["docs"], F["topics"]),
-                 "%d interviews · %d articles · %d research pieces" % (F["interview"], F["article"], F["research"]),
-                 "EN and RU bodies for every document", "source id and timestamps per document (metadata.yaml)"]),
-                ("◇ Said inside articles", ["a patent application was submitted; something was \"patented\"",
-                 "a trademark certificate is claimed", "health benefit of a method; classified archives",
-                 "each statement is the author's; no document backs it here"]),
-                ("✕ Not in the repository", ["the 3 source export files", "image binaries (%d records, 0 files)" % F["image_meta"],
-                 "patent and trademark documents or status", "any result, dataset or protocol"])]
-    else:
-        data = [("✓ Показано репозиторием", ["%d папок документов в %d темах" % (F["docs"], F["topics"]),
-                 "%d интервью · %d статей · %d исследовательских текстов" % (F["interview"], F["article"], F["research"]),
-                 "тексты EN и RU для каждого документа", "исходный id и даты на документ (metadata.yaml)"]),
-                ("◇ Сказано внутри статей", ["подана заявка на патент; что-то «запатентовано»",
-                 "заявлено свидетельство на товарный знак", "польза метода для здоровья; засекреченные архивы",
-                 "каждое утверждение принадлежит автору; документа в репозитории нет"]),
-                ("✕ Нет в репозитории", ["3 файла экспорта источника", "бинарных изображений (%d записей, 0 файлов)" % F["image_meta"],
-                 "документов и статуса по патентам и товарному знаку", "результатов, данных и протоколов"])]
-    for x, (ttl, lines), col in zip(xs, data, cols):
-        cv.box(x, y, bw, ttl, lines, [], stroke=col, h=250, valign="top", title_size=17)
-    foot(cv, "Articles are published media texts: they report views of their authors and are not verified scientific claims (README disclaimer)."
-         if en else "Статьи это опубликованные медиатексты: они передают позиции авторов и не являются проверенными научными утверждениями (отказ от ответственности в README).", H - 18)
-    return "\n".join(cv.o + ["</svg>\n"])
+    topics = list(F["topics_by_slug"].items())
+    row, top, W = 46, 150, 1200
+    H = top + row * len(topics) + 110
+    title = "Topics over time" if en else "Темы во времени"
+    desc = ("Press map: one row per topic, one glyph per piece at its publication month, %s to %s. Rows: %s." % (
+        F["first_date"], F["last_date"], "; ".join("%s %d" % (TOPIC_NAME[t][0], n) for t, n in topics)) if en else
+        "Карта публикаций: строка на тему, знак на материал в месяц публикации, с %s по %s. Строки: %s." % (
+        F["first_date"], F["last_date"], "; ".join("%s %d" % (TOPIC_NAME[t][1], n) for t, n in topics)))
+    s = Svg(W, H, title, desc)
+    s.text(PAD, 46, title, FS["title"], "ink", weight=800)
+    s.text(PAD, 74, ("One mark per piece, at its publication month: %d pieces, %d topics." % (F["docs"], F["topics"])) if en else
+           ("Знак на материал в месяц публикации: материалов %d, тем %d." % (F["docs"], F["topics"])), FS["body"], "muted")
+    lx, px0, px1 = PAD, 330, W - PAD - 6
+    step = (px1 - px0) / MONTHS
+    for k in range(Y0, int(F["last_year"]) + 1):
+        xs = px0 + (k - Y0) * 12 * step
+        if (k - Y0) % 2 == 0:
+            s.raw("<rect x='%.1f' y='%d' width='%.1f' height='%d' class='f-panel'/>" % (xs, top - 18, 12 * step, row * len(topics) + 18))
+        s.text(xs + 8, top - 30, "%d" % k, FS["kicker"], "muted", weight=700)
+        for q in (0, 3, 6, 9):
+            s.raw("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' class='s-rule' stroke-width='1'/>"
+                  % (xs + q * step, top - 18, xs + q * step, top - 10))
+    for i, (t, n) in enumerate(topics):
+        cy = top + i * row + row / 2 - 9
+        s.raw("<line x1='%d' y1='%.1f' x2='%d' y2='%.1f' class='s-rule' stroke-width='1'/>" % (lx, cy + row / 2, px1, cy + row / 2))
+        s.text(lx, cy + 5, TOPIC_NAME[t][L[lang]], FS["body"], "ink", weight=600, box=230)
+        s.text(px0 - 16, cy + 5, "%d" % n, FS["body"], "ink", "end", 700)
+        placed = []
+        for p in [p for p in P if p["topic"] == t]:
+            cx = px0 + (month_index(p["date"]) + .5) * step
+            while any(abs(cx - q) < 15 for q in placed):
+                cx += 15
+            if cx > px1:
+                raise SystemExit("press map: glyph leaves the plot")
+            placed.append(cx)
+            s.glyph(p["genre"], cx, cy, 7)
+    y = top + row * len(topics) + 36
+    legend_genres(s, PAD, y, lang)
+    para(s, PAD, y + 30, ("Source: publication dates from documents/*/metadata.yaml (export) and meta.yaml (live site); topic and "
+                          "genre from knowledge/documents/*.yaml. Marks in one month stand side by side.") if en else
+         ("Источник: даты публикации из documents/*/metadata.yaml (экспорт) и meta.yaml (сайт); тема и жанр из "
+          "knowledge/documents/*.yaml. Знаки одного месяца стоят рядом."), FS["small"], W - 2 * PAD)
+    return s.done()
 
 
-# --- anatomy of one document folder -----------------------------------------------------------
-def anatomy(lang):
+# --- 3. voices and evidence -----------------------------------------------------------------------------------------
+def voices(lang):
     en = lang == "en"
-    title = "One document folder" if en else "Одна папка документа"
-    sub = "documents/<slug>/ - the same five parts, %d times" % F["docs"] if en else "documents/<slug>/ - одни и те же пять частей, %d раз" % F["docs"]
-    desc = ("A folder documents/<slug>/ with five parts: README.md summary card, content.en.md English body, content.ru.md Russian body, "
-            "index.md both languages in one page, metadata.yaml source traceability, and images/<name>/metadata.yaml image records. "
-            "Counts: %d cards, %d English bodies, %d Russian bodies, %d index pages, %d image records." % (
-                F["doc_readmes"], F["en_bodies"], F["ru_bodies"], F["index_md"], F["image_meta"]) if en else
-            "Папка documents/<slug>/ из пяти частей: README.md карточка, content.en.md английский текст, content.ru.md русский текст, "
-            "index.md оба языка на одной странице, metadata.yaml трассировка источника, images/<имя>/metadata.yaml записи об изображениях. "
-            "Количество: %d карточек, %d английских текстов, %d русских текстов, %d страниц index, %d записей об изображениях." % (
-                F["doc_readmes"], F["en_bodies"], F["ru_bodies"], F["index_md"], F["image_meta"]))
-    W, H = 1180, 330
-    cv = Canvas(W, H, title, desc, title, sub, "ANATOMY" if en else "УСТРОЙСТВО")
-    parts = ([("README.md", "summary card", "%d" % F["doc_readmes"], GOLD), ("content.en.md", "English body", "%d" % F["en_bodies"], TEAL),
-              ("content.ru.md", "Russian body", "%d" % F["ru_bodies"], TEAL), ("index.md", "EN + RU on one page", "%d" % F["index_md"], VIOLET),
-              ("metadata.yaml", "source traceability", "%d" % F["docs"], GREEN)] if en else
-             [("README.md", "карточка-сводка", "%d" % F["doc_readmes"], GOLD), ("content.en.md", "английский текст", "%d" % F["en_bodies"], TEAL),
-              ("content.ru.md", "русский текст", "%d" % F["ru_bodies"], TEAL), ("index.md", "EN + RU на одной странице", "%d" % F["index_md"], VIOLET),
-              ("metadata.yaml", "трассировка источника", "%d" % F["docs"], GREEN)])
-    bw, gap = 200, 20
-    for i, (name, what, n, col) in enumerate(parts):
-        x = 24 + i * (bw + gap)
-        cv.box(x, 105, bw, name, [what], [("%s %s" % (n, "files" if en else "файлов"), col)], stroke=col, h=110, center=True)
-    cv.box(24, 235, 1132 - 0, ("images/<name>/metadata.yaml - %d image records, 0 binaries" % F["image_meta"]) if en else
-           ("images/<имя>/metadata.yaml: %d записей, 0 файлов изображений" % F["image_meta"]), [], [], stroke=AMBER, h=48, center=True)
-    foot(cv, "README.md is a card, not the article: full text is in content.en.md / content.ru.md." if en else
-         "README.md это карточка, не статья: полный текст в content.en.md / content.ru.md.", H - 14)
-    return "\n".join(cv.o + ["</svg>\n"])
+    W = 1200
+    levels = ["E0", "E1", "E2", "E3", "E4"]
+    vs = [v for v in ("speaker", "editor", "author", "none") if v in K["voice"]]
+    top, row = 168, 52
+    grid_bottom = top + row * len(vs)
+    H = None
+    title = "Whose words, and how strong" if en else "Чьи это слова и насколько они сильны"
+    desc = ("Findings of the knowledge corner (%d) by voice and evidence level: %s. Levels E2 to E4 hold no finding. "
+            "Hub claims across pieces: %d, of which %d passed the independent check and %d failed it and are marked open." % (
+                K["findings"], "; ".join("%s E0 %d, E1 %d" % (VOICE_NAME[v][0], K["voice_level"][v].get("E0", 0), K["voice_level"][v].get("E1", 0)) for v in vs),
+                K["claims"], K["claims_pass"], K["claims_fail"]) if en else
+            "Выводы уголка знаний (%d) по голосу и уровню доказательности: %s. На уровнях E2–E4 выводов нет. "
+            "Утверждения хаба по нескольким материалам: %d, из них %d прошли независимую проверку, %d не прошли и помечены open." % (
+                K["findings"], "; ".join("%s E0 %d, E1 %d" % (VOICE_NAME[v][1], K["voice_level"][v].get("E0", 0), K["voice_level"][v].get("E1", 0)) for v in vs),
+                K["claims"], K["claims_pass"], K["claims_fail"]))
+    s = Svg(W, H, title, desc)
+    s.text(PAD, 46, title, FS["title"], "ink", weight=800)
+    para(s, PAD, 76, ("%s findings record what the pieces say. Rows: who says it. Columns: how strong the support is, from E0 "
+                      "(said, nothing shown) to E4 (several independent studies)." % nf(K["findings"], lang)) if en else
+         ("%s выводов записывают, что говорится в материалах. Строки: кто говорит. Столбцы: насколько сильна опора, от E0 "
+          "(сказано, ничего не показано) до E4 (несколько независимых исследований)." % nf(K["findings"], lang)),
+         FS["body"], W - 2 * PAD)
+    lx, gx, cw = PAD, 300, 172
+    mx = max(K["voice_level"][v].get(lv, 0) for v in vs for lv in levels)
+    for j, lv in enumerate(levels):
+        s.text(gx + j * cw + cw / 2, top - 12, lv, FS["body"], "ink", "middle", 700)
+    for i, v in enumerate(vs):
+        y = top + i * row
+        s.text(lx, y + row / 2 + 5, VOICE_NAME[v][L[lang]], FS["body"], "ink", weight=600, box=gx - lx - 80)
+        s.text(gx - 18, y + row / 2 + 5, nf(K["voice"][v], lang), FS["body"], "muted", "end", 700)
+        for j, lv in enumerate(levels):
+            n = K["voice_level"][v].get(lv, 0)
+            x = gx + j * cw
+            s.raw("<rect x='%d' y='%d' width='%d' height='%d' rx='6' class='f-panel s-rule' stroke-width='1'/>" % (x + 4, y + 4, cw - 8, row - 8))
+            if n:
+                s.raw("<rect x='%d' y='%d' width='%.1f' height='8' rx='3' class='f-%s'/>"
+                      % (x + 14, y + row - 18, max((cw - 28) * n / mx, 2), lv.lower()))
+                s.text(x + 14, y + 26, nf(n, lang), FS["body"], "ink", weight=700)
+            else:
+                s.text(x + cw / 2, y + row / 2 + 5, "0 · none" if en else "0 · нет", FS["small"], "muted", "middle")
+    rs = K["record_status"]
+    y = para(s, PAD, grid_bottom + 34,
+             ("Is the record right? %s proven (the piece really says it, confirmed by a second agent; this does not make it "
+              "true) · %s stated (rests on a retelling) · %s open (rejected by the checker, kept for audit)."
+              % (nf(rs.get("proven", 0), lang), nf(rs.get("stated", 0), lang), nf(rs.get("open", 0), lang))) if en else
+             ("Верна ли запись? %s proven (материал действительно это говорит, подтвердил второй агент; истинным это вывод не делает) · "
+              "%s stated (опирается на пересказ) · %s open (отклонено проверкой, хранится для аудита)."
+              % (nf(rs.get("proven", 0), lang), nf(rs.get("stated", 0), lang), nf(rs.get("open", 0), lang))), FS["body"], W - 2 * PAD, "ink")
+    y += 26
+    s.text(PAD, y, ("Claims that join several pieces: %d" % K["claims"]) if en else ("Утверждения, связывающие несколько материалов: %d" % K["claims"]),
+           FS["body"] + 2, "ink", weight=800)
+    y += 18
+    sq, gap, x = 18, 6, PAD
+    for k in range(K["claims"]):
+        if k < K["claims_pass"]:
+            s.raw("<rect x='%d' y='%d' width='%d' height='%d' rx='3' class='f-pass'/>" % (x, y, sq, sq))
+        else:
+            s.raw("<rect x='%d' y='%d' width='%d' height='%d' rx='3' class='f-bg s-fail' stroke-width='2'/>"
+                  "<path d='M%d %dL%d %dM%d %dL%d %d' class='s-fail' stroke-width='2'/>"
+                  % (x + 1, y + 1, sq - 2, sq - 2, x + 5, y + 5, x + sq - 5, y + sq - 5, x + sq - 5, y + 5, x + 5, y + sq - 5))
+        x += sq + gap
+    s.text(PAD, y + sq + 26, ("filled: %d passed the second check · crossed: %d failed, now open" % (K["claims_pass"], K["claims_fail"])) if en else
+           ("заливка: %d прошли вторую проверку · крест: %d не прошли, open" % (K["claims_pass"], K["claims_fail"])),
+           FS["body"], "ink", weight=600, box=W - 2 * PAD)
+    para(s, PAD, y + sq + 56, ("Source: knowledge/findings/*.yaml (voice, evidence_level, record_status), knowledge/claims.yaml "
+                               "(verification.semantic). Nothing here is cleared for outward use: external is 'no' on every finding.") if en else
+         ("Источник: knowledge/findings/*.yaml (voice, evidence_level, record_status), knowledge/claims.yaml (verification.semantic). "
+          "Ничего здесь не разрешено для внешнего использования: у каждого вывода external — 'no'."), FS["small"], W - 2 * PAD)
+    if K["external_ok"]:
+        raise SystemExit("voices: the footnote says no finding is external: ok, but %d are" % K["external_ok"])
+    return s.done()
 
 
-# --- icons -----------------------------------------------------------------------------------
-def icon(col, body, title):
-    return ("<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\">\n"
-            "<title>%s</title>\n<desc>Navigation icon: %s.</desc>\n<rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"12\" fill=\"#101826\" "
-            "stroke=\"%s\" stroke-width=\"3\"/>\n<g fill='none' stroke='%s' stroke-width='2.6' stroke-linecap='round' "
-            "stroke-linejoin='round'>%s</g>\n</svg>\n" % (title, title, col, col, body))
+# --- 4. language pairs ----------------------------------------------------------------------------------------------
+def language_pairs(lang):
+    en = lang == "en"
+    W = 1200
+    top, row = 156, 25
+    H = top + row * len(P) + 96
+    title = "Two languages, piece by piece" if en else "Два языка, материал за материалом"
+    desc = ("Word counts of the English and Russian text of each of the %d pieces, in date order (number = catalog number). "
+            "English %s words, Russian %s words in total." % (F["docs"], nf(F["words_en"], "en"), nf(F["words_ru"], "en")) if en else
+            "Число слов английского и русского текста каждого из %d материалов, по дате (номер = номер в каталоге). "
+            "Всего английских слов %s, русских %s." % (F["docs"], nf(F["words_en"], "ru"), nf(F["words_ru"], "ru")))
+    s = Svg(W, H, title, desc)
+    s.text(PAD, 46, title, FS["title"], "ink", weight=800)
+    s.text(PAD, 74, ("Words per piece in each language. Total: EN %s · RU %s."
+                     % (nf(F["words_en"], lang), nf(F["words_ru"], lang))) if en else
+           ("Слов в каждом материале на двух языках. Всего: EN %s · RU %s."
+            % (nf(F["words_en"], lang), nf(F["words_ru"], lang))), FS["body"], "muted")
+    s.raw("<circle cx='%d' cy='%d' r='6' class='f-en'/>" % (PAD + 6, 100))
+    s.text(PAD + 18, 105, "English text" if en else "английский текст", FS["small"], "ink")
+    s.raw("<rect x='%d' y='%d' width='11' height='11' class='f-ru'/>" % (PAD + 200, 94))
+    s.text(PAD + 218, 105, "Russian text" if en else "русский текст", FS["small"], "ink")
+    lx, px0, px1 = PAD, 330, W - 300
+    mx = max(max(p["words_en"], p["words_ru"]) for p in P)
+    for t in range(0, mx + 1, 2000):
+        x = px0 + (px1 - px0) * t / mx
+        s.raw("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' class='s-rule' stroke-width='1'/>" % (x, top - 14, x, top + row * len(P) - 8))
+        s.text(x, top - 22, nf(t, lang), FS["small"], "muted", "middle")
+    for i, p in enumerate(P):
+        cy = top + i * row + 4
+        s.text(lx, cy + 5, "%d · %s · %s" % (i + 1, p["date"], GENRE_SHORT[p["genre"]][L[lang]]), FS["small"], "ink", box=px0 - lx - 16)
+        xe = px0 + (px1 - px0) * p["words_en"] / mx
+        xr = px0 + (px1 - px0) * p["words_ru"] / mx
+        s.raw("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' class='s-muted' stroke-width='2'/>" % (min(xe, xr), cy, max(xe, xr), cy))
+        s.raw("<rect x='%.1f' y='%.1f' width='10' height='10' class='f-ru'/>" % (xr - 5, cy - 5))
+        s.raw("<circle cx='%.1f' cy='%d' r='5.5' class='f-en'/>" % (xe, cy))
+        note = "EN %s · RU %s" % (nf(p["words_en"], lang), nf(p["words_ru"], lang))
+        if p["slug"] in CAPTION_ONLY:
+            note += " · caption only" if en else " · только подпись"
+        s.text(px1 + 18, cy + 5, note, FS["small"], "muted", box=W - px1 - 18 - PAD)
+    para(s, PAD, top + row * len(P) + 30,
+         ("Source: content.en.md and content.ru.md of each folder, words split on spaces. 'Caption only': the page is a video "
+          "with a short caption; its meta.yaml records that the video was not transcribed.") if en else
+         ("Источник: content.en.md и content.ru.md каждой папки, слова по пробелам. «Только подпись»: страница — видео с короткой "
+          "подписью; её meta.yaml фиксирует, что видео не расшифровывалось."), FS["small"], W - 2 * PAD)
+    return s.done()
+
+
+# --- icons ----------------------------------------------------------------------------------------------------------
+def icon(cls, body, title):
+    css = ".t{fill:%s;stroke:%s}.g{stroke:%s}" % (PALETTE["panel"][0], PALETTE[cls][0], PALETTE[cls][0])
+    dark = ".t{fill:%s;stroke:%s}.g{stroke:%s}" % (PALETTE["panel"][1], PALETTE[cls][1], PALETTE[cls][1])
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">\n'
+            "<title>%s</title>\n<desc>Navigation icon: %s.</desc>\n<style>%s@media (prefers-color-scheme: dark){%s}</style>\n"
+            "<rect class='t' x='2' y='2' width='60' height='60' rx='12' stroke-width='3'/>\n"
+            "<g class='g' fill='none' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'>%s</g>\n</svg>\n"
+            % (title, title, css, dark, body))
 
 
 ICONS = {
-    "hub": (TEAL, "<circle cx='32' cy='32' r='6'/><circle cx='32' cy='14' r='4'/><circle cx='49' cy='26' r='4'/><circle cx='43' cy='47' r='4'/>"
-                  "<circle cx='21' cy='47' r='4'/><circle cx='15' cy='26' r='4'/><path d='M32 26V18M38 30l8-3M36 37l5 7M28 37l-5 7M26 30l-8-3'/>", "the hub"),
-    "topics": (GOLD, "<rect x='13' y='14' width='16' height='16' rx='3'/><rect x='35' y='14' width='16' height='16' rx='3'/>"
-                     "<rect x='13' y='36' width='16' height='14' rx='3'/><rect x='35' y='36' width='16' height='14' rx='3'/>", "topics"),
-    "documents": (VIOLET, "<rect x='16' y='12' width='32' height='40' rx='4'/><path d='M23 22h18M23 30h18M23 38h10'/>", "documents"),
-    "navigation": (GREEN, "<path d='M20 14v36M20 22h10M20 34h10M20 46h10'/><rect x='30' y='17' width='20' height='10' rx='2'/>"
-                          "<rect x='30' y='29' width='20' height='10' rx='2'/><rect x='30' y='41' width='20' height='10' rx='2'/>", "navigation"),
-    "evidence": (AMBER, "<circle cx='28' cy='28' r='13'/><path d='M38 38l12 12M23 28l4 4 7-8'/>", "claims and evidence"),
-    "ecosystem": (BLUE, "<circle cx='32' cy='32' r='6'/><circle cx='32' cy='14' r='4'/><circle cx='48' cy='41' r='4'/>"
-                        "<circle cx='16' cy='41' r='4'/><path d='M32 26V18M37 35l8 4M27 35l-8 4'/>", "ecosystem and IP"),
-    "open": (GOLD, "<circle cx='32' cy='32' r='18'/><path d='M26 27a6 6 0 1 1 9 5c-2 1-3 2-3 4M32 43v2'/>", "open questions"),
-    "figures": (TEAL, "<rect x='12' y='16' width='40' height='32' rx='4'/><path d='M12 38l11-10 9 8 7-6 13 10'/><circle cx='42' cy='25' r='3'/>", "figures"),
-    "archive": (MUTED, "<rect x='12' y='14' width='40' height='11' rx='3'/><path d='M16 25v25h32V25M26 34h12'/>", "archive"),
+    "catalog": ("interview", "<rect x='14' y='12' width='36' height='40' rx='4'/><path d='M21 22h22M21 30h22M21 38h22M21 46h12'/>", "catalog of pieces"),
+    "views": ("explainer", "<circle cx='28' cy='28' r='13'/><path d='M38 38l12 12M23 28l4 4 7-8'/>", "what a piece rests on"),
+    "contribute": ("practice-guide", "<path d='M16 48l4-12 20-20 8 8-20 20z'/><path d='M36 20l8 8'/>", "add or change"),
+    "hub": ("muted", "<circle cx='32' cy='32' r='6'/><circle cx='32' cy='14' r='4'/><circle cx='49' cy='26' r='4'/><circle cx='43' cy='47' r='4'/>"
+                     "<circle cx='21' cy='47' r='4'/><circle cx='15' cy='26' r='4'/><path d='M32 26V18M38 30l8-3M36 37l5 7M28 37l-5 7M26 30l-8-3'/>", "the hub"),
+    "topics": ("practice-guide", "<rect x='13' y='14' width='16' height='16' rx='3'/><rect x='35' y='14' width='16' height='16' rx='3'/>"
+                                 "<rect x='13' y='36' width='16' height='14' rx='3'/><rect x='35' y='36' width='16' height='14' rx='3'/>", "topics"),
+    "documents": ("interview", "<rect x='16' y='12' width='32' height='40' rx='4'/><path d='M23 22h18M23 30h18M23 38h10'/>", "documents"),
+    "navigation": ("explainer", "<path d='M20 14v36M20 22h10M20 34h10M20 46h10'/><rect x='30' y='17' width='20' height='10' rx='2'/>"
+                                "<rect x='30' y='29' width='20' height='10' rx='2'/><rect x='30' y='41' width='20' height='10' rx='2'/>", "navigation"),
+    "evidence": ("explainer", "<circle cx='28' cy='28' r='13'/><path d='M38 38l12 12M23 28l4 4 7-8'/>", "claims and evidence"),
+    "ecosystem": ("interview", "<circle cx='32' cy='32' r='6'/><circle cx='32' cy='14' r='4'/><circle cx='48' cy='41' r='4'/>"
+                               "<circle cx='16' cy='41' r='4'/><path d='M32 26V18M37 35l8 4M27 35l-8 4'/>", "ecosystem and IP"),
+    "open": ("practice-guide", "<circle cx='32' cy='32' r='18'/><path d='M26 27a6 6 0 1 1 9 5c-2 1-3 2-3 4M32 43v2'/>", "open questions"),
+    "figures": ("explainer", "<rect x='12' y='16' width='40' height='32' rx='4'/><path d='M12 38l11-10 9 8 7-6 13 10'/><circle cx='42' cy='25' r='3'/>", "figures"),
+    "archive": ("muted", "<rect x='12' y='14' width='40' height='11' rx='3'/><path d='M16 25v25h32V25M26 34h12'/>", "archive"),
 }
 
 
-def main():
+def outputs():
+    out = {}
     for lang in ("en", "ru"):
-        write("guide/assets/banner/hero-banner.%s.svg" % lang, banner(lang))
-        write("guide/assets/diagrams/topics-map.%s.svg" % lang, topics_map(lang))
-        write("guide/assets/diagrams/hub-flow.%s.svg" % lang, hub_flow(lang))
-        write("guide/assets/diagrams/evidence-layers.%s.svg" % lang, evidence(lang))
-        write("guide/assets/diagrams/doc-anatomy.%s.svg" % lang, anatomy(lang))
-    for name, (col, body, title) in ICONS.items():
-        write("guide/assets/icons/%s.svg" % name, icon(col, body, title))
+        out["guide/assets/hub/banner.%s.svg" % lang] = banner(lang)
+        out["guide/assets/hub/press-map.%s.svg" % lang] = press_map(lang)
+        out["guide/assets/hub/voices.%s.svg" % lang] = voices(lang)
+        out["guide/assets/hub/language-pairs.%s.svg" % lang] = language_pairs(lang)
+    for name, (cls, body, title) in ICONS.items():
+        out["guide/assets/icons/%s.svg" % name] = icon(cls, body, title)
+    return out
+
+
+def main():
+    out = outputs()
+    if "--check" in sys.argv:
+        stale = [p for p, c in out.items() if not os.path.exists(os.path.join(ROOT, p))
+                 or open(os.path.join(ROOT, p), encoding="utf-8").read() != c]
+        for p in stale:
+            print("stale:", p)
+        return 1 if stale else 0
+    for p, c in out.items():
+        full = os.path.join(ROOT, p)
+        os.makedirs(os.path.dirname(full), exist_ok=True)
+        open(full, "w", encoding="utf-8").write(c)
+        print("wrote", p, len(c))
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
