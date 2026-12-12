@@ -1,0 +1,6452 @@
+{
+ "claims": {
+  "c-accessible-to-anyone-vs-hard-and-rare": "pass",
+  "c-advanced-ancient-civilizations-hedged-vs-asserted": "fail",
+  "c-algorithm-articles-stronger-than-study": "pass",
+  "c-algorithm-content-drifts-across-documents": "pass",
+  "c-arcanum12th-presented-as-research-product": "pass",
+  "c-asrp-art-framing-escalates-over-time": "pass",
+  "c-asrp-self-presentation-shifts-over-time": "fail",
+  "c-banchenko-algorithm-presented-as-working-method": "pass",
+  "c-banchenko-market-name-two-meanings": "pass",
+  "c-blockjam-pair-same-pitch": "fail",
+  "c-brain-imaging-confirms-lucidity-unnamed-studies": "pass",
+  "c-castaneda-as-vocabulary": "pass",
+  "c-clinical-use-nightmares-and-ptsd": "pass",
+  "c-communication-from-the-dream-makes-study-objective": "fail",
+  "c-competing-firsts-in-lucid-dream-history": "fail",
+  "c-dream-diary-as-the-base-tool": "fail",
+  "c-dream-reports-are-subjective": "fail",
+  "c-dream-sync-retold-as-aim-not-result": "pass",
+  "c-electromagnetic-route-to-sleep-and-dreams": "fail",
+  "c-explainer-cluster-cites-itself": "pass",
+  "c-gfs-gms-dataflow-asserted": "pass",
+  "c-grivtsova-method-attribution-drifts": "fail",
+  "c-grivtsova-method-retold-without-limits": "pass",
+  "c-guests-decline-the-questions-premises": "pass",
+  "c-health-claims-without-evidence": "pass",
+  "c-history-pieces-name-figures-not-passages": "pass",
+  "c-hyperbolic-fields-from-one-author": "fail",
+  "c-induction-devices-promised-vs-not-reliable": "pass",
+  "c-laberge-is-the-reference-figure": "fail",
+  "c-lazar-element-115-shared-frame": "pass",
+  "c-lucid-rehearsal-improves-skills": "pass",
+  "c-mild-taught-the-same-way-without-source": "pass",
+  "c-official-science-blocks-topics": "fail",
+  "c-patent-mentions-unverified": "pass",
+  "c-predictive-dreams-recur-without-accuracy": "pass",
+  "c-reality-checks-carry-over-into-dreams": "fail",
+  "c-results-announced-not-shown": "fail",
+  "c-same-answer-under-two-speakers": "pass",
+  "c-shared-dreams-reported-but-not-accepted": "pass",
+  "c-speakers-label-own-ideas-as-untested": "fail",
+  "c-state-markets-described-as-existing-and-as-planned": "fail",
+  "c-states-of-consciousness-recordable-and-tradable": "pass",
+  "c-studies-show-without-naming-the-study": "fail",
+  "c-sync-brain-rhythms-stronger-than-pilot": "pass",
+  "c-texts-contradict-themselves": "pass",
+  "c-what-a-dream-is-differs": "pass"
+ },
+ "findings": {
+  "f-anna-access-impossible": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-assemblage-needed": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-anna-assemblage-shift-felt": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-anna-author-credit": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-anna-barrier-hard": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-anna-beetle-marker": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-boundaries-thankless": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-anna-concluding-phase": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-cut-toxic-ties": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-anna-discipline-challenge": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-dream-not-known": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-dream-plan": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-dreams-more-vivid": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-anna-editor-algorithm-framing": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-anna-editor-course": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-anna-editor-dream-book": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-anna-emissaries-truth": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-anna-energy-after-ld": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-enrolled-2022": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-excitement-woke": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-fear-sleepiness": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-field-training": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-film-comparison": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-anna-first-ld": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-anna-guide-declines-hallucination": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-guide-prediction": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-laws-differ": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-liked-approach": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-anna-marathon": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-anna-near-gates-dreams": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-new-dream-categories": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-nft-depiction": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-anna-no-check-result": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-anna-nonsense-practice": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-anna-place-real-question": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-places-examples": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-anna-places-of-power": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-anna-practices-vividness": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-anna-pre-lucid-state": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-anna-priorities-reevaluated": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-anna-radical-changes": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-reality-check-transfer": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-anna-seminar-2020": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-sensory-richness": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-shadow-emissary": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-anna-sketches": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-superhero": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-text-marker": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-two-months-techniques": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-anna-vivid-without-lucidity": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-anna-waking-emotions": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-anna-why-barrier": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-arist-brain-processes": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-brain-processes-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-breathing-slower-regular": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-breathing-slower-regular-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-classification-four-types": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-arist-classification-four-types-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-dreams-functions": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-dreams-organise-information": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-enypnion-awareness-control": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-arist-enypnion-controllable-state": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-arist-enypnion-controllable-state-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-enypnion-gloss-inconsistent": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-arist-health-dreams": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-arist-health-dreams-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-heart-rate-stable": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-hypnos-root": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-arist-interpretation-symbolic": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-interpretation-symbolic-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-memory-consolidation": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-memory-consolidation-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-ordinary-dreams-processing": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-ordinary-dreams-processing-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-predictions-book-continuation": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-arist-predictions-book-continuation-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-predictive-dreams-convey-info": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-arist-predictive-dreams-convey-info-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-prophetic-dreams": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-arist-prophetic-dreams-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-refers-ai-dream-article": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-arist-research-contributes": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-arist-sleep-physiology-analysis": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-arist-sleep-physiology-analysis-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-sleep-restoration": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-sleep-restoration-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-visions-physiological-causes": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-arist-visions-physiological-causes-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-algorithm-leading-method": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-ancient-practices-teacher-student": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-anyone-can-evaluate-and-sell": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-artists-turn-transcendental": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-artwork-as-substrate": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-asrp-art-page-description": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-asrp-exchange-trade-page": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-art-bearer-brain-quantum-processor": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-bearer-state-compassion": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-beyond-subjective-pricing": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-biometrics-key-metrics": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-closed-loop-amplifies": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-concept-implementation-stage": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-conduits-of-infinite": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-course-develops-skill": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-crowd-state-toxic-field": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-crowd-wave-function-metaphor": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-digitize-states-into-tokens": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-dreams-forgotten-observation": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-entanglement-analogy-state": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-evaluation-subjective": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-first-plan-pgs-eeg-gallery": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-first-subject-three-paintings": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-five-avenue-artists": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-art-gamers-brain-rhythms-sync": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-green-paints-lucid-dreams": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-green-works-in-demand": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-images-as-triggers": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-art-impact-strength-sets-value": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-inconsistency-platform-future-vs-available": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-art-kaplan-studies-tibetan-practices": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-lack-objective-assessment": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-large-study-preparing": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-left-right-sided-technologies": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-lucid-induction-accessible": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-market-idea-in-air": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-marushkin-dream-realism": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-method-spreads-other-fields": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-methodology-formalized-course": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-mona-lisa-original-differs": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-monk-mandala-volumetric-copy": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-monk-sees-mental-object": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-neiry-leader-claim": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-neiry-partners-caption": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-neiry-portable-neurointerfaces": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-neurointerface-capture-impact": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-neurointerface-fixes-changes": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-no-nft-project-objective-value": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-not-all-monks-reach": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-not-anyone-can-sell": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-ordinary-person-cannot": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-patent-application-327274": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-perception-alters-state": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-physical-carrier-mental-object": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-portable-eeg-started": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-art-preprint-content-objectification": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-preprint-gms-gfs-banchenko-market": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-preprint-under-review": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-price-by-impact-on-consciousness": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-quantum-nature-of-mind": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-recall-depends-hemisphere-connectivity": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-record-viewer-brain-activity": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-art-reflection-inner-world": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-russian-gallery-first-mention": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-search-dreamer-painter": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-sepahri-quantum-transfer": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-art-shatseva-dream-plots": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-state-over-technical-skill": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-techniques-reproduce-dream": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-technology-basis-transfer": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-trademark-94456": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-art-transfer-states-direction": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-art-transmitted-state-gives-value": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-art-two-level-analysis": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-universal-software-architecture": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-vascular-supply-studied": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-art-watcher-direct-state-transfer": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-watcher-state-curiosity": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-art-works-admired-market": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-banch-alg-breathing": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-banch-alg-codeveloped-shishkin": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-banch-alg-day-mode": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-banch-alg-diary": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-banch-alg-diary-pointer": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-banch-alg-diet": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-banch-alg-effect-duration-depth": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-banch-alg-expands-research": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-banch-alg-hands-visual": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-banch-alg-health-benefits": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-banch-alg-history-pointer": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-banch-alg-integrate-daily-life": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-banch-alg-motor-activity": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-banch-alg-participants-experience": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-banch-alg-quick-prep-no-inclination": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-banch-alg-reality-check-pointer": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-banch-alg-seven-components": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-banch-alg-ten-actions": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-banch-alg-unique-approach": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-blokhin-ar-afterimage-dream": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-afterimage-waking": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-ants-anthill-analogy": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-ar-index-dream-correlation": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-army-digest-report": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-augustine-letter-in-laberge": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-book-dream-published": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-book-reprint-plan": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-cell-model-not-testable-yet": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-blokhin-ar-cell-model-works-in-practice": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-blokhin-ar-cell-roles-sleep-phases": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-chernobrov-unfamiliar": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-commanders-dream-battles": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-complete-intercellular-glow": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-blokhin-ar-cube-frequency-ranges": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-cube-name-inconsistent": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-dna-coherent-radiation": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-dream-answers-future": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-dream-cell-model": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-blokhin-ar-dream-censorship": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-dreams-are-augmented-reality": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-dual-use-no": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-elf-pemf-sleep-quality": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-em-sleep-since-2015": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-enthusiasts-russia": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-experiments-costly": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-games-no-benefit": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-gennadius-eyes-argument": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-geomagnetic-field-intensity": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-geomagnetic-influence-hypothesis": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-blokhin-ar-hearne-worsley-basis": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-kaznacheev-1981-discovery": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-krasnogorskaya-rabbit-publication": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-letter-shows-doors": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-blokhin-ar-magnetosensitivity-fresh-look": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-methodology-unclear": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-blokhin-ar-microtubule-calculation": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-microtubules-optical-fibers": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-model-valid-by-usefulness": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-blokhin-ar-neuron-uv-radiation": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-no-dream-theories-soon": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-no-em-telepathy": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-blokhin-ar-only-personal-growth": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-pemf-western-name": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-perov-rabbit-experiments": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-pictograms-clues-caution": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-pictograms-iceberg-unification": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-pictograms-observed-since-2010": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-practice-motor-skills": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-practice-unclear": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-publications-growth": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-raduga-ufo-rem-claim": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-blokhin-ar-reality-equals-dream-perception": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-reports-not-scientific-data": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-blokhin-ar-sleep-cube-device": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-blokhin-ar-specialists-scarce": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-theory-practice-joke": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-ufology-reserved": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-unusual-things-reticular": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-us-soldiers-trauma": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-weak-fields-paradox": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-blokhin-ar-wires-performance": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-closing-thanks": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-conference-after": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-event-intro": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-events-give-network": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-five-days": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-chang-guest-role": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-host-role": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-more-eyeballs": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-need-users": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-chang-network-leverage": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-chang-nft-platform": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-no-edge-cloud-plans": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-partnerships": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-prague-first": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-real-problems": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-chang-time-to-prepare": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-chang-upside-potential": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-chang-why-event": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-chang-wording-inconsistent": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-dark-15-45-seconds": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-ai-guardian": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-alcohol-manipulation": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-art-as-currency": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-art-finance-foundation": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-art-measures-civilization": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-art-price-energy": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-asrp-art-platform": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dark-attention-capture": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-chandra-roman": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-chess-origin-unproven": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-childhood-time": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-chrononavigation": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-civs-blocked-topic": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dark-civs-could-have-existed": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-dark-civs-could-have-existed-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-compulsive-cycle": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-controllable-gravity": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-cosmodrome-biology": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-counter-attention-sector": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-cyclicality": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-darkside-definition": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dark-division-conflicts": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-dream-sync-memes": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-earth-peripheral": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-eg-g-s4": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-ego-restraint": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-elites-sanctions": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-emqg-hypothesis": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-et-established-fact": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dark-et-transfer-ban": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-exchange-market": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-existing-memes-harmful": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-extrasensory-paradigm": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-focus-change-overload": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-future-elites": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-future-structures": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dark-galileo-project": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-gem-two-components": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-gpb-supported": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-grusch": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-grusch-confirmed": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-heirs-inconsistent": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-hidden-bases": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-hidden-skills": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-history-rewritten": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-hominid-legends": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-humanity-immature": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-hyperbolic-comm": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-hyperbolic-currency": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dark-implants-market": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-inouye-telescope": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-inquisition": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-interplanetary-wars": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-intro-creator": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-intro-topics": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-journalists-pressured": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-jt3": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-lazar-eg-g": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-dark-learn-from-better": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-nazi-aryans-asuras": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-new-theories": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-no-race-dominance": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-not-sure-safe": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-official-recognition": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-over-60-seconds": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-own-media-system": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dark-own-memes": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-paradigms-losing-power": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-dark-parallel-infrastructure": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-dark-planets-speciation": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-power-concentrated": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-prospective-memory-40": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-psionic-medicine": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-races-blocked": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-relativity-proven-well": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-revolver-quote": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-rwanda": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-sanctions-pathogens": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-science-blocks-topics": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dark-science-hides-gravity": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-scientists-promote-untrue": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-shortvideo-calculated": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-silence-is-suppression": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-dark-smarter-people": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-social-lifts": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-species-eating": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-staff-displaced": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-suppression-researchers": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-surround-himself": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-third-reich-gloves": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-time-tabooed-control": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-dark-time-three-factors": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-time-travel-physics": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dark-two-gravities-blocked": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dark-ukmod": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-violent-deaths": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-weyl-duality": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dark-wine-radiation": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dark-xenophobia-observations": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dict-advice-function-not-yet": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-dict-arcanum-years-international-team": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dict-breakthrough-thanks-tech": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dict-coincidences-self-knowledge": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dict-compare-common-symbols": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-dict-diary-electronic-assistant": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-dict-diary-patterns-psychology": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dict-dream-changes-wellbeing": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dict-dreams-keys-to-self": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dict-lucid-practice-helper-now": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-dict-model-trained-in-study": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-dict-new-era-dream-book": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-dict-study-published-brain-nerves": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-dict-symbols-influence-life": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dict-telegram-bot-kapustin-model": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dict-tool-self-discovery": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-dict-use-shows-stress": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-dorokhov-attitude-changing": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dorokhov-balaban-witness": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-dorokhov-dialogue-objective-study": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-dorokhov-dialogue-powerful-tool": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dorokhov-dissertation-approved": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-dorokhov-dream-reports-subjective": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dorokhov-dreams-altered-states": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dorokhov-enter-dream-influence": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dorokhov-experienced-dreamer-found": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-dorokhov-first-official-recognition": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dorokhov-home-easier-lucid": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-dorokhov-interviewer-unverified-same-dream": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dorokhov-interviewer-world-news": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dorokhov-joint-article-invitation": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dorokhov-lab-consciousness-mechanisms": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-dorokhov-lab-then-internet": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-dorokhov-lucid-dreams-dubious": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dorokhov-most-comprehensive": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-dorokhov-no-experienced-dreamers": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dorokhov-original-materials-required": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-dorokhov-portion-removed": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-dorokhov-question-greatest-achievement-answer": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-dorokhov-replication-intent": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-dorokhov-russian-journal-article": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dorokhov-shared-dream-observed": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-dorokhov-single-participant": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-dorokhov-sleep-talk-lines": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-dorokhov-story-shaped-topic": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-dub-2010-synthesis": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-dub-2010-synthesis-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dub-application-conflict": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-dub-atoms-per-gram": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-dub-discovery-timeline": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-element-115-date-conflict": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-element-names": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-elements-114-118-dubna": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-exam-conducted": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dub-exam-confirmation-reading": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dub-exam-epistemic-stance": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-dub-exam-indirect-evidence": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-dub-exam-speech-shift": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-dub-exam-typical-restricted": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dub-factory-first-experiment": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-factory-tens-times-better": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-flerovium-experiment": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dub-gagarin-comparison": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-international-institute": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-investigation-claim": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-isotope-lifetime": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-lazar-1989-claim": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-dub-lazar-1989-claim-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dub-lazar-1989-claim-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-dub-lazar-antigravity-claim": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dub-lazar-debate": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-lazar-question-declined": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dub-moscovium-number-conflict": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-names-ununpentium-unaptanium": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-dub-naming-procedure": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-no-practical-application": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dub-no-reactor-use": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-not-in-nature-now": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-oganesson-named-oganessian": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-popular-culture": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dub-publication-reason": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dub-recording-2021": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-dub-replicate-natural-processes": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-research-tasks": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-russia-best": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-side-technologies": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-dub-single-atoms": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-dub-space-through-microworld": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-athlete-interviews": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-erlacher-athletes-not-expert": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-erlacher-athletes-report-use": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-erlacher-cue-idea": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-erlacher-devices-from-laberge": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-erlacher-dissertation-origin": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-dream-interest-worldwide": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-dream-practice-method": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-erlacher-dreams-common-ground": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-editor-happier": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-finger-tapping": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-erlacher-finger-tapping-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-intensity-problem": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-erlacher-japan-fewer": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-erlacher-japan-inconsistency": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-japan-translation-caveat": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-lab-outcome-unknown": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-lab-study": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-literature-no-more-mentions": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-mechanism-studies": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-erlacher-no-100pct": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-erlacher-not-more-lucid-natural": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-erlacher-other-senses-tested": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-own-not-skilled": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-erlacher-playground": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-practice-frequency": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-erlacher-recognition-problem": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-erlacher-research-questions": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-same-mechanisms-language": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-senoi-claim": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-survey-20pct": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-erlacher-survey-20pct-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-uses-survey": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-erlacher-vibration-project": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-vr-easier": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-wants-device": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-erlacher-why-athletes": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-fantan-ai-fmri-dream-images": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-fantan-answer-duplicates-budanova": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-fantan-bad-dream-account": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-fantan-bci-lucid-hypothesis": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-fantan-colour-blindness-analogy": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-fantan-combine-four-sections": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-fantan-connections-reality": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-fantan-dreams-realer-than-life": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-fantan-final-phase-practices": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-fantan-laberge-requires-effort": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-fantan-no-food-tried": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-fantan-no-lab-induction": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-fantan-practices-raise-vividness": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-fantan-purposeful-ld-memory": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-fantan-researchgate-interests": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-fantan-sample-size-limit": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-fantan-spontaneous-experiences": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-fantan-tan-pre-lucid": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-fantan-two-years": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-fantan-uncontrolled-content-attention": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-apps-journal": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gadgets-apps-research-basis": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-audio-devices": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gadgets-based-on-research": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-gadgets-better-understand-psychology": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-bot-based-on-banchenko": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-gadgets-bot-functions": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-gadgets-bot-release": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-dream-manipulation": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gadgets-eeg-headbands": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-gadgets-eeg-headbands-year": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-expected-accessible": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-gadgets-footnote-5-missing": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-inconsistent-audio-date": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-inconsistent-masks-date": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-inconsistent-trackers-date": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-masks-history-laberge": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gadgets-masks-signals": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-gadgets-masks-year": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-new-horizons": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-smart-masks": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gadgets-trackers-detect-phases": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gadgets-vr": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gor-25h-conclusion-disputed": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-25h-experiment-reported": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-25h-experiment-reported-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-academic-vote-not-proof": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-aging-slowed-by-external-work": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-any-science-begins-with-math": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-astro-rhythms-forecasting": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-astrology-not-worth-reviving": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-bell-ringing-observation": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-gor-bermuda-alpha-hypothesis": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-gor-bermuda-whole-body-panic": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-bio-it-analogy": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-biorhythm-range": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-casino-stock-ergodic": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-circadian-cosmic-factors": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-conclusions-premature": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-confirms-practical-significance": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-conservative-systems-imaginary": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gor-cycles-remembered-no-light": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-desync-causes-disorders": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-gor-desync-immune-link": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-do-not-gamble-or-trade": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-donozology-definition": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-dorokhov-railway-fatigue": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-dorokhov-renowned-psychophysiology": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-duration-answer-not-found": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-gor-early-sleep-study-passive": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-editor-600-publications": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-editor-astrology-premise": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-gor-editor-dorokhov-interview": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gor-editor-perelman-practical": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gor-editor-since-1960s": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-em-resonance-cellular": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-ergodic-theory-definition": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-external-rhythms-influence-sleep": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-gor-genetic-memory-hypothesis": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-inconsistency-science-studied-dreams": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-informational-entropy-image": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-isolation-24h-cycle": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-isolation-24h-cycle-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-light-main-signal": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-link-promised-not-printed": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-mairan-1729-mimosa": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gor-mairan-plant-mechanism": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-math-fundamental-language": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-gor-math-laws-for-prediction": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-microflora-maintains-rhythm-darkness": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-gor-microflora-synchronised": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-no-one-approached-scientifically": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-gor-not-his-discovery-entropy": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-not-studying-since-1960s": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-open-system-caution": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-other-senses-support-rhythms": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-own-article-evolution-of-sciences": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gor-own-driver-studies": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gor-perelman-proved-poincare-hypothesis": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-gor-predict-risks-monitoring": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-prenosological-to-disease": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-recurrence-theorem-conservative": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gor-resonance-effects-not-understood": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-same-laws-all-systems": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-gor-sceptical-traditional-medicine": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-science-6th-century-bc": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-shared-dreams-not-understood": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-gor-single-point-world-probability": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-sleep-study-linked-to-cybernetics": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-gor-somnology-claims-science": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-stance-repeat-tests-before-confidence": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-gor-stance-test-hypothesis-first": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-gor-sync-adapts-metabolism": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-teacher-tsukkerman-book": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-gor-technological-solution-slows-aging": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-thaw-cybernetics-pseudoscience": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-theorem-does-not-prove-single-origin": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-gor-theorem-value-for-random-processes": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-wiener-definition-cybernetics": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-gor-written-patented-implementing": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-gor-zero-entropy-is-death": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-haytham-alias-kitab-al-manazir": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-haytham-book-first-described": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-haytham-dream-control-fly-teleport": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-haytham-first-scientific-description": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-haytham-latin-renaissance": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-haytham-multifield": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-haytham-no-passage-quoted": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-haytham-openness-lesson": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-haytham-optics-reflection": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-haytham-optics-refraction-lenses": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-haytham-own-lucid-dream-described": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-haytham-section-title-inconsistency": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-haytham-starting-point-for-research": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-hist-ld-centuries-interest": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-hist-ld-freud-emotions": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-hist-ld-freud-emotions-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-hist-ld-freud-milestone": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-hist-ld-freud-royal-road": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-hist-ld-freud-royal-road-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-hist-ld-future-more-accessible": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-hist-ld-laberge-first-systematic": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-hist-ld-laberge-pointer": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-hist-ld-laberge-techniques": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-hist-ld-modern-range": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-hist-ld-neuro-methods-mechanisms": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-hist-ld-neuro-methods-pointer": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-hist-ld-neuro-regions-distinct": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-hist-ld-ptsd-application": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-induct-approach-can-change-life": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-induct-developed-method-izvestia": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-induct-developed-method-izvestia--developed": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-induct-developed-method-izvestia--interview": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-induct-founder-reveals-method": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-induct-future-role-technology": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-induct-research-confirms-effectiveness": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-induct-title-promises-scope": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-induct-video-interview-caption": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-induct-video-interview-caption--heading": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-karkotis-18-months": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-karkotis-animists-spirits": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-karkotis-avoid-western-centrism": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-karkotis-bag-weaving": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-karkotis-blurred-ontology": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-karkotis-cocoa": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-comarca-description": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-comparing-cultures": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-karkotis-cosmology-implied": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-fieldwork-2006-2012": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-intro-framing": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-karkotis-morning-greeting": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-karkotis-native-any-group": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-karkotis-ngobe-early-contact": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-karkotis-night-journey-no-electricity": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-nightmare-no-activity": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-karkotis-no-lucid-technique-named": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-karkotis-no-weekdays-work": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-omens": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-participant-observation": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-karkotis-pattern-worldwide": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-karkotis-population": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-karkotis-segmented-sleep": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-karkotis-sleep-hours-total": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-spirits-seen-quote": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-term-inconsistency": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-karkotis-topics-studied": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-uplifted-mood-tasks": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-viveiros-perspectivism": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-karkotis-vivid-dream-elders": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-laberge-communication-proof": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-laberge-communication-proof-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-cycle-adjustment": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-existence-confirmed": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-laberge-existence-confirmed-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-field-alive": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-methods-attributed": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-laberge-methods-effective-widespread": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-laberge-mild-focus-attention": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-mild-intention": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-profound-influence": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-laberge-reality-checks": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-reality-checks-habit": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-research-goal": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-self-discovery-creativity": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-spread-understanding": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-still-active": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-laberge-therapy-beliefs": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-lifehacks-cue-devices": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-lifehacks-meditation": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-lifehacks-meditation-mechanism": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-lifehacks-mild-helps": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-lifehacks-mild-helps-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-lifehacks-mild-method": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-lifehacks-mild-method-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-lifehacks-multiple-checks": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-lifehacks-patience": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-lifehacks-promo-arcanum": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-lifehacks-reality-check-carryover": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-lifehacks-reality-check-method": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-lifehacks-six-vs-five": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-asrp-focus": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-attention-capitalization": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-bir-editor-description": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-bir-editor-objective": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-match-bir-editor-reduces-costs": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-bir-game-compatibility": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-match-bir-game-instead-of-meeting": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-bir-goal-no-social-adaptation": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-bir-hr-need": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-bir-implemented-sync": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-match-desire-to-prolong-states": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-employee-dreams-pattern": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-match-flies-jar-analogy": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-flow-math": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-match-gfs-built-on-data": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-gfs-tooltip-predicts": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-match-gms-economic-model": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-gms-sale-of-states": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-match-hr-automation-expert-opinions": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-hr-automation-inconsistent-framing": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-hr-database-matching": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-match-hr-editor-future": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-hr-full-labeling-conditions": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-hr-labeled-data-needed": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-match-hr-patterns-learnable": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-hr-possible-with-caveats": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-hr-scheme-game-then-reject": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-hr-test-learnable-cheating": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-match-hypercortex-complements-bir": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-hypercortex-neurogenesis": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-hypercortex-patent-mention": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-hypercortex-tooltip-neurodegeneration": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-insight-fleeting": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-intentions-predictable": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-irreversibility-doubted": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-laugh-same-things": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-lead-professions": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-love-bus-mirror-neurons": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-love-to-mothers": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-lucid-flight-states-recorded": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-lucid-reproduce-in-reality": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-lucid-states-reproduction-contradiction": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-match-no-own-devices": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-noetic-rng-deviations": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-match-noetic-states-not-considered": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-match-perelman-example": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-match-physics-testing-natural-stage": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-postpartum-neuron-loss": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-repeatability-stance": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-match-rng-fits-science": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-rng-states-unclear": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-states-manageable-hypothesis": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-states-market-article": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-states-recordable": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-match-states-valuable-rng-verifiable": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-strategy-tooltip-effectiveness": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-stress-method-binaural": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-match-stress-method-eeg-alpha": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-match-stress-method-relaxation": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-match-stuck-in-phase": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-sunset-share": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-sync-definition-invariant": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-sync-implies-transferable": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-match-sync-sleep-research": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-match-sync-without-empathy": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-match-synesthesia-neurointerface": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-match-tomsk-joint-study": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-match-transfer-open": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-mkt-asset-valuation-costs-revenues": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-mkt-banchenko-algorithm-discussed": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-mkt-banchenko-algorithm-discussed-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-blockchain-modernises-decentralised": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-mkt-blockchain-modernises-decentralised-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-cocoa-oils-possible-role": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-cocoa-oils-possible-role-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-conclusion-blockchain-potential": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-mkt-diet-genetics-impact": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-mkt-diet-genetics-impact-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-four-nft-models": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-mkt-four-nft-models-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-grants-time-effort": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-mkt-grants-time-effort-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-herbal-teas-traditional": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-mkt-herbal-teas-traditional-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-ipnft-mechanism": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-mkt-ipnft-mechanism-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-ipnft-revolutionary-tool": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-mkt-ipnft-revolutionary-tool-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-lucid-review-induction-challenges": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-mkt-lucid-review-induction-challenges-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-market-analysis-products": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-mkt-market-analysis-products-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-nft-2022-university-project": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-mkt-nft-2022-university-project-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-nft-new-funding-way": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-mkt-nft-new-funding-way-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-mkt-other-review-phasetoday": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-mkt-pillow-market-growth": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-mkt-pillow-market-growth-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-nel-abbreviation-inconsistent": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-archetypal-premise-question": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-nel-astral-reconnaissance": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-nel-castaneda-double-position": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-nel-dimensions-beyond-sandbox": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-double-position-for-body-leavers": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-double-position-not-for-all": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-double-position-outcomes": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-nel-double-position-unstable": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-dream-mapping": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-nel-esoteric-believers-claims": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-esoteric-dreamers-view": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-fertile-ground": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-hs-map-outdated": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-nel-known-books-courses": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-nel-litres-twenty-years": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-nel-little-biography": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-lovecraft-map-origin": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-nel-map-cannot-exist": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-nel-materialists-stay-inside": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-most-never-leave": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-nel-portal-gun-workaround": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-nel-portal-practice-advice": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-nel-portals-necessary": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-position-unknown-in-lucid": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-sandbox-definition": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-nel-sandbox-multilevel": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-sandbox-omnipotence": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-speaker-label-mismatch": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-nel-sunset-city": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-transition-points": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-nel-upper-lower-worlds": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-visited-locations": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-nel-why-stay-in-sandbox": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-neurophys-dreams-as-medicine": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-neurophys-ecog-method": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-ecog-wake-like-activity": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-neurophys-emg-method": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-emg-spontaneous-limb-movement": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-fmri-method": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-fmri-varies-with-awareness": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-neurophys-fnirs-awareness-attention": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-neurophys-fnirs-link-hedged": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-fnirs-method": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-methods-advanced-understanding": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-methods-locate-areas": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-mri-method": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-mri-regions-activated": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-planning-regions-logic": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-neurophys-practical-applications": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-state-determined-by-activity": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-neurophys-unique-state-like-wakefulness": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-advanced-civ-goal": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-altered-plants": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-answer-probabilistic": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-arbitrary-transformations": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-before-bigbang-mirror": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-before-bigbang-nonsense": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-beyond-edge": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-boundary-refracts": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-brain-built-device": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-brain-related-to-fields": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-brain-sand-unknown": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-builders-perpendicular": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-chernobrov-crop-circles": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-civ-owned-fields": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-clock-prediction": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-cone-sections": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-conservation-special": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-contact-remote": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-crop-circles-remote": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-dark-ages": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-dark-energy-partial": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-dark-matter-none": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-double-numbers": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-drake-radius": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-dreams-and-fields": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-ed-asrp-dream-article": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-ed-brain-sand-form": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-ed-brain-sand-lenses": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-ed-bridge": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-ed-chernobrov-vehicles": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-ed-credential-inconsistency": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-ed-hf-fundamental": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-ed-lai-nonlinear": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-ed-pyramids-premise": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-ed-unified-field": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-egyptians-gods": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-equation-obtained": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-fantasy-within-science": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-few-experiments": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-field-links-times": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-form-unimportant": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-fourth-degree-geometry": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-fractal-symmetries-proven": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-fractal-universe": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-fractals-not-built": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-friedmann-start": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-fuelless-thrust": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-future-paradox": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-future-weighs-less": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-humanity-doomed": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-infinite-symmetry": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-interstellar-pessimism": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-interstellar-possible": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-intuition-ordinary-physics": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-jwst-confirms": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-lab-data-inconsistency": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-lab-lens-new-matter": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-pavlov-lenses-focus-point": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-light-speed-limit": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-material-events": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-minkowski-special-case": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-modern-physics-nonlinear-gap": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-museum-two-groups": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-natural-log-info": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-new-fields-reserve": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-new-interaction": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-penrose-cyclic": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-perpendicular-viewpoints": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-pharaohs-lacked-tech": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-phenomena-unknown": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-physicists-did-not-look": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-prophetic-dream-open": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-pyramid-device-probability": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-pyramid-devices-future": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-pyramid-purpose": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-pyramid-section": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-pyramid-shape-inconsistency": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-pyramids-ruins": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-quartz-clocks": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-pavlov-real-world-finsler": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-remote-construction": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-remote-mutation": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-rocket-revolution": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-rotation-curves": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-sakharov-mirror": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-pavlov-select-high-tech-only": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-simplest-algebra-better": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-sixteen-time-directions": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-sklyarov-dna": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-source-of-knowledge": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-temples-valley": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-test-by-observation": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-theory-beyond-einstein": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-theory-first-method": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-theory-incomplete": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-time-direction-device": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-time-flow-prediction": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-toy-model-limit": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-tringles": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-two-angles": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-ufo-skeptic": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-pavlov-unlimited-energy": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-pavlov-visitor-radius": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-black-hole-stores-deceased": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-brain-as-instrument": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-qi-chemicals-phone-analogy": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-chemicals-phone-analogy--abs-consciousness": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-chemicals-phone-analogy--chem-neurons": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-chemicals-phone-analogy--no-matter": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-chemicals-phone-analogy--phone": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-collaboration": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-credentials": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-credentials--articles": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-credentials--phd": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-credentials-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-credentials-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-curved-spacetime-transfer": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-curved-spacetime-transfer--s": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-curved-spacetime-transfer-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-curved-spacetime-transfer-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-dead-enter-brain-asleep": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-dead-enter-brain-asleep--asleep": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-dead-enter-brain-asleep--awake": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-dead-enter-brain-asleep-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-dead-enter-brain-asleep-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-dead-enter-brain-asleep-srccheck-3": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-decade-forecast": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-decade-forecast--advances": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-decade-forecast--applications": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-dna-as-instrument": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-dna-as-instrument--s": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-editor-ancient-beliefs": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-qi-editor-sefira-hod": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-qi-entry-by-acceleration": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-entry-by-acceleration--exchange": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-entry-by-acceleration--penetrates": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-entry-by-acceleration-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-entry-by-acceleration-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-entry-by-acceleration-srccheck-3": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-every-being-unique-qi": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-qi-every-being-unique-qi-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-evidence-comas-prophetic-dreams": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-qi-four-areas": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-four-areas--four": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-four-areas--our-area": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-four-areas-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-four-areas-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-gene-circuit-em-waves": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-gene-circuit-em-waves--circuit": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-gene-circuit-em-waves--em-waves": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-gene-circuit-em-waves--qi-controls": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-humanity-fascinated-by-tech": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-humanity-fascinated-by-tech--fascinated": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-humanity-fascinated-by-tech--no-resist": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-medicine-ai-prediction": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-medicine-ai-prediction--ai": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-medicine-ai-prediction--medicine": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-no-death": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-no-death--dead-interact": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-no-death--no-death": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-no-death-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-no-death-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-no-death-srccheck-3": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-open-mind-stance": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-open-mind-stance--frontier": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-open-mind-stance--open-mind": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-origin-of-life-quantum-intelligence": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-origin-of-life-quantum-intelligence--s": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-origin-of-life-quantum-intelligence-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-origin-of-life-quantum-intelligence-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-perception-extrasensory-prediction": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-perception-extrasensory-prediction--s": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-qi-animates-robots": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-qi-animates-robots--animate": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-qi-animates-robots--harm": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-qi-communication-between-people": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-qi-controls-evolution": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-qi-differs-from-soul": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-research-teams-quantum-coherence": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-research-teams-quantum-coherence--coherence": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-research-teams-quantum-coherence--teams": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-resurrection-hope": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-source-of-life-cure": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-qi-sperm-egg-flash": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-string-theory-work": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-string-theory-work--s": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-string-theory-work-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-string-theory-work-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-taboo-before-after-life": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-qi-taboo-before-after-life--breakthrough": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-taboo-before-after-life--discover": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-taboo-before-after-life--taboo": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-qi-transition-at-death": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-transition-at-death--move": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-transition-at-death--stores": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-white-hole-formation": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-white-hole-formation--from-info": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-white-hole-formation--subdomain": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-white-hole-habitat": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-white-hole-habitat--habitat": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-white-hole-habitat--other-areas": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-white-hole-habitat-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-white-hole-habitat-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-xenon-mice-2020": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-qi-xenon-mice-2020--lps": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-xenon-mice-2020--result": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-xenon-mice-2020--study": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-zero-universes-proven": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-qi-zero-universes-proven--proven": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-zero-universes-proven--single-point": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-zero-universes-proven-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-zero-universes-proven-srccheck-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-qi-zero-universes-proven-srccheck-3": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-rad-2022-technological-breakthroughs": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-rad-2023-joint-work-us-brazil": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-88-percent-encountered": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-rad-attention-will-change-role-dreams": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-boom-twice-papers": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-rad-collab-when-mutual-help": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-dream-full-alternative-reality": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-dreams-explored-like-space": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-editor-20-researchers": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-editor-interviews-show-discovery": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-editor-research-slowed": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-fantastic-tech-os-communication": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-fifty-planned-experiments": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-rad-importance-only-now-understood": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-lab-novorossiysk": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-rad-main-task-connect-wake-dream": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-rad-market-niche-until-device": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-rad-no-union-for-its-own-sake": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-rad-research-lost-years": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-rad-works-accepted-awaiting-publication": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-saveliev-ai-black-box": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-ai-develops-own-laws": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-ai-like-car-nothing-qualitative": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-ai-mold-of-intelligence": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-bachelor-dopamine-motor-cortex": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-banchenko-first-dream-article": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-banchenko-later-collaboration": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-body-does-not-sleep": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-saveliev-body-immobile-in-sleep": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-brain-not-organ-of-dreaming": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-saveliev-check-dream-quality-on-dna": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-saveliev-collab-basis-unclear": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-cusa-helped-understand": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-decoding-genome-task": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dna-affects-lifespan-offspring": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dna-articles-small-share": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dna-articles-small-share-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dna-dream-test-technically-infeasible": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-saveliev-dna-information-carrier": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-saveliev-dna-mobile-train": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dna-newcomer-2017": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dna-purpose-unknown-92": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dna-rejuvenation-possible": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dna-resonance-possible": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-saveliev-dna-resonance-possible-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dna-understood-7-11-percent": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dream-body-concept": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dreams-conserved-evolution": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dreams-correlate-with-reality": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dreams-derivative-of-bodily-experience": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-saveliev-dreams-immaterial-asset": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-saveliev-dreams-interest-grew": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dreams-key-to-information": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-dynamic-hologram-analogy": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-esoterica-underdevelopment": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-experiment-disciplines-mind": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-experimental-biophysics-impact": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-first-inquiries-ideomotor": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-grades-biophysics-vs-optics": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-kpi-applied-biophysics": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-lead-information-forms": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-likes-paradigm-dislikes-system": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-ml-on-unknown-dna": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-modern-science-bureaucratic": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-natural-philosophers-no-division": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-no-longer-passionate-dna": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-one-captain-leadership": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-one-path-nonlinear-time": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-saveliev-origin-of-texts-unknown": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-outside-science-2006-2017": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-positive-attitude-esoterica": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-reality-cracking": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-return-2016-2018-rempel": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-return-2016-2018-rempel-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-sleep-same-as-waking-experience": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-specialist-diploma-nociception": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-studied-schmidt-physiology": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-saveliev-text-study-precursor-decoding": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-consciousness-never-stops": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-dream-definition": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-dream-is-real-experience": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-schredl-dream-study-clinical": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-schredl-dream-study-consciousness": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-schredl-dreams-creative-flying": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-dreams-mix-waking-life": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-irt-method-of-choice": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-schredl-irt-method-of-choice-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-lucid-definition": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-lucid-rare-people-try": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-lueth-30-minutes-relief": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-schredl-lueth-30-minutes-relief-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-lueth-key-clinical-work": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-schredl-nightmare-methods-effective": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-nightmares-underdiagnosed": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-nightmares-underdiagnosed-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-not-separate-reality": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-schredl-rare-waking-activities-absent": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-realtime-dialogue-method": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-schredl-realtime-dialogue-method-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-realtime-dialogue-significance": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-schredl-realtime-dialogue-significance-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-schredl-substances-food-inconclusive": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-siamon-double-participants": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-siamon-edge-cloud-goal": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-siamon-event-intro": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-siamon-first-hackathon": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-siamon-five-days": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-siamon-guest-role": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-siamon-host-closing": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-siamon-incubator-after": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-siamon-incubator-prize": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-siamon-name-spelling": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-siamon-networking-benefit": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-siamon-project-to-startup": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-siamon-sustainable-startups": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-siamon-time-to-build": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-adv-anxiety-magic-drug": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-adv-emotional-stability": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-adv-immune-system": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-adv-positive-thinking": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-adv-relaxation-creativity": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-stress-adv-super-learning": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-adv-unblock-problem-solving": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-aligned-people-creative-world": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-alpha-activates-healing": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-alpha-auditory-improves-brain": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-alpha-eyes-closed-endorphins": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-alpha-occipital-protocol": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-alpha-protects-from-stress": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-stress-alpha-stimulation-pathways": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-stress-alpha-unparalleled-control": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-stress-any-kind-of-stress-today": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-athletes-10hz-recommendation": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-athletes-alpha-before-shot": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-audio-stimulation-ancient-roots": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-banchenko-includes-grivtsova-method": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-stress-berger-1928-sleep-eeg": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-stress-beta-dominance-alpha-deficit": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-centres-in-every-city": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-stress-comprehensive-therapy-required": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-dalai-lama-peacemakers": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-doubts-from-ignorance": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-stress-eeg-interpretation-expertise": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-eeg-objective-analysis": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-effective-any-addiction": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-stress-electrochemical-life": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-entrainment-range": [
+   "stated",
+   "E0",
+   "core"
+  ],
+  "f-stress-ex1-st-petersburg": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-stress-ex2-tomsk-5-5-years": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-stress-ex3-tomsk-clinical-death": [
+   "proven",
+   "E1",
+   "core"
+  ],
+  "f-stress-ex4-khakassia-autism": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-stress-ex5-kemerovo-foster": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-stress-ex6-moscow-autism": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-stress-fifteen-years-effective": [
+   "stated",
+   "E1",
+   "core"
+  ],
+  "f-stress-fifteen-years-effective-srccheck": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-four-rhythms": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-great-scientists-not-enough": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-half-of-healthy-need-correction": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-highly-effective-no-contraindications": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-stress-hormones-thought-chemistry": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-incons-alpha-range": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-incons-hyperventilation-topic": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-incons-no-medication-vs-comprehensive": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-stress-incons-no-panacea-vs-any-stress": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-stress-incons-thinking-stereotypes-vs-higher-processes": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-indications-adults": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-indications-children": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-jouvet-sleep-brain-saying": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-stress-manual-selection-ai-limit": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-method-binaural-stress": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-stress-mind-machines": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-monroe-1975-binaural": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-stress-monroe-methods-raise-excitation": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-natural-stimuli-alpha-spectrum": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-negative-emotions-chain": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-neurophysiological-wifi": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-neurophysiologist-anecdote": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-stress-neuroplasticity": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-no-addiction-effect-grows": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-no-panacea-limits": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-not-higher-mental-processes": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-others-effectiveness-unknown": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-own-version-individual-frequencies": [
+   "proven",
+   "E0",
+   "core"
+  ],
+  "f-stress-plan-popularisation": [
+   "proven",
+   "E1",
+   "raw"
+  ],
+  "f-stress-pre-eeg-and-no-contraindications": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-prevention-priority": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-prolonged-stress-pathological-mode": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-question-brilliant-simple": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-quick-reboot": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-reboot-with-binaural": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-rem-third-state": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-stress-restore-in-30-40-min": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-russian-scientists-vein": [
+   "stated",
+   "E1",
+   "raw"
+  ],
+  "f-stress-session-dose-30-60": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-session-protocol-reproducing-trauma": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-sleep-cycles-five-phases": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-sleep-function-open": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-sleep-phases-1-2": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-sleep-phases-3-4": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-society-brain-strategy": [
+   "open",
+   "E0",
+   "raw"
+  ],
+  "f-stress-stress-hinders-lucid-awareness": [
+   "proven",
+   "E0",
+   "raw"
+  ],
+  "f-stress-teams-psychohygiene": [
+   "open",
+   "E1",
+   "raw"
+  ],
+  "f-stress-theoretical-basis-ru-school": [
+   "stated",
+   "E0",
+   "raw"
+  ],
+  "f-stress-yerkes-dodson": [
+   "stated",
+   "E1",
+   "raw"
+  ]
+ }
+}
