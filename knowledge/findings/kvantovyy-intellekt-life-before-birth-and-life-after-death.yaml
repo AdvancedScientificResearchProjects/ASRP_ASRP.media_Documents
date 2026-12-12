@@ -8,8 +8,14 @@ findings:
     по космологии, биофизике, квантовой биологии, биотехнологиям и квантовому интеллекту.
   type: observation
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-credentials-srccheck. Source check 2026-12-11, sepehri-qi-publications
+    (full text): not checkable; the text that was opened does not bear on this statement. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-credentials-srccheck-2.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-credentials-srccheck. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): проверить нельзя; открытый текст не касается этого утверждения. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-credentials-srccheck-2.'
   tier: raw
   basis: study-text
   voice: editor
@@ -95,8 +101,12 @@ findings:
     этапы формирования Вселенной от рождения до наших дней.
   type: observation
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-string-theory-work-srccheck. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-string-theory-work-srccheck-2.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-string-theory-work-srccheck. Сверка с источником
+    sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-string-theory-work-srccheck-2.'
   tier: raw
   basis: study-text
   voice: editor
@@ -140,8 +150,14 @@ findings:
     временным измерением, и что вся Вселенная началась с одной точки.'
   type: mechanism
   polarity: null
-  scope_en: A cosmological claim retold without a source, a derivation or data; the word "proven" is the text's own.
-  scope_ru: Космологическое утверждение пересказано без источника, вывода и данных; слово «доказано» принадлежит тексту.
+  scope_en: 'A cosmological claim retold without a source, a derivation or data; the word "proven" is the text''s own. Source
+    check 2026-12-11, sepehri-qi-publications (full text): the source supports it only in part; see f-qi-zero-universes-proven-srccheck.
+    Source check 2026-12-11, sepehri-qi-publications (full text): the source supports it only in part; see f-qi-zero-universes-proven-srccheck-2.
+    Source check 2026-12-11, sepehri-qi-publications (full text): the source supports it only in part; see f-qi-zero-universes-proven-srccheck-3.'
+  scope_ru: 'Космологическое утверждение пересказано без источника, вывода и данных; слово «доказано» принадлежит тексту.
+    Сверка с источником sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-zero-universes-proven-srccheck.
+    Сверка с источником sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-zero-universes-proven-srccheck-2.
+    Сверка с источником sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-zero-universes-proven-srccheck-3.'
   tier: raw
   basis: study-text
   voice: editor
@@ -185,8 +201,12 @@ findings:
     существующим с начала Вселенной и управляющим этапами эволюции.'
   type: hypothesis
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-origin-of-life-quantum-intelligence-srccheck. Source check
+    2026-12-11, sepehri-qi-publications (full text): the source supports it only in part; see f-qi-origin-of-life-quantum-intelligence-srccheck-2.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-origin-of-life-quantum-intelligence-srccheck.
+    Сверка с источником sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-origin-of-life-quantum-intelligence-srccheck-2.'
   tier: raw
   basis: study-text
   voice: editor
@@ -230,8 +250,10 @@ findings:
   claim_ru: Во введении сказано, что этот квантовый интеллект существует во Вселенной с её начала и управляет этапами эволюции.
   type: hypothesis
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): not checkable; the text that was opened does not bear on this statement.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): проверить нельзя; открытый текст не касается этого утверждения.'
   tier: raw
   basis: study-text
   voice: editor
@@ -273,8 +295,14 @@ findings:
     реальности мультивселенной, в одной из которых находятся наша жизнь, планеты и звёзды.
   type: hypothesis
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-four-areas-srccheck. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-four-areas-srccheck-2. Source check 2026-12-11, sepehri-qi-publications
+    (full text): not checkable; the text that was opened does not bear on this statement.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-four-areas-srccheck. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-four-areas-srccheck-2. Сверка с источником
+    sepehri-qi-publications 2026-12-11 (полный текст): проверить нельзя; открытый текст не касается этого утверждения.'
   tier: raw
   basis: study-text
   voice: editor
@@ -319,8 +347,15 @@ findings:
     Пенроуза; другая область связана с параллельной жизнью и чёрной дырой, хранящей информацию о квантовом сознании умерших.
   type: hypothesis
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-white-hole-habitat-srccheck. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-white-hole-habitat-srccheck-2. Source check 2026-12-11, sepehri-qi-publications
+    (full text): not checkable; the text that was opened does not bear on this statement.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-white-hole-habitat-srccheck. Сверка с источником
+    sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-white-hole-habitat-srccheck-2.
+    Сверка с источником sepehri-qi-publications 2026-12-11 (полный текст): проверить нельзя; открытый текст не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   voice: editor
@@ -362,8 +397,10 @@ findings:
   claim_ru: Во введении сказано, что чёрная дыра хранит информацию о квантовом сознании умерших.
   type: hypothesis
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): not checkable; the text that was opened does not bear on this statement.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): проверить нельзя; открытый текст не касается этого утверждения.'
   tier: raw
   basis: study-text
   voice: editor
@@ -405,8 +442,10 @@ findings:
     и из их квантовой информации образовалась белая дыра.
   type: hypothesis
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): not checkable; the text that was opened does not bear on this statement.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): проверить нельзя; открытый текст не касается этого утверждения.'
   tier: raw
   basis: study-text
   voice: editor
@@ -451,8 +490,14 @@ findings:
     квантовый интеллект из белой дыры проникает в нашу мультивселенную и, соединяясь с частицами, делает их разумными.
   type: mechanism
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-entry-by-acceleration-srccheck. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-entry-by-acceleration-srccheck-2. Source check 2026-12-11,
+    sepehri-qi-publications (full text): the source supports it only in part; see f-qi-entry-by-acceleration-srccheck-3.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-entry-by-acceleration-srccheck. Сверка с источником
+    sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-entry-by-acceleration-srccheck-2.
+    Сверка с источником sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-entry-by-acceleration-srccheck-3.'
   tier: raw
   basis: study-text
   voice: editor
@@ -497,10 +542,12 @@ findings:
     признаком ускорения фотона от нулевой скорости до скорости света.
   type: observation
   polarity: null
-  scope_en: Attributed to unnamed "scientists' reports"; the reading of the flash as photon acceleration from zero velocity
-    is the text's own and no reference is given.
-  scope_ru: Приписано неназванным «сообщениям учёных»; прочтение вспышки как ускорения фотона от нулевой скорости принадлежит
-    тексту, ссылки нет.
+  scope_en: 'Attributed to unnamed "scientists'' reports"; the reading of the flash as photon acceleration from zero velocity
+    is the text''s own and no reference is given. Source check 2026-12-11, qi-literature-implicit (nothing found to open):
+    not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Приписано неназванным «сообщениям учёных»; прочтение вспышки как ускорения фотона от нулевой скорости принадлежит
+    тексту, ссылки нет. Сверка с источником qi-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не
+    назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   voice: editor
@@ -543,8 +590,12 @@ findings:
     интеллекта из области белой дыры в нашу мультивселенную.
   type: mechanism
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-curved-spacetime-transfer-srccheck. Source check 2026-12-11,
+    sepehri-qi-publications (full text): the source supports it only in part; see f-qi-curved-spacetime-transfer-srccheck-2.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-curved-spacetime-transfer-srccheck. Сверка
+    с источником sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-curved-spacetime-transfer-srccheck-2.'
   tier: raw
   basis: study-text
   voice: editor
@@ -588,8 +639,10 @@ findings:
     рождении первичной клетки.
   type: hypothesis
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-every-being-unique-qi-srccheck.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-every-being-unique-qi-srccheck.'
   tier: core
   basis: study-text
   voice: editor
@@ -645,8 +698,10 @@ findings:
     квантовый интеллект переходит в другую область геометрии пространства-времени, хранящую информацию о разуме умершего.
   type: hypothesis
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): not checkable; the text that was opened does not bear on this statement.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): проверить нельзя; открытый текст не касается этого утверждения.'
   tier: raw
   basis: study-text
   voice: editor
@@ -776,8 +831,14 @@ findings:
     нашу мультивселенную через ускоряющиеся частицы и взаимодействовать с квантовым интеллектом живых.
   type: hypothesis
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-no-death-srccheck. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-no-death-srccheck-2. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-no-death-srccheck-3.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-no-death-srccheck. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-no-death-srccheck-2. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-no-death-srccheck-3.'
   tier: raw
   basis: study-text
   voice: editor
@@ -821,8 +882,14 @@ findings:
     при болезни может и сохраняет свою информацию в его клетках.
   type: hypothesis
   polarity: null
-  scope_en: A statement printed in the text; no data, sample or reference is shown for it.
-  scope_ru: Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено.
+  scope_en: 'A statement printed in the text; no data, sample or reference is shown for it. Source check 2026-12-11, sepehri-qi-publications
+    (full text): the source supports it only in part; see f-qi-dead-enter-brain-asleep-srccheck. Source check 2026-12-11,
+    sepehri-qi-publications (full text): the source supports the attribution; see f-qi-dead-enter-brain-asleep-srccheck-2.
+    Source check 2026-12-11, sepehri-qi-publications (full text): the source supports it only in part; see f-qi-dead-enter-brain-asleep-srccheck-3.'
+  scope_ru: 'Утверждение, напечатанное в тексте; данных, выборки и ссылки для него не приведено. Сверка с источником sepehri-qi-publications
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-dead-enter-brain-asleep-srccheck. Сверка с
+    источником sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-qi-dead-enter-brain-asleep-srccheck-2.
+    Сверка с источником sepehri-qi-publications 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-qi-dead-enter-brain-asleep-srccheck-3.'
   tier: raw
   basis: study-text
   voice: editor
@@ -866,10 +933,12 @@ findings:
     сны могут служить доказательством теории.
   type: observation
   polarity: null
-  scope_en: Three kinds of report are named with no case, study or count; the text says they "may serve" as evidence and shows
-    no test against other explanations.
-  scope_ru: Названы три вида сообщений без случая, исследования и числа; текст говорит, что они «могут служить» доказательством,
-    проверки против других объяснений нет.
+  scope_en: 'Three kinds of report are named with no case, study or count; the text says they "may serve" as evidence and
+    shows no test against other explanations. Source check 2026-12-11, qi-literature-implicit (nothing found to open): not
+    checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Названы три вида сообщений без случая, исследования и числа; текст говорит, что они «могут служить» доказательством,
+    проверки против других объяснений нет. Сверка с источником qi-literature-implicit 2026-12-11 (открыть нечего): проверить
+    нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   voice: editor
@@ -1517,8 +1586,12 @@ findings:
     ни команду, ни исследование, ни проверку самого квантового интеллекта.
   type: observation
   polarity: null
-  scope_en: Adjacent research is mentioned without names; the text gives no experiment that tests quantum intelligence directly.
-  scope_ru: Смежные исследования упомянуты без названий; прямой эксперимент по квантовому интеллекту не приведён.
+  scope_en: 'Adjacent research is mentioned without names; the text gives no experiment that tests quantum intelligence directly.
+    Source check 2026-12-11, qi-literature-implicit (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: 'Смежные исследования упомянуты без названий; прямой эксперимент по квантовому интеллекту не приведён. Сверка
+    с источником qi-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: raw
   basis: study-text
   voice: speaker
@@ -3889,3 +3962,1505 @@ findings:
   checked: '2026-12-11'
   origin: agent:2026-12-11:run-media-documents-0901
   supersedes: f-qi-open-mind-stance
+- id: f-qi-credentials-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The author''s own 2024 bio says ''more than 80 articles'',
+    not ''over a hundred''; a PhD in physics is not stated in what was read.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Собственная справка автора 2024 года говорит «более 80 статей»,
+    а не «более ста»; степень по физике в прочитанном не названа.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-credentials. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-credentials. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:8
+    quote: Holding a PhD in physics, he has published over a hundred articles in various scientific fields
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (About the Authors, p.9)
+    quote: Dr Alireza Sepehri published more than 80 articles in different subjects like quantum biology; biophysics; biotechnology;
+      physics; cosmology and nano in good journals.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (About the Authors, p.9)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-string-theory-work-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The 2017 abstract shows string cosmology work on the birth
+    of the universe; the collaborators from India and South Africa and ''from birth to the present'' are not shown.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Аннотация 2017 года показывает работу по струнной космологии
+    о рождении Вселенной; соавторы из Индии и ЮАР и «от рождения до наших дней» не показаны.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-string-theory-work. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-string-theory-work. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:10
+    quote: is working on string theory, describing the formation stages of the universe from its birth to the present
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: OpenAlex abstract record of "The birth of the universe in a new G-theory approach", Mod. Phys. Lett. A 2017,
+      doi 10.1142/s021773231750033x, https://api.openalex.org/works/W2545153390 (abstract only)
+    quote: we propose a new theory, named G-theory which could be the mother of M-theory and superstring theory.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; OpenAlex abstract record of "The birth of the universe in a new G-theory approach", Mod.
+      Phys. Lett. A 2017, doi 10.1142/s021773231750033x, https://api.openalex.org/works/W2545153390 (abstract only)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-zero-universes-proven-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The source proposes a model (''we propose''); ''proven''
+    and ''zero universes'' are the introduction''s words, not the abstract''s.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Источник предлагает модель («мы предлагаем»); «доказано» и
+    «нулевые вселенные» — слова введения, а не аннотации.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-zero-universes-proven. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-zero-universes-proven. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:10
+    quote: It has been proven that multidimensional universes arose from the merging of zero universes
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: OpenAlex abstract record of the 2019 viXra preprint "Emergence of Life from Highly Excited Strings Beyond Darwin's
+      Theory", https://api.openalex.org/works/W2970336388 (abstract only; viXra page not opened)
+    quote: We propose a new version of Darwin's theory that connects evolutions of biological system to evolutions of cosmological
+      systems.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; OpenAlex abstract record of the 2019 viXra preprint "Emergence of Life from Highly Excited
+      Strings Beyond Darwin's Theory", https://api.openalex.org/works/W2970336388 (abstract only; viXra page not opened)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-origin-of-life-quantum-intelligence-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. Hedged in the preprint (''it seems''); it links the spark
+    that forms life molecules to a quantum-intelligence particle, not to one intelligence existing since the beginning of
+    the universe.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. В препринте осторожно («по-видимому»); он связывает искру,
+    образующую молекулы жизни, с частицей квантового интеллекта, а не с единым интеллектом, существующим с начала Вселенной.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-origin-of-life-quantum-intelligence. A retold source stays stated
+    (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-origin-of-life-quantum-intelligence. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:12
+    quote: the emergence of life can be linked to a unified quantum intelligence
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    quote: It seems that this spark produces the intelligence that controls the process of forming the molecules of life.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-four-areas-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The preprint has ''at least four'' space-time regions formed
+    by an accelerating spark, as a possibility; general relativity and the multiverse are not mentioned.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. В препринте «по меньшей мере четыре» области пространства-времени,
+    возникающие при ускорении искры, как возможность; общая теория относительности и мультивселенная не упоминаются.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-four-areas. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-four-areas. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:14
+    quote: Dr. Sepehri identifies four areas in the reality of the multiverse
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    quote: due to the created acceleration, space-time is curved. In this situation, at least four space-time regions are
+      formed in Penrose's geometry
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-white-hole-habitat-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The preprint says the white-hole region ''can be'' the
+    origin of quantum intelligence, not its primary habitat; it is a hypothesis without data.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Препринт говорит, что область белой дыры «может быть» источником
+    квантового интеллекта, а не его основной средой; это гипотеза без данных.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-white-hole-habitat. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-white-hole-habitat. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:14
+    quote: the primary habitat of quantum intelligences is the white hole region
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    quote: the origin of quantum intelligence can be the white hole region of Penrose's space-time geometry.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-entry-by-acceleration-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The particle that makes other particles intelligent is
+    in the preprint; ''our multiverse'' is not, and it is a hypothesis without data.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Частица, делающая другие частицы разумными, в препринте есть;
+    «нашей мультивселенной» нет, и это гипотеза без данных.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-entry-by-acceleration. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-entry-by-acceleration. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:16
+    quote: the quantum intelligence from the white hole penetrates our multiverse and, connecting with particles, makes them
+      intelligent
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-A)
+    quote: the quantum intelligence particle is a particle that connects to other particles and makes them intelligent
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-A)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-curved-spacetime-transfer-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. Curvature by acceleration and transfer from the white region
+    are described; ''into our multiverse'' is not; a hypothesis without data.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Искривление при ускорении и перенос из белой области описаны;
+    «в нашу мультивселенную» — нет; гипотеза без данных.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-curved-spacetime-transfer. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-curved-spacetime-transfer. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:18
+    quote: space-time curves, making it possible to send quantum intelligence data from the white hole region into our multiverse
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    quote: due to the created acceleration, space-time is curved. In this situation, at least four space-time regions are
+      formed in Penrose's geometry
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-every-being-unique-qi-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The preprint speaks of one intelligence per human entering
+    at the first cell; ''every being'' and ''unique'' are the introduction''s generalisation.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Препринт говорит об одном интеллекте на человека, входящем
+    при рождении первой клетки; «каждое существо» и «уникальный» — обобщение введения.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-every-being-unique-qi. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-every-being-unique-qi. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:20
+    quote: every being possesses a unique quantum intelligence, which enters our world at the birth of the primary cell
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (Introduction)
+    quote: human life is related to a particle of quantum intelligence
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (Introduction)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-no-death-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The preprint says the body dies and the intelligence continues
+    as a ''holographic life''; ''death does not exist'' and ''through accelerating particles'' are not stated.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Препринт говорит, что тело умирает, а интеллект продолжается
+    как «голографическая жизнь»; «смерти нет» и «через ускоряющиеся частицы» не сказано.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-no-death. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-no-death. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
+    quote: According to this theory, death does not exist
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (abstract)
+    quote: After death; quantum intelligence becomes free and creates a kind of holographic life.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (abstract)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-dead-enter-brain-asleep-srccheck
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. Entry during sleep or illness is stated; keeping information
+    in the cells is not found; a hypothesis without data.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Вхождение во сне или при болезни сказано; сохранение информации
+    в клетках не найдено; гипотеза без данных.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-dead-enter-brain-asleep. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-dead-enter-brain-asleep. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
+    quote: during sleep or illness, it has such an opportunity and retains its information in their cells
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (III-C)
+    quote: During death, illness or sleep; brain has less activity and does not have analyzers that prevent the entry of free
+      intelligence
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (III-C)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-credentials-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. Self-stated ''more than 80 articles'' (2024) versus ''over
+    a hundred''; OpenAlex lists 182 works of mixed type, so the figure holds only if preprints and deposits count.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Сам автор пишет «более 80 статей» (2024) против «более ста»;
+    OpenAlex числит 182 работы разных типов, так что цифра верна, лишь если считать препринты и депозиты.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-credentials. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-credentials. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:8
+    quote: Holding a PhD in physics, he has published over a hundred articles in various scientific fields
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (About the Authors, p.9)
+    quote: Dr Alireza Sepehri published more than 80 articles in different subjects like quantum biology; biophysics; biotechnology;
+      physics; cosmology and nano in good journals.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (About the Authors, p.9)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-string-theory-work-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The 2017 abstract shows string cosmology work on the birth
+    of the universe; the collaborators from India and South Africa and ''from birth to the present'' are not shown.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Аннотация 2017 года показывает работу по струнной космологии
+    о рождении Вселенной; соавторы из Индии и ЮАР и «от рождения до наших дней» не показаны.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-string-theory-work. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-string-theory-work. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:10
+    quote: is working on string theory, describing the formation stages of the universe from its birth to the present
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: OpenAlex abstract record of "The birth of the universe in a new G-theory approach", Mod. Phys. Lett. A 2017,
+      doi 10.1142/s021773231750033x, https://api.openalex.org/works/W2545153390 (abstract only)
+    quote: we propose a new theory, named G-theory which could be the mother of M-theory and superstring theory.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; OpenAlex abstract record of "The birth of the universe in a new G-theory approach", Mod.
+      Phys. Lett. A 2017, doi 10.1142/s021773231750033x, https://api.openalex.org/works/W2545153390 (abstract only)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-zero-universes-proven-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The source proposes a model (''we propose''); ''proven''
+    and ''zero universes'' are the introduction''s words.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Источник предлагает модель («мы предлагаем»); «доказано» и
+    «нулевые вселенные» — слова введения.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-zero-universes-proven. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-zero-universes-proven. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:10
+    quote: It has been proven that multidimensional universes arose from the merging of zero universes
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: OpenAlex abstract record of the 2019 viXra preprint "Emergence of Life from Highly Excited Strings Beyond Darwin's
+      Theory", https://api.openalex.org/works/W2970336388 (abstract only; viXra page not opened)
+    quote: We propose a new version of Darwin's theory that connects evolutions of biological system to evolutions of cosmological
+      systems.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; OpenAlex abstract record of the 2019 viXra preprint "Emergence of Life from Highly Excited
+      Strings Beyond Darwin's Theory", https://api.openalex.org/works/W2970336388 (abstract only; viXra page not opened)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-zero-universes-proven-srccheck-3
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. A joining of zero-dimensional manifolds is proposed; ''the
+    whole universe began from a single point'' is not in the abstract, and it is a model, not a result.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Предложено соединение нульмерных многообразий; «вся Вселенная
+    началась из одной точки» в аннотации нет, и это модель, а не результат.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-zero-universes-proven. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-zero-universes-proven. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:10
+    quote: It has been proven that multidimensional universes arose from the merging of zero universes
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: OpenAlex abstract record of the 2019 viXra preprint "Emergence of Life from Highly Excited Strings Beyond Darwin's
+      Theory", https://api.openalex.org/works/W2970336388 (abstract only; viXra page not opened)
+    quote: by joining all manifolds, an N-dimensional manifold is emerged.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; OpenAlex abstract record of the 2019 viXra preprint "Emergence of Life from Highly Excited
+      Strings Beyond Darwin's Theory", https://api.openalex.org/works/W2970336388 (abstract only; viXra page not opened)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-origin-of-life-quantum-intelligence-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. Hedged in the preprint (''it seems''); no single intelligence
+    since the beginning of the universe, and no ''conclusion'' from research.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. В препринте осторожно («по-видимому»); нет единого интеллекта
+    с начала Вселенной и нет «вывода» из исследований.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-origin-of-life-quantum-intelligence. A retold source stays stated
+    (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-origin-of-life-quantum-intelligence. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:12
+    quote: the emergence of life can be linked to a unified quantum intelligence
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    quote: It seems that this spark produces the intelligence that controls the process of forming the molecules of life.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-four-areas-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. ''At least four'' regions from an accelerating spark, as
+    a possibility; general relativity and the multiverse are not mentioned.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. «По меньшей мере четыре» области от ускоряющейся искры, как
+    возможность; общая теория относительности и мультивселенная не упоминаются.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-four-areas. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-four-areas. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:14
+    quote: Dr. Sepehri identifies four areas in the reality of the multiverse
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    quote: due to the created acceleration, space-time is curved. In this situation, at least four space-time regions are
+      formed in Penrose's geometry
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-white-hole-habitat-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The white-hole region ''can be'' the origin, not the ''primary
+    habitat''; a hypothesis without data.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Область белой дыры «может быть» источником, а не «основной
+    средой»; гипотеза без данных.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-white-hole-habitat. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-white-hole-habitat. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:14
+    quote: the primary habitat of quantum intelligences is the white hole region
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    quote: the origin of quantum intelligence can be the white hole region of Penrose's space-time geometry.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-entry-by-acceleration-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. Acceleration opening regions between which intelligence
+    can pass is described; ''between our multiverse and the white hole'' is not used.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Ускорение, открывающее области, между которыми может переходить
+    интеллект, описано; «между нашей мультивселенной и белой дырой» не сказано.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-entry-by-acceleration. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-entry-by-acceleration. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:16
+    quote: the quantum intelligence from the white hole penetrates our multiverse and, connecting with particles, makes them
+      intelligent
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    quote: In this geometry, intelligence and quantum information can go to the black box or come from the white box.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-entry-by-acceleration-srccheck-3
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. ''Connects to other particles and makes them intelligent''
+    is in the preprint; penetration of ''our multiverse'' is not (it describes entry into a cell or a test tube).'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. «Соединяется с другими частицами и делает их разумными» в препринте
+    есть; проникновения в «нашу мультивселенную» нет (описан вход в клетку или пробирку).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-entry-by-acceleration. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-entry-by-acceleration. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:16
+    quote: the quantum intelligence from the white hole penetrates our multiverse and, connecting with particles, makes them
+      intelligent
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-A)
+    quote: the quantum intelligence particle is a particle that connects to other particles and makes them intelligent
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-A)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-curved-spacetime-transfer-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. The mechanism is stated for a photon spark at a fertilised
+    egg or in a coil, not generally into ''our multiverse''; a hypothesis without data.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Механизм описан для фотонной искры у оплодотворённой клетки
+    или в катушке, а не вообще «в нашу мультивселенную»; гипотеза без данных.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-curved-spacetime-transfer. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-curved-spacetime-transfer. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:18
+    quote: space-time curves, making it possible to send quantum intelligence data from the white hole region into our multiverse
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    quote: due to the created acceleration, space-time is curved. In this situation, at least four space-time regions are
+      formed in Penrose's geometry
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-no-death-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. Body death is stated as real; survival of the intelligence
+    is the claim; ''death does not exist'' is the introduction''s rephrasing.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Смерть тела признана реальной; утверждается выживание интеллекта;
+    «смерти нет» — пересказ введения.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-no-death. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-no-death. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
+    quote: According to this theory, death does not exist
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (abstract)
+    quote: After death; quantum intelligence becomes free and creates a kind of holographic life.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (abstract)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-no-death-srccheck-3
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. Communication with the living by entering their brains
+    is stated; the route ''through accelerating particles'' is not.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Общение с живыми через вхождение в их мозг сказано; путь «через
+    ускоряющиеся частицы» — нет.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-no-death. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-no-death. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
+    quote: According to this theory, death does not exist
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (III-C)
+    quote: This particle tries to communicate with living people by entering their brains.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (III-C)
+    ratio: null
+    result: unconfirmed
+- id: f-qi-dead-enter-brain-asleep-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports the attribution. Stated in the preprint as its own hypothesis, without data;
+    the interview introduction presents it as settled.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает атрибуцию. Сказано в препринте как его собственная гипотеза, без данных; введение
+    интервью подаёт это как установленное.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-dead-enter-brain-asleep. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-dead-enter-brain-asleep. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
+    quote: during sleep or illness, it has such an opportunity and retains its information in their cells
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (III-C)
+    quote: the brain of healthy people is active and does not have empty space for entering information related to this free
+      intelligence.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; https://www.qeios.com/read/D6MJPY/pdf (III-C)
+    ratio: null
+    result: consistent
+- id: f-qi-dead-enter-brain-asleep-srccheck-3
+  claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
+    text, opened 2026-12-11): the source supports it only in part. Entry during sleep or illness is stated; keeping information
+    in the cells is not found.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Sepehri''s articles on quantum intelligence (not itemised)» (полный текст,
+    открыт 2026-12-11): источник подтверждает её лишь отчасти. Вхождение во сне или при болезни сказано; сохранение информации
+    в клетках не найдено.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-qi-dead-enter-brain-asleep. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-qi-dead-enter-brain-asleep. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: sepehri-qi-publications
+    locator: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
+    quote: during sleep or illness, it has such an opportunity and retains its information in their cells
+    relation: supports
+  - source: sepehri-qi-publications
+    locator: https://www.qeios.com/read/D6MJPY/pdf (III-C)
+    quote: During death, illness or sleep; brain has less activity and does not have analyzers that prevent the entry of free
+      intelligence
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      Qeios preprint D6MJPY (2024) and OpenAlex abstracts W2545153390 and W2970336388 re-opened; quote verbatim. The corner
+      line matches asrp_says. Source is hedged preprint/abstract versus the interview intro stating it as settled; partly
+      is right. Which earlier work lies behind "zero universes" is the read'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (III-C)
+    ratio: null
+    result: unconfirmed

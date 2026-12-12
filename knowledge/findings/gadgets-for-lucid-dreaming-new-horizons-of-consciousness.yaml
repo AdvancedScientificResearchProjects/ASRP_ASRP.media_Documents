@@ -98,8 +98,10 @@ findings:
     исследования не названы.
   type: review-statement
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -259,8 +261,10 @@ findings:
     [1] без списка литературы.
   type: mechanism
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-footnotes-unlisted
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-footnotes-unlisted
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -306,8 +310,10 @@ findings:
     они определяют REM-фазу и подают сигналы для стимуляции осознанных снов (сноска [2]).'
   type: mechanism
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-footnotes-unlisted
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-footnotes-unlisted
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -351,8 +357,10 @@ findings:
   claim_ru: Статья относит ЭЭГ-повязки к 2010-м, ссылаясь на многолетние исследования активности мозга во сне.
   type: observation
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -392,8 +400,10 @@ findings:
     опираются на исследования влияния звуков на содержание снов (сноска [3]).
   type: mechanism
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-footnotes-unlisted
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-footnotes-unlisted
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -433,8 +443,10 @@ findings:
     может помочь повысить осознанность во сне (сноска [4]).
   type: causal
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-footnotes-unlisted
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-footnotes-unlisted
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -472,8 +484,10 @@ findings:
   claim_ru: Статья говорит, что приложения для снов основаны на исследованиях психологии снов и осознанности.
   type: review-statement
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -513,8 +527,10 @@ findings:
     физиологических изменений во сне; у раздела нет сноски.
   type: mechanism
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -554,8 +570,10 @@ findings:
     влияют на содержание снов и способствуют осознанным снам (сноска [6]).
   type: causal
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-footnotes-unlisted
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-footnotes-unlisted
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -595,8 +613,10 @@ findings:
     слуховыми сигналами (сноска [7]).
   type: mechanism
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-footnotes-unlisted
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-footnotes-unlisted
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -636,8 +656,10 @@ findings:
     сне можно управлять, и подают сигналы для активации определённых сюжетов снов (сноска [8]).
   type: causal
   polarity: null
-  scope_en: One statement in a media article; no data, product names or references shown.
-  scope_ru: Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет.
+  scope_en: 'One statement in a media article; no data, product names or references shown. Source check 2026-12-11, gadgets-footnotes-unlisted
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в медиа-статье; данных, названий продуктов и ссылок нет. Сверка с источником gadgets-footnotes-unlisted
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated

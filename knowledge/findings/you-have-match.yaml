@@ -191,8 +191,12 @@ findings:
     уже сформировало намерения. Данные, названия команд и метод не приведены.'
   type: observation
   polarity: null
-  scope_en: One statement in an ASRP.media interview by a speaker; names or reports work or experience, but no data shown.
-  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; названа работа или опыт, данных нет.
+  scope_en: 'One statement in an ASRP.media interview by a speaker; names or reports work or experience, but no data shown.
+    Source check 2026-12-11, match-employee-dreams-research (nothing found to open): not checkable; no work is named or could
+    be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в интервью ASRP.media от лица собеседника; названа работа или опыт, данных нет. Сверка с источником
+    match-employee-dreams-research 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было
+    нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -241,8 +245,10 @@ findings:
     точности и проверки нет.
   type: prediction
   polarity: null
-  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
-  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  scope_en: 'One statement in an ASRP.media interview by a speaker; no data or reference shown. Source check 2026-12-11, match-employee-dreams-research
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет. Сверка с источником match-employee-dreams-research
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1838,8 +1844,10 @@ findings:
     трудностям интеграции. Источник цифры не указан.
   type: observation
   polarity: null
-  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
-  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  scope_en: 'One statement in an ASRP.media interview by a speaker; no data or reference shown. Source check 2026-12-11, birezka-project
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет. Сверка с источником birezka-project
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1925,8 +1933,10 @@ findings:
     ли человек для работы в команде.
   type: observation
   polarity: null
-  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
-  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  scope_en: 'One statement in an ASRP.media interview by a speaker; no data or reference shown. Source check 2026-12-11, birezka-project
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет. Сверка с источником birezka-project
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: core
   basis: study-text
   record_status: stated
@@ -1973,8 +1983,10 @@ findings:
     и естественное взаимодействие и уменьшает конфликты в команде. Данных нет.
   type: causal
   polarity: null
-  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
-  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  scope_en: 'One statement in an ASRP.media interview (editor''s voice); no data or reference shown. Source check 2026-12-11,
+    birezka-project (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет. Сверка с источником birezka-project
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -2017,8 +2029,10 @@ findings:
     синхронность сигналов мозга разных людей и показывающий её цветом.
   type: observation
   polarity: null
-  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
-  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  scope_en: 'One statement in an ASRP.media interview (editor''s voice); no data or reference shown. Source check 2026-12-11,
+    birezka-project (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет. Сверка с источником birezka-project
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -2061,8 +2075,10 @@ findings:
     с командой. Валидации меры совместимости не показано.
   type: observation
   polarity: null
-  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
-  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  scope_en: 'One statement in an ASRP.media interview (editor''s voice); no data or reference shown. Source check 2026-12-11,
+    birezka-project (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет. Сверка с источником birezka-project
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: core
   basis: study-text
   record_status: stated
@@ -2108,8 +2124,10 @@ findings:
     встреч, чтобы анализировать синхронность реакций мозга и минимизировать ошибки отбора.
   type: method
   polarity: null
-  scope_en: One statement in an ASRP.media interview (editor's voice); no data or reference shown.
-  scope_ru: Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет.
+  scope_en: 'One statement in an ASRP.media interview (editor''s voice); no data or reference shown. Source check 2026-12-11,
+    birezka-project (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Одно утверждение в интервью ASRP.media (голос редактора); данных и ссылок нет. Сверка с источником birezka-project
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -2152,8 +2170,10 @@ findings:
     ли их мозги синхронно на одни и те же шутки.
   type: method
   polarity: null
-  scope_en: One statement in an ASRP.media interview by a speaker; no data or reference shown.
-  scope_ru: Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет.
+  scope_en: 'One statement in an ASRP.media interview by a speaker; no data or reference shown. Source check 2026-12-11, birezka-project
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Одно утверждение в интервью ASRP.media от лица собеседника; данных и ссылок нет. Сверка с источником birezka-project
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: core
   basis: study-text
   record_status: stated

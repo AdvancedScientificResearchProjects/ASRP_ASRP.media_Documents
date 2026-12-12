@@ -48,8 +48,12 @@ findings:
   claim_ru: Статья говорит, что Arcanum12th это результат многолетних исследований и работы международной команды учёных.
   type: observation
   polarity: null
-  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
-  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  scope_en: 'One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown. Source
+    check 2026-12-11, dict-arcanum12th-product (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: 'Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет. Сверка с
+    источником dict-arcanum12th-product 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -188,8 +192,12 @@ findings:
     ведёт статистику.
   type: observation
   polarity: null
-  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
-  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  scope_en: 'One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown. Source
+    check 2026-12-11, dict-arcanum12th-product (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: 'Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет. Сверка с
+    источником dict-arcanum12th-product 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -236,8 +244,12 @@ findings:
     дающие представление о его психологии.
   type: hypothesis
   polarity: null
-  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
-  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  scope_en: 'One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown. Source
+    check 2026-12-11, dict-arcanum12th-product (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: 'Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет. Сверка с
+    источником dict-arcanum12th-product 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -278,8 +290,12 @@ findings:
   claim_ru: Статья говорит, что Arcanum12th выявляет общие символы и темы в снах разных людей и даёт статистику таких совпадений.
   type: observation
   polarity: null
-  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
-  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  scope_en: 'One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown. Source
+    check 2026-12-11, dict-arcanum12th-product (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: 'Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет. Сверка с
+    источником dict-arcanum12th-product 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -369,8 +385,12 @@ findings:
     состояние или стресс.
   type: hypothesis
   polarity: null
-  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
-  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  scope_en: 'One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown. Source
+    check 2026-12-11, dict-arcanum12th-product (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: 'Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет. Сверка с
+    источником dict-arcanum12th-product 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -464,8 +484,12 @@ findings:
   claim_ru: Статья говорит, что сонник это мощный инструмент самопознания, помогающий понять собственные эмоции и потребности.
   type: opinion
   polarity: null
-  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
-  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  scope_en: 'One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown. Source
+    check 2026-12-11, dict-arcanum12th-product (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: 'Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет. Сверка с
+    источником dict-arcanum12th-product 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -512,8 +536,12 @@ findings:
     помогает их расшифровать.
   type: hypothesis
   polarity: null
-  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
-  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  scope_en: 'One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown. Source
+    check 2026-12-11, dict-arcanum12th-product (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: 'Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет. Сверка с
+    источником dict-arcanum12th-product 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -554,8 +582,12 @@ findings:
     повторяющиеся объекты и эффективные техники и оценивать детальность снов.
   type: observation
   polarity: null
-  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
-  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  scope_en: 'One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown. Source
+    check 2026-12-11, dict-arcanum12th-product (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: 'Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет. Сверка с
+    источником dict-arcanum12th-product 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -603,8 +635,12 @@ findings:
     «скоро».
   type: observation
   polarity: negative
-  scope_en: One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown.
-  scope_ru: Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет.
+  scope_en: 'One statement in a promotional ASRP.media article about the Arcanum12th dream-diary product; no data shown. Source
+    check 2026-12-11, dict-arcanum12th-product (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: 'Одно утверждение в рекламном материале ASRP.media о продукте Arcanum12th (дневник снов); данных нет. Сверка с
+    источником dict-arcanum12th-product 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: core
   basis: study-text
   record_status: stated

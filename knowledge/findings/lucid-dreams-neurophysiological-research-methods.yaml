@@ -49,8 +49,10 @@ findings:
     сна.
   type: observation
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, neurophys-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником neurophys-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -92,8 +94,10 @@ findings:
     осознанного сна, и считает это подтверждением способности к логическому мышлению и самоконтролю во сне.
   type: observation
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, neurophys-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником neurophys-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -218,8 +222,10 @@ findings:
     связанных с осознанностью и вниманием.
   type: observation
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, neurophys-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником neurophys-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -262,8 +268,10 @@ findings:
     мозга (осторожная формулировка «могут»).
   type: hypothesis
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, neurophys-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником neurophys-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -349,8 +357,10 @@ findings:
     взаимодействовать с миром сна.
   type: hypothesis
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, neurophys-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником neurophys-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -433,8 +443,10 @@ findings:
     от уровня самосознания и контроля человека во сне.
   type: correlation
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, neurophys-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником neurophys-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -530,8 +542,10 @@ findings:
     подобную бодрствованию, особенно в областях сознания и самосознания.'
   type: observation
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, neurophys-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником neurophys-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -573,8 +587,10 @@ findings:
   claim_ru: Статья заключает, что современные нейрофизиологические методы существенно продвинули понимание осознанных снов.
   type: review-statement
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, neurophys-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником neurophys-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -616,8 +632,10 @@ findings:
     подобном бодрствованию, с высоким уровнем осознанности.'
   type: review-statement
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, neurophys-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником neurophys-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -660,8 +678,10 @@ findings:
     сознание и контроль над сном.
   type: review-statement
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, neurophys-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником neurophys-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated

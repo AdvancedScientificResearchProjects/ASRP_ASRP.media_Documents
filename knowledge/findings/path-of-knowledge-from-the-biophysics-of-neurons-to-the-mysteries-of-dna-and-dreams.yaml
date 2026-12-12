@@ -274,8 +274,10 @@ findings:
     и 51 различаются.)'
   type: personal-account
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, rempel-saveliev-dna-resonance-articles
+    (full text): the source supports it only in part; see f-saveliev-return-2016-2018-rempel-srccheck.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником rempel-saveliev-dna-resonance-articles
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-saveliev-return-2016-2018-rempel-srccheck.'
   tier: raw
   basis: study-text
   record_status: open
@@ -352,8 +354,10 @@ findings:
     публикации, и что вклад Ремпеля значительно больше его собственного.
   type: personal-account
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, rempel-saveliev-dna-resonance-articles
+    (full text): the source supports it only in part; see f-saveliev-dna-articles-small-share-srccheck.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником rempel-saveliev-dna-resonance-articles
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-saveliev-dna-articles-small-share-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1115,8 +1119,10 @@ findings:
     и преобразуется информация.
   type: hypothesis
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, rempel-saveliev-dna-resonance-articles
+    (full text): the source supports the attribution; see f-saveliev-dna-resonance-possible-srccheck.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником rempel-saveliev-dna-resonance-articles
+    2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-saveliev-dna-resonance-possible-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -2178,3 +2184,187 @@ findings:
   origin: agent:2026-12-09:run-media-documents-0101
   voice: speaker
   speaker: saveliev-interview-2025
+- id: f-saveliev-return-2016-2018-rempel-srccheck
+  claim_en: 'Source check of the article''s attribution to "DNA-resonance articles by Rempel and Saveliev (collection on dnaresonance.org)"
+    (full text, opened 2026-12-11): the source supports it only in part. Only the research topic is corroborated (co-authored
+    DNA-resonance papers exist from 2019); the 2016 and 2018 dates are not checkable, and the papers present resonance as
+    a hypothesis.'
+  claim_ru: 'Сверка атрибуции статьи с источником «DNA-resonance articles by Rempel and Saveliev (collection on dnaresonance.org)»
+    (полный текст, открыт 2026-12-11): источник подтверждает её лишь отчасти. Подтверждена лишь тема (совместные статьи о
+    резонансе ДНК есть с 2019 года); даты 2016 и 2018 проверить нельзя, а статьи подают резонанс как гипотезу.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-saveliev-return-2016-2018-rempel. A retold source stays stated
+    (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-saveliev-return-2016-2018-rempel. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rempel-saveliev-dna-resonance-articles
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:19
+    quote: We were looking for physical structures responsible for possible resonant signal transmission within DNA, the connection
+      of DNA with genes, proteins, transcription, translation, and so on.
+    relation: supports
+  - source: rempel-saveliev-dna-resonance-articles
+    locator: Europe PMC abstract of "Possible traces of resonance signaling in the genome" (Prog. Biophys. Mol. Biol., PMID
+      31790704), listed at https://dnaresonance.org/papers
+    quote: genomic repeats of various sizes are good candidates for serving as resonators
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      dnaresonance.org/papers and Europe PMC abstract (PMID 31790704) re-opened; quote verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; Europe PMC abstract of "Possible traces of resonance signaling in the genome" (Prog. Biophys.
+      Mol. Biol., PMID 31790704), listed at https://dnaresonance.org/papers
+    ratio: null
+    result: unconfirmed
+- id: f-saveliev-dna-articles-small-share-srccheck
+  claim_en: 'Source check of the article''s attribution to "DNA-resonance articles by Rempel and Saveliev (collection on dnaresonance.org)"
+    (full text, opened 2026-12-11): the source supports it only in part. ''Quite a few articles'' fits the foundation''s list
+    (8 items with Saveliev as co-author); the relative contributions are not checkable, and the list is the foundation''s
+    own page.'
+  claim_ru: 'Сверка атрибуции статьи с источником «DNA-resonance articles by Rempel and Saveliev (collection on dnaresonance.org)»
+    (полный текст, открыт 2026-12-11): источник подтверждает её лишь отчасти. «Немало статей» согласуется со списком фонда
+    (8 работ с Савельевым в соавторах); вклад каждого проверить нельзя, а список — собственная страница фонда.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-saveliev-dna-articles-small-share. A retold source stays stated
+    (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-saveliev-dna-articles-small-share. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rempel-saveliev-dna-resonance-articles
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:53
+    quote: We published quite a few articles with Maxim, in which, of course, his contribution is significantly greater than
+      mine.
+    relation: supports
+  - source: rempel-saveliev-dna-resonance-articles
+    locator: https://dnaresonance.org/papers (entries dated 2019 and 2020; 8 entries on the page list a Savelev/Savelyev author
+      with Myakishev-Rempel)
+    quote: Savelev I., Myakishev-Rempel M. · Progress in Biophysics and Molecular Biology
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      dnaresonance.org/papers and Europe PMC abstract (PMID 31790704) re-opened; quote verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; https://dnaresonance.org/papers (entries dated 2019 and 2020; 8 entries on the page list
+      a Savelev/Savelyev author with Myakishev-Rempel)
+    ratio: null
+    result: unconfirmed
+- id: f-saveliev-dna-resonance-possible-srccheck
+  claim_en: 'Source check of the article''s attribution to "DNA-resonance articles by Rempel and Saveliev (collection on dnaresonance.org)"
+    (full text, opened 2026-12-11): the source supports the attribution. Supported only at the level of a hypothesis, as the
+    finding frames it; the same abstract says published evidence is lacking, and the authors are the speaker and his co-author.'
+  claim_ru: 'Сверка атрибуции статьи с источником «DNA-resonance articles by Rempel and Saveliev (collection on dnaresonance.org)»
+    (полный текст, открыт 2026-12-11): источник подтверждает атрибуцию. Подтверждено лишь на уровне гипотезы, как и сформулировано
+    в выводе; та же аннотация говорит, что опубликованных доказательств нет, а авторы — сам собеседник и его соавтор.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-saveliev-dna-resonance-possible. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-saveliev-dna-resonance-possible. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: rempel-saveliev-dna-resonance-articles
+    locator: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md:91
+    quote: my work with Maxim Myakyshev-Rempel and my views suggest that resonant phenomena are possible in DNA.
+    relation: supports
+  - source: rempel-saveliev-dna-resonance-articles
+    locator: Europe PMC abstract, "Possible traces of resonance signaling in the genome", PMID 31790704 (Prog. Biophys. Mol.
+      Biol. 2020)
+    quote: It is suggested that these enrichments are the first evidence in support of sequence-specific resonance signaling
+      in the genome.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      dnaresonance.org/papers and Europe PMC abstract (PMID 31790704) re-opened; quote verbatim.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; Europe PMC abstract, "Possible traces of resonance signaling in the genome", PMID 31790704
+      (Prog. Biophys. Mol. Biol. 2020)
+    ratio: null
+    result: consistent

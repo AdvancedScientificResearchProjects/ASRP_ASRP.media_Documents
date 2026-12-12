@@ -247,10 +247,12 @@ findings:
     (8-13 Гц).'
   type: observation
   polarity: null
-  scope_en: Presented as established by unnamed studies; the claim that 'many people' have high beta and low alpha gives no
-    proportion.
-  scope_ru: Подаётся как установленное безымянными исследованиями; утверждение о «многих людях» с высокой бета-активностью
-    и низкой альфа-активностью не даёт доли.
+  scope_en: 'Presented as established by unnamed studies; the claim that ''many people'' have high beta and low alpha gives
+    no proportion. Source check 2026-12-11, stress-literature-implicit (nothing found to open): not checkable; no work is
+    named or could be identified, so nothing was opened.'
+  scope_ru: 'Подаётся как установленное безымянными исследованиями; утверждение о «многих людях» с высокой бета-активностью
+    и низкой альфа-активностью не даёт доли. Сверка с источником stress-literature-implicit 2026-12-11 (открыть нечего): проверить
+    нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -296,8 +298,11 @@ findings:
     а альфа-ритм образно это мощная защита от стресса.'
   type: causal
   polarity: null
-  scope_en: '''It is known'' with no source; the protective role is given as a figure of speech.'
-  scope_ru: «Известно» без источника; защитная роль дана как образное выражение.
+  scope_en: '''It is known'' with no source; the protective role is given as a figure of speech. Source check 2026-12-11,
+    stress-literature-implicit (nothing found to open): not checkable; no work is named or could be identified, so nothing
+    was opened.'
+  scope_ru: '«Известно» без источника; защитная роль дана как образное выражение. Сверка с источником stress-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -1383,9 +1388,11 @@ findings:
   type: correlation
   polarity: null
   scope_en: '''They are published'' with no publication named; a correlation between skill and alpha does not show that stimulating
-    alpha improves performance.'
-  scope_ru: «Опубликованы» без указания публикаций; связь мастерства и альфа не показывает, что стимуляция альфа улучшает
-    результат.
+    alpha improves performance. Source check 2026-12-11, stress-literature-implicit (nothing found to open): not checkable;
+    no work is named or could be identified, so nothing was opened.'
+  scope_ru: '«Опубликованы» без указания публикаций; связь мастерства и альфа не показывает, что стимуляция альфа улучшает
+    результат. Сверка с источником stress-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван
+    и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1523,8 +1530,11 @@ findings:
     нужно больших усилий, чтобы выучить язык или освоить новую науку.
   type: causal
   polarity: null
-  scope_en: '''Is recognized'' with no source; ease of learning a language or science is asserted without data.'
-  scope_ru: «Признано» без источника; лёгкость освоения языка или науки заявлена без данных.
+  scope_en: '''Is recognized'' with no source; ease of learning a language or science is asserted without data. Source check
+    2026-12-11, stress-literature-implicit (nothing found to open): not checkable; no work is named or could be identified,
+    so nothing was opened.'
+  scope_ru: '«Признано» без источника; лёгкость освоения языка или науки заявлена без данных. Сверка с источником stress-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1613,8 +1623,10 @@ findings:
     к позитивному мышлению и положительным эмоциям.'
   type: causal
   polarity: null
-  scope_en: '''Recent studies'' with no source.'
-  scope_ru: «Недавние исследования» без источника.
+  scope_en: '''Recent studies'' with no source. Source check 2026-12-11, stress-literature-implicit (nothing found to open):
+    not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: '«Недавние исследования» без источника. Сверка с источником stress-literature-implicit 2026-12-11 (открыть нечего):
+    проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -2654,8 +2666,10 @@ findings:
     к ритму мозга в спокойном расслабленном состоянии, альфа-состоянию с частотами 8-12 Гц.
   type: observation
   polarity: null
-  scope_en: A spectral similarity claim with no measurement or source.
-  scope_ru: Утверждение о спектральном сходстве без измерений и источника.
+  scope_en: 'A spectral similarity claim with no measurement or source. Source check 2026-12-11, stress-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Утверждение о спектральном сходстве без измерений и источника. Сверка с источником stress-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -2803,8 +2817,12 @@ findings:
     состояния, а нарушения личностной регуляции лежат в основе психоневрологической патологии и многих соматических болезней.'
   type: observation
   polarity: null
-  scope_en: A prevalence figure attributed to an unnamed 'opinion'; no source or definition of need.
-  scope_ru: Показатель распространённости приписан безымянному «мнению»; источника и определения потребности нет.
+  scope_en: 'A prevalence figure attributed to an unnamed ''opinion''; no source or definition of need. Source check 2026-12-11,
+    stress-literature-implicit (nothing found to open): not checkable; no work is named or could be identified, so nothing
+    was opened.'
+  scope_ru: 'Показатель распространённости приписан безымянному «мнению»; источника и определения потребности нет. Сверка
+    с источником stress-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -3091,10 +3109,12 @@ findings:
     расширить на весь диапазон; она считает это основой эффективной системы тренировки мозга.'
   type: mechanism
   polarity: null
-  scope_en: Frequency-following is stated as established by unnamed EEG studies; the step from following a stimulus to treating
-    stress is not shown.
-  scope_ru: Следование частоте заявлено как установленное безымянными ЭЭГ-исследованиями; переход от следования стимулу к
-    лечению стресса не показан.
+  scope_en: 'Frequency-following is stated as established by unnamed EEG studies; the step from following a stimulus to treating
+    stress is not shown. Source check 2026-12-11, stress-literature-implicit (nothing found to open): not checkable; no work
+    is named or could be identified, so nothing was opened.'
+  scope_ru: 'Следование частоте заявлено как установленное безымянными ЭЭГ-исследованиями; переход от следования стимулу к
+    лечению стресса не показан. Сверка с источником stress-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя;
+    труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -3150,8 +3170,11 @@ findings:
     лекарств и методов, подходящих любому клиенту независимо от особенностей, нет, и у каждого метода есть ограничения.'
   type: review-statement
   polarity: negative
-  scope_en: A general limit stated as established; it is not applied to her own method in the text.
-  scope_ru: Общее ограничение, заявленное как установленное; к собственному методу в тексте не применяется.
+  scope_en: 'A general limit stated as established; it is not applied to her own method in the text. Source check 2026-12-11,
+    stress-literature-implicit (nothing found to open): not checkable; no work is named or could be identified, so nothing
+    was opened.'
+  scope_ru: 'Общее ограничение, заявленное как установленное; к собственному методу в тексте не применяется. Сверка с источником
+    stress-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -3195,8 +3218,10 @@ findings:
     не учитывается разнообразие типов личности, поэтому неизвестно, в какой мере проявляется эффективность этих методов.
   type: review-statement
   polarity: negative
-  scope_en: A criticism of other methods with no works named.
-  scope_ru: Критика других методов без указания работ.
+  scope_en: 'A criticism of other methods with no works named. Source check 2026-12-11, stress-literature-implicit (nothing
+    found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Критика других методов без указания работ. Сверка с источником stress-literature-implicit 2026-12-11 (открыть
+    нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -3522,9 +3547,11 @@ findings:
   type: observation
   polarity: null
   scope_en: 'The research is not shown: no number of clients, measures, controls, effect sizes or publication; the statement
-    is the interviewee''s summary of her own work.'
+    is the interviewee''s summary of her own work. Source check 2026-12-11, gr-method-research (abstract): the source supports
+    it only in part; see f-stress-fifteen-years-effective-srccheck.'
   scope_ru: 'Исследование не показано: нет числа клиентов, мер, контроля, размеров эффекта и публикации; утверждение это резюме
-    собеседницы о собственной работе.'
+    собеседницы о собственной работе. Сверка с источником gr-method-research 2026-12-11 (аннотация): источник подтверждает
+    её лишь отчасти; см. f-stress-fifteen-years-effective-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -4148,3 +4175,67 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0308
+- id: f-stress-fifteen-years-effective-srccheck
+  claim_en: 'Source check of the article''s attribution to "Grivtsova''s own 15-year research and practice with alpha-rhythm
+    neurotraining and binaural rhythms (not shown)" (abstract, opened 2026-12-11): the source supports it only in part. The
+    closest published text (an ASRP-affiliated 2024 paper, matched by the reader) says the method has ''high potential'' and
+    gives no sample, design, control group or 15-year period; the interview wording is stronger.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Grivtsova''s own 15-year research and practice with alpha-rhythm neurotraining
+    and binaural rhythms (not shown)» (аннотация, открыт 2026-12-11): источник подтверждает её лишь отчасти. Ближайший опубликованный
+    текст (статья 2024 года, связанная с ASRP, сопоставлена читающим агентом) говорит о «высоком потенциале» метода и не даёт
+    выборки, дизайна, контроля и 15-летнего срока; формулировка интервью сильнее.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-stress-fifteen-years-effective. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-stress-fifteen-years-effective. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gr-method-research
+    locator: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:280
+    quote: A 15-year research period shows that the proposed method of rehabilitation is effective in reducing anxiety and
+      stress states.
+    relation: supports
+  - source: gr-method-research
+    locator: AJMCRR article page, abstract (https://ajmcrr.com/index.php/pub/article/view/229), via fetch summary; matched
+      to the interview by me, not by the text
+    quote: The obtained data suggest that the proposed method of restorative alpha rhythm through neurotraining has high potential
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-23
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-23.yaml: Quote verbatim in AJMCRR abstract (also Crossref abstract of 10.58372/2835-6276.1206, author
+      D. Y. Banchenko, 2024): ''has high potential in therapeutic work...''. Abstract names a ''key hypothesis'', gives no
+      sample or duration, and no 15-year period. ''partly'' follows, but the link of this paper to the interview is the reader''s
+      guess; ''not-checkable'' would also be defensible.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; AJMCRR article page, abstract (https://ajmcrr.com/index.php/pub/article/view/229), via
+      fetch summary; matched to the interview by me, not by the text
+    ratio: null
+    result: unconfirmed

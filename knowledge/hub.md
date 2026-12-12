@@ -242,3 +242,46 @@ See `c-asrp-self-presentation-shifts-over-time` (open: the shift is confounded b
 - Verifier pass 2026-12-09 (agent:sonnet:run-media-documents-0702): 29 claims pass and stay `stated`, 17 are open. Passing claims still need the owner's yes before any outside use (`external` is not set on claims).
 - Repeated writer errors to guard against: counts of documents that include a document only mentioning the topic; 'recurring idea' for statements that differ in what they say; 'drift' or 'shift over time' that is only difference of emphasis or genre; a universal ('everything', 'only', 'most') no finding measures; support links to research whose thesis is about something else.
 - `c-hyperbolic-fields-from-one-author`, `c-advanced-ancient-civilizations-hedged-vs-asserted`, `c-official-science-blocks-topics`: Pavlov's own interview holds ancient alien devices as extremely probable; whether Dmitry Pavlov of Banshenko's cited reports is the interviewee is not shown. The owner may say.
+
+## 10. Sources opened (2026-12-11)
+Открытые источники (2026-12-11)
+
+Until now the sources of this corner were judged from metadata only. On 2026-12-11 one agent opened the 47 sources of reading batches src-22 to src-26 and compared what each article says a source says with the source itself; a second agent re-opened the sources and checked every comparison. 175 comparisons passed that check and are recorded; 17 did not pass and stay open (listed in `runs/run-media-documents-1001.yaml`, not recorded as results).
+
+What was reached: nothing found to open 20, full text 11, metadata only 8, abstract 8 sources.
+
+Verdicts of the recorded comparisons: supported 18, partly 50, not in text read 5, contradicted 3, not checkable 99.
+
+Each comparison where text was reached is a `claim-check` finding next to the finding it checks (76 new findings, all `stated`); the checked finding's scope names the verdict. Not-checkable comparisons are noted only in the checked finding's scope. Nothing became `proven`: a source retold by an article stays `stated` (K13). 18 source appraisals now rest on the text read (full text or abstract) and carry a citation-fidelity grade; design and evidence level were not re-graded.
+
+### Contradicted
+Источник противоречит
+
+- `element-115-synthesis-literature-implicit` (Reports of the synthesis and naming of element 115 (no reference given)) — `f-dub-2010-synthesis`, check `f-dub-2010-synthesis-srccheck`: The first synthesis report is dated 2004, not 2010 (Crossref record; the paper itself was not read), and official recognition came with the 2016 IUPAC/IUPAP report; nothing opened supports 2010.
+- `mej-nft-literature-implicit` (IP-NFT for Researchers: A New Biomedical Funding Paradigm (Molecule blog, 2021-08-19; reference 3 of the journal paper)) — `f-mkt-nft-2022-university-project`, check `f-mkt-nft-2022-university-project-srccheck`: The reference behind the sentence (a Molecule blog post) is dated August 2021, not 2022; the article repeats the journal paper's wrong year, and the post shows a funding transaction, not a successful project.
+- `schmidt-frank-silurian-2018` (The Silurian hypothesis: would it be possible to detect an industrial civilization in the geological record?) — `f-dark-civs-could-have-existed`, check `f-dark-civs-could-have-existed-srccheck`: The paper takes the opposite position to 'confirms': the authors strongly doubt that any earlier industrial civilisation existed and propose only how one could be looked for; the finding records the speaker's words correctly.
+
+### Not in the text read (full text)
+Нет в прочитанном тексте
+
+- `aristotle-on-dreams` (Aristotle, On Dreams (the work the article calls 'On Dreams')) — `f-arist-classification-four-types`, check `f-arist-classification-four-types-srccheck`: On Dreams has no four-part classification of dreams.
+- `aristotle-on-dreams` (Aristotle, On Dreams (the work the article calls 'On Dreams')) — `f-arist-prophetic-dreams`, check `f-arist-prophetic-dreams-srccheck`: Prophetic dreams are not treated in On Dreams; they are in On Prophesying by Dreams, where Aristotle is sceptical.
+- `aristotle-on-dreams` (Aristotle, On Dreams (the work the article calls 'On Dreams')) — `f-arist-interpretation-symbolic`, check `f-arist-interpretation-symbolic-srccheck`: No discussion of dream interpretation or symbols in the text read.
+- `aristotle-sleep-writings` (Aristotle's writings on the physiology of sleep (no work named)) — `f-arist-breathing-slower-regular`, `f-arist-heart-rate-stable`, check `f-arist-breathing-slower-regular-srccheck`: No statement on slower breathing or a stable heart rate in sleep.
+- `aristotle-sleep-writings` (Aristotle's writings on the physiology of sleep (no work named)) — `f-arist-memory-consolidation`, check `f-arist-memory-consolidation-srccheck`: No idea of memory consolidation in either text; it is a modern concept read into Aristotle.
+
+### Most material 'partly' cases
+Самые существенные случаи «отчасти»
+
+- `aristotle-on-dreams` (Aristotle, On Dreams (the work the article calls 'On Dreams')) — `f-arist-enypnion-controllable-state`, `f-arist-enypnion-awareness-control`, check `f-arist-enypnion-controllable-state-srccheck`: Awareness of dreaming while asleep is mentioned in passing; enypnion just means dream, and no passage on controlling dream events was found.
+- `aristotle-on-predictions-in-dreams` (Aristotle, 'On Predictions in Dreams' (Greek title as printed: Περὶ τῶν ἐνυπνίων)) — `f-arist-predictive-dreams-convey-info`, check `f-arist-predictive-dreams-convey-info-srccheck`: Aristotle allows some dreams to be signs or causes (mostly of bodily states) but calls most prophetic dreams coincidences and says dreams are not sent by God; the article is stronger.
+- `erlacher-literature-implicit` (Erlacher's own unnamed studies and surveys on lucid dreaming in athletes, and general dream-research lore) — `f-erlacher-survey-20pct`, check `f-erlacher-survey-20pct-srccheck`: If the 2012 survey of 840 German athletes is meant (reader's guess), 24% are frequent lucid dreamers, which fits 'at least 20%', but 9%, not 20%, used them for sport; the speaker gave the figure from memory.
+- `gr-method-research` (Grivtsova's own 15-year research and practice with alpha-rhythm neurotraining and binaural rhythms (not shown)) — `f-stress-fifteen-years-effective`, check `f-stress-fifteen-years-effective-srccheck`: The closest published text (an ASRP-affiliated 2024 paper, matched by the reader) says the method has 'high potential' and gives no sample, design, control group or 15-year period; the interview wording is stronger.
+- `lazar-howstuffworks-bob-lazar` (Bob Lazar, UFO Hoaxster (HowStuffWorks page)) — `f-dub-lazar-1989-claim`, check `f-dub-lazar-1989-claim-srccheck`: The 1989 date and the element-115 claim are on the page, but 'shocked the scientific world' is not; the page (titled 'Bob Lazar, UFO Hoaxster') frames Lazar as a hoaxster whose background could not be verified.
+- `lazar-howstuffworks-bob-lazar` (Bob Lazar, UFO Hoaxster (HowStuffWorks page)) — `f-dub-lazar-1989-claim`, check `f-dub-lazar-1989-claim-srccheck-2`: The page says the craft used element 115; 'stable isotope' and 'top-secret government projects' are not on the page.
+- `mej-market-banchenko` (FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES: "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)) — `f-mkt-market-analysis-products`, check `f-mkt-market-analysis-products-srccheck`: 'No figures are given' is wrong: the paper has many market figures, all taken from third-party reports, none from lucid-dream sales.
+- `mej-market-banchenko` (FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES: "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)) — `f-mkt-pillow-market-growth`, check `f-mkt-pillow-market-growth-srccheck`: 'No numbers are given' is wrong: the paper gives 7.23% a year and USD 11.65 billion by 2030, with no source and no link to lucid dreaming.
+- `mild-technique` (MILD (Mnemonic Induction of Lucid Dreams) technique) — `f-lifehacks-mild-helps`, check `f-lifehacks-mild-helps-srccheck`: The hedged 'can help' is compatible, but the original evidence is one person (the inventor), and a 2012 systematic review found no induction technique verified as reliable; the article gives no hint of this.
+- `sepehri-qi-publications` (Sepehri's articles on quantum intelligence (not itemised)) — `f-qi-zero-universes-proven`, check `f-qi-zero-universes-proven-srccheck`: The source proposes a model ('we propose'); 'proven' and 'zero universes' are the introduction's words, not the abstract's.
+
+In plain words: the articles mostly name real works, but often say more than those works say. They turn hypotheses into results (the Sepehri preprints, the DNA-resonance papers, the Silurian paper), give old texts modern ideas (Aristotle), and leave out small samples and missing controls (Konkoly, Lüth, the Banchenko algorithm count). The figures of the journal paper on the 'Banchenko market' are present in the paper, so the corner's earlier caveat 'no figures are given' was wrong; that caveat is now marked on the findings.

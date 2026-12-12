@@ -8,8 +8,10 @@ findings:
     человеку осознать во сне, что он спит.
   type: opinion
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, laberge-body-of-work
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником laberge-body-of-work
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -52,8 +54,10 @@ findings:
     что вижу сон» перед засыпанием.
   type: teaching
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, laberge-mild-technique
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником laberge-mild-technique
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -94,8 +98,10 @@ findings:
   claim_ru: Статья говорит, что MILD помогает сфокусировать внимание и создать состояние осознанного сна.
   type: hypothesis
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, laberge-mild-technique
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником laberge-mild-technique
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -137,8 +143,10 @@ findings:
     проткнуть ладонь пальцем или счёт пальцев руки.'
   type: teaching
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, laberge-body-of-work
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником laberge-body-of-work
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -181,8 +189,10 @@ findings:
     сон.
   type: hypothesis
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, laberge-body-of-work
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником laberge-body-of-work
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -224,8 +234,10 @@ findings:
     чтобы войти в фазу быстрого сна, когда чаще всего возникают осознанные сны.'
   type: teaching
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, laberge-body-of-work
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником laberge-body-of-work
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -268,8 +280,10 @@ findings:
     помогающих осознавать сон.
   type: opinion
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, laberge-body-of-work
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником laberge-body-of-work
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: core
   basis: study-text
   record_status: stated
@@ -311,8 +325,10 @@ findings:
     из осознанного сна.
   type: observation
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, laberge-communication-experiments
+    (abstract): the source supports it only in part; see f-laberge-communication-proof-srccheck.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником laberge-communication-experiments
+    2026-12-11 (аннотация): источник подтверждает её лишь отчасти; см. f-laberge-communication-proof-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -355,8 +371,10 @@ findings:
     осознанных снов»).
   type: review-statement
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, laberge-communication-experiments
+    (abstract): the source supports the attribution; see f-laberge-existence-confirmed-srccheck.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником laberge-communication-experiments
+    2026-12-11 (аннотация): источник подтверждает атрибуцию; см. f-laberge-existence-confirmed-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -574,8 +592,10 @@ findings:
   claim_ru: Статья говорит, что методы и результаты Лаберджа способствовали распространению понимания осознанных снов.
   type: opinion
   polarity: null
-  scope_en: The text names or leans on a source; the source was not opened in this run.
-  scope_ru: Текст называет источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The text names or leans on a source; the source was not opened in this run. Source check 2026-12-11, laberge-body-of-work
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Текст называет источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником laberge-body-of-work
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -699,3 +719,123 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0307
+- id: f-laberge-communication-proof-srccheck
+  claim_en: 'Source check of the article''s attribution to "LaBerge and colleagues: experiments with communication from a
+    lucid dream to researchers" (abstract, opened 2026-12-11): the source supports it only in part. Probable match (LaBerge
+    et al. 1981, chosen by the reader): 5 selected subjects gave pre-agreed eye-movement signals from a lucid dream, not free
+    communication.'
+  claim_ru: 'Сверка атрибуции статьи с источником «LaBerge and colleagues: experiments with communication from a lucid dream
+    to researchers» (аннотация, открыт 2026-12-11): источник подтверждает её лишь отчасти. Вероятное совпадение (LaBerge и
+    др. 1981, выбрано читающим агентом): 5 отобранных участников подавали из осознанного сна заранее условленные сигналы глазами,
+    а не общались свободно.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-laberge-communication-proof. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-laberge-communication-proof. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: laberge-communication-experiments
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:17
+    quote: Laberge and his colleagues conducted experiments in which participants were able to freely communicate with researchers
+      from a state of lucid dreaming.
+    relation: supports
+  - source: laberge-communication-experiments
+    locator: PubMed abstract, PMID of the 1981 paper (URL above)
+    quote: 5 selected subjects who signaled that they knew they were dreaming while continuing to dream during unequivocal
+      REM sleep.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-24
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-24.yaml: Quote verbatim in the Europe PMC abstract of doi 10.2466/pms.1981.52.3.727 (PubMed page is
+      bot-blocked, same text). Abstract: signals ''in accordance with pre-sleep agreement'', so not free communication. ''partly''
+      follows; paper match is the reader''s guess, labelled.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; PubMed abstract, PMID of the 1981 paper (URL above)
+    ratio: null
+    result: unconfirmed
+- id: f-laberge-existence-confirmed-srccheck
+  claim_en: 'Source check of the article''s attribution to "LaBerge and colleagues: experiments with communication from a
+    lucid dream to researchers" (abstract, opened 2026-12-11): the source supports the attribution. The abstract says lucid
+    dreaming was verified in 5 selected subjects; the scope is small and the phrase ''proof of existence'' is the article''s.'
+  claim_ru: 'Сверка атрибуции статьи с источником «LaBerge and colleagues: experiments with communication from a lucid dream
+    to researchers» (аннотация, открыт 2026-12-11): источник подтверждает атрибуцию. Аннотация говорит, что осознанные сны
+    подтверждены у 5 отобранных участников; охват мал, а слова «доказательство существования» — статьи.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-laberge-existence-confirmed. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-laberge-existence-confirmed. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: laberge-communication-experiments
+    locator: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:17
+    quote: These studies confirmed the existence of lucid dreaming as a real phenomenon.
+    relation: supports
+  - source: laberge-communication-experiments
+    locator: PubMed abstract (same)
+    quote: The occurrence of lucid dreaming ... has been verified for 5 selected subjects
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-24
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-24.yaml: Quote verbatim with ellipsis in the same abstract (''The occurrence of lucid dreaming ...
+      has been verified for 5 selected subjects''). ''supported'' for confirming lucid dreaming as real is fair, with the
+      5-subject scope noted.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; PubMed abstract (same)
+    ratio: null
+    result: consistent

@@ -8,8 +8,13 @@ findings:
     свойствами, использовавшегося в секретных государственных проектах.
   type: review-statement
   polarity: null
-  scope_en: The article retells or leans on a source; the source was not opened in this run.
-  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The article retells or leans on a source; the source was not opened in this run. Source check 2026-12-11, lazar-howstuffworks-bob-lazar
+    (full text): the source supports it only in part; see f-dub-lazar-1989-claim-srccheck. Source check 2026-12-11, lazar-howstuffworks-bob-lazar
+    (full text): the source supports it only in part; see f-dub-lazar-1989-claim-srccheck-2.'
+  scope_ru: 'Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником
+    lazar-howstuffworks-bob-lazar 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-dub-lazar-1989-claim-srccheck.
+    Сверка с источником lazar-howstuffworks-bob-lazar 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см.
+    f-dub-lazar-1989-claim-srccheck-2.'
   tier: core
   basis: study-text
   record_status: stated
@@ -231,8 +236,10 @@ findings:
     его существование; он назван московием (Mc) в честь Московской области.
   type: observation
   polarity: null
-  scope_en: The article retells or leans on a source; the source was not opened in this run.
-  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The article retells or leans on a source; the source was not opened in this run. Source check 2026-12-11, element-115-synthesis-literature-implicit
+    (abstract): the source contradicts the attribution; see f-dub-2010-synthesis-srccheck.'
+  scope_ru: 'Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником
+    element-115-synthesis-literature-implicit 2026-12-11 (аннотация): источник противоречит атрибуции; см. f-dub-2010-synthesis-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -1453,8 +1460,10 @@ findings:
     интервью.
   type: observation
   polarity: null
-  scope_en: No examiner, method, report or data is named or shown.
-  scope_ru: Эксперт, метод, отчёт и данные не названы и не показаны.
+  scope_en: 'No examiner, method, report or data is named or shown. Source check 2026-12-11, asrp-psycholinguistic-examination
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Эксперт, метод, отчёт и данные не названы и не показаны. Сверка с источником asrp-psycholinguistic-examination
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1497,8 +1506,11 @@ findings:
     формальными.
   type: observation
   polarity: null
-  scope_en: Reported without numbers, a baseline or the method; the recording is not published.
-  scope_ru: Сообщено без чисел, базового уровня и метода; запись не опубликована.
+  scope_en: 'Reported without numbers, a baseline or the method; the recording is not published. Source check 2026-12-11,
+    asrp-psycholinguistic-examination (nothing found to open): not checkable; no work is named or could be identified, so
+    nothing was opened.'
+  scope_ru: 'Сообщено без чисел, базового уровня и метода; запись не опубликована. Сверка с источником asrp-psycholinguistic-examination
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -1551,8 +1563,11 @@ findings:
     ответов типичны для вопроса о закрытой или секретной информации.
   type: hypothesis
   polarity: null
-  scope_en: The article retells or leans on a source; the source was not opened in this run.
-  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The article retells or leans on a source; the source was not opened in this run. Source check 2026-12-11, asrp-psycholinguistic-examination
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником
+    asrp-psycholinguistic-examination 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1594,8 +1609,11 @@ findings:
     причастности собеседника к обратному инжинирингу неизвестных материалов и свойств 115-го элемента.
   type: hypothesis
   polarity: null
-  scope_en: The article retells or leans on a source; the source was not opened in this run.
-  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The article retells or leans on a source; the source was not opened in this run. Source check 2026-12-11, asrp-psycholinguistic-examination
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником
+    asrp-psycholinguistic-examination 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1639,8 +1657,11 @@ findings:
     и называет это вероятным, а не достоверным.
   type: hypothesis
   polarity: null
-  scope_en: The article retells or leans on a source; the source was not opened in this run.
-  scope_ru: Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался.
+  scope_en: 'The article retells or leans on a source; the source was not opened in this run. Source check 2026-12-11, asrp-psycholinguistic-examination
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Статья пересказывает источник или опирается на него; в этом прогоне источник не открывался. Сверка с источником
+    asrp-psycholinguistic-examination 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -1886,3 +1907,184 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0503
+- id: f-dub-2010-synthesis-srccheck
+  claim_en: 'Source check of the article''s attribution to "Reports of the synthesis and naming of element 115 (no reference
+    given)" (abstract, opened 2026-12-11): the source contradicts the attribution. The first synthesis report is dated 2004,
+    not 2010 (Crossref record; the paper itself was not read), and official recognition came with the 2016 IUPAC/IUPAP report;
+    nothing opened supports 2010.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Reports of the synthesis and naming of element 115 (no reference given)»
+    (аннотация, открыт 2026-12-11): источник противоречит атрибуции. Первое сообщение о синтезе датировано 2004 годом, а не
+    2010 (запись Crossref; сама статья не читалась), официальное признание — отчёт IUPAC/IUPAP 2016 года; ничего из открытого
+    не подтверждает 2010 год.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-dub-2010-synthesis. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-dub-2010-synthesis. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: element-115-synthesis-literature-implicit
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9
+    quote: an international team of scientists indeed synthesized element 115, officially confirming its existence.
+    relation: supports
+  - source: element-115-synthesis-literature-implicit
+    locator: Crossref record for 10.1103/PhysRevC.69.021601, issued 2004-02-02 (title and date only)
+    quote: Experiments on the synthesis of element 115 in the reaction 243Am(48Ca,xn)291-x115
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-23
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-23.yaml: Crossref 10.1103/PhysRevC.69.021601 issued 2004-02-02, title is ''Experiments on the synthesis
+      of element 115...''; quote is verbatim (title). IUPAC/IUPAP abstract 10.1515/pac-2015-0502 says Dubna-Livermore-Oak
+      Ridge claims for 115 are in compliance (2016). ASRP line says 2010 synthesis and official confirmation; 2010 is not
+      supported. Contradicted on date is fair; the paper itself was not opened (i'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict contradicted; Crossref record for 10.1103/PhysRevC.69.021601, issued 2004-02-02 (title and date
+      only)
+    ratio: null
+    result: contradicted
+- id: f-dub-lazar-1989-claim-srccheck
+  claim_en: 'Source check of the article''s attribution to "Bob Lazar, UFO Hoaxster (HowStuffWorks page)" (full text, opened
+    2026-12-11): the source supports it only in part. The 1989 date and the element-115 claim are on the page, but ''shocked
+    the scientific world'' is not; the page (titled ''Bob Lazar, UFO Hoaxster'') frames Lazar as a hoaxster whose background
+    could not be verified.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Bob Lazar, UFO Hoaxster (HowStuffWorks page)» (полный текст, открыт 2026-12-11):
+    источник подтверждает её лишь отчасти. Дата 1989 и заявление об элементе 115 на странице есть, а «потряс научный мир»
+    — нет; страница («Bob Lazar, UFO Hoaxster») представляет Лазара мистификатором, чьё прошлое не подтвердилось.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-dub-lazar-1989-claim. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-dub-lazar-1989-claim. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lazar-howstuffworks-bob-lazar
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
+    quote: Bob Lazar shocked the scientific world by claiming the existence of an element with atomic number 115
+    relation: supports
+  - source: lazar-howstuffworks-bob-lazar
+    locator: archived page, opening paragraph (below the title)
+    quote: 'On November 11 and 13, 1989, viewers of KLAS-TV in Las Vegas, Nevada, heard an incredible story from news reporter
+      George Knapp: A scientist named Bob Lazar had come forth'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows. Archive page re-opened; both quotes verbatim; page frames Lazar as a hoaxster and lacks "shocked the scientific
+      world", "stable isotope" and "top-secret". Partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; archived page, opening paragraph (below the title)
+    ratio: null
+    result: unconfirmed
+- id: f-dub-lazar-1989-claim-srccheck-2
+  claim_en: 'Source check of the article''s attribution to "Bob Lazar, UFO Hoaxster (HowStuffWorks page)" (full text, opened
+    2026-12-11): the source supports it only in part. The page says the craft used element 115; ''stable isotope'' and ''top-secret
+    government projects'' are not on the page.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Bob Lazar, UFO Hoaxster (HowStuffWorks page)» (полный текст, открыт 2026-12-11):
+    источник подтверждает её лишь отчасти. Страница говорит, что аппарат использовал элемент 115; «стабильного изотопа» и
+    «сверхсекретных государственных проектов» на странице нет.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-dub-lazar-1989-claim. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-dub-lazar-1989-claim. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lazar-howstuffworks-bob-lazar
+    locator: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
+    quote: Bob Lazar shocked the scientific world by claiming the existence of an element with atomic number 115
+    relation: supports
+  - source: lazar-howstuffworks-bob-lazar
+    locator: archived page, second paragraph
+    quote: the craft used an element, 115, unknown on Earth , because it is "impossible to synthesize an element that heavy
+      here on Earth.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows. Archive page re-opened; both quotes verbatim; page frames Lazar as a hoaxster and lacks "shocked the scientific
+      world", "stable isotope" and "top-secret". Partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; archived page, second paragraph
+    ratio: null
+    result: unconfirmed

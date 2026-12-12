@@ -8,8 +8,10 @@ findings:
     сновидений.
   type: causal
   polarity: null
-  scope_en: A statement of effect with no data, measure or comparison; the study behind it is not named.
-  scope_ru: Утверждение об эффекте без данных, меры и сравнения; исследование за ним не названо.
+  scope_en: 'A statement of effect with no data, measure or comparison; the study behind it is not named. Source check 2026-12-11,
+    banch-study-implicit (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Утверждение об эффекте без данных, меры и сравнения; исследование за ним не названо. Сверка с источником banch-study-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -639,8 +641,10 @@ findings:
     к осознанным снам и может применяться без предварительной подготовки.
   type: causal
   polarity: null
-  scope_en: Universal-applicability claim; no number of participants, success rate or comparison is given.
-  scope_ru: Утверждение об универсальной применимости; числа участников, доли успеха и сравнения нет.
+  scope_en: 'Universal-applicability claim; no number of participants, success rate or comparison is given. Source check 2026-12-11,
+    banch-study-implicit (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Утверждение об универсальной применимости; числа участников, доли успеха и сравнения нет. Сверка с источником
+    banch-study-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated

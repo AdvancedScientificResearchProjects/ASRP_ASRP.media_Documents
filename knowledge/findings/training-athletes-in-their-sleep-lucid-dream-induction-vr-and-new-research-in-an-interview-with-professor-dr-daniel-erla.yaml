@@ -55,8 +55,11 @@ findings:
     и затем оценивали, повлияла ли тренировка во сне на результат наяву.
   type: method
   polarity: null
-  scope_en: The speaker's description of his own unnamed studies; no sample, design details or reference.
-  scope_ru: Описание собеседником своих неназванных исследований; выборка, детали дизайна и ссылка не приведены.
+  scope_en: 'The speaker''s description of his own unnamed studies; no sample, design details or reference. Source check 2026-12-11,
+    erlacher-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on this statement.'
+  scope_ru: 'Описание собеседником своих неназванных исследований; выборка, детали дизайна и ссылка не приведены. Сверка с
+    источником erlacher-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -99,9 +102,11 @@ findings:
     можно использовать для повышения эффективности двигательного обучения.'
   type: causal
   polarity: null
-  scope_en: Result of unnamed studies retold by the interviewee; no effect size, sample or reference. Limited to simple movements.
-  scope_ru: Результат неназванных исследований в пересказе интервьюируемого; размер эффекта, выборка и ссылка не приведены.
-    Ограничено простыми движениями.
+  scope_en: 'Result of unnamed studies retold by the interviewee; no effect size, sample or reference. Limited to simple movements.
+    Source check 2026-12-11, erlacher-literature-implicit (abstract): the source supports it only in part; see f-erlacher-finger-tapping-srccheck.'
+  scope_ru: 'Результат неназванных исследований в пересказе интервьюируемого; размер эффекта, выборка и ссылка не приведены.
+    Ограничено простыми движениями. Сверка с источником erlacher-literature-implicit 2026-12-11 (аннотация): источник подтверждает
+    её лишь отчасти; см. f-erlacher-finger-tapping-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -152,8 +157,10 @@ findings:
     20% использовали их для спортивных результатов.
   type: observation
   polarity: null
-  scope_en: Survey figures stated from memory ('I believe') for an unnamed survey of athletes; no sample size.
-  scope_ru: Цифры опроса названы по памяти («я полагаю») для неназванного опроса спортсменов; объём выборки не указан.
+  scope_en: 'Survey figures stated from memory (''I believe'') for an unnamed survey of athletes; no sample size. Source check
+    2026-12-11, erlacher-literature-implicit (abstract): the source supports it only in part; see f-erlacher-survey-20pct-srccheck.'
+  scope_ru: 'Цифры опроса названы по памяти («я полагаю») для неназванного опроса спортсменов; объём выборки не указан. Сверка
+    с источником erlacher-literature-implicit 2026-12-11 (аннотация): источник подтверждает её лишь отчасти; см. f-erlacher-survey-20pct-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -201,8 +208,10 @@ findings:
     навыкам в повседневной деятельности.
   type: observation
   polarity: null
-  scope_en: One speaker's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного участника опубликованного интервью; данных не приведено.
+  scope_en: 'One speaker''s statement in a published interview; no data shown. Source check 2026-12-11, erlacher-literature-implicit
+    (abstract): not checkable; the abstract that was opened does not bear on this statement.'
+  scope_ru: 'Высказывание одного участника опубликованного интервью; данных не приведено. Сверка с источником erlacher-literature-implicit
+    2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -245,8 +254,12 @@ findings:
     тренировок.'
   type: observation
   polarity: null
-  scope_en: Qualitative interviews described by the interviewee; participants' own claims; no number of interviewees.
-  scope_ru: Качественные интервью в описании интервьюируемого; утверждения самих участников; число опрошенных не указано.
+  scope_en: 'Qualitative interviews described by the interviewee; participants'' own claims; no number of interviewees. Source
+    check 2026-12-11, erlacher-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Качественные интервью в описании интервьюируемого; утверждения самих участников; число опрошенных не указано.
+    Сверка с источником erlacher-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается
+    этого утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -292,8 +305,10 @@ findings:
     практика осознанных снов должна работать и повышать результативность.
   type: observation
   polarity: null
-  scope_en: Mentioned in one sentence; no result, title or reference.
-  scope_ru: Упомянуто одним предложением; результата, названия и ссылки нет.
+  scope_en: 'Mentioned in one sentence; no result, title or reference. Source check 2026-12-11, erlacher-literature-implicit
+    (abstract): not checkable; the abstract that was opened does not bear on this statement.'
+  scope_ru: 'Упомянуто одним предложением; результата, названия и ссылки нет. Сверка с источником erlacher-literature-implicit
+    2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -542,8 +557,10 @@ findings:
     больше упоминаний о них, но этого, по-видимому, нет.
   type: observation
   polarity: negative
-  scope_en: Impression of the literature; no survey of texts named.
-  scope_ru: Впечатление о литературе; обзор текстов не назван.
+  scope_en: 'Impression of the literature; no survey of texts named. Source check 2026-12-11, erlacher-literature-implicit
+    (abstract): not checkable; the abstract that was opened does not bear on this statement.'
+  scope_ru: 'Впечатление о литературе; обзор текстов не назван. Сверка с источником erlacher-literature-implicit 2026-12-11
+    (аннотация): проверить нельзя; открытая аннотация не касается этого утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -782,8 +799,10 @@ findings:
     жителям Южной Америки.
   type: observation
   polarity: null
-  scope_en: Impression; no count of researchers or publications.
-  scope_ru: Впечатление; числа исследователей или публикаций нет.
+  scope_en: 'Impression; no count of researchers or publications. Source check 2026-12-11, erlacher-literature-implicit (abstract):
+    not checkable; the abstract that was opened does not bear on this statement.'
+  scope_ru: 'Впечатление; числа исследователей или публикаций нет. Сверка с источником erlacher-literature-implicit 2026-12-11
+    (аннотация): проверить нельзя; открытая аннотация не касается этого утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1019,8 +1038,10 @@ findings:
     с той же трудностью подбора порога интенсивности.
   type: observation
   polarity: null
-  scope_en: No study named.
-  scope_ru: Исследования не названы.
+  scope_en: 'No study named. Source check 2026-12-11, erlacher-literature-implicit (abstract): not checkable; the abstract
+    that was opened does not bear on this statement.'
+  scope_ru: 'Исследования не названы. Сверка с источником erlacher-literature-implicit 2026-12-11 (аннотация): проверить нельзя;
+    открытая аннотация не касается этого утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1344,8 +1365,10 @@ findings:
     спортивных или игры на пианино, на четвёртом-пятом месте.'
   type: observation
   polarity: null
-  scope_en: Unnamed open-ended survey; no sample size or reference.
-  scope_ru: Неназванный открытый опрос; объём выборки и ссылка не приведены.
+  scope_en: 'Unnamed open-ended survey; no sample size or reference. Source check 2026-12-11, erlacher-literature-implicit
+    (abstract): not checkable; the abstract that was opened does not bear on this statement.'
+  scope_ru: 'Неназванный открытый опрос; объём выборки и ссылка не приведены. Сверка с источником erlacher-literature-implicit
+    2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого утверждения.'
   tier: core
   basis: study-text
   record_status: stated
@@ -1635,8 +1658,10 @@ findings:
     себя счастливее при культуре практики осознанных снов; Эрлахер это не подтверждает и не комментирует.
   type: observation
   polarity: null
-  scope_en: Interviewer's recollection of an unnamed study; the interviewee answers about VR instead.
-  scope_ru: Воспоминание ведущей о неназванном исследовании; интервьюируемый отвечает про VR.
+  scope_en: 'Interviewer''s recollection of an unnamed study; the interviewee answers about VR instead. Source check 2026-12-11,
+    erlacher-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on this statement.'
+  scope_ru: 'Воспоминание ведущей о неназванном исследовании; интервьюируемый отвечает про VR. Сверка с источником erlacher-literature-implicit
+    2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1672,3 +1697,129 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0309
+- id: f-erlacher-finger-tapping-srccheck
+  claim_en: 'Source check of the article''s attribution to "Erlacher''s own unnamed studies and surveys on lucid dreaming
+    in athletes, and general dream-research lore" (abstract, opened 2026-12-11): the source supports it only in part. Probable
+    match chosen by the reader (Stumbrys, Erlacher, Schredl 2016, online finger-tapping study); practice in lucid dreams improved
+    performance, but the authors ask for confirmation in the sleep laboratory, so ''more efficient motor learning'' is stronger
+    than one online experiment.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Erlacher''s own unnamed studies and surveys on lucid dreaming in athletes,
+    and general dream-research lore» (аннотация, открыт 2026-12-11): источник подтверждает её лишь отчасти. Вероятное совпадение,
+    выбранное читающим агентом (Stumbrys, Erlacher, Schredl 2016, онлайн-опыт с постукиванием пальцами); тренировка во сне
+    улучшила результат, но авторы просят проверки в лаборатории сна, так что «более эффективное моторное обучение» сильнее
+    одного онлайн-опыта.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-erlacher-finger-tapping. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-erlacher-finger-tapping. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: were able to demonstrate that for simple movements, such as finger tapping, you can indeed use lucid dreaming to
+      enhance motor learning efficiency.
+    relation: supports
+  - source: erlacher-literature-implicit
+    locator: Stumbrys, Erlacher, Schredl 2016, abstract (Europe PMC PMID 25846062)
+    quote: All three practice groups significantly improved their performance from pre-test to post-test, but no significant
+      improvements were observed for the control group.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-23
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-23.yaml: Quote verbatim in Europe PMC abstract of Stumbrys/Erlacher/Schredl 2016 (PMID 25846062); abstract
+      also says 68 participants, online, and calls for sleep-lab verification, so ''partly'' follows. Match to the interview
+      is the reader''s guess and is labelled so.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; Stumbrys, Erlacher, Schredl 2016, abstract (Europe PMC PMID 25846062)
+    ratio: null
+    result: unconfirmed
+- id: f-erlacher-survey-20pct-srccheck
+  claim_en: 'Source check of the article''s attribution to "Erlacher''s own unnamed studies and surveys on lucid dreaming
+    in athletes, and general dream-research lore" (abstract, opened 2026-12-11): the source supports it only in part. If the
+    2012 survey of 840 German athletes is meant (reader''s guess), 24% are frequent lucid dreamers, which fits ''at least
+    20%'', but 9%, not 20%, used them for sport; the speaker gave the figure from memory.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Erlacher''s own unnamed studies and surveys on lucid dreaming in athletes,
+    and general dream-research lore» (аннотация, открыт 2026-12-11): источник подтверждает её лишь отчасти. Если имеется в
+    виду опрос 840 немецких спортсменов 2012 года (догадка читающего агента), 24% часто видят осознанные сны, что согласуется
+    с «не менее 20%», но для спорта их использовали 9%, а не 20%; собеседник называл цифру по памяти.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-erlacher-survey-20pct. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-erlacher-survey-20pct. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: erlacher-literature-implicit
+    locator: documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
+    quote: at least 20% of the population we surveyed frequently experience lucid dreams. And among them, I believe 20% also
+      used them to achieve sports performance.
+    relation: supports
+  - source: erlacher-literature-implicit
+    locator: Erlacher, Stumbrys, Schredl 2012, abstract (Crossref)
+    quote: About 57% of the athletes stated that they experienced a lucid dream at least once in their lives, 24% are frequent
+      lucid dreamers ... and 9% of the lucid dreamers used this dream state to practice sport skills
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-23
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-23.yaml: Quote verbatim in Crossref abstract of 10.2190/ic.31.3.f (57%, 24% frequent, 9% practised
+      sport skills; 840 German athletes). ASRP says about 20% used it for sports; abstract says 9%, so ''partly'' is fair;
+      match is a guess, labelled.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; Erlacher, Stumbrys, Schredl 2012, abstract (Crossref)
+    ratio: null
+    result: unconfirmed

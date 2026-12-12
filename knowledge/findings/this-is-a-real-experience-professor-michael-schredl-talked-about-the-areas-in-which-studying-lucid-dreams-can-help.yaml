@@ -77,8 +77,10 @@ findings:
   claim_ru: Шредль говорит, что сны наполнены творческой смесью событий бодрствования.
   type: opinion
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, schredl-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником schredl-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -114,8 +116,10 @@ findings:
     во сне встречаются очень редко, а сны насыщеннее действием.
   type: opinion
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, schredl-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником schredl-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -310,8 +314,10 @@ findings:
   claim_ru: Шредль говорит, что осознанные сны очень редки, поэтому многие стараются увеличить их число.
   type: opinion
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, schredl-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником schredl-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -348,8 +354,10 @@ findings:
     у него нет; он не поддерживает предпосылку интервьюера о фармакологии или меню для осознанных снов.
   type: review-statement
   polarity: negative
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, schredl-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником schredl-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -524,8 +532,10 @@ findings:
     сновидения.
   type: review-statement
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, konkoly-2021-realtime-dialogue
+    (full text): the source supports it only in part; see f-schredl-realtime-dialogue-significance-srccheck.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником konkoly-2021-realtime-dialogue
+    2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-schredl-realtime-dialogue-significance-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -572,8 +582,10 @@ findings:
     или редактору.)'
   type: method
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, konkoly-2021-realtime-dialogue
+    (full text): the source supports the attribution; see f-schredl-realtime-dialogue-method-srccheck.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником konkoly-2021-realtime-dialogue
+    2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-schredl-realtime-dialogue-method-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -648,8 +660,10 @@ findings:
     кошмаров (формулировка «может быть достаточно»; выборка и размер эффекта не приведены).'
   type: causal
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, lueth-2021-nightmares-phone
+    (abstract): the source supports the attribution; see f-schredl-lueth-30-minutes-relief-srccheck.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником lueth-2021-nightmares-phone
+    2026-12-11 (аннотация): источник подтверждает атрибуцию; см. f-schredl-lueth-30-minutes-relief-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -703,8 +717,10 @@ findings:
     эффективна ли она в таком коротком формате.
   type: review-statement
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, lueth-2021-nightmares-phone
+    (abstract): the source supports the attribution; see f-schredl-irt-method-of-choice-srccheck.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником lueth-2021-nightmares-phone
+    2026-12-11 (аннотация): источник подтверждает атрибуцию; см. f-schredl-irt-method-of-choice-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -740,8 +756,10 @@ findings:
     и снизить частоту кошмаров.
   type: review-statement
   polarity: null
-  scope_en: One interviewee's statement in a published interview; no data shown.
-  scope_ru: Высказывание одного интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'One interviewee''s statement in a published interview; no data shown. Source check 2026-12-11, lueth-2021-nightmares-phone
+    (abstract): the source supports the attribution; see f-schredl-nightmares-underdiagnosed-srccheck.'
+  scope_ru: 'Высказывание одного интервьюируемого в опубликованном интервью; данных нет. Сверка с источником lueth-2021-nightmares-phone
+    2026-12-11 (аннотация): источник подтверждает атрибуцию; см. f-schredl-nightmares-underdiagnosed-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -770,3 +788,297 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0101
   voice: editor
+- id: f-schredl-realtime-dialogue-significance-srccheck
+  claim_en: 'Source check of the article''s attribution to "Real-time dialogue between experimenters and dreamers during REM
+    sleep" (full text, opened 2026-12-11): the source supports it only in part. The paper supports that two-way communication
+    with lucid dreamers is possible and claims a new research strategy; ''a completely new understanding of dreaming'' is
+    the interviewee''s own evaluation.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Real-time dialogue between experimenters and dreamers during REM sleep»
+    (полный текст, открыт 2026-12-11): источник подтверждает её лишь отчасти. Статья подтверждает, что двусторонняя связь
+    с осознанно спящими возможна, и заявляет новую стратегию исследования; «совершенно новое понимание сна» — оценка собеседника.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-schredl-realtime-dialogue-significance. A retold source stays stated
+    (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-schredl-realtime-dialogue-significance. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: konkoly-2021-realtime-dialogue
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:26
+    quote: This is a completely new understanding of the state of dreaming.
+    relation: supports
+  - source: konkoly-2021-realtime-dialogue
+    locator: Abstract
+    quote: This relatively unexplored communication channel can enable a variety of practical applications and a new strategy
+      for the empirical exploration of dreams.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-24
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-24.yaml: Quote verbatim in the PMC8162929 full text (abstract). Paper supports two-way communication;
+      ''completely new understanding'' is Schredl''s judgment, not the paper''s. ''partly'' follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; Abstract
+    ratio: null
+    result: unconfirmed
+- id: f-schredl-realtime-dialogue-method-srccheck
+  claim_en: 'Source check of the article''s attribution to "Real-time dialogue between experimenters and dreamers during REM
+    sleep" (full text, opened 2026-12-11): the source supports the attribution. Matches the paper; the article leaves out
+    the small numbers (correct answers came from 6 of 36 participants).'
+  claim_ru: 'Сверка атрибуции статьи с источником «Real-time dialogue between experimenters and dreamers during REM sleep»
+    (полный текст, открыт 2026-12-11): источник подтверждает атрибуцию. Совпадает со статьёй; статья умалчивает о малых числах
+    (верные ответы дали 6 из 36 участников).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-schredl-realtime-dialogue-method. A retold source stays stated
+    (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-schredl-realtime-dialogue-method. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: konkoly-2021-realtime-dialogue
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:28
+    quote: At the same time, dreamers provided real-time responses using voluntary eye movements or facial muscle signals.
+    relation: supports
+  - source: konkoly-2021-realtime-dialogue
+    locator: Results (PMC8162929)
+    quote: Lucid dreamers were able to follow instructions to compute mathematical operations, answer yes-or-no questions,
+      or discriminate stimuli in the visual, tactile, and auditory modalities.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-24
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-24.yaml: Quote verbatim in PMC8162929 full text (''...answer yes-or-no questions, or discriminate stimuli
+      in the visual, tactile, and auditory modalities''); next sentence names gaze direction or facial muscle responses. ASRP
+      claim matches.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; Results (PMC8162929)
+    ratio: null
+    result: consistent
+- id: f-schredl-lueth-30-minutes-relief-srccheck
+  claim_en: 'Source check of the article''s attribution to "Victory over nightmares over the phone: counseling in one session
+    using image rehearsal therapy" (abstract, opened 2026-12-11): the source supports the attribution. Matches the abstract
+    (a 30-minute session); the abstract also shows there was no control group (n = 28), which the article does not say.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Victory over nightmares over the phone: counseling in one session using
+    image rehearsal therapy» (аннотация, открыт 2026-12-11): источник подтверждает атрибуцию. Совпадает с аннотацией (сеанс
+    30 минут); аннотация также показывает, что контрольной группы не было (n = 28), о чём статья не говорит.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-schredl-lueth-30-minutes-relief. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-schredl-lueth-30-minutes-relief. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lueth-2021-nightmares-phone
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:32
+    quote: Researchers have found that a 30-minute intervention session may be sufficient to achieve significant relief from
+      nightmares.
+    relation: supports
+  - source: lueth-2021-nightmares-phone
+    locator: Crossref abstract, Conclusion
+    quote: We were able to show that a one-session intervention can be enough to achieve significant relief from nightmares.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; Crossref abstract, Conclusion
+    ratio: null
+    result: consistent
+- id: f-schredl-irt-method-of-choice-srccheck
+  claim_en: 'Source check of the article''s attribution to "Victory over nightmares over the phone: counseling in one session
+    using image rehearsal therapy" (abstract, opened 2026-12-11): the source supports the attribution. Matches the abstract.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Victory over nightmares over the phone: counseling in one session using
+    image rehearsal therapy» (аннотация, открыт 2026-12-11): источник подтверждает атрибуцию. Совпадает с аннотацией.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-schredl-irt-method-of-choice. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-schredl-irt-method-of-choice. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lueth-2021-nightmares-phone
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:32
+    quote: Imagery Rehearsal Therapy (IRT) is a method of choice. In this study, the authors examined whether IRT is effective
+      in such a brief format.
+    relation: supports
+  - source: lueth-2021-nightmares-phone
+    locator: Crossref abstract, Background
+    quote: Among different treatment approaches for nightmares, imagery rehearsal therapy (IRT) is the method of choice.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; Crossref abstract, Background
+    ratio: null
+    result: consistent
+- id: f-schredl-nightmares-underdiagnosed-srccheck
+  claim_en: 'Source check of the article''s attribution to "Victory over nightmares over the phone: counseling in one session
+    using image rehearsal therapy" (abstract, opened 2026-12-11): the source supports the attribution. Matches the abstract
+    (''undertreated'' rendered as ''inadequately treated'').'
+  claim_ru: 'Сверка атрибуции статьи с источником «Victory over nightmares over the phone: counseling in one session using
+    image rehearsal therapy» (аннотация, открыт 2026-12-11): источник подтверждает атрибуцию. Совпадает с аннотацией («undertreated»
+    передано как «недостаточно лечатся»).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-schredl-nightmares-underdiagnosed. A retold source stays stated
+    (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-schredl-nightmares-underdiagnosed. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: lueth-2021-nightmares-phone
+    locator: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:32
+    quote: Since nightmares are often underdiagnosed and inadequately treated, this approach may help this group of patients
+      and reduce the frequency of nightmares.
+    relation: supports
+  - source: lueth-2021-nightmares-phone
+    locator: Crossref abstract, Conclusion
+    quote: As nightmares are underdiagnosed and undertreated, this approach might help to provide a low-threshold intervention
+      for nightmare sufferers.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; Crossref abstract, Conclusion
+    ratio: null
+    result: consistent

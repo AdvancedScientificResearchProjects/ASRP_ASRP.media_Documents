@@ -813,8 +813,10 @@ findings:
     поскольку они не удовлетворяют критерию фальсификации Поппера.
   type: epistemic-stance
   polarity: null
-  scope_en: Statement by the interviewee in a published interview; no data shown.
-  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'Statement by the interviewee in a published interview; no data shown. Source check 2026-12-11, popper-falsifiability
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Высказывание интервьюируемого в опубликованном интервью; данных нет. Сверка с источником popper-falsifiability
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: core
   basis: study-text
   voice: speaker
@@ -1081,8 +1083,10 @@ findings:
     а это неизвестно, поэтому путь ещё предстоит проложить.
   type: epistemic-stance
   polarity: negative
-  scope_en: Statement by the interviewee in a published interview; no data shown.
-  scope_ru: Высказывание интервьюируемого в опубликованном интервью; данных нет.
+  scope_en: 'Statement by the interviewee in a published interview; no data shown. Source check 2026-12-11, popper-falsifiability
+    (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Высказывание интервьюируемого в опубликованном интервью; данных нет. Сверка с источником popper-falsifiability
+    2026-12-11 (только метаданные): проверить нельзя; найдены лишь каталожные записи или метаданные; текст не открывался.'
   tier: core
   basis: study-text
   voice: speaker

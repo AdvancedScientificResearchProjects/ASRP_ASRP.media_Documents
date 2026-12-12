@@ -187,10 +187,12 @@ findings:
     образовании.
   type: review-statement
   polarity: null
-  scope_en: No study, author or number is named in the text of the page; the statement stands as an unreferenced summary of
-    unnamed research.
-  scope_ru: В тексте страницы не названо ни исследование, ни автор, ни число; утверждение остаётся сводкой неназванных исследований
-    без ссылки.
+  scope_en: 'No study, author or number is named in the text of the page; the statement stands as an unreferenced summary
+    of unnamed research. Source check 2026-12-11, induct-literature-implicit (nothing found to open): not checkable; no work
+    is named or could be identified, so nothing was opened.'
+  scope_ru: 'В тексте страницы не названо ни исследование, ни автор, ни число; утверждение остаётся сводкой неназванных исследований
+    без ссылки. Сверка с источником induct-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван
+    и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   voice: editor

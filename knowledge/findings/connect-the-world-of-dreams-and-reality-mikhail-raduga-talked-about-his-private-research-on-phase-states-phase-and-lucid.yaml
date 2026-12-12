@@ -226,8 +226,11 @@ findings:
     чем годом ранее.'
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
-  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  scope_en: 'One statement by one interviewee in a short ASRP.media interview; no data or reference shown. Source check 2026-12-11,
+    raduga-literature-implicit (nothing found to open): not checkable; no work is named or could be identified, so nothing
+    was opened.'
+  scope_ru: 'Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет. Сверка с источником
+    raduga-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -276,8 +279,11 @@ findings:
     выход из тела) очень распространены: до 88% людей сталкивались с ними хотя бы раз.'
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a short ASRP.media interview; no data or reference shown.
-  scope_ru: Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет.
+  scope_en: 'One statement by one interviewee in a short ASRP.media interview; no data or reference shown. Source check 2026-12-11,
+    raduga-literature-implicit (nothing found to open): not checkable; no work is named or could be identified, so nothing
+    was opened.'
+  scope_ru: 'Одно высказывание одного собеседника в коротком интервью ASRP.media; данных и ссылок нет. Сверка с источником
+    raduga-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated

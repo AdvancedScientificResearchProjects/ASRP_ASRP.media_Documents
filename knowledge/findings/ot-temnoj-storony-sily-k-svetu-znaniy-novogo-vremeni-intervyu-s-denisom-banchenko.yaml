@@ -780,8 +780,10 @@ findings:
   claim_ru: Баншенко говорит, что видео длиннее 60 секунд включают критическое мышление и вовлечённость заметно падает.
   type: observation
   polarity: null
-  scope_en: No source named.
-  scope_ru: Источник не назван.
+  scope_en: 'No source named. Source check 2026-12-11, banshenko-literature-implicit (nothing found to open): not checkable;
+    no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Источник не назван. Сверка с источником banshenko-literature-implicit 2026-12-11 (открыть нечего): проверить
+    нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1261,10 +1263,16 @@ findings:
     что такие цивилизации могли существовать и оставили сохранившиеся аномалии.
   type: review-statement
   polarity: null
-  scope_en: Three works named without titles or links; none opened. The speaker says 'could have existed', a weaker claim
-    than the 'fact' of the previous finding.
-  scope_ru: Три работы названы без заглавий и ссылок; ни одна не открывалась. Собеседник говорит «могли существовать», это
-    слабее «факта» из предыдущего утверждения.
+  scope_en: 'Three works named without titles or links; none opened. The speaker says ''could have existed'', a weaker claim
+    than the ''fact'' of the previous finding. Source check 2026-12-11, keka-technosignatures (nothing found to open): not
+    checkable; no work is named or could be identified, so nothing was opened. Source check 2026-12-11, pavlov-alt-history-reports
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened. Source check 2026-12-11,
+    schmidt-frank-silurian-2018 (full text): the source contradicts the attribution; see f-dark-civs-could-have-existed-srccheck.'
+  scope_ru: 'Три работы названы без заглавий и ссылок; ни одна не открывалась. Собеседник говорит «могли существовать», это
+    слабее «факта» из предыдущего утверждения. Сверка с источником keka-technosignatures 2026-12-11 (открыть нечего): проверить
+    нельзя; труд не назван и не опознан, открыть было нечего. Сверка с источником pavlov-alt-history-reports 2026-12-11 (открыть
+    нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего. Сверка с источником schmidt-frank-silurian-2018
+    2026-12-11 (полный текст): источник противоречит атрибуции; см. f-dark-civs-could-have-existed-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -1585,8 +1593,10 @@ findings:
     расширяют наш взгляд на мир и открывают путь к новым технологиям в медицине, космонавтике и инженерии.
   type: opinion
   polarity: null
-  scope_en: Theories named without works or authors here.
-  scope_ru: Теории названы без работ и авторов в этом месте.
+  scope_en: 'Theories named without works or authors here. Source check 2026-12-11, banshenko-literature-implicit (nothing
+    found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Теории названы без работ и авторов в этом месте. Сверка с источником banshenko-literature-implicit 2026-12-11
+    (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -2156,10 +2166,12 @@ findings:
     расовую теорию.
   type: observation
   polarity: null
-  scope_en: Mixes a documented historical fact (genocide) with an unsourced claim about high-tech civilizations and 'Asuras'
-    attributed to unnamed historians and sources.
-  scope_ru: Смешивает задокументированный исторический факт (геноцид) с бездоказательным утверждением о высокотехнологичных
-    цивилизациях и «асурах», приписанным неназванным историкам и источникам.
+  scope_en: 'Mixes a documented historical fact (genocide) with an unsourced claim about high-tech civilizations and ''Asuras''
+    attributed to unnamed historians and sources. Source check 2026-12-11, banshenko-literature-implicit (nothing found to
+    open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Смешивает задокументированный исторический факт (геноцид) с бездоказательным утверждением о высокотехнологичных
+    цивилизациях и «асурах», приписанным неназванным историкам и источникам. Сверка с источником banshenko-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -2563,8 +2575,10 @@ findings:
     например загрязнение водных ресурсов новыми патогенами, что уже зафиксировано в ряде закрытых источников.
   type: observation
   polarity: null
-  scope_en: The 'closed sources' are unnamed and cannot be checked.
-  scope_ru: «Закрытые источники» не названы и проверены быть не могут.
+  scope_en: 'The ''closed sources'' are unnamed and cannot be checked. Source check 2026-12-11, banshenko-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: '«Закрытые источники» не названы и проверены быть не могут. Сверка с источником banshenko-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -2606,8 +2620,13 @@ findings:
     третичный рынок внеземных артефактов вне юрисдикции земных и внеземных регуляторов.
   type: observation
   polarity: null
-  scope_en: The only link is a Rarible token page; it is not shown to document the market.
-  scope_ru: Единственная ссылка ведёт на страницу токена Rarible; она не показывает, что документирует этот рынок.
+  scope_en: 'The only link is a Rarible token page; it is not shown to document the market. Source check 2026-12-11, banshenko-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened. Source check 2026-12-11,
+    rarible-token-link (metadata only): not checkable; only catalogue or metadata records were reached; the text was not opened.'
+  scope_ru: 'Единственная ссылка ведёт на страницу токена Rarible; она не показывает, что документирует этот рынок. Сверка
+    с источником banshenko-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан,
+    открыть было нечего. Сверка с источником rarible-token-link 2026-12-11 (только метаданные): проверить нельзя; найдены
+    лишь каталожные записи или метаданные; текст не открывался.'
   tier: core
   basis: study-text
   record_status: stated
@@ -2935,8 +2954,12 @@ findings:
     также сообщения о несанкционированной установке таких устройств при неконтролируемых захватах, позволяющей удалённый контроль.
   type: observation
   polarity: null
-  scope_en: '''Reports'' are not named. The question asked what he ''knows'' about these implants; the answer gives no source.'
-  scope_ru: «Сообщения» не названы. Вопрос был о том, что он «знает» об этих имплантах; в ответе источника нет.
+  scope_en: '''Reports'' are not named. The question asked what he ''knows'' about these implants; the answer gives no source.
+    Source check 2026-12-11, banshenko-literature-implicit (nothing found to open): not checkable; no work is named or could
+    be identified, so nothing was opened.'
+  scope_ru: '«Сообщения» не названы. Вопрос был о том, что он «знает» об этих имплантах; в ответе источника нет. Сверка с
+    источником banshenko-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть
+    было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -3027,8 +3050,10 @@ findings:
   claim_ru: Баншенко говорит, что заявления Граша были подтверждены ведущими СМИ.
   type: observation
   polarity: null
-  scope_en: No outlet named. Media reports of testimony are not confirmation of its content.
-  scope_ru: Издание не названо. Сообщения СМИ о показаниях не подтверждают их содержания.
+  scope_en: 'No outlet named. Media reports of testimony are not confirmation of its content. Source check 2026-12-11, banshenko-literature-implicit
+    (nothing found to open): not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Издание не названо. Сообщения СМИ о показаниях не подтверждают их содержания. Сверка с источником banshenko-literature-implicit
+    2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -3200,8 +3225,12 @@ findings:
     числе на объекте S-4 вблизи Зоны 51.
   type: observation
   polarity: null
-  scope_en: Stated without a source at this place; the next answer ties EG&G to the Bob Lazar interview.
-  scope_ru: Сказано без источника в этом месте; следующий ответ связывает EG&G с интервью Боба Лазара.
+  scope_en: 'Stated without a source at this place; the next answer ties EG&G to the Bob Lazar interview. Source check 2026-12-11,
+    banshenko-literature-implicit (nothing found to open): not checkable; no work is named or could be identified, so nothing
+    was opened.'
+  scope_ru: 'Сказано без источника в этом месте; следующий ответ связывает EG&G с интервью Боба Лазара. Сверка с источником
+    banshenko-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан, открыть было
+    нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -4045,8 +4074,10 @@ findings:
     будущего.
   type: observation
   polarity: null
-  scope_en: The closed sources are unnamed.
-  scope_ru: Закрытые источники не названы.
+  scope_en: 'The closed sources are unnamed. Source check 2026-12-11, banshenko-literature-implicit (nothing found to open):
+    not checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Закрытые источники не названы. Сверка с источником banshenko-literature-implicit 2026-12-11 (открыть нечего):
+    проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -4184,8 +4215,10 @@ findings:
     архитектуры, а ИИ страж целостности истории.
   type: hypothesis
   polarity: null
-  scope_en: Scenarios unnamed.
-  scope_ru: Сценарии не названы.
+  scope_en: 'Scenarios unnamed. Source check 2026-12-11, banshenko-literature-implicit (nothing found to open): not checkable;
+    no work is named or could be identified, so nothing was opened.'
+  scope_ru: 'Сценарии не названы. Сверка с источником banshenko-literature-implicit 2026-12-11 (открыть нечего): проверить
+    нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -4235,9 +4268,12 @@ findings:
     путь к нарушению линейности времени.'
   type: review-statement
   polarity: null
-  scope_en: No work named; instantaneous information transfer in quantum teleportation is stated without qualification, as
-    spoken.
-  scope_ru: Работы не названы; мгновенная передача информации при квантовой телепортации сказана без оговорок, как произнесено.
+  scope_en: 'No work named; instantaneous information transfer in quantum teleportation is stated without qualification, as
+    spoken. Source check 2026-12-11, banshenko-literature-implicit (nothing found to open): not checkable; no work is named
+    or could be identified, so nothing was opened.'
+  scope_ru: 'Работы не названы; мгновенная передача информации при квантовой телепортации сказана без оговорок, как произнесено.
+    Сверка с источником banshenko-literature-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан,
+    открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -4289,8 +4325,10 @@ findings:
     системы, а не расстоянием.
   type: hypothesis
   polarity: null
-  scope_en: '''Some models'' not named.'
-  scope_ru: «Некоторые модели» не названы.
+  scope_en: '''Some models'' not named. Source check 2026-12-11, banshenko-literature-implicit (nothing found to open): not
+    checkable; no work is named or could be identified, so nothing was opened.'
+  scope_ru: '«Некоторые модели» не названы. Сверка с источником banshenko-literature-implicit 2026-12-11 (открыть нечего):
+    проверить нельзя; труд не назван и не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -4467,3 +4505,67 @@ findings:
       while the claim generalises to ''these topics'' and adds an interpretation (''not as a reason to doubt the claims'')
       that the text does not state.'
   voice: speaker
+- id: f-dark-civs-could-have-existed-srccheck
+  claim_en: 'Source check of the article''s attribution to "The Silurian hypothesis: would it be possible to detect an industrial
+    civilization in the geological record?" (full text, opened 2026-12-11): the source contradicts the attribution. The paper
+    takes the opposite position to ''confirms'': the authors strongly doubt that any earlier industrial civilisation existed
+    and propose only how one could be looked for; the finding records the speaker''s words correctly.'
+  claim_ru: 'Сверка атрибуции статьи с источником «The Silurian hypothesis: would it be possible to detect an industrial civilization
+    in the geological record?» (полный текст, открыт 2026-12-11): источник противоречит атрибуции. Статья занимает позицию,
+    обратную «подтверждает»: авторы сильно сомневаются, что прежняя индустриальная цивилизация существовала, и лишь предлагают,
+    как её искать; вывод верно передаёт слова собеседника.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-dark-civs-could-have-existed. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-dark-civs-could-have-existed. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: schmidt-frank-silurian-2018
+    locator: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:82
+    quote: the article on the Silurian hypothesis by Schmidt and Frank from 2018, confirm that these civilizations could have
+      existed deep in the past
+    relation: supports
+  - source: schmidt-frank-silurian-2018
+    locator: 'arXiv:1804.03748v1, section 4 Discussion and testable hypotheses, last paragraph (and: "These changes are thus
+      not suffient evidence for prior industrial civilizations", end of section 3.3)'
+    quote: we strongly doubt that any previous industrial civilization existed before our own
+    relation: supports
+  independence:
+    independent_sources: 3
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-26
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-26.yaml: Quote found verbatim in re-opened source; ASRP line says what asrp_says states; verdict follows.
+      arXiv:1804.03748v1 re-opened: "we strongly doubt that any previous industrial civilization existed" is verbatim and
+      the paper says the hypothesis cannot be regarded as likely. The ASRP says the article "confirms"; contradicted fits
+      the word "confirm" (the weaker "could have existed" is consistent with '
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: 'verdict contradicted; arXiv:1804.03748v1, section 4 Discussion and testable hypotheses, last paragraph
+      (and: "These changes are thus not suffient evidence for prior industrial civilizations", end of section 3.3)'
+    ratio: null
+    result: contradicted

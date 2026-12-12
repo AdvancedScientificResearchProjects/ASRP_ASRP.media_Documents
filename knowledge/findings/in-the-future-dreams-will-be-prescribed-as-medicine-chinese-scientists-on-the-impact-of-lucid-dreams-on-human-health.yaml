@@ -463,8 +463,12 @@ findings:
     разделов классификации.
   type: hypothesis
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11, asrp-media-induction-article (nothing found to open): not checkable; no work is named
+    or could be identified, so nothing was opened. Source check 2026-12-11, fantan-literature-implicit (abstract): not checkable;
+    the abstract that was opened does not bear on this statement.'
+  scope_ru: 'Сверка с источником asrp-media-induction-article 2026-12-11 (открыть нечего): проверить нельзя; труд не назван
+    и не опознан, открыть было нечего. Сверка с источником fantan-literature-implicit 2026-12-11 (аннотация): проверить нельзя;
+    открытая аннотация не касается этого утверждения.'
   tier: core
   basis: study-text
   voice: speaker
@@ -657,8 +661,10 @@ findings:
     или кадры.
   type: observation
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11, fantan-literature-implicit (abstract): not checkable; the abstract that was opened does
+    not bear on this statement.'
+  scope_ru: 'Сверка с источником fantan-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не
+    касается этого утверждения.'
   tier: raw
   basis: study-text
   voice: speaker

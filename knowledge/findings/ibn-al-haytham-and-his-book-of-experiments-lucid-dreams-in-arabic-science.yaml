@@ -8,8 +8,10 @@ findings:
     и физика.'
   type: review-statement
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11, haytham-history-implicit (nothing found to open): not checkable; no work is named or
+    could be identified, so nothing was opened.'
+  scope_ru: 'Сверка с источником haytham-history-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и
+    не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   voice: author
@@ -142,8 +144,10 @@ findings:
     оптики.
   type: observation
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11, haytham-history-implicit (nothing found to open): not checkable; no work is named or
+    could be identified, so nothing was opened.'
+  scope_ru: 'Сверка с источником haytham-history-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и
+    не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   voice: author
@@ -185,8 +189,10 @@ findings:
     оптических приборов.
   type: observation
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11, haytham-history-implicit (nothing found to open): not checkable; no work is named or
+    could be identified, so nothing was opened.'
+  scope_ru: 'Сверка с источником haytham-history-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и
+    не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   voice: author
@@ -227,8 +233,10 @@ findings:
     европейских учёных и заметно повлияли на науку Европы эпохи Возрождения.
   type: causal
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11, haytham-history-implicit (nothing found to open): not checkable; no work is named or
+    could be identified, so nothing was opened.'
+  scope_ru: 'Сверка с источником haytham-history-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и
+    не опознан, открыть было нечего.'
   tier: raw
   basis: study-text
   voice: author
@@ -273,8 +281,10 @@ findings:
     из первых таких описаний в истории.
   type: review-statement
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11, alhazen-book-of-experiments (metadata only): not checkable; only catalogue or metadata
+    records were reached; the text was not opened.'
+  scope_ru: 'Сверка с источником alhazen-book-of-experiments 2026-12-11 (только метаданные): проверить нельзя; найдены лишь
+    каталожные записи или метаданные; текст не открывался.'
   tier: core
   basis: study-text
   voice: author
@@ -315,8 +325,10 @@ findings:
     мог летать и перемещаться между местами, полностью осознавая происходящее.
   type: observation
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11, alhazen-book-of-experiments (metadata only): not checkable; only catalogue or metadata
+    records were reached; the text was not opened.'
+  scope_ru: 'Сверка с источником alhazen-book-of-experiments 2026-12-11 (только метаданные): проверить нельзя; найдены лишь
+    каталожные записи или метаданные; текст не открывался.'
   tier: core
   basis: study-text
   voice: author
@@ -361,8 +373,10 @@ findings:
     сновидения.
   type: review-statement
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11, alhazen-book-of-experiments (metadata only): not checkable; only catalogue or metadata
+    records were reached; the text was not opened.'
+  scope_ru: 'Сверка с источником alhazen-book-of-experiments 2026-12-11 (только метаданные): проверить нельзя; найдены лишь
+    каталожные записи или метаданные; текст не открывался.'
   tier: core
   basis: study-text
   voice: author
@@ -403,8 +417,10 @@ findings:
     методов их вызывания, а его знания до сих пор влияют на изучение явления.
   type: causal
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11, haytham-history-implicit (nothing found to open): not checkable; no work is named or
+    could be identified, so nothing was opened.'
+  scope_ru: 'Сверка с источником haytham-history-implicit 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и
+    не опознан, открыть было нечего.'
   tier: core
   basis: study-text
   voice: author

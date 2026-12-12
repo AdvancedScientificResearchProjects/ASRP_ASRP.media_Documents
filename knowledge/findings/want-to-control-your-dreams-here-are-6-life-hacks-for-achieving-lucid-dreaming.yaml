@@ -154,8 +154,10 @@ findings:
     что сейчас сплю».
   type: method
   polarity: null
-  scope_en: Names a technique without author, work or evidence of effect.
-  scope_ru: Называет технику без автора, работы и данных об эффекте.
+  scope_en: 'Names a technique without author, work or evidence of effect. Source check 2026-12-11, mild-technique (abstract):
+    the source supports the attribution; see f-lifehacks-mild-method-srccheck.'
+  scope_ru: 'Называет технику без автора, работы и данных об эффекте. Сверка с источником mild-technique 2026-12-11 (аннотация):
+    источник подтверждает атрибуцию; см. f-lifehacks-mild-method-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -196,8 +198,10 @@ findings:
   claim_ru: Статья говорит, что такие техники, как МИЛД, могут помочь разуму стать более осознанным во сне.
   type: causal
   polarity: null
-  scope_en: Hedged claim ('can help'); no study or effect size named.
-  scope_ru: Осторожное утверждение («могут помочь»); исследование и размер эффекта не названы.
+  scope_en: 'Hedged claim (''can help''); no study or effect size named. Source check 2026-12-11, mild-technique (abstract):
+    the source supports it only in part; see f-lifehacks-mild-helps-srccheck.'
+  scope_ru: 'Осторожное утверждение («могут помочь»); исследование и размер эффекта не названы. Сверка с источником mild-technique
+    2026-12-11 (аннотация): источник подтверждает её лишь отчасти; см. f-lifehacks-mild-helps-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -510,3 +514,118 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0309
+- id: f-lifehacks-mild-method-srccheck
+  claim_en: 'Source check of the article''s attribution to "MILD (Mnemonic Induction of Lucid Dreams) technique" (abstract,
+    opened 2026-12-11): the source supports the attribution. The acronym matches LaBerge''s 1980 abstract.'
+  claim_ru: 'Сверка атрибуции статьи с источником «MILD (Mnemonic Induction of Lucid Dreams) technique» (аннотация, открыт
+    2026-12-11): источник подтверждает атрибуцию. Расшифровка совпадает с аннотацией LaBerge 1980 года.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-lifehacks-mild-method. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-lifehacks-mild-method. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mild-technique
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:15
+    quote: the 'MILD' technique (Mnemonic Induction of Lucid Dreams) involves repeating a phrase before sleep, such as 'I
+      am aware that I am dreaming'.
+    relation: supports
+  - source: mild-technique
+    locator: LaBerge 1980 abstract (OpenAlex record)
+    quote: developed a mnemonic technique for the voluntary induction of lucid dreams (MILD)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; LaBerge 1980 abstract (OpenAlex record)
+    ratio: null
+    result: consistent
+- id: f-lifehacks-mild-helps-srccheck
+  claim_en: 'Source check of the article''s attribution to "MILD (Mnemonic Induction of Lucid Dreams) technique" (abstract,
+    opened 2026-12-11): the source supports it only in part. The hedged ''can help'' is compatible, but the original evidence
+    is one person (the inventor), and a 2012 systematic review found no induction technique verified as reliable; the article
+    gives no hint of this.'
+  claim_ru: 'Сверка атрибуции статьи с источником «MILD (Mnemonic Induction of Lucid Dreams) technique» (аннотация, открыт
+    2026-12-11): источник подтверждает её лишь отчасти. Осторожное «может помочь» совместимо, но исходные данные — один человек
+    (сам автор метода), а систематический обзор 2012 года не нашёл ни одной надёжно подтверждённой техники индукции; статья
+    об этом не упоминает.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-lifehacks-mild-helps. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-lifehacks-mild-helps. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mild-technique
+    locator: documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:15
+    quote: Such techniques can help your mind become more conscious during sleep.
+    relation: supports
+  - source: mild-technique
+    locator: LaBerge 1980 abstract
+    quote: MILD yielded 18 to 26 lucid dreams per month ( M = 21.5), with up to 4 per night.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; LaBerge 1980 abstract
+    ratio: null
+    result: unconfirmed

@@ -8,8 +8,10 @@ findings:
     академических исследовательских проектов.
   type: review-statement
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports the attribution; see f-mkt-nft-new-funding-way-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-mkt-nft-new-funding-way-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -57,8 +59,10 @@ findings:
     проекта; проект не назван.
   type: observation
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-nft-literature-implicit (full text): the source contradicts the attribution; see f-mkt-nft-2022-university-project-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-nft-literature-implicit 2026-12-11 (полный текст): источник противоречит атрибуции; см. f-mkt-nft-2022-university-project-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -103,8 +107,10 @@ findings:
   claim_ru: Пересказ говорит, что IP-NFT считаются инструментом, способным изменить способ финансирования исследований.
   type: opinion
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports the attribution; see f-mkt-ipnft-revolutionary-tool-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-mkt-ipnft-revolutionary-tool-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -151,8 +157,10 @@ findings:
     исследователи и компании могут привлекать средства без грантовых заявок и создания стартапа.
   type: mechanism
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports the attribution; see f-mkt-ipnft-mechanism-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-mkt-ipnft-mechanism-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -200,8 +208,10 @@ findings:
     и усилий.
   type: observation
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports the attribution; see f-mkt-grants-time-effort-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-mkt-grants-time-effort-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -242,8 +252,10 @@ findings:
     и подчёркивает потенциал блокчейна для модернизации децентрализованных систем.
   type: review-statement
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports it only in part; see f-mkt-blockchain-modernises-decentralised-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-mkt-blockchain-modernises-decentralised-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -327,8 +339,10 @@ findings:
     их индукции.
   type: review-statement
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports the attribution; see f-mkt-lucid-review-induction-challenges-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-mkt-lucid-review-induction-challenges-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -370,8 +384,10 @@ findings:
     включая «Алгоритм Банченко».
   type: review-statement
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports the attribution; see f-mkt-banchenko-algorithm-discussed-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-mkt-banchenko-algorithm-discussed-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -412,8 +428,10 @@ findings:
     средств и сопутствующих товаров; цифр не приводится.
   type: review-statement
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports it only in part; see f-mkt-market-analysis-products-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-mkt-market-analysis-products-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -461,8 +479,10 @@ findings:
     роль на рынке.
   type: observation
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports the attribution; see f-mkt-herbal-teas-traditional-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-mkt-herbal-teas-traditional-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -504,8 +524,10 @@ findings:
     «возможную» это собственная оговорка пересказа, доказательств не приведено.
   type: hypothesis
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports it only in part; see f-mkt-cocoa-oils-possible-role-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-mkt-cocoa-oils-possible-role-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -545,8 +567,10 @@ findings:
   claim_ru: Пересказ говорит, что упоминается мировой рынок подушек, его рост и сегментация; чисел не приводится.
   type: observation
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports it only in part; see f-mkt-pillow-market-growth-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает её лишь отчасти; см. f-mkt-pillow-market-growth-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -587,8 +611,10 @@ findings:
     Банченко».
   type: review-statement
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports the attribution; see f-mkt-diet-genetics-impact-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-mkt-diet-genetics-impact-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -629,8 +655,10 @@ findings:
     площадка NFT, компании со своими NFT и компьютерные игры с продажей NFT.'
   type: review-statement
   polarity: null
-  scope_en: One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data.
-  scope_ru: Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт.
+  scope_en: 'One statement in an ASRP.media summary of a journal paper; the summary gives no figures or data. Source check
+    2026-12-11, mej-market-banchenko (full text): the source supports the attribution; see f-mkt-four-nft-models-srccheck.'
+  scope_ru: 'Одно утверждение в пересказе журнальной статьи на ASRP.media; цифр и данных пересказ не даёт. Сверка с источником
+    mej-market-banchenko 2026-12-11 (полный текст): источник подтверждает атрибуцию; см. f-mkt-four-nft-models-srccheck.'
   tier: core
   basis: study-text
   record_status: stated
@@ -763,3 +791,841 @@ findings:
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0502
+- id: f-mkt-nft-new-funding-way-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports the attribution. Matches the paper.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает атрибуцию. Совпадает со статьёй.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-nft-new-funding-way. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-nft-new-funding-way. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:3
+    quote: The article begins by presenting the concept of using non-fungible tokens (NFTs) as a new way of funding academic
+      research projects.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.4, Introduction, first line
+    quote: A new paradigm of research funding is related to the use of NFTs.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; PDF p.4, Introduction, first line
+    ratio: null
+    result: consistent
+- id: f-mkt-ipnft-revolutionary-tool-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports the attribution. Matches; the paper goes further and states the change as certain, following the company
+    blog it cites, so ''are considered'' softens the authors'' own advocacy.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает атрибуцию. Совпадает; статья идёт дальше и подаёт перемену как несомненную вслед за цитируемым блогом
+    компании, так что «считаются» смягчает позицию самих авторов.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-ipnft-revolutionary-tool. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-ipnft-revolutionary-tool. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:7
+    quote: IP-NFTs are considered as a tool capable of changing the way research is funded.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.4, Introduction
+    quote: IP-NFTs provide new fundraising and collaboration strategies for researchers
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; PDF p.4, Introduction
+    ratio: null
+    result: consistent
+- id: f-mkt-ipnft-mechanism-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports the attribution. Matches; the paper also lists venture capital and patent applications among what
+    is avoided, and gives no evidence beyond a company blog.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает атрибуцию. Совпадает; статья также называет венчурный капитал и патентные заявки, без которых можно
+    обойтись, и не даёт доказательств, кроме блога компании.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-ipnft-mechanism. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-ipnft-mechanism. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:7
+    quote: These tokens provide rights to intellectual property and control access to data, enabling researchers and companies
+      to raise funds without traditional grant applications and startup creation.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.4, Introduction
+    quote: IP-NFTs represent full legal rights to intellectual property and data access control for research.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; PDF p.4, Introduction
+    ratio: null
+    result: consistent
+- id: f-mkt-grants-time-effort-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports the attribution. Matches for grants (one figure, about 38 workdays per application, from a cited 2013
+    study); other funding methods are not analysed.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает атрибуцию. Совпадает для грантов (одна цифра, около 38 рабочих дней на заявку, из цитируемого исследования
+    2013 года); другие способы финансирования не разбираются.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-grants-time-effort. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-grants-time-effort. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:11
+    quote: Existing methods of research funding, such as grants, require a lot of time and effort from researchers.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.4-5, Introduction
+    quote: Most researchers spend a significant amount of time on funding, as confirmed by L. Herbert's research [4].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; PDF p.4-5, Introduction
+    ratio: null
+    result: consistent
+- id: f-mkt-blockchain-modernises-decentralised-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports it only in part. ''Analyses business models'' overstates a two-paragraph literature review; the modernisation
+    sentence is a single cited assertion.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает её лишь отчасти. «Анализирует бизнес-модели» — преувеличение для обзора литературы в два абзаца;
+    фраза о модернизации — одно утверждение со ссылкой.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-blockchain-modernises-decentralised. A retold source stays
+    stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-blockchain-modernises-decentralised. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:15
+    quote: It highlights the potential of blockchain for modernizing decentralized systems.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.5, Literature review
+    quote: Blockchain technologies contribute to the modernization of decentralized platforms.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; PDF p.5, Literature review
+    ratio: null
+    result: unconfirmed
+- id: f-mkt-lucid-review-induction-challenges-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports the attribution. Matches; the lucid-dreaming review is short (about two pages) and rests on secondary
+    sources.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает атрибуцию. Совпадает; обзор осознанных снов короткий (около двух страниц) и опирается на вторичные
+    источники.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-lucid-review-induction-challenges. A retold source stays stated
+    (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-lucid-review-induction-challenges. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:23
+    quote: An important part of the article is devoted to the review of lucid dreaming, its applications, and challenges in
+      its induction.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.7, Research in the field of lucid dreaming
+    quote: the main problem currently faced by lucid dreaming research is the need for a reliable induction technique
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; PDF p.7, Research in the field of lucid dreaming
+    ratio: null
+    result: consistent
+- id: f-mkt-banchenko-algorithm-discussed-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports the attribution. Matches; left out are that the algorithm is the authors'' own method and that ''7
+    of 18'' is a small uncontrolled count the paper calls successful.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает атрибуцию. Совпадает; опущено, что алгоритм — метод самих авторов, а «7 из 18» — малый неконтролируемый
+    подсчёт, который статья называет успешным.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-banchenko-algorithm-discussed. A retold source stays stated
+    (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-banchenko-algorithm-discussed. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:23
+    quote: Technologies and devices, including the 'Banchenko Algorithm,' associated with this field, are discussed here.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.7
+    quote: 'One of the recent successful active methods recorded is the "Banchenko Algorithm": out of 18 participants, 7 were
+      able to achieve a lucid dream state'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; PDF p.7
+    ratio: null
+    result: consistent
+- id: f-mkt-market-analysis-products-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports it only in part. ''No figures are given'' is wrong: the paper has many market figures, all taken from
+    third-party reports, none from lucid-dream sales.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает её лишь отчасти. «Цифр нет» — неверно: в статье много рыночных цифр, все из сторонних отчётов, ни
+    одной — о продажах, связанных с осознанными снами.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-market-analysis-products. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-market-analysis-products. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:27
+    quote: The article provides an analysis of the market related to "Banchenko Market", including the sales of medicines,
+      devices, herbal remedies, and related products.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.11, herbal tea section
+    quote: The size of this market was estimated at $3,314.5 million in 2021, and it is projected to reach $5,521.59 million
+      by 2030
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; PDF p.11, herbal tea section
+    ratio: null
+    result: unconfirmed
+- id: f-mkt-herbal-teas-traditional-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports the attribution. Matches; the paper itself says there is no research linking these teas to lucid dreaming.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает атрибуцию. Совпадает; статья сама говорит, что исследований связи этих чаёв с осознанными снами
+    нет.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-herbal-teas-traditional. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-herbal-teas-traditional. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:31
+    quote: The potential of herbal teas and supplements, which are traditionally associated with promoting lucid dreams, and
+      their role in the market, has been highlighted.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.11
+    quote: 'There are several teas and herbs that are traditionally associated with the potential to induce lucid dreaming:'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; PDF p.11
+    ratio: null
+    result: consistent
+- id: f-mkt-cocoa-oils-possible-role-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports it only in part. ''Possible'' is the paper''s word for cocoa; for essential oils the paper says the
+    claims lack scientific evidence, which is more negative than ''possible role''.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает её лишь отчасти. «Возможная» — слово статьи о какао; об эфирных маслах статья говорит, что утверждения
+    не имеют научных доказательств, что строже, чем «возможная роль».'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-cocoa-oils-possible-role. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-cocoa-oils-possible-role. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:35
+    quote: The article discusses the possible role of cocoa and essential oils in inducing lucid dreams and their impact on
+      the market.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.14, essential oils
+    quote: However, these claims lack scientific evidence, yet consumers actively buy and use them in large quantities.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; PDF p.14, essential oils
+    ratio: null
+    result: unconfirmed
+- id: f-mkt-pillow-market-growth-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports it only in part. ''No numbers are given'' is wrong: the paper gives 7.23% a year and USD 11.65 billion
+    by 2030, with no source and no link to lucid dreaming.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает её лишь отчасти. «Чисел нет» — неверно: статья даёт 7,23% в год и 11,65 млрд долларов к 2030 году,
+    без источника и без связи с осознанными снами.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-pillow-market-growth. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-pillow-market-growth. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:39
+    quote: The global pillow market is mentioned, highlighting its growth and segmentation.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.16
+    quote: The global pillow market is projected to grow at a rate of 7.23% per year and reach USD 11.65 billion by 2030.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; PDF p.16
+    ratio: null
+    result: unconfirmed
+- id: f-mkt-diet-genetics-impact-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports the attribution. Matches; the genetics-based diet is a product of the authors'' own organisation,
+    the ''research shows'' sentence is uncited, and the paper adds that the products do not guarantee lucid dreams.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает атрибуцию. Совпадает; диета на основе генетики — продукт организации самих авторов, фраза «исследования
+    показывают» без ссылки, а статья добавляет, что продукты не гарантируют осознанных снов.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-diet-genetics-impact. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-diet-genetics-impact. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:43
+    quote: The article explores the impact of healthy eating and genetics-based diets on the 'Banchenko Market'.
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.16
+    quote: Research shows that healthy eating and consumption of certain foods can promote the generation of lucid dreams.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; PDF p.16
+    ratio: null
+    result: consistent
+- id: f-mkt-four-nft-models-srccheck
+  claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
+    the source supports the attribution. Matches; the four models come from cited literature, and only the NFT creator model
+    is proposed for lucid-dream research.'
+  claim_ru: 'Сверка атрибуции статьи с источником «FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
+    "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)» (полный текст, открыт 2026-12-11):
+    источник подтверждает атрибуцию. Совпадает; четыре модели взяты из цитируемой литературы, а для исследований осознанных
+    снов предложена лишь модель «создатель NFT».'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-four-nft-models. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-four-nft-models. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-market-banchenko
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:47
+    quote: 'Concluding the article, four business models based on NFT are presented: NFT creation, NFT marketplace, companies
+      offering their own NFTs, and computer games with NFT sales.'
+    relation: supports
+  - source: mej-market-banchenko
+    locator: PDF p.3, Abstract; detailed p.19-20
+    quote: 'This work identifies four NFT business models: (1) NFT creator; (2) NFT market selling author''s NFT tokens; (3)
+      company offering proprietary NFTs (fan tokens); and (4) computer game with NFT sales.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: unknown
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict supported; PDF p.3, Abstract; detailed p.19-20
+    ratio: null
+    result: consistent
+- id: f-mkt-nft-2022-university-project-srccheck
+  claim_en: 'Source check of the article''s attribution to "IP-NFT for Researchers: A New Biomedical Funding Paradigm (Molecule
+    blog, 2021-08-19; reference 3 of the journal paper)" (full text, opened 2026-12-11): the source contradicts the attribution.
+    The reference behind the sentence (a Molecule blog post) is dated August 2021, not 2022; the article repeats the journal
+    paper''s wrong year, and the post shows a funding transaction, not a successful project.'
+  claim_ru: 'Сверка атрибуции статьи с источником «IP-NFT for Researchers: A New Biomedical Funding Paradigm (Molecule blog,
+    2021-08-19; reference 3 of the journal paper)» (полный текст, открыт 2026-12-11): источник противоречит атрибуции. Источник
+    фразы (пост в блоге Molecule) датирован августом 2021 года, а не 2022; статья повторяет ошибочный год журнальной статьи,
+    а пост показывает факт финансирования, а не успех проекта.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-mkt-nft-2022-university-project. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-mkt-nft-2022-university-project. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: mej-nft-literature-implicit
+    locator: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:3
+    quote: The successful use of NFTs to finance a university biomedical project in 2022 is noted.
+    relation: supports
+  - source: mej-nft-literature-implicit
+    locator: Molecule blog post, TL;DR; date line 'Aug 19, 2021'
+    quote: This week, the first university biomedical intellectual property (IP) and research project was funded as an NFT
+      (non-fungible token), enabled by a pioneering innovation at Molecule.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-25
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-25.yaml: Quote found verbatim in the re-opened source; ASRP line says what asrp_says states; verdict
+      follows. Molecule blog re-opened; quote verbatim; date line Aug 19, 2021. ASRP and the journal paper (PDF p.4) say 2022.
+      Contradicted on year is right for the cited reference; note the ASRP text is faithful to the paper itself.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict contradicted; Molecule blog post, TL;DR; date line 'Aug 19, 2021'
+    ratio: null
+    result: contradicted

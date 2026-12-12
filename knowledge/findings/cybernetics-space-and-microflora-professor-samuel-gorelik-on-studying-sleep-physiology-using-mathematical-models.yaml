@@ -48,8 +48,12 @@ findings:
     же изданию.
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-ref-dorokhov-interview (nothing found to open): not checkable; no work is named or could be
+    identified, so nothing was opened.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-ref-dorokhov-interview 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан,
+    открыть было нечего.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -268,8 +272,12 @@ findings:
     века до н. э., когда рациональное мышление сменило мифологическое.
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -537,8 +545,12 @@ findings:
     называться «лженауками».
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1037,8 +1049,12 @@ findings:
     совместные сны могут быть именно такими, как описано в интервью Дорохова и других источниках.
   type: opinion
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-ref-dorokhov-interview (nothing found to open): not checkable; no work is named or could be
+    identified, so nothing was opened.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-ref-dorokhov-interview 2026-12-11 (открыть нечего): проверить нельзя; труд не назван и не опознан,
+    открыть было нечего.'
   tier: core
   basis: study-text
   record_status: stated
@@ -1227,8 +1243,12 @@ findings:
     научный вывод из доказанных положений и фактов, а не сырая гипотеза; источник не назван.
   type: causal
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: core
   basis: study-text
   record_status: stated
@@ -1277,8 +1297,12 @@ findings:
     уровне и в зрительной и других основных сенсорных системах.
   type: mechanism
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1820,8 +1844,12 @@ findings:
     и что особые клетки сетчатки реагируют на свет и посылают сигналы прямо в систему управления поведением.
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1866,8 +1894,12 @@ findings:
   claim_ru: Собеседник говорит, что суточные циклы в организме человека запоминаются даже без естественного света.
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1953,8 +1985,12 @@ findings:
     обмена веществ и гормональной активности.
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1997,8 +2033,10 @@ findings:
     цикл, который организм сохраняет без внешних световых сигналов; эксперименты не названы.
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): the source supports it only in part; see f-gor-isolation-24h-cycle-srccheck.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): источник подтверждает её лишь отчасти; см. f-gor-isolation-24h-cycle-srccheck.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -2082,8 +2120,12 @@ findings:
     на них влияют температура, уличный шум и приливы.'
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   record_status: open
@@ -2226,8 +2268,10 @@ findings:
     не назван.
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): the source supports it only in part; see f-gor-25h-experiment-reported-srccheck.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): источник подтверждает её лишь отчасти; см. f-gor-25h-experiment-reported-srccheck.'
   tier: raw
   basis: study-text
   record_status: open
@@ -2548,8 +2592,12 @@ findings:
     динамических систем.
   type: definition
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -2939,8 +2987,12 @@ findings:
   claim_ru: Собеседник говорит, что нулевая энтропия это смерть и абсолютный нуль температуры, называя это фактом термодинамики.
   type: observation
   polarity: null
-  scope_en: One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name.
-  scope_ru: Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени.
+  scope_en: 'One statement by one interviewee in a long ASRP.media interview; no data shown, references only by name. Source
+    check 2026-12-11, gorelik-literature-implicit (abstract): not checkable; the abstract that was opened does not bear on
+    this statement.'
+  scope_ru: 'Одно высказывание одного собеседника в длинном интервью ASRP.media; данных нет, ссылки только по имени. Сверка
+    с источником gorelik-literature-implicit 2026-12-11 (аннотация): проверить нельзя; открытая аннотация не касается этого
+    утверждения.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -3430,3 +3482,126 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0502
   speaker: gorelik-speaker
+- id: f-gor-isolation-24h-cycle-srccheck
+  claim_en: 'Source check of the article''s attribution to "Unnamed textbook science and history the speaker leans on (historians,
+    thermodynamics, circadian isolation experiments, ergodic theory)" (abstract, opened 2026-12-11): the source supports it
+    only in part. The speaker names no experiment; matched by the reader to Czeisler et al. 1999, which gives an average period
+    of 24.18 hours, but under controlled dim light, not isolation from light.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Unnamed textbook science and history the speaker leans on (historians,
+    thermodynamics, circadian isolation experiments, ergodic theory)» (аннотация, открыт 2026-12-11): источник подтверждает
+    её лишь отчасти. Собеседник не называет опыт; читающий агент сопоставил его с Czeisler и др. 1999, где средний период
+    24,18 часа, но при контролируемом тусклом свете, а не в изоляции от света.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-gor-isolation-24h-cycle. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-gor-isolation-24h-cycle. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:47
+    quote: Experiments in which people were isolated from natural light and clocks showed that they developed a roughly 24-hour
+      cycle, which the body maintains even in the absence of external synchronization through light signals.
+    relation: supports
+  - source: gorelik-literature-implicit
+    locator: Czeisler et al. 1999, abstract (Crossref)
+    quote: the intrinsic period of the human circadian pacemaker averages 24.18 hours in both age groups
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-23
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-23.yaml: Quote verbatim in Crossref abstract of Czeisler 1999 (10.1126/science.284.5423.2177: ''averages
+      24.18 hours in both age groups''). Abstract says ''carefully controlled lighting'', so the ''not light-free isolation''
+      point is right. ''partly'' is generous because the match is the reader''s guess, but it is labelled.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; Czeisler et al. 1999, abstract (Crossref)
+    ratio: null
+    result: unconfirmed
+- id: f-gor-25h-experiment-reported-srccheck
+  claim_en: 'Source check of the article''s attribution to "Unnamed textbook science and history the speaker leans on (historians,
+    thermodynamics, circadian isolation experiments, ergodic theory)" (abstract, opened 2026-12-11): the source supports it
+    only in part. The same abstract attributes earlier 25-hour estimates to light exposure, as the organisers in the article
+    did; the speaker''s doubt about that explanation is his opinion and is not supported there.'
+  claim_ru: 'Сверка атрибуции статьи с источником «Unnamed textbook science and history the speaker leans on (historians,
+    thermodynamics, circadian isolation experiments, ergodic theory)» (аннотация, открыт 2026-12-11): источник подтверждает
+    её лишь отчасти. Та же аннотация объясняет прежние оценки в 25 часов воздействием света, как и организаторы в статье;
+    сомнение собеседника в этом объяснении — его мнение, аннотация его не поддерживает.'
+  type: claim-check
+  polarity: null
+  scope_en: 'Compares what the article attributes to the source with the source text the reading reached; the reader and the
+    verifier are different agents. The checked findings: f-gor-25h-experiment-reported. A retold source stays stated (K13).'
+  scope_ru: 'Сравнивает то, что статья приписывает источнику, с текстом источника, до которого дошло чтение; читал и проверял
+    разные агенты. Проверенные выводы: f-gor-25h-experiment-reported. Пересказанный источник остаётся stated (K13).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: gorelik-literature-implicit
+    locator: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:52
+    quote: The organizers explained this as the influence of artificial lighting, which people used at their discretion. And
+      they concluded that artificial light increases the circadian rhythm.
+    relation: supports
+  - source: gorelik-literature-implicit
+    locator: Czeisler et al. 1999, abstract (Crossref)
+    quote: the period of the body temperature rhythm reported to average 25 hours in adulthood ... those observations were
+      based on studies of humans exposed to light levels sufficient to confound circadian period estimation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: unknown
+    asrp_affiliated: unknown
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:evidence-reviewer:verify-src-23
+    verified_at: '2026-12-11'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'verify/src-23.yaml: Quote verbatim (with ellipsis) in the same abstract; it says earlier 25-hour estimates were
+      confounded by light. ASRP text matches the organisers'' explanation; speaker''s doubt is opinion. Verdict follows; match
+      is a guess, labelled.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-media-documents-1001
+  check:
+    repo_statement_en: null
+    repo_statement_ru: null
+    external_value: verdict partly; Czeisler et al. 1999, abstract (Crossref)
+    ratio: null
+    result: unconfirmed
