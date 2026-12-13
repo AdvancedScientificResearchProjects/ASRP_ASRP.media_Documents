@@ -1,5 +1,0 @@
-# Generated files: keep LF, collapse in diffs
-*.svg text eol=lf linguist-generated=true
-views/** linguist-generated=true
-guide/CATALOG*.md linguist-generated=true
-*.png binary

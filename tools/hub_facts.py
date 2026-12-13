@@ -102,6 +102,9 @@ def corner():
     K["claims"] = len(cl)
     K["claims_pass"] = sum((c.get("verification") or {}).get("semantic") == "pass" for c in cl)
     K["claims_fail"] = sum((c.get("verification") or {}).get("semantic") == "fail" for c in cl)
+    K["runs"] = len(glob.glob(os.path.join(ROOT, "knowledge", "runs", "*.yaml")))
+    K["documents"] = len(glob.glob(os.path.join(ROOT, "knowledge", "documents", "*.yaml")))
+    K["manifest"] = load("knowledge/manifest.yaml")["counts"]
     return K
 
 
