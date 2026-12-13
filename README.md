@@ -55,6 +55,9 @@ This repository is a media/knowledge catalog. It is **not** an experimental stud
 | <img src="guide/assets/icons/ecosystem.svg" width="28" alt=""> | Ecosystem and patent applications | related repositories, application numbers, contacts | [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md) |
 | <img src="guide/assets/icons/open.svg" width="28" alt=""> | Open questions | inconsistencies found in the repository | [guide/OPEN-QUESTIONS.md](guide/OPEN-QUESTIONS.md) |
 | <img src="guide/assets/icons/figures.svg" width="28" alt=""> | Figures | every picture and diagram | [guide/FIGURES.md](guide/FIGURES.md) |
+| <img src="guide/assets/icons/catalog.svg" width="28" alt=""> | Catalog of all pieces | export and live-site pieces by topic and date, with time line, press map and language pictures | [guide/CATALOG.md](guide/CATALOG.md) |
+| <img src="guide/assets/icons/views.svg" width="28" alt=""> | Knowledge views | what each piece says and rests on, hub claims and their check | [guide/views/README.md](guide/views/README.md) |
+| <img src="guide/assets/icons/contribute.svg" width="28" alt=""> | Contributing | add a piece, fix a record, run the generators and checks | [guide/CONTRIBUTING.md](guide/CONTRIBUTING.md) |
 | <img src="guide/assets/icons/archive.svg" width="28" alt=""> | Previous README | kept byte for byte | [archive/README_2026-11-19_pre-showcase.md](archive/README_2026-11-19_pre-showcase.md) |
 
 Guide index: [guide/README.md](guide/README.md).

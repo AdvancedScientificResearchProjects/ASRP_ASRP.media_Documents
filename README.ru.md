@@ -55,6 +55,9 @@
 | <img src="guide/assets/icons/ecosystem.svg" width="28" alt=""> | Экосистема и патентные заявки | связанные репозитории, номера заявок, контакты | [guide/ECOSYSTEM.ru.md](guide/ECOSYSTEM.ru.md) |
 | <img src="guide/assets/icons/open.svg" width="28" alt=""> | Открытые вопросы | несостыковки в репозитории | [guide/OPEN-QUESTIONS.ru.md](guide/OPEN-QUESTIONS.ru.md) |
 | <img src="guide/assets/icons/figures.svg" width="28" alt=""> | Иллюстрации | все картинки и диаграммы | [guide/FIGURES.ru.md](guide/FIGURES.ru.md) |
+| <img src="guide/assets/icons/catalog.svg" width="28" alt=""> | Каталог всех материалов | материалы экспорта и сайта по темам и датам, с линией времени, картой публикаций и языками | [guide/CATALOG.ru.md](guide/CATALOG.ru.md) |
+| <img src="guide/assets/icons/views.svg" width="28" alt=""> | Виды знаний | что говорит каждый материал и на что опирается, утверждения хаба и их проверка | [guide/views/README.ru.md](guide/views/README.ru.md) |
+| <img src="guide/assets/icons/contribute.svg" width="28" alt=""> | Как внести вклад | добавить материал, исправить запись, запустить генераторы и проверки | [guide/CONTRIBUTING.ru.md](guide/CONTRIBUTING.ru.md) |
 | <img src="guide/assets/icons/archive.svg" width="28" alt=""> | Прежний README | сохранён байт в байт | [archive/README_2026-11-19_pre-showcase.md](archive/README_2026-11-19_pre-showcase.md) |
 
 Индекс руководства: [guide/README.ru.md](guide/README.ru.md).
