@@ -39,7 +39,10 @@ def pre_files():
 
 def facts():
     F = {}
-    slugs = sorted(d for d in os.listdir(os.path.join(ROOT, "documents")) if os.path.isdir(os.path.join(ROOT, "documents", d)))
+    # The showcase counts the documents migrated from the platform export: folders with metadata.yaml. Folders saved
+    # later from the live site carry meta.yaml instead; they are counted by tools/hub_facts.py, not here.
+    slugs = sorted(d for d in os.listdir(os.path.join(ROOT, "documents"))
+                   if os.path.isfile(os.path.join(ROOT, "documents", d, "metadata.yaml")))
     F["docs"] = len(slugs)
     types, status, topics, free = {}, {}, {}, 0
     en = ru = both = 0
