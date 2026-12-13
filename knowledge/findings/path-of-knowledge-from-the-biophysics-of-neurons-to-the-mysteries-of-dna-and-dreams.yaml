@@ -2245,7 +2245,8 @@ findings:
     external_value: verdict partly; Europe PMC abstract of "Possible traces of resonance signaling in the genome" (Prog. Biophys.
       Mol. Biol., PMID 31790704), listed at https://dnaresonance.org/papers
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope, number]
 - id: f-saveliev-dna-articles-small-share-srccheck
   claim_en: 'Source check of the article''s attribution to "DNA-resonance articles by Rempel and Saveliev (collection on dnaresonance.org)"
     (full text, opened 2026-12-11): the source supports it only in part. ''Quite a few articles'' fits the foundation''s list
@@ -2307,7 +2308,8 @@ findings:
     external_value: verdict partly; https://dnaresonance.org/papers (entries dated 2019 and 2020; 8 entries on the page list
       a Savelev/Savelyev author with Myakishev-Rempel)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-saveliev-dna-resonance-possible-srccheck
   claim_en: 'Source check of the article''s attribution to "DNA-resonance articles by Rempel and Saveliev (collection on dnaresonance.org)"
     (full text, opened 2026-12-11): the source supports the attribution. Supported only at the level of a hypothesis, as the

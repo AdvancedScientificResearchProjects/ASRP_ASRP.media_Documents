@@ -1086,7 +1086,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; PDF p.5, Literature review
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-mkt-lucid-review-induction-challenges-srccheck
   claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
     "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
@@ -1269,7 +1270,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; PDF p.11, herbal tea section
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [number]
 - id: f-mkt-herbal-teas-traditional-srccheck
   claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
     "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
@@ -1388,7 +1390,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; PDF p.14, essential oils
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-mkt-pillow-market-growth-srccheck
   claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
     "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):
@@ -1447,7 +1450,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; PDF p.16
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [number]
 - id: f-mkt-diet-genetics-impact-srccheck
   claim_en: 'Source check of the article''s attribution to "FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES:
     "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)" (full text, opened 2026-12-11):

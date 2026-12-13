@@ -1760,7 +1760,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; Stumbrys, Erlacher, Schredl 2016, abstract (Europe PMC PMID 25846062)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, missing-caveat]
 - id: f-erlacher-survey-20pct-srccheck
   claim_en: 'Source check of the article''s attribution to "Erlacher''s own unnamed studies and surveys on lucid dreaming
     in athletes, and general dream-research lore" (abstract, opened 2026-12-11): the source supports it only in part. If the
@@ -1822,4 +1823,5 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; Erlacher, Stumbrys, Schredl 2012, abstract (Crossref)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [number]

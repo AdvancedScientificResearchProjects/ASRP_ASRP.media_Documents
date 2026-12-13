@@ -4238,4 +4238,5 @@ findings:
     external_value: verdict partly; AJMCRR article page, abstract (https://ajmcrr.com/index.php/pub/article/view/229), via
       fetch summary; matched to the interview by me, not by the text
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, number]

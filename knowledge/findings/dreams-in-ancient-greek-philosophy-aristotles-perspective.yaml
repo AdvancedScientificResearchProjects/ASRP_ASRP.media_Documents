@@ -1138,7 +1138,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; On Dreams, part 2 (after-effects of perception)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-arist-visions-physiological-causes-srccheck
   claim_en: 'Source check of the article''s attribution to "Aristotle, On Dreams (the work the article calls ''On Dreams'')"
     (full text, opened 2026-12-11): the source supports it only in part. Illusions caused by illness are discussed; digestion
@@ -1197,7 +1198,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; On Dreams, part 3
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-arist-prophetic-dreams-srccheck
   claim_en: 'Source check of the article''s attribution to "Aristotle, On Dreams (the work the article calls ''On Dreams'')"
     (full text, opened 2026-12-11): the statement was not found in the text read. Prophetic dreams are not treated in On Dreams;
@@ -1306,7 +1308,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; On Dreams, part 3
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [wrong-work]
 - id: f-arist-enypnion-controllable-state-srccheck
   claim_en: 'Source check of the article''s attribution to "Aristotle, On Dreams (the work the article calls ''On Dreams'')"
     (full text, opened 2026-12-11): the source supports it only in part. Awareness of dreaming while asleep is mentioned in
@@ -1366,7 +1369,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; On Dreams, part 3
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-arist-interpretation-symbolic-srccheck
   claim_en: 'Source check of the article''s attribution to "Aristotle, On Dreams (the work the article calls ''On Dreams'')"
     (full text, opened 2026-12-11): the statement was not found in the text read. No discussion of dream interpretation or
@@ -1476,7 +1480,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; On Prophesying by Dreams, part 1 opening
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [wrong-work]
 - id: f-arist-predictive-dreams-convey-info-srccheck
   claim_en: 'Source check of the article''s attribution to "Aristotle, ''On Predictions in Dreams'' (Greek title as printed:
     Περὶ τῶν ἐνυπνίων)" (full text, opened 2026-12-11): the source supports it only in part. Aristotle allows some dreams
@@ -1536,7 +1541,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; On Prophesying by Dreams, part 1
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-arist-sleep-physiology-analysis-srccheck
   claim_en: 'Source check of the article''s attribution to "Aristotle''s writings on the physiology of sleep (no work named)"
     (full text, opened 2026-12-11): the source supports it only in part. On Sleep analyses sleep physiologically (evaporation,
@@ -1594,7 +1600,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; On Sleep and Sleeplessness, part 1
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-arist-breathing-slower-regular-srccheck
   claim_en: 'Source check of the article''s attribution to "Aristotle''s writings on the physiology of sleep (no work named)"
     (full text, opened 2026-12-11): the statement was not found in the text read. No statement on slower breathing or a stable
@@ -1705,7 +1712,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; On Sleep and Sleeplessness, part 1
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-arist-brain-processes-srccheck
   claim_en: 'Source check of the article''s attribution to "Aristotle''s writings on the physiology of sleep (no work named)"
     (full text, opened 2026-12-11): the source supports it only in part. The brain appears as the cool part that condenses
@@ -1761,7 +1769,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; On Sleep and Sleeplessness, part 3
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-arist-memory-consolidation-srccheck
   claim_en: 'Source check of the article''s attribution to "Aristotle''s writings on the physiology of sleep (no work named)"
     (full text, opened 2026-12-11): the statement was not found in the text read. No idea of memory consolidation in either

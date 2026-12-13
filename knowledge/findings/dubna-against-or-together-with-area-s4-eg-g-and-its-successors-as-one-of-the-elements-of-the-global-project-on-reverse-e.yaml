@@ -2028,7 +2028,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; archived page, opening paragraph (below the title)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat]
 - id: f-dub-lazar-1989-claim-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Bob Lazar, UFO Hoaxster (HowStuffWorks page)" (full text, opened
     2026-12-11): the source supports it only in part. The page says the craft used element 115; ''stable isotope'' and ''top-secret
@@ -2087,4 +2088,5 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; archived page, second paragraph
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]

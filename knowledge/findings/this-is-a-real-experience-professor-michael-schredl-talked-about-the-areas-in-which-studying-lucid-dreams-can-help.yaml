@@ -847,7 +847,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; Abstract
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-schredl-realtime-dialogue-method-srccheck
   claim_en: 'Source check of the article''s attribution to "Real-time dialogue between experimenters and dreamers during REM
     sleep" (full text, opened 2026-12-11): the source supports the attribution. Matches the paper; the article leaves out

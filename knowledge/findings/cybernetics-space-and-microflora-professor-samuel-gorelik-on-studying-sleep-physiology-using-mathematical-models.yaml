@@ -3542,7 +3542,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; Czeisler et al. 1999, abstract (Crossref)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [number, scope]
 - id: f-gor-25h-experiment-reported-srccheck
   claim_en: 'Source check of the article''s attribution to "Unnamed textbook science and history the speaker leans on (historians,
     thermodynamics, circadian isolation experiments, ergodic theory)" (abstract, opened 2026-12-11): the source supports it
@@ -3604,4 +3605,5 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; Czeisler et al. 1999, abstract (Crossref)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength]

@@ -4021,7 +4021,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (About the Authors, p.9)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [number, scope]
 - id: f-qi-string-theory-work-srccheck
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The 2017 abstract shows string cosmology work on the birth
@@ -4082,7 +4083,8 @@ findings:
     external_value: verdict partly; OpenAlex abstract record of "The birth of the universe in a new G-theory approach", Mod.
       Phys. Lett. A 2017, doi 10.1142/s021773231750033x, https://api.openalex.org/works/W2545153390 (abstract only)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-qi-zero-universes-proven-srccheck
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The source proposes a model (''we propose''); ''proven''
@@ -4144,7 +4146,8 @@ findings:
     external_value: verdict partly; OpenAlex abstract record of the 2019 viXra preprint "Emergence of Life from Highly Excited
       Strings Beyond Darwin's Theory", https://api.openalex.org/works/W2970336388 (abstract only; viXra page not opened)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-qi-origin-of-life-quantum-intelligence-srccheck
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. Hedged in the preprint (''it seems''); it links the spark
@@ -4205,7 +4208,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-qi-four-areas-srccheck
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The preprint has ''at least four'' space-time regions formed
@@ -4265,7 +4269,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-qi-white-hole-habitat-srccheck
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The preprint says the white-hole region ''can be'' the
@@ -4324,7 +4329,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-qi-entry-by-acceleration-srccheck
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The particle that makes other particles intelligent is
@@ -4384,7 +4390,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-A)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-qi-curved-spacetime-transfer-srccheck
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. Curvature by acceleration and transfer from the white region
@@ -4444,7 +4451,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-qi-every-being-unique-qi-srccheck
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The preprint speaks of one intelligence per human entering
@@ -4503,7 +4511,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (Introduction)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope, population]
 - id: f-qi-no-death-srccheck
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The preprint says the body dies and the intelligence continues
@@ -4562,7 +4571,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (abstract)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-qi-dead-enter-brain-asleep-srccheck
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. Entry during sleep or illness is stated; keeping information
@@ -4622,7 +4632,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (III-C)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-qi-credentials-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. Self-stated ''more than 80 articles'' (2024) versus ''over
@@ -4682,7 +4693,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (About the Authors, p.9)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [number, scope]
 - id: f-qi-string-theory-work-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The 2017 abstract shows string cosmology work on the birth
@@ -4743,7 +4755,8 @@ findings:
     external_value: verdict partly; OpenAlex abstract record of "The birth of the universe in a new G-theory approach", Mod.
       Phys. Lett. A 2017, doi 10.1142/s021773231750033x, https://api.openalex.org/works/W2545153390 (abstract only)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-qi-zero-universes-proven-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The source proposes a model (''we propose''); ''proven''
@@ -4805,7 +4818,8 @@ findings:
     external_value: verdict partly; OpenAlex abstract record of the 2019 viXra preprint "Emergence of Life from Highly Excited
       Strings Beyond Darwin's Theory", https://api.openalex.org/works/W2970336388 (abstract only; viXra page not opened)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-qi-zero-universes-proven-srccheck-3
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. A joining of zero-dimensional manifolds is proposed; ''the
@@ -4866,7 +4880,8 @@ findings:
     external_value: verdict partly; OpenAlex abstract record of the 2019 viXra preprint "Emergence of Life from Highly Excited
       Strings Beyond Darwin's Theory", https://api.openalex.org/works/W2970336388 (abstract only; viXra page not opened)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-qi-origin-of-life-quantum-intelligence-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. Hedged in the preprint (''it seems''); no single intelligence
@@ -4926,7 +4941,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-qi-four-areas-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. ''At least four'' regions from an accelerating spark, as
@@ -4986,7 +5002,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-qi-white-hole-habitat-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The white-hole region ''can be'' the origin, not the ''primary
@@ -5045,7 +5062,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-qi-entry-by-acceleration-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. Acceleration opening regions between which intelligence
@@ -5105,7 +5123,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-qi-entry-by-acceleration-srccheck-3
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. ''Connects to other particles and makes them intelligent''
@@ -5165,7 +5184,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-A)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-qi-curved-spacetime-transfer-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. The mechanism is stated for a photon spark at a fertilised
@@ -5225,7 +5245,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (II-B)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]
 - id: f-qi-no-death-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. Body death is stated as real; survival of the intelligence
@@ -5284,7 +5305,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (abstract)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [strength]
 - id: f-qi-no-death-srccheck-3
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports it only in part. Communication with the living by entering their brains
@@ -5343,7 +5365,8 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (III-C)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-qi-dead-enter-brain-asleep-srccheck-2
   claim_en: 'Source check of the article''s attribution to "Sepehri''s articles on quantum intelligence (not itemised)" (full
     text, opened 2026-12-11): the source supports the attribution. Stated in the preprint as its own hypothesis, without data;
@@ -5463,4 +5486,5 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; https://www.qeios.com/read/D6MJPY/pdf (III-C)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]

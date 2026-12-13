@@ -714,4 +714,5 @@ findings:
     repo_statement_ru: null
     external_value: verdict partly; Gutenberg 66048, chapter on wish-fulfilment (line ~7753)
     ratio: null
-    result: unconfirmed
+    result: partly
+    difference: [scope]
