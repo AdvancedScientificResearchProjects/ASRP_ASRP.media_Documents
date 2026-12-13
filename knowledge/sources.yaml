@@ -136,10 +136,15 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (metadata only): Only catalogue or metadata records were reached; the text was not opened.
     Opened: https://openlibrary.org/works/OL4440907W.json; https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/.
-    Attribution checks that passed verification: not checkable 1; 1 did not pass and stay open (run-media-documents-1001).'
+    Attribution checks that passed verification: not checkable 1; 1 did not pass and stay open (run-media-documents-1001).
+    Reader note 2026-12-11: ''Book of Experiments'' is not an established title of Kitab al-Manazir (Book of Optics); the
+    entry should say so. Year is null; the Optics was written c. 1011-1021 per a search-result summary, not verified in a
+    primary text.'
   notes_ru: 'Чтение 2026-12-11 (только метаданные): Найдены лишь каталожные записи или метаданные; текст не открывался. Открыто:
     https://openlibrary.org/works/OL4440907W.json; https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/. Проверки
-    атрибуции, прошедшие проверку: не проверяемо 1; 1 не прошли и остаются открытыми (run-media-documents-1001).'
+    атрибуции, прошедшие проверку: не проверяемо 1; 1 не прошли и остаются открытыми (run-media-documents-1001). Заметка читателя
+    2026-12-11: «Book of Experiments» не является устоявшимся названием Kitab al-Manazir (Книга оптики); запись должна это
+    отражать. Год не указан; Оптика написана ок. 1011-1021 по сводке поиска, в первоисточнике не проверено.'
 - id: anna-budanova-speaker
   kind: interview
   title: Anna Budanova, speaker in the ASRP.media interview 'It's as if you become a superhuman'
@@ -304,7 +309,7 @@ sources:
   venue: null
   ids:
     doi: null
-    url: https://openlibrary.org/works/OL15191088W
+    url: http://classics.mit.edu/Aristotle/dreams.html
     fulltext: http://classics.mit.edu/Aristotle/dreams.html
   peer_review: unknown
   publisher_affiliation: unknown
@@ -361,20 +366,24 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (full text): On Dreams in J. I. Beare''s English translation, read in full on the MIT Internet
     Classics Archive. Opened: http://classics.mit.edu/Aristotle/dreams.html; https://openlibrary.org/works/OL15191088W.json.
-    Attribution checks that passed verification: partly 4, not in text read 3 (run-media-documents-1001).'
+    Attribution checks that passed verification: partly 4, not in text read 3 (run-media-documents-1001). Reader note 2026-12-11:
+    Actual work: Aristotle, On Dreams, c. 350 BCE, Beare translation (Oxford 1908), available at MIT Classics. The Open Library
+    record is only a modern reprint listing.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): «О сновидениях» в английском переводе Дж. И. Бира, прочитан целиком в MIT Internet
     Classics Archive. Открыто: http://classics.mit.edu/Aristotle/dreams.html; https://openlibrary.org/works/OL15191088W.json.
-    Проверки атрибуции, прошедшие проверку: отчасти 4, нет в прочитанном 3 (run-media-documents-1001).'
+    Проверки атрибуции, прошедшие проверку: отчасти 4, нет в прочитанном 3 (run-media-documents-1001). Заметка читателя 2026-12-11:
+    Фактическое произведение: Аристотель, «О сновидениях», ок. 350 до н. э., перевод Beare (Оксфорд, 1908), доступен на MIT
+    Classics. Запись Open Library — лишь листинг современного переиздания.'
 - id: aristotle-on-predictions-in-dreams
   kind: book
-  title: 'Aristotle, ''On Predictions in Dreams'' (Greek title as printed: Περὶ τῶν ἐνυπνίων)'
+  title: On Prophesying by Dreams (On Divination in Sleep)
   authors:
   - Aristotle
   year: null
   venue: null
   ids:
     doi: null
-    url: null
+    url: http://classics.mit.edu/Aristotle/prophesying.html
     fulltext: http://classics.mit.edu/Aristotle/prophesying.html
   peer_review: unknown
   publisher_affiliation: unknown
@@ -427,10 +436,12 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (full text): On Prophesying by Dreams (De Divinatione per Somnum), Beare translation, read
     in full on the MIT Internet Classics Archive. The Greek title the article prints is that of On Dreams. Opened: http://classics.mit.edu/Aristotle/prophesying.html.
-    Attribution checks that passed verification: partly 2 (run-media-documents-1001).'
+    Attribution checks that passed verification: partly 2 (run-media-documents-1001). Reader note 2026-12-11: The Greek title
+    as printed in the article is that of On Dreams, not of this work.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): «О пророчестве во сне» (De Divinatione per Somnum), перевод Бира, прочитан
     целиком в MIT Internet Classics Archive. Напечатанное в статье греческое название принадлежит «О сновидениях». Открыто:
-    http://classics.mit.edu/Aristotle/prophesying.html. Проверки атрибуции, прошедшие проверку: отчасти 2 (run-media-documents-1001).'
+    http://classics.mit.edu/Aristotle/prophesying.html. Проверки атрибуции, прошедшие проверку: отчасти 2 (run-media-documents-1001).
+    Заметка читателя 2026-12-11: Греческое название, напечатанное в статье, относится к «О сновидениях», а не к этому произведению.'
 - id: aristotle-sleep-writings
   kind: unspecified
   title: Aristotle's writings on the physiology of sleep (no work named)
@@ -491,11 +502,13 @@ sources:
   notes_en: 'Reading 2026-12-11 (full text): The article names no work; On Sleep and Sleeplessness and On Dreams (Beare translation)
     were read in full as the likeliest texts. Other Parva Naturalia treatises were not read. Opened: http://classics.mit.edu/Aristotle/sleep.html;
     http://classics.mit.edu/Aristotle/dreams.html. Attribution checks that passed verification: partly 3, not in text read
-    2 (run-media-documents-1001).'
+    2 (run-media-documents-1001). Reader note 2026-12-11: Candidate work: On Sleep and Sleeplessness (Parva Naturalia). Keep
+    resolution unresolved because the article does not name the work.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): Статья не называет труда; как наиболее вероятные прочитаны целиком «О сне и
     бодрствовании» и «О сновидениях» (перевод Бира). Другие «Малые трактаты о природе» не читались. Открыто: http://classics.mit.edu/Aristotle/sleep.html;
     http://classics.mit.edu/Aristotle/dreams.html. Проверки атрибуции, прошедшие проверку: отчасти 3, нет в прочитанном 2
-    (run-media-documents-1001).'
+    (run-media-documents-1001). Заметка читателя 2026-12-11: Кандидат: «О сне и бодрствовании» (Parva Naturalia). Оставить
+    неразрешённым, так как статья не называет произведение.'
 - id: army-digest-rbc-2019
   kind: media-article
   title: '''Super Soldier for the Warrior of the Future'' (RBC, April 2019, citing the magazine ''Army Digest'')'
@@ -1093,9 +1106,11 @@ sources:
     appraised_by: agent:sonnet:run-media-documents-0901
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (nothing found to open): No work is named or could be identified, so nothing was opened. Attribution
-    checks that passed verification: not checkable 2 (run-media-documents-1001).'
+    checks that passed verification: not checkable 2 (run-media-documents-1001). Reader note 2026-12-11: Kind ''other'' is
+    fine. No document exists apart from the editorial paraphrase.'
   notes_ru: 'Чтение 2026-12-11 (открыть нечего): Труд не назван и не опознан, открыть было нечего. Проверки атрибуции, прошедшие
-    проверку: не проверяемо 2 (run-media-documents-1001).'
+    проверку: не проверяемо 2 (run-media-documents-1001). Заметка читателя 2026-12-11: Kind «other» подходит. Документа помимо
+    редакционного пересказа не существует.'
 - id: astral-reconnaissance-lore
   kind: tradition
   title: '''Astral reconnaissance'' attributed to military services (no source)'
@@ -1957,10 +1972,14 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (metadata only): Only catalogue or metadata records were reached; the text was not opened.
     Opened: https://rebis.site/turquoiselog/; https://rebis.site/assets/index-COQiFhyV.js; http://web.archive.org/web/20260516175249/https://rebis.site/turquoiselog/.
-    Attribution checks that passed verification: not checkable 2 (run-media-documents-1001).'
+    Attribution checks that passed verification: not checkable 2 (run-media-documents-1001). Reader note 2026-12-11: The page
+    title is now the Barbos and Kokos product page; the stored title (bIIrёzka project) is not what the URL shows. Access
+    ''open'' is true for the URL, but the described project is absent.'
   notes_ru: 'Чтение 2026-12-11 (только метаданные): Найдены лишь каталожные записи или метаданные; текст не открывался. Открыто:
     https://rebis.site/turquoiselog/; https://rebis.site/assets/index-COQiFhyV.js; http://web.archive.org/web/20260516175249/https://rebis.site/turquoiselog/.
-    Проверки атрибуции, прошедшие проверку: не проверяемо 2 (run-media-documents-1001).'
+    Проверки атрибуции, прошедшие проверку: не проверяемо 2 (run-media-documents-1001). Заметка читателя 2026-12-11: Заголовок
+    страницы сейчас — страница продукта Barbos and Kokos; сохранённое название (проект bIIrёzka) не совпадает с тем, что показывает
+    URL. Access «open» верно для URL, но описанного проекта там нет.'
 - id: blokhin-2015-schumann
   kind: article
   title: The influence of electromagnetic Schumann resonances on the brain rhythms during sleep
@@ -2313,8 +2332,8 @@ sources:
   title: Carlos Castaneda, The Art of Dreaming
   authors:
   - Castaneda, Carlos
-  year: null
-  venue: null
+  year: 1993
+  venue: HarperCollins
   ids:
     doi: null
     url: https://openlibrary.org/works/OL1884575W
@@ -2362,9 +2381,12 @@ sources:
     appraised_by: agent:sonnet:run-media-documents-0901
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (metadata only): Only catalogue or metadata records were reached; the text was not opened.
-    Opened: https://openlibrary.org/works/OL1884575W. Attribution checks that passed verification: not checkable 4 (run-media-documents-1001).'
+    Opened: https://openlibrary.org/works/OL1884575W. Attribution checks that passed verification: not checkable 4 (run-media-documents-1001).
+    Reader note 2026-12-11: Kind ''book'' stays, but this is a first-person esoteric narrative, not scholarship.'
   notes_ru: 'Чтение 2026-12-11 (только метаданные): Найдены лишь каталожные записи или метаданные; текст не открывался. Открыто:
-    https://openlibrary.org/works/OL1884575W. Проверки атрибуции, прошедшие проверку: не проверяемо 4 (run-media-documents-1001).'
+    https://openlibrary.org/works/OL1884575W. Проверки атрибуции, прошедшие проверку: не проверяемо 4 (run-media-documents-1001).
+    Заметка читателя 2026-12-11: Kind «book» сохраняется, но это эзотерическое повествование от первого лица, а не научный
+    труд.'
 - id: castaneda-books-double-position
   kind: book
   title: Carlos Castaneda's books (the 'double position' technique; no title given)
@@ -3122,12 +3144,16 @@ sources:
     Review C synthesis report (title and date only), the abstract of the 2016 IUPAC/IUPAP report and the IUPAC naming notices.
     Opened: https://api.crossref.org/works/10.1103/PhysRevC.69.021601; https://api.crossref.org/works/10.1515/pac-2015-0502;
     https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/; https://iupac.org/iupac-is-naming-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/.
-    Attribution checks that passed verification: contradicted 1; 1 did not pass and stay open (run-media-documents-1001).'
+    Attribution checks that passed verification: contradicted 1; 1 did not pass and stay open (run-media-documents-1001).
+    Reader note 2026-12-11: The first synthesis report is dated 2004 (not 2010). The name was disclosed in June 2016 and approved
+    on 28 November 2016 (IUPAC page).'
   notes_ru: 'Чтение 2026-12-11 (аннотация): Ссылки нет; читающий агент сопоставил запись Crossref о сообщении о синтезе в
     Physical Review C 2004 года (только название и дата), аннотацию отчёта IUPAC/IUPAP 2016 года и уведомления IUPAC об именовании.
     Открыто: https://api.crossref.org/works/10.1103/PhysRevC.69.021601; https://api.crossref.org/works/10.1515/pac-2015-0502;
     https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/; https://iupac.org/iupac-is-naming-the-four-new-elements-nihonium-moscovium-tennessine-and-oganesson/.
-    Проверки атрибуции, прошедшие проверку: противоречит 1; 1 не прошли и остаются открытыми (run-media-documents-1001).'
+    Проверки атрибуции, прошедшие проверку: противоречит 1; 1 не прошли и остаются открытыми (run-media-documents-1001). Заметка
+    читателя 2026-12-11: Первое сообщение о синтезе датировано 2004 г. (не 2010). Название раскрыто в июне 2016 и утверждено
+    28 ноября 2016 (страница IUPAC).'
 - id: erlacher-interview-2023
   kind: interview
   title: Interview with Daniel Erlacher by ASRP.media (published 2023-11-06)
@@ -3218,12 +3244,14 @@ sources:
     probable matches (Erlacher and Schredl 2010, Erlacher, Stumbrys and Schredl 2012, Stumbrys, Erlacher and Schredl 2016).
     The matches are the reader''s, not the article''s. Opened: https://api.crossref.org/works/10.1123/tsp.24.2.157; https://api.crossref.org/works/10.2190/ic.31.3.f;
     https://www.ebi.ac.uk/europepmc/webservices/rest/search. Attribution checks that passed verification: partly 2, not checkable
-    3; 1 did not pass and stay open (run-media-documents-1001).'
+    3; 1 did not pass and stay open (run-media-documents-1001). Reader note 2026-12-11: Stored title is acceptable; it refers
+    to an interview, not a publication. Year and venue stay null.'
   notes_ru: 'Чтение 2026-12-11 (аннотация): Собеседник ссылается на свои работы по памяти; читающий агент открыл аннотации
     вероятных совпадений (Erlacher и Schredl 2010; Erlacher, Stumbrys и Schredl 2012; Stumbrys, Erlacher и Schredl 2016).
     Совпадения выбраны агентом, а не статьёй. Открыто: https://api.crossref.org/works/10.1123/tsp.24.2.157; https://api.crossref.org/works/10.2190/ic.31.3.f;
     https://www.ebi.ac.uk/europepmc/webservices/rest/search. Проверки атрибуции, прошедшие проверку: отчасти 2, не проверяемо
-    3; 1 не прошли и остаются открытыми (run-media-documents-1001).'
+    3; 1 не прошли и остаются открытыми (run-media-documents-1001). Заметка читателя 2026-12-11: Сохранённое название приемлемо;
+    это интервью, а не публикация. Год и venue остаются null.'
 - id: facebook-scientist-outflow-post
   kind: web
   title: Social-media post by a private account (handle not recorded) cited for the outflow of scientists from the USA
@@ -4155,7 +4183,7 @@ sources:
   kind: media-article
   title: ASRP.media interview with Professor Vladimir Dorokhov on shared dreaming
   authors: []
-  year: null
+  year: 2023
   venue: null
   ids:
     doi: null
@@ -4208,9 +4236,11 @@ sources:
     appraised_by: agent:sonnet:run-media-documents-0901
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (nothing found to open): No work is named or could be identified, so nothing was opened. Attribution
-    checks that passed verification: not checkable 2 (run-media-documents-1001).'
+    checks that passed verification: not checkable 2 (run-media-documents-1001). Reader note 2026-12-11: Date found: 2023-04-18.
+    This record is a duplicate of dorokhov-interview-2023.'
   notes_ru: 'Чтение 2026-12-11 (открыть нечего): Труд не назван и не опознан, открыть было нечего. Проверки атрибуции, прошедшие
-    проверку: не проверяемо 2 (run-media-documents-1001).'
+    проверку: не проверяемо 2 (run-media-documents-1001). Заметка читателя 2026-12-11: Найдена дата 2023-04-18. Запись дублирует
+    dorokhov-interview-2023.'
 - id: gorelik-speaker
   kind: interview
   title: Samuil Leibovich Gorelik, speaker in the ASRP.media interview "Cybernetics, space, and microflora"
@@ -4403,11 +4433,13 @@ sources:
   notes_en: 'Reading 2026-12-11 (abstract): Personal experience of the speaker; the reader opened the abstract of the related
     ASRP-affiliated 2024 paper on the Grivtsova method (AJMCRR). The paper does not mention the 15 years. Opened: https://api.crossref.org/works/10.58372/2835-6276.1206;
     https://ajmcrr.com/index.php/pub/article/view/229. Attribution checks that passed verification: partly 1, not checkable
-    1 (run-media-documents-1001).'
+    1 (run-media-documents-1001). Reader note 2026-12-11: Personal-experience is correct for the ''15 years''. A related ASRP-affiliated
+    paper exists (DOI in the reader record) and could be added as a second source.'
   notes_ru: 'Чтение 2026-12-11 (аннотация): Личный опыт собеседницы; читающий агент открыл аннотацию связанной с ASRP статьи
     2024 года о методе Гривцовой (AJMCRR). Статья не упоминает 15 лет. Открыто: https://api.crossref.org/works/10.58372/2835-6276.1206;
     https://ajmcrr.com/index.php/pub/article/view/229. Проверки атрибуции, прошедшие проверку: отчасти 1, не проверяемо 1
-    (run-media-documents-1001).'
+    (run-media-documents-1001). Заметка читателя 2026-12-11: Personal-experience верно для «15 лет». Существует связанная
+    статья ASRP-аффилированных авторов (DOI в записи читателя), её можно добавить вторым источником.'
 - id: gravity-probe-b
   kind: other
   title: NASA Gravity Probe B mission, named by the speaker as confirming frame dragging
@@ -4745,10 +4777,14 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (full text): The Interpretation of Dreams (Brill English translation, Project Gutenberg 66048)
     read as the work behind the named theory; the article names no edition. Opened: https://www.gutenberg.org/cache/epub/66048/pg66048.txt.
-    Attribution checks that passed verification: supported 1, partly 1 (run-media-documents-1001).'
+    Attribution checks that passed verification: supported 1, partly 1 (run-media-documents-1001). Reader note 2026-12-11:
+    Kind ''book'' is fine. Year and venue could be filled: Die Traumdeutung, 1899/1900; Brill translation 1913. The dating
+    ''early 20th century'' was not verified in the text read.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): «Толкование сновидений» (английский перевод Брилла, Project Gutenberg 66048)
     прочитано как труд, стоящий за названной теорией; издание в статье не указано. Открыто: https://www.gutenberg.org/cache/epub/66048/pg66048.txt.
-    Проверки атрибуции, прошедшие проверку: подтверждено 1, отчасти 1 (run-media-documents-1001).'
+    Проверки атрибуции, прошедшие проверку: подтверждено 1, отчасти 1 (run-media-documents-1001). Заметка читателя 2026-12-11:
+    Kind «book» верно. Год и venue можно заполнить: Die Traumdeutung, 1899/1900; перевод Brill 1913. Датировка «начало XX
+    века» в прочитанном тексте не проверена.'
 - id: hist-laberge-article
   kind: media-article
   title: '''Stephen LaBerge: Leading Researcher in the World of Lucid Dreaming'' (ASRP.media article)'
@@ -5375,9 +5411,11 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (nothing found to open): No work is named or could be identified, so nothing was opened. Opened:
     https://api.crossref.org/works?query.bibliographic=Keka+Institute+of+Space+Research+technosignatures. Attribution checks
-    that passed verification: not checkable 1 (run-media-documents-1001).'
+    that passed verification: not checkable 1 (run-media-documents-1001). Reader note 2026-12-11: Title and institute name
+    are likely garbled; candidate: Keck Institute for Space Studies. Kind ''report'' is unconfirmed.'
   notes_ru: 'Чтение 2026-12-11 (открыть нечего): Труд не назван и не опознан, открыть было нечего. Открыто: https://api.crossref.org/works?query.bibliographic=Keka+Institute+of+Space+Research+technosignatures.
-    Проверки атрибуции, прошедшие проверку: не проверяемо 1 (run-media-documents-1001).'
+    Проверки атрибуции, прошедшие проверку: не проверяемо 1 (run-media-documents-1001). Заметка читателя 2026-12-11: Название
+    и имя института, вероятно, искажены; кандидат: Keck Institute for Space Studies. Kind «report» не подтверждён.'
 - id: konkoly-2021-realtime-dialogue
   kind: article
   title: Real-time dialogue between experimenters and dreamers during REM sleep
@@ -5441,11 +5479,14 @@ sources:
   notes_en: 'Reading 2026-12-11 (full text): Full text read in Europe PMC (PMC8162929, CC BY); 36 participants in four laboratories,
     correct answers from 6 of them. Opened: https://api.crossref.org/works/10.1016/j.cub.2021.01.026; https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cub.2021.01.026;
     https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8162929/fullTextXML. Attribution checks that passed verification:
-    supported 1, partly 1 (run-media-documents-1001).'
+    supported 1, partly 1 (run-media-documents-1001). Reader note 2026-12-11: DOI, title, year and venue confirmed; DOI can
+    now be recorded as verified. Peer review is not independently verified beyond journal type. Authors ''Konkoly et al.''
+    are fine.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): Полный текст прочитан в Europe PMC (PMC8162929, CC BY); 36 участников в четырёх
     лабораториях, верные ответы дали 6 из них. Открыто: https://api.crossref.org/works/10.1016/j.cub.2021.01.026; https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cub.2021.01.026;
     https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8162929/fullTextXML. Проверки атрибуции, прошедшие проверку: подтверждено
-    1, отчасти 1 (run-media-documents-1001).'
+    1, отчасти 1 (run-media-documents-1001). Заметка читателя 2026-12-11: DOI, название, год и venue подтверждены; DOI можно
+    считать проверенным. Рецензирование не проверено независимо, кроме типа журнала. Авторы «Konkoly et al.» подходят.'
 - id: kp-elimination-carriers
   kind: web
   title: Komsomolskaya Pravda daily article 26690.7/3713929, cited for physical elimination of carriers of information
@@ -5750,11 +5791,15 @@ sources:
   notes_en: 'Reading 2026-12-11 (abstract): Abstract of LaBerge, Nagel, Dement and Zarcone 1981 (Perceptual and Motor Skills)
     read as a probable match chosen by the reader and re-opened by the verifier; the article names no paper. Opened: https://pubmed.ncbi.nlm.nih.gov/?term=10.2466%2Fpms.1981.52.3.727;
     https://api.crossref.org/works?query.bibliographic=LaBerge+Lucid+dreaming+verified+by+volitional+communication. Attribution
-    checks that passed verification: supported 1, partly 1 (run-media-documents-1001).'
+    checks that passed verification: supported 1, partly 1 (run-media-documents-1001). Reader note 2026-12-11: If the candidate
+    DOI is right: year 1981, venue Perceptual and Motor Skills. The stored title is descriptive, not a real title. ''Communication
+    from a lucid dream to researchers'' is oneway preagreed signalling.'
   notes_ru: 'Чтение 2026-12-11 (аннотация): Прочитана аннотация LaBerge, Nagel, Dement и Zarcone 1981 (Perceptual and Motor
     Skills) как вероятное совпадение, выбранное читающим агентом и перепроверенное проверяющим; статья не называет работы.
     Открыто: https://pubmed.ncbi.nlm.nih.gov/?term=10.2466%2Fpms.1981.52.3.727; https://api.crossref.org/works?query.bibliographic=LaBerge+Lucid+dreaming+verified+by+volitional+communication.
-    Проверки атрибуции, прошедшие проверку: подтверждено 1, отчасти 1 (run-media-documents-1001).'
+    Проверки атрибуции, прошедшие проверку: подтверждено 1, отчасти 1 (run-media-documents-1001). Заметка читателя 2026-12-11:
+    Если кандидат DOI верен: год 1981, venue Perceptual and Motor Skills. Сохранённое название описательное, не настоящее.
+    «Связь из осознанного сна с исследователями» — односторонняя заранее оговорённая сигнализация.'
 - id: laberge-induction-research
   kind: unspecified
   title: Stephen LaBerge's early experimental research on inducing lucid dreams with cues
@@ -5957,10 +6002,12 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (metadata only): Only catalogue or metadata records were reached; the text was not opened.
     Opened: https://api.crossref.org/works?query.bibliographic=LaBerge+Lucid+dreaming+as+a+learnable+skill. Attribution checks
-    that passed verification: not checkable 1; 1 did not pass and stay open (run-media-documents-1001).'
+    that passed verification: not checkable 1; 1 did not pass and stay open (run-media-documents-1001). Reader note 2026-12-11:
+    The ids.url points to an encyclopedia page and should not count as a source. Kind ''other'' is fine.'
   notes_ru: 'Чтение 2026-12-11 (только метаданные): Найдены лишь каталожные записи или метаданные; текст не открывался. Открыто:
     https://api.crossref.org/works?query.bibliographic=LaBerge+Lucid+dreaming+as+a+learnable+skill. Проверки атрибуции, прошедшие
-    проверку: не проверяемо 1; 1 не прошли и остаются открытыми (run-media-documents-1001).'
+    проверку: не проверяемо 1; 1 не прошли и остаются открытыми (run-media-documents-1001). Заметка читателя 2026-12-11: Ids.url
+    указывает на энциклопедическую страницу и не должен считаться источником. Kind «other» подходит.'
 - id: laberge-works
   kind: other
   title: Works of Stephen LaBerge on lucid dreaming (no specific work named)
@@ -6036,7 +6083,7 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: lazar-howstuffworks-bob-lazar
   kind: web
-  title: Bob Lazar, UFO Hoaxster (HowStuffWorks page)
+  title: Bob Lazar, UFO Hoaxster
   authors:
   - Editors of Publications International, Ltd.
   year: null
@@ -6091,11 +6138,13 @@ sources:
   notes_en: 'Reading 2026-12-11 (full text): The live page returned an empty response; an archived copy (Wayback, 2023-11-18)
     was read in full. The page is titled ''Bob Lazar, UFO Hoaxster'' and treats Lazar''s claims as unverified. Opened: https://science.howstuffworks.com/space/aliens-ufos/bob-lazar.htm;
     http://web.archive.org/web/20231118173515/https://science.howstuffworks.com/space/aliens-ufos/bob-lazar.htm. Attribution
-    checks that passed verification: partly 2 (run-media-documents-1001).'
+    checks that passed verification: partly 2 (run-media-documents-1001). Reader note 2026-12-11: The page is undated; its
+    content was updated after 2020. The live URL returns HTTP 202 with an empty body; only the archive copy opened.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): Живая страница вернула пустой ответ; прочитана целиком архивная копия (Wayback,
     2023-11-18). Страница называется «Bob Lazar, UFO Hoaxster» и считает заявления Лазара неподтверждёнными. Открыто: https://science.howstuffworks.com/space/aliens-ufos/bob-lazar.htm;
     http://web.archive.org/web/20231118173515/https://science.howstuffworks.com/space/aliens-ufos/bob-lazar.htm. Проверки
-    атрибуции, прошедшие проверку: отчасти 2 (run-media-documents-1001).'
+    атрибуции, прошедшие проверку: отчасти 2 (run-media-documents-1001). Заметка читателя 2026-12-11: Страница не датирована;
+    содержимое обновлено после 2020 г. Живой URL возвращает HTTP 202 с пустым телом; открыта только архивная копия.'
 - id: lazar-howstuffworks-element-115
   kind: web
   title: HowStuffWorks page on element 115
@@ -6228,7 +6277,7 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: lueth-2021-nightmares-phone
   kind: article
-  title: 'Victory over nightmares over the phone: counseling in one session using image rehearsal therapy'
+  title: 'Conquering nightmares on the phone: one-session counseling using imagery rehearsal therapy'
   authors:
   - Lüth, K.
   - Schmitt, J.
@@ -6289,12 +6338,16 @@ sources:
     challenge and was not opened. Uncontrolled single-session study, n = 28. Opened: https://api.crossref.org/works/10.1007/s11818-021-00320-w;
     https://api.openalex.org/works/doi:10.1007/s11818-021-00320-w; https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s11818-021-00320-w;
     https://doi.org/10.1007/s11818-021-00320-w; https://link.springer.com/content/pdf/10.1007/s11818-021-00320-w.pdf; https://repository.publisso.de/resource/frl:6444386.
-    Attribution checks that passed verification: supported 3; 1 did not pass and stay open (run-media-documents-1001).'
+    Attribution checks that passed verification: supported 3; 1 did not pass and stay open (run-media-documents-1001). Reader
+    note 2026-12-11: Article-level peer review is not verified, so it stays unknown. The study design is single-arm pre-post,
+    with no control group.'
   notes_ru: 'Чтение 2026-12-11 (аннотация): Аннотация издателя прочитана через Crossref; PDF издателя вернул проверку на бота
     и не открывался. Неконтролируемое исследование одного сеанса, n = 28. Открыто: https://api.crossref.org/works/10.1007/s11818-021-00320-w;
     https://api.openalex.org/works/doi:10.1007/s11818-021-00320-w; https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s11818-021-00320-w;
     https://doi.org/10.1007/s11818-021-00320-w; https://link.springer.com/content/pdf/10.1007/s11818-021-00320-w.pdf; https://repository.publisso.de/resource/frl:6444386.
-    Проверки атрибуции, прошедшие проверку: подтверждено 3; 1 не прошли и остаются открытыми (run-media-documents-1001).'
+    Проверки атрибуции, прошедшие проверку: подтверждено 3; 1 не прошли и остаются открытыми (run-media-documents-1001). Заметка
+    читателя 2026-12-11: рецензирование на уровне статьи не проверено, поэтому остаётся unknown. Дизайн исследования — одногрупповой
+    до/после, без контрольной группы.'
 - id: mandala-tradition
   kind: tradition
   title: Tibetan practice of contemplating a mandala for years, as described by the speaker
@@ -6488,9 +6541,15 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: mej-market-banchenko
   kind: article
-  title: 'FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES: "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS
-    AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS)'
-  authors: []
+  title: 'Funding for fundamental science research based on blockchain technologies: Banchenko market (lucid dreams and other
+    transcendental states of consciousness market)'
+  authors:
+  - Banchenko D.Y.
+  - Burilova T.V.
+  - Nekhaev I.N.
+  - Mutsalkhanova-Yushchenko O.D.
+  - Shishkin L.K.
+  - Prokofyeva O.V.
   year: 2023
   venue: Moscow Economic Journal
   ids:
@@ -6564,12 +6623,14 @@ sources:
     All six authors give ASRP as their affiliation; market figures come from third-party reports. Opened: https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414;
     http://web.archive.org/web/20231213154554/https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/;
     http://web.archive.org/web/2023if_/http://qje.su/wp-content/uploads/2023/08/Banchenko-3.pdf; https://api.openalex.org/works/doi:10.55186/2413046X_2023_8_8_414.
-    Attribution checks that passed verification: supported 9, partly 4; 1 did not pass and stay open (run-media-documents-1001).'
+    Attribution checks that passed verification: supported 9, partly 4; 1 did not pass and stay open (run-media-documents-1001).
+    Reader note 2026-12-11: The live qje.su PDF URL returns 404; the Wayback copy is open. Peer review was not verified.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): PDF на 27 страниц прочитан целиком по копии Wayback (живая ссылка вернула 404).
     Все шесть авторов указывают ASRP как место работы; рыночные цифры взяты из сторонних отчётов. Открыто: https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414;
     http://web.archive.org/web/20231213154554/https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/;
     http://web.archive.org/web/2023if_/http://qje.su/wp-content/uploads/2023/08/Banchenko-3.pdf; https://api.openalex.org/works/doi:10.55186/2413046X_2023_8_8_414.
-    Проверки атрибуции, прошедшие проверку: подтверждено 9, отчасти 4; 1 не прошли и остаются открытыми (run-media-documents-1001).'
+    Проверки атрибуции, прошедшие проверку: подтверждено 9, отчасти 4; 1 не прошли и остаются открытыми (run-media-documents-1001).
+    Заметка читателя 2026-12-11: рабочий PDF на qje.su отдаёт 404; копия в Wayback открыта. Рецензирование не проверено.'
 - id: mej-nft-literature-implicit
   kind: web
   title: 'IP-NFT for Researchers: A New Biomedical Funding Paradigm (Molecule blog, 2021-08-19; reference 3 of the journal
@@ -6629,10 +6690,14 @@ sources:
     record: knowledge/runs/run-media-documents-1001.yaml
   notes_en: 'Reading 2026-12-11 (full text): The sentence rests on reference 3 of the Moscow Economic Journal paper, a Molecule
     company blog post dated 2021-08-19, read in full. Opened: https://molecule.xyz/blog/ip-nfts-for-researchers-a-new-biomedical-funding-paradigm.
-    Attribution checks that passed verification: contradicted 1 (run-media-documents-1001).'
+    Attribution checks that passed verification: contradicted 1 (run-media-documents-1001). Reader note 2026-12-11: Reference
+    3 of the journal paper is resolved to the Molecule blog post dated 2021-08-19. The paper itself says 2022, but the cited
+    post is from August 2021.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): Фраза опирается на ссылку 3 статьи в Moscow Economic Journal — пост в блоге
     компании Molecule от 2021-08-19, прочитан целиком. Открыто: https://molecule.xyz/blog/ip-nfts-for-researchers-a-new-biomedical-funding-paradigm.
-    Проверки атрибуции, прошедшие проверку: противоречит 1 (run-media-documents-1001).'
+    Проверки атрибуции, прошедшие проверку: противоречит 1 (run-media-documents-1001). Заметка читателя 2026-12-11: ссылка
+    3 журнальной статьи сопоставлена с записью в блоге Molecule от 2021-08-19. В статье указан 2022 год, но цитируемая запись
+    — август 2021.'
 - id: mild-technique
   kind: other
   title: MILD (Mnemonic Induction of Lucid Dreams) technique
@@ -6691,11 +6756,17 @@ sources:
   notes_en: 'Reading 2026-12-11 (abstract): No source is cited; the reader opened the abstract of LaBerge 1980 (the single-subject
     case study that introduced MILD) and the abstract of the 2012 systematic review by Stumbrys, Erlacher and Schredl. Opened:
     https://api.openalex.org/works?search=; https://api.crossref.org/works/10.2466/pms.1980.51.3f.1039; https://api.openalex.org/works/doi:10.1037/drm0000059.
-    Attribution checks that passed verification: supported 1, partly 1; 1 did not pass and stay open (run-media-documents-1001).'
+    Attribution checks that passed verification: supported 1, partly 1; 1 did not pass and stay open (run-media-documents-1001).
+    Reader note 2026-12-11: Stored URL is an encyclopedia page. Better identification is LaBerge S. (1980), Perceptual and
+    Motor Skills 51(3 suppl 2), 1039-1042, DOI 10.2466/pms.1980.51.3f.1039 (single case, n=1). Near-duplicate of the laberge-mild-technique
+    record; consider merging.'
   notes_ru: 'Чтение 2026-12-11 (аннотация): Источник не указан; читающий агент открыл аннотацию LaBerge 1980 (исследование
     одного случая, где введена MILD) и аннотацию систематического обзора Stumbrys, Erlacher и Schredl 2012 года. Открыто:
     https://api.openalex.org/works?search=; https://api.crossref.org/works/10.2466/pms.1980.51.3f.1039; https://api.openalex.org/works/doi:10.1037/drm0000059.
-    Проверки атрибуции, прошедшие проверку: подтверждено 1, отчасти 1; 1 не прошли и остаются открытыми (run-media-documents-1001).'
+    Проверки атрибуции, прошедшие проверку: подтверждено 1, отчасти 1; 1 не прошли и остаются открытыми (run-media-documents-1001).
+    Заметка читателя 2026-12-11: сохранённая ссылка ведёт на энциклопедию. Лучшая идентификация: LaBerge S. (1980), Perceptual
+    and Motor Skills 51(3 suppl 2), 1039-1042, DOI 10.2466/pms.1980.51.3f.1039 (один случай, n=1). Почти дубль записи laberge-mild-technique;
+    возможно объединение.'
 - id: neiry-neurointerfaces
   kind: web
   title: Neiry, maker of portable neurointerfaces (brand WaveRox in the US)
@@ -7269,7 +7340,7 @@ sources:
     checked: '2026-12-09'
     record: run/resolved/b4-sources-2.yaml
 - id: popper-falsifiability
-  kind: other
+  kind: book
   title: Popper's criterion of falsification (falsifiability)
   authors:
   - Popper, K.
@@ -7324,10 +7395,14 @@ sources:
     appraised_at: '2026-12-11'
   notes_en: 'Reading 2026-12-11 (metadata only): Only catalogue or metadata records were reached; the text was not opened.
     Opened: https://plato.stanford.edu/entries/popper/; https://api.crossref.org/works?query.bibliographic=Popper+The+Logic+of+Scientific+Discovery;
-    https://www.googleapis.com/books. Attribution checks that passed verification: not checkable 2 (run-media-documents-1001).'
+    https://www.googleapis.com/books. Attribution checks that passed verification: not checkable 2 (run-media-documents-1001).
+    Reader note 2026-12-11: Year 1935 is the German original (Logik der Forschung); the English edition is 1959. The stored
+    URL points to an encyclopedia page, not the work itself.'
   notes_ru: 'Чтение 2026-12-11 (только метаданные): Найдены лишь каталожные записи или метаданные; текст не открывался. Открыто:
     https://plato.stanford.edu/entries/popper/; https://api.crossref.org/works?query.bibliographic=Popper+The+Logic+of+Scientific+Discovery;
-    https://www.googleapis.com/books. Проверки атрибуции, прошедшие проверку: не проверяемо 2 (run-media-documents-1001).'
+    https://www.googleapis.com/books. Проверки атрибуции, прошедшие проверку: не проверяемо 2 (run-media-documents-1001).
+    Заметка читателя 2026-12-11: 1935 — немецкий оригинал (Logik der Forschung); английское издание — 1959. Сохранённая ссылка
+    ведёт на страницу энциклопедии, а не на саму работу.'
 - id: portal-video-game
   kind: video
   title: The video game 'Portal' (portal gun)
@@ -7835,12 +7910,16 @@ sources:
     PMC abstracts of two listed papers. The site is the authors'' own foundation, so it is not an independent bibliography.
     Opened: http://www.dnaresonance.org; https://dnaresonance.org; https://dnaresonance.org/papers; https://dnaresonance.org/research;
     https://web.archive.org/web/2024/http://www.dnaresonance.org; https://api.crossref.org/works?query.bibliographic=; https://www.ebi.ac.uk/europepmc/webservices/rest/search.
-    Attribution checks that passed verification: supported 1, partly 2 (run-media-documents-1001).'
+    Attribution checks that passed verification: supported 1, partly 2 (run-media-documents-1001). Reader note 2026-12-11:
+    Kind ''article'' is misleading: this is a website page listing many works, i.e. a collection. Peer review is mixed (peer-reviewed
+    journals plus chapters, a preprint and a proposal), so unknown fits at collection level.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): Сайт фонда (страницы статей и исследований) прочитан целиком, а также аннотации
     двух статей в Europe PMC. Сайт принадлежит фонду самих авторов, поэтому это не независимая библиография. Открыто: http://www.dnaresonance.org;
     https://dnaresonance.org; https://dnaresonance.org/papers; https://dnaresonance.org/research; https://web.archive.org/web/2024/http://www.dnaresonance.org;
     https://api.crossref.org/works?query.bibliographic=; https://www.ebi.ac.uk/europepmc/webservices/rest/search. Проверки
-    атрибуции, прошедшие проверку: подтверждено 1, отчасти 2 (run-media-documents-1001).'
+    атрибуции, прошедшие проверку: подтверждено 1, отчасти 2 (run-media-documents-1001). Заметка читателя 2026-12-11: тип
+    «article» вводит в заблуждение: это страница сайта со списком многих работ, то есть коллекция. Рецензирование смешанное
+    (рецензируемые журналы, главы, препринт и заявка), поэтому на уровне коллекции unknown уместно.'
 - id: researchgate-electrogravity-2024
   kind: preprint
   title: 'Electrogravity Theory: Gravity as an Electromagnetic Phenomenon (ResearchGate record 378909379)'
@@ -8208,12 +8287,16 @@ sources:
   notes_en: 'Reading 2026-12-11 (full text): The arXiv preprint (1804.03748 v1) was read in full; the published version was
     not opened. It is a conceptual detectability study, not a finding that earlier civilisations existed. Opened: https://api.crossref.org/works/10.1017/s1473550418000095;
     https://api.unpaywall.org/v2/10.1017/s1473550418000095; https://arxiv.org/abs/1804.03748; https://arxiv.org/pdf/1804.03748;
-    https://export.arxiv.org/api/query?id_list=1804.03748. Attribution checks that passed verification: contradicted 1 (run-media-documents-1001).'
+    https://export.arxiv.org/api/query?id_list=1804.03748. Attribution checks that passed verification: contradicted 1 (run-media-documents-1001).
+    Reader note 2026-12-11: Crossref online date is 2018-04-16; print is volume 18, issue 2, pp. 142-150 (2019). Peer review
+    is not stated in the opened pages, so it stays unknown. No retraction notice found.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): Препринт arXiv (1804.03748 v1) прочитан целиком; опубликованная версия не открывалась.
     Это концептуальная работа о том, можно ли обнаружить следы, а не вывод, что прежние цивилизации существовали. Открыто:
     https://api.crossref.org/works/10.1017/s1473550418000095; https://api.unpaywall.org/v2/10.1017/s1473550418000095; https://arxiv.org/abs/1804.03748;
     https://arxiv.org/pdf/1804.03748; https://export.arxiv.org/api/query?id_list=1804.03748. Проверки атрибуции, прошедшие
-    проверку: противоречит 1 (run-media-documents-1001).'
+    проверку: противоречит 1 (run-media-documents-1001). Заметка читателя 2026-12-11: онлайн-дата по Crossref — 2018-04-16;
+    печатная версия — том 18, выпуск 2, с. 142-150 (2019). Рецензирование в открытых страницах не указано, поэтому остаётся
+    unknown. Уведомлений об отзыве не найдено.'
 - id: schmidt-human-physiology
   kind: book
   title: Human Physiology (three volumes)
@@ -8504,13 +8587,19 @@ sources:
     data. Opened: https://doi.org/10.32388/d6mjpy; https://www.qeios.com/read/D6MJPY; https://api.openalex.org/authors?search=Alireza%20Sepehri;
     https://api.openalex.org/works?filter=author.id:A5089037665; https://api.openalex.org/works/W4392544780; https://api.openalex.org/works/W2970336388;
     https://api.crossref.org/works/10.32388/d6mjpy; https://api.crossref.org/works/10.23812/20-269-e-4r. Attribution checks
-    that passed verification: supported 1, partly 24, not checkable 11 (run-media-documents-1001).'
+    that passed verification: supported 1, partly 24, not checkable 11 (run-media-documents-1001). Reader note 2026-12-11:
+    Kind ''article'' is wrong: this is a collection with mixed venues (journals, viXra, Zenodo, SSRN, Qeios). The quantum-intelligence
+    items found are preprints without pre-publication peer review. The interview links a ResearchGate profile (not opened).
+    The intro''s ''proven'' on cosmology is unsupported.'
   notes_ru: 'Чтение 2026-12-11 (полный текст): Не один труд; прочитан целиком один показательный препринт (Qeios 2024, CC
     BY) и аннотации статьи 2017 года и препринта viXra 2019 года. Препринт подаёт свои идеи как гипотезы без данных. Открыто:
     https://doi.org/10.32388/d6mjpy; https://www.qeios.com/read/D6MJPY; https://api.openalex.org/authors?search=Alireza%20Sepehri;
     https://api.openalex.org/works?filter=author.id:A5089037665; https://api.openalex.org/works/W4392544780; https://api.openalex.org/works/W2970336388;
     https://api.crossref.org/works/10.32388/d6mjpy; https://api.crossref.org/works/10.23812/20-269-e-4r. Проверки атрибуции,
-    прошедшие проверку: подтверждено 1, отчасти 24, не проверяемо 11 (run-media-documents-1001).'
+    прошедшие проверку: подтверждено 1, отчасти 24, не проверяемо 11 (run-media-documents-1001). Заметка читателя 2026-12-11:
+    тип «article» неверен: это коллекция с разными площадками (журналы, viXra, Zenodo, SSRN, Qeios). Найденные работы по квантовому
+    интеллекту — препринты без рецензирования до публикации. Интервью ссылается на профиль ResearchGate (не открыт). «Доказано»
+    во введении про космологию ничем не подтверждено.'
 - id: shatseva-illustrators
   kind: web
   title: Profile of the artist Tanya Shatseva on illustrators.ru
