@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1762" width="480" height="1762" role="img" aria-labelledby="t d">
+<title id="t">Two languages, piece by piece</title>
+<desc id="d">Word counts of the English and Russian text of each of the 31 pieces, in date order (number = catalog number). English 73,613 words, Russian 61,584 words in total.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1762' rx='18' fill='url(#bg)'/>
+
+<text x='24.0' y='38.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>LANGUAGES</text>
+<text x='24.0' y='72.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>Two languages, piece by piece</text>
+<text x='24.0' y='106.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Words per piece in each language. Total: EN 73,613 · RU</text>
+<text x='24.0' y='128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>61,584</text>
+<circle cx='30' cy='161.0' r='6' fill='#4ecdc4'/>
+<text x='42.0' y='166.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>English text</text>
+<rect x='158.9' y='155.0' width='11' height='11' fill='#ffa657'/>
+<text x='176.9' y='166.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Russian text</text>
+<text x='32.0' y='196.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>0</text>
+<text x='161.0' y='196.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4,000</text>
+<text x='290.0' y='196.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>8,000</text>
+<text x='419.0' y='196.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>12,000</text>
+<text x='24.0' y='226.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>1 · 2023-03-10 · interview</text>
+<text x='456.0' y='226.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 644 · RU 519</text>
+<line x1='32.0' y1='233' x2='32.0' y2='249' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='233' x2='161.0' y2='249' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='233' x2='290.0' y2='249' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='233' x2='419.0' y2='249' stroke='#2a3b78' stroke-width='1'/>
+<line x1='48.7' y1='241' x2='52.8' y2='241' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='43.7' y='236.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='52.8' cy='241' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='272.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>2 · 2023-03-10 · interview</text>
+<text x='456.0' y='272.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 590 · RU 516</text>
+<line x1='32.0' y1='279' x2='32.0' y2='295' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='279' x2='161.0' y2='295' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='279' x2='290.0' y2='295' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='279' x2='419.0' y2='295' stroke='#2a3b78' stroke-width='1'/>
+<line x1='48.6' y1='287' x2='51.0' y2='287' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='43.6' y='282.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='51.0' cy='287' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='318.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>3 · 2023-03-27 · interview</text>
+<text x='456.0' y='318.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 1,851 · RU 1,603</text>
+<line x1='32.0' y1='325' x2='32.0' y2='341' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='325' x2='161.0' y2='341' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='325' x2='290.0' y2='341' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='325' x2='419.0' y2='341' stroke='#2a3b78' stroke-width='1'/>
+<line x1='83.7' y1='333' x2='91.7' y2='333' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='78.7' y='328.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='91.7' cy='333' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='364.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>4 · 2023-04-18 · interview</text>
+<text x='456.0' y='364.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 1,264 · RU 1,097</text>
+<line x1='32.0' y1='371' x2='32.0' y2='387' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='371' x2='161.0' y2='387' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='371' x2='290.0' y2='387' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='371' x2='419.0' y2='387' stroke='#2a3b78' stroke-width='1'/>
+<line x1='67.4' y1='379' x2='72.8' y2='379' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='62.4' y='374.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='72.8' cy='379' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='410.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>5 · 2023-04-26 · interview</text>
+<text x='456.0' y='410.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 2,989 · RU 2,516</text>
+<line x1='32.0' y1='417' x2='32.0' y2='433' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='417' x2='161.0' y2='433' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='417' x2='290.0' y2='433' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='417' x2='419.0' y2='433' stroke='#2a3b78' stroke-width='1'/>
+<line x1='113.1' y1='425' x2='128.4' y2='425' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='108.1' y='420.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='128.4' cy='425' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='456.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>6 · 2023-05-18 · interview</text>
+<text x='456.0' y='456.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 1,089 · RU 912</text>
+<line x1='32.0' y1='463' x2='32.0' y2='479' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='463' x2='161.0' y2='479' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='463' x2='290.0' y2='479' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='463' x2='419.0' y2='479' stroke='#2a3b78' stroke-width='1'/>
+<line x1='61.4' y1='471' x2='67.1' y2='471' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='56.4' y='466.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='67.1' cy='471' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='502.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>7 · 2023-05-25 · interview</text>
+<text x='456.0' y='502.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 3,654 · RU 3,070</text>
+<line x1='32.0' y1='509' x2='32.0' y2='525' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='509' x2='161.0' y2='525' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='509' x2='290.0' y2='525' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='509' x2='419.0' y2='525' stroke='#2a3b78' stroke-width='1'/>
+<line x1='131.0' y1='517' x2='149.9' y2='517' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='126.0' y='512.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='149.9' cy='517' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='548.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>8 · 2023-05-28 · interview</text>
+<text x='456.0' y='548.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 2,354 · RU 1,971</text>
+<line x1='32.0' y1='555' x2='32.0' y2='571' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='555' x2='161.0' y2='571' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='555' x2='290.0' y2='571' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='555' x2='419.0' y2='571' stroke='#2a3b78' stroke-width='1'/>
+<line x1='95.6' y1='563' x2='107.9' y2='563' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='90.6' y='558.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='107.9' cy='563' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='594.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>9 · 2023-06-01 · interview</text>
+<text x='456.0' y='594.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 1,095 · RU 975</text>
+<line x1='32.0' y1='601' x2='32.0' y2='617' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='601' x2='161.0' y2='617' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='601' x2='290.0' y2='617' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='601' x2='419.0' y2='617' stroke='#2a3b78' stroke-width='1'/>
+<line x1='63.4' y1='609' x2='67.3' y2='609' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='58.4' y='604.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='67.3' cy='609' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='640.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>10 · 2023-09-11 · explainer</text>
+<text x='456.0' y='640.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 572 · RU 484</text>
+<line x1='32.0' y1='647' x2='32.0' y2='663' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='647' x2='161.0' y2='663' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='647' x2='290.0' y2='663' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='647' x2='419.0' y2='663' stroke='#2a3b78' stroke-width='1'/>
+<line x1='47.6' y1='655' x2='50.4' y2='655' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='42.6' y='650.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='50.4' cy='655' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='686.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>11 · 2023-09-14 · explainer</text>
+<text x='456.0' y='686.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 447 · RU 400</text>
+<line x1='32.0' y1='693' x2='32.0' y2='709' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='693' x2='161.0' y2='709' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='693' x2='290.0' y2='709' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='693' x2='419.0' y2='709' stroke='#2a3b78' stroke-width='1'/>
+<line x1='44.9' y1='701' x2='46.4' y2='701' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='39.9' y='696.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='46.4' cy='701' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='732.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>12 · 2023-09-15 · guide</text>
+<text x='456.0' y='732.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 452 · RU 397</text>
+<line x1='32.0' y1='739' x2='32.0' y2='755' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='739' x2='161.0' y2='755' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='739' x2='290.0' y2='755' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='739' x2='419.0' y2='755' stroke='#2a3b78' stroke-width='1'/>
+<line x1='44.8' y1='747' x2='46.6' y2='747' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='39.8' y='742.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='46.6' cy='747' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='778.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>13 · 2023-09-16 · explainer</text>
+<text x='456.0' y='778.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 428 · RU 355</text>
+<line x1='32.0' y1='785' x2='32.0' y2='801' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='785' x2='161.0' y2='801' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='785' x2='290.0' y2='801' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='785' x2='419.0' y2='801' stroke='#2a3b78' stroke-width='1'/>
+<line x1='43.4' y1='793' x2='45.8' y2='793' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='38.4' y='788.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='45.8' cy='793' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='824.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>14 · 2023-09-17 · explainer</text>
+<text x='456.0' y='824.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 680 · RU 602</text>
+<line x1='32.0' y1='831' x2='32.0' y2='847' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='831' x2='161.0' y2='847' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='831' x2='290.0' y2='847' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='831' x2='419.0' y2='847' stroke='#2a3b78' stroke-width='1'/>
+<line x1='51.4' y1='839' x2='53.9' y2='839' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='46.4' y='834.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='53.9' cy='839' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='870.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>15 · 2023-09-20 · explainer</text>
+<text x='456.0' y='870.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 569 · RU 539</text>
+<line x1='32.0' y1='877' x2='32.0' y2='893' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='877' x2='161.0' y2='893' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='877' x2='290.0' y2='893' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='877' x2='419.0' y2='893' stroke='#2a3b78' stroke-width='1'/>
+<line x1='49.4' y1='885' x2='50.4' y2='885' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='44.4' y='880.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='50.4' cy='885' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='916.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>16 · 2023-09-21 · explainer</text>
+<text x='456.0' y='916.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 548 · RU 436</text>
+<line x1='32.0' y1='923' x2='32.0' y2='939' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='923' x2='161.0' y2='939' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='923' x2='290.0' y2='939' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='923' x2='419.0' y2='939' stroke='#2a3b78' stroke-width='1'/>
+<line x1='46.1' y1='931' x2='49.7' y2='931' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='41.1' y='926.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='49.7' cy='931' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='962.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>17 · 2023-09-27 · explainer</text>
+<text x='456.0' y='962.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 507 · RU 437</text>
+<line x1='32.0' y1='969' x2='32.0' y2='985' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='969' x2='161.0' y2='985' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='969' x2='290.0' y2='985' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='969' x2='419.0' y2='985' stroke='#2a3b78' stroke-width='1'/>
+<line x1='46.1' y1='977' x2='48.4' y2='977' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='41.1' y='972.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='48.4' cy='977' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1008.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>18 · 2023-10-04 · explainer</text>
+<text x='456.0' y='1008.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 477 · RU 391</text>
+<line x1='32.0' y1='1015' x2='32.0' y2='1031' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1015' x2='161.0' y2='1031' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1015' x2='290.0' y2='1031' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1015' x2='419.0' y2='1031' stroke='#2a3b78' stroke-width='1'/>
+<line x1='44.6' y1='1023' x2='47.4' y2='1023' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='39.6' y='1018.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='47.4' cy='1023' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1054.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>19 · 2023-10-09 · guide</text>
+<text x='456.0' y='1054.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 372 · RU 322</text>
+<line x1='32.0' y1='1061' x2='32.0' y2='1077' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1061' x2='161.0' y2='1077' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1061' x2='290.0' y2='1077' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1061' x2='419.0' y2='1077' stroke='#2a3b78' stroke-width='1'/>
+<line x1='42.4' y1='1069' x2='44.0' y2='1069' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='37.4' y='1064.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='44.0' cy='1069' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1100.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>20 · 2023-11-06 · interview</text>
+<text x='456.0' y='1100.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 3,205 · RU 2,969</text>
+<line x1='32.0' y1='1107' x2='32.0' y2='1123' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1107' x2='161.0' y2='1123' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1107' x2='290.0' y2='1123' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1107' x2='419.0' y2='1123' stroke='#2a3b78' stroke-width='1'/>
+<line x1='127.8' y1='1115' x2='135.4' y2='1115' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='122.8' y='1110.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='135.4' cy='1115' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1146.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>21 · 2024-10-06 · interview</text>
+<text x='456.0' y='1146.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 5,479 · RU 4,373</text>
+<line x1='32.0' y1='1153' x2='32.0' y2='1169' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1153' x2='161.0' y2='1169' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1153' x2='290.0' y2='1169' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1153' x2='419.0' y2='1169' stroke='#2a3b78' stroke-width='1'/>
+<line x1='173.0' y1='1161' x2='208.7' y2='1161' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='168.0' y='1156.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='208.7' cy='1161' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1192.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>22 · 2024-12-18 · interview</text>
+<text x='456.0' y='1192.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 7,826 · RU 6,602</text>
+<line x1='32.0' y1='1199' x2='32.0' y2='1215' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1199' x2='161.0' y2='1215' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1199' x2='290.0' y2='1215' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1199' x2='419.0' y2='1215' stroke='#2a3b78' stroke-width='1'/>
+<line x1='244.9' y1='1207' x2='284.4' y2='1207' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='239.9' y='1202.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='284.4' cy='1207' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1238.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>23 · 2024-12-26 · interview</text>
+<text x='456.0' y='1238.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 6,339 · RU 4,909</text>
+<line x1='32.0' y1='1245' x2='32.0' y2='1261' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1245' x2='161.0' y2='1261' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1245' x2='290.0' y2='1261' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1245' x2='419.0' y2='1261' stroke='#2a3b78' stroke-width='1'/>
+<line x1='190.3' y1='1253' x2='236.5' y2='1253' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='185.3' y='1248.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='236.5' cy='1253' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1284.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>24 · 2025-03-05 · interview</text>
+<text x='456.0' y='1284.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 1,839 · RU 1,423</text>
+<line x1='32.0' y1='1291' x2='32.0' y2='1307' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1291' x2='161.0' y2='1307' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1291' x2='290.0' y2='1307' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1291' x2='419.0' y2='1307' stroke='#2a3b78' stroke-width='1'/>
+<line x1='77.9' y1='1299' x2='91.3' y2='1299' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='72.9' y='1294.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='91.3' cy='1299' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1330.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>25 · 2025-03-06 · interview</text>
+<text x='456.0' y='1330.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 114 · RU 103</text>
+<line x1='32.0' y1='1337' x2='32.0' y2='1353' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1337' x2='161.0' y2='1353' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1337' x2='290.0' y2='1353' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1337' x2='419.0' y2='1353' stroke='#2a3b78' stroke-width='1'/>
+<line x1='35.3' y1='1345' x2='35.7' y2='1345' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='30.3' y='1340.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='35.7' cy='1345' r='5.5' fill='#4ecdc4'/>
+<text x='49.7' y='1350.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>caption only</text>
+<text x='24.0' y='1376.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>26 · 2025-03-12 · interview</text>
+<text x='456.0' y='1376.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 12,340 · RU 10,170</text>
+<line x1='32.0' y1='1383' x2='32.0' y2='1399' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1383' x2='161.0' y2='1399' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1383' x2='290.0' y2='1399' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1383' x2='419.0' y2='1399' stroke='#2a3b78' stroke-width='1'/>
+<line x1='360.0' y1='1391' x2='430.0' y2='1391' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='355.0' y='1386.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='430.0' cy='1391' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1422.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>27 · 2025-07-09 · interview</text>
+<text x='456.0' y='1422.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 6,885 · RU 5,963</text>
+<line x1='32.0' y1='1429' x2='32.0' y2='1445' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1429' x2='161.0' y2='1445' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1429' x2='290.0' y2='1445' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1429' x2='419.0' y2='1445' stroke='#2a3b78' stroke-width='1'/>
+<line x1='224.3' y1='1437' x2='254.1' y2='1437' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='219.3' y='1432.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='254.1' cy='1437' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1468.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>28 · 2025-08-10 · interview</text>
+<text x='456.0' y='1468.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 5,955 · RU 5,014</text>
+<line x1='32.0' y1='1475' x2='32.0' y2='1491' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1475' x2='161.0' y2='1491' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1475' x2='290.0' y2='1491' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1475' x2='419.0' y2='1491' stroke='#2a3b78' stroke-width='1'/>
+<line x1='193.7' y1='1483' x2='224.1' y2='1483' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='188.7' y='1478.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='224.1' cy='1483' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1514.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>29 · 2025-09-10 · interview</text>
+<text x='456.0' y='1514.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 723 · RU 568</text>
+<line x1='32.0' y1='1521' x2='32.0' y2='1537' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1521' x2='161.0' y2='1537' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1521' x2='290.0' y2='1537' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1521' x2='419.0' y2='1537' stroke='#2a3b78' stroke-width='1'/>
+<line x1='50.3' y1='1529' x2='55.3' y2='1529' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='45.3' y='1524.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='55.3' cy='1529' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1560.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>30 · 2025-10-07 · interview</text>
+<text x='456.0' y='1560.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 373 · RU 342</text>
+<line x1='32.0' y1='1567' x2='32.0' y2='1583' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1567' x2='161.0' y2='1583' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1567' x2='290.0' y2='1583' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1567' x2='419.0' y2='1583' stroke='#2a3b78' stroke-width='1'/>
+<line x1='43.0' y1='1575' x2='44.0' y2='1575' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='38.0' y='1570.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='44.0' cy='1575' r='5.5' fill='#4ecdc4'/>
+<text x='24.0' y='1606.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>31 · 2025-12-09 · interview</text>
+<text x='456.0' y='1606.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>EN 1,953 · RU 1,606</text>
+<line x1='32.0' y1='1613' x2='32.0' y2='1629' stroke='#2a3b78' stroke-width='1'/>
+<line x1='161.0' y1='1613' x2='161.0' y2='1629' stroke='#2a3b78' stroke-width='1'/>
+<line x1='290.0' y1='1613' x2='290.0' y2='1629' stroke='#2a3b78' stroke-width='1'/>
+<line x1='419.0' y1='1613' x2='419.0' y2='1629' stroke='#2a3b78' stroke-width='1'/>
+<line x1='83.8' y1='1621' x2='95.0' y2='1621' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='78.8' y='1616.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='95.0' cy='1621' r='5.5' fill='#4ecdc4'/>
+<line x1='24' y1='1640.0' x2='456' y2='1640.0' stroke='#2a3b78' stroke-width='1'/>
+<text x='24.0' y='1664.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: content.en.md and content.ru.md of each folder,</text>
+<text x='24.0' y='1686.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>words split on spaces. 'Caption only': the page is a video</text>
+<text x='24.0' y='1708.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>with a short caption; its meta.yaml records that the</text>
+<text x='24.0' y='1730.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>video was not transcribed.</text>
+</svg>

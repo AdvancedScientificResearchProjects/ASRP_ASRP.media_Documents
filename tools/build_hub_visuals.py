@@ -15,6 +15,9 @@ Output (an English and a Russian twin of every picture)
                                                  and the verifier's result
     guide/assets/hub/language-pairs.{en,ru}.svg  English and Russian word counts of every piece, in date order
     guide/assets/icons/{catalog,views,contribute}.svg   navigation icons of the added pages
+    guide/assets/hub/NAME-mobile.{en,ru}.svg     phone twin of each picture above: the same data re-flowed into one
+                                                 480-wide column (tools/phonekit.py), offered on a narrow screen by
+                                                 tools/mobile_pictures.py
 
 Every number comes from tools/hub_facts.py (computed from documents/ and knowledge/). Rules kept here, beyond svgkit:
   * canvas width 1000 px, so the smallest text (13 px) stays above 9 px when GitHub shows it at 830 px;
@@ -29,6 +32,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from svgkit import (AMBER, BG0, BLUE, FS_BODY, FS_KICKER, FS_MIN, FS_SMALL, GOLD, GREEN, INK, LINE, MUTED,  # noqa: E402
                     PANEL, ROOT, TEAL, VIOLET, Canvas, text, text_width, wrap)
 import hub_facts  # noqa: E402
+from phonekit import PAD, PFS_BODY, PFS_LEAD, PFS_MIN, PW, Phone, legend_rows  # noqa: E402
 
 H = hub_facts.hub_facts()
 K = H["corner"]
@@ -148,6 +152,43 @@ class Pic(Canvas):
         return "\n".join(self.o + ["</svg>\n"])
 
 
+def press_map_foot(lang):
+    en = lang == "en"
+    return ("Source: publication dates from documents/*/metadata.yaml (export) and meta.yaml (live site); topic and genre "
+            "from knowledge/documents/*.yaml. Marks of one month stand side by side." if en else
+            "Источник: даты публикации из documents/*/metadata.yaml (экспорт) и meta.yaml (сайт); тема и жанр из "
+            "knowledge/documents/*.yaml. Знаки одного месяца стоят рядом.")
+
+
+def voices_text(lang):
+    """Intro, record-status sentence and footnote of the voices figure (shared with its phone twin)."""
+    en = lang == "en"
+    rs = K["record_status"]
+    intro = ("Rows: who says it. Columns: how strong the support is, from E0 (said, nothing shown) to E4 "
+             "(several independent studies)." if en else
+             "Строки: кто говорит. Столбцы: насколько сильна опора, от E0 (сказано, ничего не показано) до E4 "
+             "(несколько независимых исследований).")
+    status = ("Is the record right? %s proven (the piece really says it, confirmed by a second agent; this does not make "
+              "it true) · %s stated (rests on a retelling) · %s open (rejected by the check, kept for audit)."
+              % (nf(rs.get("proven", 0), lang), nf(rs.get("stated", 0), lang), nf(rs.get("open", 0), lang)) if en else
+              "Верна ли запись? proven %s (материал действительно это говорит, подтвердил второй агент; истинным это вывод "
+              "не делает) · stated %s (опирается на пересказ) · open %s (отклонено проверкой, хранится для аудита)."
+              % (nf(rs.get("proven", 0), lang), nf(rs.get("stated", 0), lang), nf(rs.get("open", 0), lang)))
+    foot = ("Source: knowledge/findings/*.yaml (voice, evidence_level, record_status), knowledge/claims.yaml "
+            "(verification.semantic). Nothing here is cleared for outward use: external is 'no' on every finding." if en else
+            "Источник: knowledge/findings/*.yaml (voice, evidence_level, record_status), knowledge/claims.yaml "
+            "(verification.semantic). Ничего здесь не разрешено для внешнего использования: у каждого вывода external - 'no'.")
+    return intro, status, foot
+
+
+def language_pairs_foot(lang):
+    en = lang == "en"
+    return ("Source: content.en.md and content.ru.md of each folder, words split on spaces. 'Caption only': the page is a "
+            "video with a short caption; its meta.yaml records that the video was not transcribed." if en else
+            "Источник: content.en.md и content.ru.md каждой папки, слова по пробелам. «Только подпись»: страница - видео с "
+            "короткой подписью; её meta.yaml фиксирует, что видео не расшифровывалось.")
+
+
 # --- 1. time line of all pieces ----------------------------------------------------------------------------------
 def banner(lang):
     en = lang == "en"
@@ -197,10 +238,7 @@ def press_map(lang):
         H["first_date"], H["last_date"], "; ".join("%s %d" % (TOPIC_NAME[t][0], n) for t, n in topics)) if en else
         "Карта публикаций: строка на тему, знак на материал в месяц публикации, с %s по %s. Строки: %s." % (
         H["first_date"], H["last_date"], "; ".join("%s %d" % (TOPIC_NAME[t][1], n) for t, n in topics)))
-    foot = ("Source: publication dates from documents/*/metadata.yaml (export) and meta.yaml (live site); topic and genre "
-            "from knowledge/documents/*.yaml. Marks of one month stand side by side." if en else
-            "Источник: даты публикации из documents/*/metadata.yaml (экспорт) и meta.yaml (сайт); тема и жанр из "
-            "knowledge/documents/*.yaml. Знаки одного месяца стоят рядом.")
+    foot = press_map_foot(lang)
     nfoot = len(wrap(foot, FS_SMALL, W - 48))
     h = top + row * len(topics) + 66 + 20 * nfoot
     cv = Pic(h, title, desc, title, sub, "PRESS MAP" if en else "КАРТА ПУБЛИКАЦИЙ")
@@ -255,20 +293,7 @@ def voices(lang):
                 K["findings"], "; ".join("%s E0 %d, E1 %d" % (VOICE_NAME[v][1], K["voice_level"][v].get("E0", 0),
                                                             K["voice_level"][v].get("E1", 0)) for v in vs),
                 rs.get("proven", 0), rs.get("stated", 0), rs.get("open", 0), K["claims"], K["claims_pass"], K["claims_fail"]))
-    intro = ("Rows: who says it. Columns: how strong the support is, from E0 (said, nothing shown) to E4 "
-             "(several independent studies)." if en else
-             "Строки: кто говорит. Столбцы: насколько сильна опора, от E0 (сказано, ничего не показано) до E4 "
-             "(несколько независимых исследований).")
-    status = ("Is the record right? %s proven (the piece really says it, confirmed by a second agent; this does not make "
-              "it true) · %s stated (rests on a retelling) · %s open (rejected by the check, kept for audit)."
-              % (nf(rs.get("proven", 0), lang), nf(rs.get("stated", 0), lang), nf(rs.get("open", 0), lang)) if en else
-              "Верна ли запись? proven %s (материал действительно это говорит, подтвердил второй агент; истинным это вывод "
-              "не делает) · stated %s (опирается на пересказ) · open %s (отклонено проверкой, хранится для аудита)."
-              % (nf(rs.get("proven", 0), lang), nf(rs.get("stated", 0), lang), nf(rs.get("open", 0), lang)))
-    foot = ("Source: knowledge/findings/*.yaml (voice, evidence_level, record_status), knowledge/claims.yaml "
-            "(verification.semantic). Nothing here is cleared for outward use: external is 'no' on every finding." if en else
-            "Источник: knowledge/findings/*.yaml (voice, evidence_level, record_status), knowledge/claims.yaml "
-            "(verification.semantic). Ничего здесь не разрешено для внешнего использования: у каждого вывода external - 'no'.")
+    intro, status, foot = voices_text(lang)
     n_status = len(wrap(status, FS_BODY, W - 48))
     n_foot = len(wrap(foot, FS_SMALL, W - 48))
     sq, gap = 15, 4
@@ -338,10 +363,7 @@ def language_pairs(lang):
             "English %s words, Russian %s words in total." % (H["docs"], nf(H["words_en"], "en"), nf(H["words_ru"], "en")) if en else
             "Число слов английского и русского текста каждого из %d материалов, по дате (номер = номер в каталоге). "
             "Всего английских слов %s, русских %s." % (H["docs"], nf(H["words_en"], "ru"), nf(H["words_ru"], "ru")))
-    foot = ("Source: content.en.md and content.ru.md of each folder, words split on spaces. 'Caption only': the page is a "
-            "video with a short caption; its meta.yaml records that the video was not transcribed." if en else
-            "Источник: content.en.md и content.ru.md каждой папки, слова по пробелам. «Только подпись»: страница - видео с "
-            "короткой подписью; её meta.yaml фиксирует, что видео не расшифровывалось.")
+    foot = language_pairs_foot(lang)
     n_foot = len(wrap(foot, FS_SMALL, W - 48))
     h = top + row * len(P) + 24 + 20 * n_foot + 8
     cv = Pic(h, title, desc, title, sub, "LANGUAGES" if en else "ЯЗЫКИ")
@@ -368,6 +390,210 @@ def language_pairs(lang):
             note += " · caption only" if en else " · только подпись"
         cv.t(px1 + 20, cy + 5, note, FS_SMALL, MUTED, box=W - px1 - 20 - 24)
     cv.para(24, top + row * len(P) + 24, foot, FS_SMALL, W - 48)
+    return cv.done()
+
+
+# --- phone twins (tools/phonekit.py): the same data in one 480-wide column ------------------------------------------
+class PhonePic(Phone):
+    glyph = Pic.glyph
+
+
+def meta_of(svg):
+    """(title, desc) of a desktop picture, so its phone twin carries exactly the same text equivalent."""
+    import html as _html
+    import re as _re
+    return (_html.unescape(_re.search(r'<title id="t">(.*?)</title>', svg, _re.S).group(1)),
+            _html.unescape(_re.search(r'<desc id="d">(.*?)</desc>', svg, _re.S).group(1)))
+
+
+def phone_legend_genres(cv, y, lang):
+    items = [((lambda g: lambda x, yy: cv.glyph(g, x, yy, 7))(g), "%s · %d" % (GENRE_NAME[g][L[lang]], H["genres"][g]))
+             for g in GENRES if g in H["genres"]]
+    return legend_rows(cv, PAD, y, items)
+
+
+def phone_foot(cv, y, s):
+    cv.rule(y - 8)
+    return cv.para(PAD, y + 16, s, PFS_MIN, PW - 2 * PAD, MUTED)
+
+
+def banner_mobile(lang):
+    """Three year strips stacked, twelve months each; marks of one month stand on top of each other."""
+    en = lang == "en"
+    title, desc = meta_of(banner(lang))
+    n = H["docs"]
+    sub = ("%d pieces, %s to %s, in English and in Russian" % (n, H["first_year"], H["last_year"]) if en else
+           "%d %s, %s-%s, на английском и на русском" % (n, pieces_word(n, lang), H["first_year"], H["last_year"]))
+    cv = PhonePic(1600, title, desc, title, sub, "TIME LINE" if en else "ЛИНИЯ ВРЕМЕНИ")
+    x0, x1 = PAD + 12, PW - PAD - 12
+    step = (x1 - x0) / 12
+    y = cv.top + 4
+    for k in range(Y0, int(H["last_year"]) + 1):
+        stack = {}
+        for p in P:
+            if int(p["date"][:4]) == k:
+                stack[int(p["date"][5:7]) - 1] = stack.get(int(p["date"][5:7]) - 1, 0) + 1
+        tall = max(stack.values() or [1]) * 16 + 20
+        h = 36 + tall + 30
+        cv.panel(PAD, y, PW - 2 * PAD, h)
+        m = H["years"].get(str(k), 0)
+        cv.t(PAD + 14, y + 26, "%d · %d %s" % (k, m, pieces_word(m, lang)), PFS_BODY, GOLD, weight=700)
+        base = y + 36 + tall
+        cv.add("<line x1='%.1f' y1='%.1f' x2='%.1f' y2='%.1f' stroke='%s' stroke-width='2'/>" % (x0, base, x1, base, MUTED))
+        for q in range(13):
+            cv.add("<line x1='%.1f' y1='%.1f' x2='%.1f' y2='%.1f' stroke='%s' stroke-width='1'/>"
+                   % (x0 + q * step, base - 4, x0 + q * step, base + 4, LINE))
+        for q in (0, 3, 6, 9):
+            cv.t(x0 + (q + .5) * step, base + 22, ("Jan", "Apr", "Jul", "Oct")[q // 3] if en else ("янв", "апр", "июл", "окт")[q // 3],
+                 PFS_MIN, MUTED, "middle")
+        cnt = {}
+        for p in P:
+            if int(p["date"][:4]) == k:
+                mi = int(p["date"][5:7]) - 1
+                j = cnt.get(mi, 0)
+                cnt[mi] = j + 1
+                cv.glyph(p["genre"], x0 + (mi + .5) * step, base - 12 - j * 16, 6.5)
+        y += h + 14
+    y = phone_legend_genres(cv, y + 16, lang)
+    cv.fit_height(y - 12)
+    return cv.done()
+
+
+def press_map_mobile(lang):
+    """One block per topic: name and count on a line, below it the publication months as a strip of three years."""
+    en = lang == "en"
+    title, desc = meta_of(press_map(lang))
+    sub = ("One mark per piece, at its publication month: %d pieces, %d topics" % (H["docs"], H["topics"]) if en else
+           "Знак на материал в месяц публикации: материалов %d, тем %d" % (H["docs"], H["topics"]))
+    cv = PhonePic(2000, title, desc, title, sub, "PRESS MAP" if en else "КАРТА ПУБЛИКАЦИЙ")
+    px0, px1 = PAD + 8, PW - PAD - 8
+    step = (px1 - px0) / MONTHS
+    top = cv.top + 22
+    topics = list(H["topics_by_slug"].items())
+    row = 64
+    for k in range(Y0, int(H["last_year"]) + 1):
+        cv.t(px0 + (k - Y0) * 12 * step + 8, top - 8, "%d" % k, PFS_MIN + 1, GOLD, weight=700)
+    for i, (t, n) in enumerate(topics):
+        y = top + i * row
+        cv.t(px0, y + 24, TOPIC_NAME[t][L[lang]], PFS_BODY, INK, weight=600)
+        cv.t(px1, y + 24, "%d" % n, PFS_BODY, INK, "end", 700)
+        cy = y + 46
+        for k in range(Y0, int(H["last_year"]) + 1):  # one band per year under the name, as the desktop year columns
+            xs = px0 + (k - Y0) * 12 * step
+            cv.add("<rect x='%.1f' y='%d' width='%.1f' height='22' rx='6' fill='%s' fill-opacity='%s' stroke='%s'/>"
+                   % (xs + 2, cy - 11, 12 * step - 4, PANEL, 1 if (k - Y0) % 2 == 0 else 0.55, LINE))
+        placed = []
+        for p in [p for p in P if p["topic"] == t]:
+            c0 = px0 + (month_index(p["date"]) + .5) * step
+            # nearest free place to the month, right first, then left (a narrow strip has no room to push right only)
+            for cx in [c0 + d * 12 for k in range(40) for d in ((k + 1) // 2 * (1 if k % 2 else -1),)]:
+                if px0 + 6 <= cx <= px1 - 6 and all(abs(cx - q) >= 12 for q in placed):
+                    break
+            else:
+                raise SystemExit("press map (phone): no room for a mark")
+            placed.append(cx)
+            cv.glyph(p["genre"], cx, cy, 5.2)
+    y = phone_legend_genres(cv, top + row * len(topics) + 34, lang)
+    y = phone_foot(cv, y + 4, press_map_foot(lang))
+    cv.fit_height(y - 8)
+    return cv.done()
+
+
+def voices_mobile(lang):
+    """One card per voice with a bar per evidence level; the record status, the claims grid and its key below."""
+    en = lang == "en"
+    title, desc = meta_of(voices(lang))
+    intro, status, foot = voices_text(lang)
+    vs = [v for v in ("speaker", "editor", "author", "none") if v in K["voice"]]
+    sub = ("%s findings of the knowledge corner, by voice and evidence level" % nf(K["findings"], lang) if en else
+           "%s выводов уголка знаний по голосу и уровню доказательности" % nf(K["findings"], lang))
+    cv = PhonePic(3000, title, desc, title, sub, "VOICES" if en else "ГОЛОСА")
+    y = cv.para(PAD, cv.top + 8, intro, PFS_MIN, fill=MUTED) + 4
+    mx = max(K["voice_level"][v].get(lv, 0) for v in vs for lv in LEVELS)
+    bx, bw = PAD + 66, PW - 2 * PAD - 66 - 70
+    for v in vs:
+        used = [lv for lv in LEVELS if K["voice_level"][v].get(lv, 0)]
+        empty = [lv for lv in LEVELS if lv not in used]
+        h = 44 + 30 * len(used) + (28 if empty else 0) + 4
+        cv.add("<rect x='%d' y='%.1f' width='%d' height='%d' rx='10' fill='%s' stroke='%s'/>" % (PAD, y, PW - 2 * PAD, h, PANEL, LINE))
+        cv.t(PAD + 14, y + 28, VOICE_NAME[v][L[lang]], PFS_LEAD, INK, weight=700)
+        cv.t(PW - PAD - 14, y + 28, nf(K["voice"][v], lang), PFS_LEAD, MUTED, "end", 700)
+        yy = y + 44
+        for lv in used:
+            n = K["voice_level"][v][lv]
+            cv.t(PAD + 14, yy + 17, lv, PFS_BODY, LEVEL_COLOR[lv], weight=700)
+            cv.add("<rect x='%d' y='%.1f' width='%.1f' height='12' rx='4' fill='%s'/>" % (bx, yy + 6, max(bw * n / mx, 3), LEVEL_COLOR[lv]))
+            cv.t(bx + max(bw * n / mx, 3) + 10, yy + 17, nf(n, lang), PFS_BODY, INK, weight=700)
+            yy += 30
+        if empty:
+            cv.t(PAD + 14, yy + 17, "%s: 0 · %s" % (", ".join(empty), "none" if en else "нет"), PFS_MIN, MUTED)
+        y += h + 12
+    y = cv.para(PAD, y + 16, status, PFS_MIN + 1, fill=INK) + 8
+    for ln in wrap(("Claims that join several pieces: %d" % K["claims"]) if en else
+                   ("Утверждения, связывающие несколько материалов: %d" % K["claims"]), PFS_LEAD, PW - 2 * PAD, True):
+        cv.t(PAD, y, ln, PFS_LEAD, INK, weight=700)
+        y += PFS_LEAD + 8
+    sq, gap = 17, 5
+    per_row = int((PW - 2 * PAD + gap) // (sq + gap))
+    for k in range(K["claims"]):
+        x = PAD + (k % per_row) * (sq + gap)
+        yy = y + (k // per_row) * (sq + gap)
+        if k < K["claims_pass"]:
+            cv.add("<rect x='%.1f' y='%.1f' width='%d' height='%d' rx='3' fill='%s'/>" % (x, yy, sq, sq, GREEN))
+        else:
+            cv.add("<rect x='%.1f' y='%.1f' width='%d' height='%d' rx='3' fill='%s' stroke='%s' stroke-width='2'/>"
+                   "<path d='M%.1f %.1fL%.1f %.1fM%.1f %.1fL%.1f %.1f' stroke='%s' stroke-width='2'/>"
+                   % (x + 1, yy + 1, sq - 2, sq - 2, BG0, AMBER, x + 5, yy + 5, x + sq - 5, yy + sq - 5, x + sq - 5, yy + 5, x + 5, yy + sq - 5, AMBER))
+    y += -(-K["claims"] // per_row) * (sq + gap) + 24
+    cv.add("<rect x='%d' y='%.1f' width='15' height='15' rx='3' fill='%s'/>" % (PAD, y - 13, GREEN))
+    cv.t(PAD + 24, y, ("filled: %d passed the second check" % K["claims_pass"]) if en else
+         ("заливка: %d прошли вторую проверку" % K["claims_pass"]), PFS_MIN, INK, weight=600)
+    y += 28
+    cv.add("<rect x='%d' y='%.1f' width='15' height='15' rx='3' fill='%s' stroke='%s' stroke-width='2'/>"
+           "<path d='M%.1f %.1fL%.1f %.1fM%.1f %.1fL%.1f %.1f' stroke='%s' stroke-width='2'/>"
+           % (PAD, y - 13, BG0, AMBER, PAD + 4, y - 9, PAD + 11, y - 2, PAD + 11, y - 9, PAD + 4, y - 2, AMBER))
+    cv.t(PAD + 24, y, ("crossed: %d failed it, now open" % K["claims_fail"]) if en else
+         ("крест: %d не прошли, теперь open" % K["claims_fail"]), PFS_MIN, INK, weight=600)
+    y = phone_foot(cv, y + 30, foot)
+    cv.fit_height(y - 8)
+    return cv.done()
+
+
+def language_pairs_mobile(lang):
+    """Two lines per piece: number, date and genre with both word counts above; the two-dot bar below on a shared axis."""
+    en = lang == "en"
+    title, desc = meta_of(language_pairs(lang))
+    sub = ("Words per piece in each language. Total: EN %s · RU %s" % (nf(H["words_en"], lang), nf(H["words_ru"], lang)) if en else
+           "Слов в каждом материале на двух языках. Всего: EN %s · RU %s" % (nf(H["words_en"], lang), nf(H["words_ru"], lang)))
+    cv = PhonePic(3000, title, desc, title, sub, "LANGUAGES" if en else "ЯЗЫКИ")
+    y = cv.top + 6
+    cv.add("<circle cx='%d' cy='%.1f' r='6' fill='%s'/>" % (PAD + 6, y - 5, TEAL))
+    w = cv.t(PAD + 18, y, "English text" if en else "английский текст", PFS_MIN, INK)
+    cv.add("<rect x='%.1f' y='%.1f' width='11' height='11' fill='%s'/>" % (PAD + 18 + w + 26, y - 11, AMBER))
+    cv.t(PAD + 18 + w + 44, y, "Russian text" if en else "русский текст", PFS_MIN, INK)
+    px0, px1 = PAD + 8, PW - PAD - 26
+    mx = max(max(p["words_en"], p["words_ru"]) for p in P)
+    top, row = y + 42, 46
+    ticks = range(0, mx + 1, 4000)
+    for t in ticks:
+        cv.t(px0 + (px1 - px0) * t / mx, top - 12, nf(t, lang), PFS_MIN, MUTED, "middle" if t else "start")
+    for i, p in enumerate(P):
+        y0 = top + i * row
+        cv.t(PAD, y0 + 18, "%d · %s · %s" % (i + 1, p["date"], GENRE_SHORT[p["genre"]][L[lang]]), PFS_MIN, INK)
+        cv.t(PW - PAD, y0 + 18, "EN %s · RU %s" % (nf(p["words_en"], lang), nf(p["words_ru"], lang)), PFS_MIN, MUTED, "end")
+        cy = y0 + 33
+        for t in ticks:  # the grid runs only through the bar line of each piece, never through its text
+            x = px0 + (px1 - px0) * t / mx
+            cv.add("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='1'/>" % (x, cy - 8, x, cy + 8, LINE))
+        xe = px0 + (px1 - px0) * p["words_en"] / mx
+        xr = px0 + (px1 - px0) * p["words_ru"] / mx
+        cv.add("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='2'/>" % (min(xe, xr), cy, max(xe, xr), cy, MUTED))
+        cv.add("<rect x='%.1f' y='%.1f' width='10' height='10' fill='%s'/>" % (xr - 5, cy - 5, AMBER))
+        cv.add("<circle cx='%.1f' cy='%d' r='5.5' fill='%s'/>" % (xe, cy, TEAL))
+        if p["caption_only"]:
+            cv.t(max(xe, xr) + 14, cy + 5, "caption only" if en else "только подпись", PFS_MIN, MUTED)
+    y = phone_foot(cv, top + row * len(P) + 14, language_pairs_foot(lang))
+    cv.fit_height(y - 8)
     return cv.done()
 
 
@@ -399,6 +625,10 @@ def outputs():
         out["guide/assets/hub/press-map.%s.svg" % lang] = press_map(lang)
         out["guide/assets/hub/voices.%s.svg" % lang] = voices(lang)
         out["guide/assets/hub/language-pairs.%s.svg" % lang] = language_pairs(lang)
+        out["guide/assets/hub/banner-mobile.%s.svg" % lang] = banner_mobile(lang)
+        out["guide/assets/hub/press-map-mobile.%s.svg" % lang] = press_map_mobile(lang)
+        out["guide/assets/hub/voices-mobile.%s.svg" % lang] = voices_mobile(lang)
+        out["guide/assets/hub/language-pairs-mobile.%s.svg" % lang] = language_pairs_mobile(lang)
     for name, (col, body, accents, title) in ICONS.items():
         out["guide/assets/icons/%s.svg" % name] = icon(col, body, accents, title)
     return out

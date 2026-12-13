@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 874" width="480" height="874" role="img" aria-labelledby="t d">
+<title id="t">Одна папка документа</title>
+<desc id="d">Папка documents/&lt;slug&gt;/ из пяти частей: README.md карточка, content.en.md английский текст, content.ru.md русский текст, index.md оба языка на одной странице, metadata.yaml трассировка источника, images/&lt;имя&gt;/metadata.yaml записи об изображениях. Количество: 29 карточек, 29 английских текстов, 29 русских текстов, 29 страниц index, 36 записей об изображениях.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='874' rx='18' fill='url(#bg)'/>
+
+<text x='24.0' y='38.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>УСТРОЙСТВО</text>
+<text x='24.0' y='72.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>Одна папка документа</text>
+<text x='24.0' y='106.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>documents/&lt;slug&gt;/ - одни и те же пять частей, 29 раз</text>
+<rect x='24' y='142' width='432' height='100' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='177.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>README.md</text>
+<text x='40.0' y='200.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>карточка-сводка</text>
+<text x='40.0' y='226.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>29 файлов</text>
+<rect x='24' y='254' width='432' height='100' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='40.0' y='289.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>content.en.md</text>
+<text x='40.0' y='312.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>английский текст</text>
+<text x='40.0' y='338.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>29 файлов</text>
+<rect x='24' y='366' width='432' height='100' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='40.0' y='401.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>content.ru.md</text>
+<text x='40.0' y='424.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>русский текст</text>
+<text x='40.0' y='450.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>29 файлов</text>
+<rect x='24' y='478' width='432' height='100' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='40.0' y='513.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>index.md</text>
+<text x='40.0' y='536.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN + RU на одной странице</text>
+<text x='40.0' y='562.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>29 файлов</text>
+<rect x='24' y='590' width='432' height='100' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='40.0' y='625.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>metadata.yaml</text>
+<text x='40.0' y='648.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>трассировка источника</text>
+<text x='40.0' y='674.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>29 файлов</text>
+<rect x='24' y='706' width='432' height='74' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='40.0' y='741.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>images/&lt;имя&gt;/metadata.yaml</text>
+<text x='40.0' y='764.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>36 записей, 0 файлов изображений</text>
+<line x1='24' y1='796.0' x2='456' y2='796.0' stroke='#2a3b78' stroke-width='1'/>
+<text x='24.0' y='820.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>README.md это карточка, не статья: полный текст в</text>
+<text x='24.0' y='842.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>content.en.md / content.ru.md.</text>
+</svg>

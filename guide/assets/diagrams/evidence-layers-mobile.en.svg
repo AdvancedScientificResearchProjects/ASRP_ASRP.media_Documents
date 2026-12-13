@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 855" width="480" height="855" role="img" aria-labelledby="t d">
+<title id="t">Three layers, never blended</title>
+<desc id="d">Three columns. Left, shown by the repository: 29 document folders, 9 topics, 18 interviews, 9 articles, 2 research pieces, traceability metadata. Middle, said inside articles and attributed to their authors: patent, trademark, health and classified-archive statements, none backed by a document here. Right, not in the repository: the export files, image binaries, patent and trademark documents.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='855' rx='18' fill='url(#bg)'/>
+
+<text x='24.0' y='38.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>EVIDENCE</text>
+<text x='24.0' y='72.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>Three layers, never blended</text>
+<text x='24.0' y='106.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>What the repository shows, what articles say, what is</text>
+<text x='24.0' y='128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>not here</text>
+<rect x='24' y='164' width='432' height='181' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='40.0' y='199.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Shown by the repository</text>
+<text x='40.0' y='222.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>29 document folders in 9 topics</text>
+<text x='40.0' y='250.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>18 interviews · 9 articles · 2 research pieces</text>
+<text x='40.0' y='278.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN and RU bodies for every document</text>
+<text x='40.0' y='306.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>source id and timestamps per document</text>
+<text x='40.0' y='329.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(metadata.yaml)</text>
+<path d='M427.0,188.0 L431.7,192.9 L441.0,183.1' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='24' y='361' width='432' height='204' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='396.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Said inside articles</text>
+<text x='40.0' y='419.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>a patent application was submitted; something was</text>
+<text x='40.0' y='442.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>"patented"</text>
+<text x='40.0' y='470.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>a trademark certificate is claimed</text>
+<text x='40.0' y='498.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>health benefit of a method; classified archives</text>
+<text x='40.0' y='526.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>each statement is the author's; no document backs</text>
+<text x='40.0' y='549.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>it here</text>
+<path d='M434.0,378.0 L441.0,385.0 L434.0,392.0 L427.0,385.0z' fill='none' stroke='#ffcf5c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='24' y='581' width='432' height='158' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='40.0' y='616.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Not in the repository</text>
+<text x='40.0' y='639.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>the 3 source export files</text>
+<text x='40.0' y='667.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>image binaries (36 records, 0 files)</text>
+<text x='40.0' y='695.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>patent and trademark documents or status</text>
+<text x='40.0' y='723.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>any result, dataset or protocol</text>
+<path d='M428.4,599.4 L439.6,610.6 M428.4,610.6 L439.6,599.4' fill='none' stroke='#ffa657' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<line x1='24' y1='755.0' x2='456' y2='755.0' stroke='#2a3b78' stroke-width='1'/>
+<text x='24.0' y='779.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Articles are published media texts: they report views of</text>
+<text x='24.0' y='801.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>their authors and are not verified scientific claims</text>
+<text x='24.0' y='823.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(README disclaimer).</text>
+</svg>

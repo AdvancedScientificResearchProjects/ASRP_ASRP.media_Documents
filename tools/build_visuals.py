@@ -10,6 +10,9 @@ Output (English and Russian twin for every picture)
     guide/assets/diagrams/evidence-layers.{en,ru}.svg     what the repository shows / what articles say / what is not here
     guide/assets/diagrams/doc-anatomy.{en,ru}.svg         the files of one documents/<slug>/ folder
     guide/assets/icons/*.svg                              navigation icons
+    guide/assets/{banner,diagrams}/NAME-mobile.{en,ru}.svg  phone twin of every figure above: the same data, re-flowed
+                                                          into one 480-wide column (tools/phonekit.py), offered on a
+                                                          narrow screen by tools/mobile_pictures.py
 
 Every number comes from tools/facts.py (computed from the repository). Text is measured and must fit
 (the build aborts otherwise); a status is a word paired with a shape, never colour alone.
@@ -21,6 +24,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from svgkit import *  # noqa: E402,F401,F403
 import facts as factsmod  # noqa: E402
+from phonekit import PAD, PFS_BODY, PFS_LEAD, PFS_MIN, PW, Phone  # noqa: E402
 
 F = factsmod.facts()
 
@@ -50,6 +54,19 @@ def foot(cv, text_, bottom, color=MUTED):
         cv.label(24, y + 20 * i, ln, FS_SMALL, color, box=cv.w - 48)
 
 
+# Footnotes of the figures (shared by each figure and its phone twin).
+FOOT = {
+    "topics": {"en": "Total: %d documents in %d topics. Source: documents/*/metadata.yaml (topic_slug)." % (F["docs"], F["topics"]),
+               "ru": "Всего: %d документов в %d темах. Источник: documents/*/metadata.yaml (topic_slug)." % (F["docs"], F["topics"])},
+    "flow": {"en": "The exports are named in metadata.yaml (source_exports); the three source export files are not in this repository.",
+             "ru": "Экспорты названы в metadata.yaml (source_exports); трёх файлов экспорта источника в этом репозитории нет."},
+    "evidence": {"en": "Articles are published media texts: they report views of their authors and are not verified scientific claims (README disclaimer).",
+                 "ru": "Статьи это опубликованные медиатексты: они передают позиции авторов и не являются проверенными научными утверждениями (отказ от ответственности в README)."},
+    "anatomy": {"en": "README.md is a card, not the article: full text is in content.en.md / content.ru.md.",
+                "ru": "README.md это карточка, не статья: полный текст в content.en.md / content.ru.md."},
+}
+
+
 # The 1200 px banner is shown at 830 px on GitHub (scale 0.69): 13 px would read as 8.99 px, below the 9 px floor.
 FS_BANNER_MIN = 14
 
@@ -62,8 +79,7 @@ def tint(col, alpha, base=BG1):
 
 
 # --- hero banner -----------------------------------------------------------------------------
-def banner(lang):
-    t = {
+BANNER_TEXT = {
         "en": ("ASRP Media Documents", "KNOWLEDGE HUB", "PUBLIC REPOSITORY · A CATALOG, NOT A STUDY",
                ["Migrated media, SMM and publication", "articles, by topic, in EN and RU"],
                ["{docs} documents · {topics} topics", "EN + RU bodies", "{image_meta} image records, no binaries"],
@@ -72,7 +88,11 @@ def banner(lang):
                ["Мигрированные медиа-, SMM- и публикационные", "статьи по темам, на EN и RU"],
                ["{docs} документов · {topics} тем", "тексты EN + RU", "{image_meta} записей об изображениях"],
                "точка = документ темы"),
-    }[lang]
+}
+
+
+def banner(lang):
+    t = BANNER_TEXT[lang]
     desc = {
         "en": "Generated illustration, not a screenshot. A hub ring with {topics} topic nodes whose dots count the documents of each topic "
               "({counts}), the title, and three figures computed from the repository: {docs} documents in {topics} topics, English and "
@@ -141,9 +161,26 @@ def topics_map(lang):
         w = bw * n / maxn
         cv.add("<rect x='%d' y='%d' width='%.1f' height='28' rx='8' fill='%s' fill-opacity='0.85'/>" % (x0, y, w, cols[i]))
         cv.label(x0 + w + 12, y + 21, str(n), FS_BODY, INK, weight=700)
-    foot(cv, {"en": "Total: %d documents in %d topics. Source: documents/*/metadata.yaml (topic_slug)." % (F["docs"], F["topics"]),
-              "ru": "Всего: %d документов в %d темах. Источник: documents/*/metadata.yaml (topic_slug)." % (F["docs"], F["topics"])}[lang], H - 18)
+    foot(cv, FOOT["topics"][lang], H - 18)
     return "\n".join(cv.o + ["</svg>\n"])
+
+
+def flow_boxes(lang):
+    """Status words and the four stage boxes of the hub flow (shared by the figure and its phone twin)."""
+    en = lang == "en"
+    st = {"absent": ("NOT IN THIS REPOSITORY", AMBER) if en else ("НЕТ В РЕПОЗИТОРИИ", AMBER),
+          "avail": ("IN THIS REPOSITORY", GREEN) if en else ("ЕСТЬ В РЕПОЗИТОРИИ", GREEN)}
+    boxes = [
+        (("1 · Source exports", ["3 JSON files named in metadata.yaml", "documents, contents, drafts (export stamp 202606241032)"], st["absent"], VIOLET) if en else
+         ("1 · Экспорты источника", ["3 JSON-файла из metadata.yaml", "документы, тексты, черновики (метка 202606241032)"], st["absent"], VIOLET)),
+        (("2 · Migration filter", ["EN and RU bodies only", "image records: metadata only, no binaries"], st["avail"], TEAL) if en else
+         ("2 · Фильтр миграции", ["только тексты EN и RU", "изображения: только метаданные, без бинарных файлов"], st["avail"], TEAL)),
+        (("3 · documents/<slug>/", ["%d folders: card, bodies, index, metadata, images" % F["docs"], "traceability to the source id"], st["avail"], GOLD) if en else
+         ("3 · documents/<slug>/", ["%d папок: карточка, тексты, index, метаданные, изображения" % F["docs"], "трассировка к исходному id"], st["avail"], GOLD)),
+        (("4 · Topics and catalog", ["%d topic pages + documents/README.md" % F["topic_pages"], "entered from README.md"], st["avail"], GREEN) if en else
+         ("4 · Темы и каталог", ["%d страниц тем + documents/README.md" % F["topic_pages"], "вход из README.md"], st["avail"], GREEN)),
+    ]
+    return st, boxes
 
 
 # --- hub flow --------------------------------------------------------------------------------
@@ -162,27 +199,39 @@ def hub_flow(lang):
     cv = Canvas(W, H, title, desc, title, sub, "FLOW" if en else "ПОТОК")
     bw, gap, y = 256, 36, 110  # 4 boxes end 24 px inside the 1180 px canvas (was 1184: the last box was clipped)
     xs = [24 + i * (bw + gap) for i in range(4)]
-    st = {"absent": ("NOT IN THIS REPOSITORY", AMBER) if en else ("НЕТ В РЕПОЗИТОРИИ", AMBER),
-          "avail": ("IN THIS REPOSITORY", GREEN) if en else ("ЕСТЬ В РЕПОЗИТОРИИ", GREEN)}
-    boxes = [
-        (("1 · Source exports", ["3 JSON files named in metadata.yaml", "documents, contents, drafts (export stamp 202606241032)"], st["absent"], VIOLET) if en else
-         ("1 · Экспорты источника", ["3 JSON-файла из metadata.yaml", "документы, тексты, черновики (метка 202606241032)"], st["absent"], VIOLET)),
-        (("2 · Migration filter", ["EN and RU bodies only", "image records: metadata only, no binaries"], st["avail"], TEAL) if en else
-         ("2 · Фильтр миграции", ["только тексты EN и RU", "изображения: только метаданные, без бинарных файлов"], st["avail"], TEAL)),
-        (("3 · documents/<slug>/", ["%d folders: card, bodies, index, metadata, images" % F["docs"], "traceability to the source id"], st["avail"], GOLD) if en else
-         ("3 · documents/<slug>/", ["%d папок: карточка, тексты, index, метаданные, изображения" % F["docs"], "трассировка к исходному id"], st["avail"], GOLD)),
-        (("4 · Topics and catalog", ["%d topic pages + documents/README.md" % F["topic_pages"], "entered from README.md"], st["avail"], GREEN) if en else
-         ("4 · Темы и каталог", ["%d страниц тем + documents/README.md" % F["topic_pages"], "вход из README.md"], st["avail"], GREEN)),
-    ]
+    st, boxes = flow_boxes(lang)
     for x, (ttl, lines, status, col) in zip(xs, boxes):
         fit(ttl, 15, bw - 50, True)  # the title (from x + 14) must end before the status mark (from x + bw - 29)
         cv.box(x, y, bw, ttl, lines, [status], stroke=col, h=190, valign="top")
         cv.mark("no" if status is st["absent"] else "yes", x + bw - 22, y + 22, status[1])
     for i in range(3):
         cv.arrow([(xs[i] + bw, y + 95), (xs[i + 1], y + 95)], color=TEAL)
-    foot(cv, "The exports are named in metadata.yaml (source_exports); the three source export files are not in this repository."
-         if en else "Экспорты названы в metadata.yaml (source_exports); трёх файлов экспорта источника в этом репозитории нет.", H - 18)
+    foot(cv, FOOT["flow"][lang], H - 18)
     return "\n".join(cv.o + ["</svg>\n"])
+
+
+def evidence_data(lang):
+    """The three columns of the evidence figure (shared by the figure and its phone twin)."""
+    en = lang == "en"
+    if en:
+        data = [("Shown by the repository", ["%d document folders in %d topics" % (F["docs"], F["topics"]),
+                 "%d interviews · %d articles · %d research pieces" % (F["interview"], F["article"], F["research"]),
+                 "EN and RU bodies for every document", "source id and timestamps per document (metadata.yaml)"]),
+                ("Said inside articles", ["a patent application was submitted; something was \"patented\"",
+                 "a trademark certificate is claimed", "health benefit of a method; classified archives",
+                 "each statement is the author's; no document backs it here"]),
+                ("Not in the repository", ["the 3 source export files", "image binaries (%d records, 0 files)" % F["image_meta"],
+                 "patent and trademark documents or status", "any result, dataset or protocol"])]
+    else:
+        data = [("Показано репозиторием", ["%d папок документов в %d темах" % (F["docs"], F["topics"]),
+                 "%d интервью · %d статей · %d исследовательских текстов" % (F["interview"], F["article"], F["research"]),
+                 "тексты EN и RU для каждого документа", "исходный id и даты на документ (metadata.yaml)"]),
+                ("Сказано внутри статей", ["подана заявка на патент; что-то «запатентовано»",
+                 "заявлено свидетельство на товарный знак", "польза метода для здоровья; засекреченные архивы",
+                 "каждое утверждение принадлежит автору; документа в репозитории нет"]),
+                ("Нет в репозитории", ["3 файла экспорта источника", "бинарных изображений (%d записей, 0 файлов)" % F["image_meta"],
+                 "документов и статуса по патентам и товарному знаку", "результатов, данных и протоколов"])]
+    return data
 
 
 # --- evidence layers -------------------------------------------------------------------------
@@ -203,31 +252,25 @@ def evidence(lang):
     bw, gap, y = 350, 40, 105
     xs = [24 + i * (bw + gap) for i in range(3)]
     cols = [GREEN, GOLD, AMBER]
-    if en:
-        data = [("Shown by the repository", ["%d document folders in %d topics" % (F["docs"], F["topics"]),
-                 "%d interviews · %d articles · %d research pieces" % (F["interview"], F["article"], F["research"]),
-                 "EN and RU bodies for every document", "source id and timestamps per document (metadata.yaml)"]),
-                ("Said inside articles", ["a patent application was submitted; something was \"patented\"",
-                 "a trademark certificate is claimed", "health benefit of a method; classified archives",
-                 "each statement is the author's; no document backs it here"]),
-                ("Not in the repository", ["the 3 source export files", "image binaries (%d records, 0 files)" % F["image_meta"],
-                 "patent and trademark documents or status", "any result, dataset or protocol"])]
-    else:
-        data = [("Показано репозиторием", ["%d папок документов в %d темах" % (F["docs"], F["topics"]),
-                 "%d интервью · %d статей · %d исследовательских текстов" % (F["interview"], F["article"], F["research"]),
-                 "тексты EN и RU для каждого документа", "исходный id и даты на документ (metadata.yaml)"]),
-                ("Сказано внутри статей", ["подана заявка на патент; что-то «запатентовано»",
-                 "заявлено свидетельство на товарный знак", "польза метода для здоровья; засекреченные архивы",
-                 "каждое утверждение принадлежит автору; документа в репозитории нет"]),
-                ("Нет в репозитории", ["3 файла экспорта источника", "бинарных изображений (%d записей, 0 файлов)" % F["image_meta"],
-                 "документов и статуса по патентам и товарному знаку", "результатов, данных и протоколов"])]
+    data = evidence_data(lang)
     for x, (ttl, lines), col, kind in zip(xs, data, cols, ("yes", "said", "no")):
         fit(ttl, 17, bw - 28 - 30, True)  # the title must clear the status mark in the top-right corner
         cv.box(x, y, bw, ttl, lines, [], stroke=col, h=250, valign="top", title_size=17)
         cv.mark(kind, x + bw - 24, y + 24, col)
-    foot(cv, "Articles are published media texts: they report views of their authors and are not verified scientific claims (README disclaimer)."
-         if en else "Статьи это опубликованные медиатексты: они передают позиции авторов и не являются проверенными научными утверждениями (отказ от ответственности в README).", H - 18)
+    foot(cv, FOOT["evidence"][lang], H - 18)
     return "\n".join(cv.o + ["</svg>\n"])
+
+
+def anatomy_parts(lang):
+    """The five parts of a document folder (shared by the figure and its phone twin)."""
+    en = lang == "en"
+    parts = ([("README.md", "summary card", "%d" % F["doc_readmes"], GOLD), ("content.en.md", "English body", "%d" % F["en_bodies"], TEAL),
+              ("content.ru.md", "Russian body", "%d" % F["ru_bodies"], TEAL), ("index.md", "EN + RU on one page", "%d" % F["index_md"], VIOLET),
+              ("metadata.yaml", "source traceability", "%d" % F["docs"], GREEN)] if en else
+             [("README.md", "карточка-сводка", "%d" % F["doc_readmes"], GOLD), ("content.en.md", "английский текст", "%d" % F["en_bodies"], TEAL),
+              ("content.ru.md", "русский текст", "%d" % F["ru_bodies"], TEAL), ("index.md", "EN + RU на одной странице", "%d" % F["index_md"], VIOLET),
+              ("metadata.yaml", "трассировка источника", "%d" % F["docs"], GREEN)])
+    return parts
 
 
 # --- anatomy of one document folder -----------------------------------------------------------
@@ -245,21 +288,131 @@ def anatomy(lang):
                 F["doc_readmes"], F["en_bodies"], F["ru_bodies"], F["index_md"], F["image_meta"]))
     W, H = 1180, 330
     cv = Canvas(W, H, title, desc, title, sub, "ANATOMY" if en else "УСТРОЙСТВО")
-    parts = ([("README.md", "summary card", "%d" % F["doc_readmes"], GOLD), ("content.en.md", "English body", "%d" % F["en_bodies"], TEAL),
-              ("content.ru.md", "Russian body", "%d" % F["ru_bodies"], TEAL), ("index.md", "EN + RU on one page", "%d" % F["index_md"], VIOLET),
-              ("metadata.yaml", "source traceability", "%d" % F["docs"], GREEN)] if en else
-             [("README.md", "карточка-сводка", "%d" % F["doc_readmes"], GOLD), ("content.en.md", "английский текст", "%d" % F["en_bodies"], TEAL),
-              ("content.ru.md", "русский текст", "%d" % F["ru_bodies"], TEAL), ("index.md", "EN + RU на одной странице", "%d" % F["index_md"], VIOLET),
-              ("metadata.yaml", "трассировка источника", "%d" % F["docs"], GREEN)])
+    parts = anatomy_parts(lang)
     bw, gap = 200, 20
     for i, (name, what, n, col) in enumerate(parts):
         x = 24 + i * (bw + gap)
         cv.box(x, 105, bw, name, [what], [("%s %s" % (n, "files" if en else "файлов"), col)], stroke=col, h=110, center=True)
     cv.box(24, 235, 1132 - 0, ("images/<name>/metadata.yaml - %d image records, 0 binaries" % F["image_meta"]) if en else
            ("images/<имя>/metadata.yaml: %d записей, 0 файлов изображений" % F["image_meta"]), [], [], stroke=AMBER, h=48, center=True)
-    foot(cv, "README.md is a card, not the article: full text is in content.en.md / content.ru.md." if en else
-         "README.md это карточка, не статья: полный текст в content.en.md / content.ru.md.", H - 14)
+    foot(cv, FOOT["anatomy"][lang], H - 14)
     return "\n".join(cv.o + ["</svg>\n"])
+
+
+# --- phone twins (tools/phonekit.py): the same data in one 480-wide column ----------------------
+def meta_of(svg):
+    """(title, desc) of a desktop figure, so a phone twin carries exactly the same text equivalent."""
+    import html as _html
+    import re as _re
+    t = _re.search(r'<title id="t">(.*?)</title>', svg, _re.S).group(1)
+    d = _re.search(r'<desc id="d">(.*?)</desc>', svg, _re.S).group(1)
+    return _html.unescape(t), _html.unescape(d)
+
+
+def phone_foot(cv, y, s):
+    cv.rule(y - 8)
+    return cv.para(PAD, y + 16, s, PFS_MIN, PW - 2 * PAD, MUTED)
+
+
+def banner_mobile(lang):
+    t = BANNER_TEXT[lang]
+    title, desc = meta_of(banner(lang))
+    cv = Phone(900, title, desc, t[0], " ".join(t[3]), t[1], title_size=32, sub_size=PFS_LEAD)
+    y = cv.top
+    for ln in t[2].split(" · "):
+        cv.t(PAD, y + 6, ln, PFS_MIN, MUTED, weight=700, spacing=1)
+        y += PFS_MIN + 9
+    items = list(F["topics_by_slug"].items())
+    cols = [GOLD, TEAL, VIOLET, GREEN, BLUE, AMBER, GOLD, TEAL, VIOLET]
+    cx, R = PW / 2, 118
+    cy = y + 22 + R
+    cv.add("<circle cx='%d' cy='%.1f' r='%d' fill='none' stroke='%s' stroke-opacity='0.55'/>" % (cx, cy, R, LINE))
+    for i, (slug, n) in enumerate(items):
+        a = math.radians(-90 + 360 * i / len(items))
+        x, yy = cx + R * math.cos(a), cy + R * math.sin(a)
+        cv.add("<line x1='%d' y1='%.1f' x2='%.1f' y2='%.1f' stroke='%s' stroke-width='1.4' stroke-opacity='0.7' stroke-dasharray='5 7'>"
+               "<animate attributeName='stroke-dashoffset' from='24' to='0' dur='%.1fs' repeatCount='indefinite'/></line>"
+               % (cx, cy, x, yy, cols[i], 2.2 + 0.2 * i))
+        cv.add("<circle cx='%.1f' cy='%.1f' r='%d' fill='%s' stroke='%s' stroke-width='2.4'/>" % (x, yy, 11 + 2 * n if n < 5 else 20, BG0, cols[i]))
+        cv.t(x, yy + 5.5, str(n), PFS_MIN, INK, "middle", 700)
+    cv.add("<circle cx='%d' cy='%.1f' r='36' fill='%s' stroke='%s' stroke-width='2' filter='url(#glow)'/>" % (cx, cy, PANEL, TEAL))
+    cv.t(cx, cy + 8, "%d" % F["docs"], 22, INK, "middle", 800)
+    y = cy + R + 44
+    for i, chip in enumerate(t[4]):
+        chip = chip.format(**F)
+        w = text_width(chip, PFS_BODY, True) + 32
+        col = [GOLD, TEAL, GREEN][i]
+        cv.add("<rect x='%d' y='%.1f' width='%.1f' height='40' rx='20' fill='%s' stroke='%s'/>" % (PAD, y, w, tint(col, 0.08), col))
+        cv.t(PAD + w / 2, y + 26, chip, PFS_BODY, INK, "middle", 700)
+        y += 52
+    cv.t(PAD, y + 14, t[5], PFS_MIN, MUTED)
+    cv.fit_height(y + 18)
+    return cv.done()
+
+
+def topics_map_mobile(lang):
+    title, desc = meta_of(topics_map(lang))
+    sub = {"en": "Bar length = number of documents in the topic", "ru": "Длина полосы = число документов темы"}[lang]
+    cv = Phone(1200, title, desc, title, sub, {"en": "TOPICS", "ru": "ТЕМЫ"}[lang])
+    items = list(F["topics_by_slug"].items())
+    maxn = max(n for _, n in items)
+    cols = [GOLD, TEAL, VIOLET, GREEN, BLUE, AMBER, GOLD, TEAL, VIOLET]
+    y = cv.top + 8
+    bw = PW - 2 * PAD - 44
+    for i, (slug, n) in enumerate(items):
+        cv.t(PAD, y + 16, lang_pick(TOPIC_NAMES[slug], lang), PFS_BODY, INK, weight=600)
+        w = bw * n / maxn
+        cv.add("<rect x='%d' y='%.1f' width='%.1f' height='20' rx='6' fill='%s' fill-opacity='0.85'/>" % (PAD, y + 26, w, cols[i]))
+        cv.t(PAD + w + 10, y + 42, str(n), PFS_BODY, INK, weight=700)
+        y += 62
+    y = phone_foot(cv, y + 8, FOOT["topics"][lang])
+    cv.fit_height(y - 8)
+    return cv.done()
+
+
+def hub_flow_mobile(lang):
+    en = lang == "en"
+    title, desc = meta_of(hub_flow(lang))
+    sub = "From the platform exports to the pages you read" if en else "От экспортов платформы к страницам, которые вы читаете"
+    cv = Phone(1400, title, desc, title, sub, "FLOW" if en else "ПОТОК")
+    st, boxes = flow_boxes(lang)
+    y = cv.top + 4
+    for i, (ttl, lines, status, col) in enumerate(boxes):
+        bottom = cv.card(PAD, y, PW - 2 * PAD, ttl, lines, col, status, mark=("no" if status is st["absent"] else "yes", status[1]))
+        if i < len(boxes) - 1:
+            cv.arrow([(PW / 2, bottom + 2), (PW / 2, bottom + 30)], color=TEAL)
+        y = bottom + 34
+    y = phone_foot(cv, y + 8, FOOT["flow"][lang])
+    cv.fit_height(y - 8)
+    return cv.done()
+
+
+def evidence_mobile(lang):
+    en = lang == "en"
+    title, desc = meta_of(evidence(lang))
+    sub = "What the repository shows, what articles say, what is not here" if en else "Что показывает репозиторий, что говорят статьи, чего здесь нет"
+    cv = Phone(1600, title, desc, title, sub, "EVIDENCE" if en else "ДОКАЗАТЕЛЬСТВА")
+    y = cv.top + 4
+    for (ttl, lines), col, kind in zip(evidence_data(lang), [GREEN, GOLD, AMBER], ("yes", "said", "no")):
+        y = cv.card(PAD, y, PW - 2 * PAD, ttl, lines, col, mark=(kind, col)) + 16
+    y = phone_foot(cv, y + 8, FOOT["evidence"][lang])
+    cv.fit_height(y - 8)
+    return cv.done()
+
+
+def anatomy_mobile(lang):
+    en = lang == "en"
+    title, desc = meta_of(anatomy(lang))
+    sub = "documents/<slug>/ - the same five parts, %d times" % F["docs"] if en else "documents/<slug>/ - одни и те же пять частей, %d раз" % F["docs"]
+    cv = Phone(1400, title, desc, title, sub, "ANATOMY" if en else "УСТРОЙСТВО")
+    y = cv.top + 4
+    for name, what, n, col in anatomy_parts(lang):
+        y = cv.card(PAD, y, PW - 2 * PAD, name, [what], col, ("%s %s" % (n, "files" if en else "файлов"), col)) + 12
+    y = cv.card(PAD, y + 4, PW - 2 * PAD, "images/<name>/metadata.yaml" if en else "images/<имя>/metadata.yaml",
+                [("%d image records, 0 binaries" if en else "%d записей, 0 файлов изображений") % F["image_meta"]], AMBER) + 16
+    y = phone_foot(cv, y + 8, FOOT["anatomy"][lang])
+    cv.fit_height(y - 8)
+    return cv.done()
 
 
 # --- icons -----------------------------------------------------------------------------------
@@ -309,6 +462,11 @@ def main():
         write("guide/assets/diagrams/hub-flow.%s.svg" % lang, hub_flow(lang))
         write("guide/assets/diagrams/evidence-layers.%s.svg" % lang, evidence(lang))
         write("guide/assets/diagrams/doc-anatomy.%s.svg" % lang, anatomy(lang))
+        write("guide/assets/banner/hero-banner-mobile.%s.svg" % lang, banner_mobile(lang))
+        write("guide/assets/diagrams/topics-map-mobile.%s.svg" % lang, topics_map_mobile(lang))
+        write("guide/assets/diagrams/hub-flow-mobile.%s.svg" % lang, hub_flow_mobile(lang))
+        write("guide/assets/diagrams/evidence-layers-mobile.%s.svg" % lang, evidence_mobile(lang))
+        write("guide/assets/diagrams/doc-anatomy-mobile.%s.svg" % lang, anatomy_mobile(lang))
     for name, (col, body, accents, title) in ICONS.items():
         write("guide/assets/icons/%s.svg" % name, icon(col, body, accents, title))
 

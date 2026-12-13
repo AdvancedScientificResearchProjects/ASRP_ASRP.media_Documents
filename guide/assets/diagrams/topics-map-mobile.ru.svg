@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 782" width="480" height="782" role="img" aria-labelledby="t d">
+<title id="t">Документов по темам</title>
+<desc id="d">Горизонтальные полосы по темам, посчитаны по documents/*/metadata.yaml: Осознанные сновидения 10; Технологии и ИИ 5; История и философия 4; Здоровье и сон 3; BlockJam 2025 2; UAP и космология 2; Искусство и культура 1; Рынки и Web3 1; Методы исследований 1. Всего 29 документов.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='782' rx='18' fill='url(#bg)'/>
+
+<text x='24.0' y='38.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ТЕМЫ</text>
+<text x='24.0' y='72.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>Документов по темам</text>
+<text x='24.0' y='106.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Длина полосы = число документов темы</text>
+<text x='24.0' y='162.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Осознанные сновидения</text>
+<rect x='24' y='172.0' width='388.0' height='20' rx='6' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='422.0' y='188.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>10</text>
+<text x='24.0' y='224.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Технологии и ИИ</text>
+<rect x='24' y='234.0' width='194.0' height='20' rx='6' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='228.0' y='250.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>5</text>
+<text x='24.0' y='286.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>История и философия</text>
+<rect x='24' y='296.0' width='155.2' height='20' rx='6' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='189.2' y='312.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>4</text>
+<text x='24.0' y='348.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Здоровье и сон</text>
+<rect x='24' y='358.0' width='116.4' height='20' rx='6' fill='#34d399' fill-opacity='0.85'/>
+<text x='150.4' y='374.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<text x='24.0' y='410.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>BlockJam 2025</text>
+<rect x='24' y='420.0' width='77.6' height='20' rx='6' fill='#6f9bff' fill-opacity='0.85'/>
+<text x='111.6' y='436.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2</text>
+<text x='24.0' y='472.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>UAP и космология</text>
+<rect x='24' y='482.0' width='77.6' height='20' rx='6' fill='#ffa657' fill-opacity='0.85'/>
+<text x='111.6' y='498.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2</text>
+<text x='24.0' y='534.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Искусство и культура</text>
+<rect x='24' y='544.0' width='38.8' height='20' rx='6' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='72.8' y='560.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>1</text>
+<text x='24.0' y='596.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Рынки и Web3</text>
+<rect x='24' y='606.0' width='38.8' height='20' rx='6' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='72.8' y='622.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>1</text>
+<text x='24.0' y='658.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Методы исследований</text>
+<rect x='24' y='668.0' width='38.8' height='20' rx='6' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='72.8' y='684.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>1</text>
+<line x1='24' y1='704.0' x2='456' y2='704.0' stroke='#2a3b78' stroke-width='1'/>
+<text x='24.0' y='728.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Всего: 29 документов в 9 темах. Источник:</text>
+<text x='24.0' y='750.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>documents/*/metadata.yaml (topic_slug).</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 913" width="480" height="913" role="img" aria-labelledby="t d">
+<title id="t">How the hub was made</title>
+<desc id="d">Four stages left to right. Stage 1: three source export files named in metadata.yaml, not stored in this repository (listed in .gitignore). Stage 2: migration filter, English and Russian bodies only, image metadata only. Stage 3: 29 documents/&lt;slug&gt;/ folders. Stage 4: 9 topic pages and the documents catalog, entered from README.md.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='913' rx='18' fill='url(#bg)'/>
+
+<text x='24.0' y='38.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>FLOW</text>
+<text x='24.0' y='72.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>How the hub was made</text>
+<text x='24.0' y='106.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>From the platform exports to the pages you read</text>
+<rect x='24' y='142' width='432' height='151' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='40.0' y='177.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>1 · Source exports</text>
+<text x='40.0' y='200.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>3 JSON files named in metadata.yaml</text>
+<text x='40.0' y='228.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>documents, contents, drafts (export stamp</text>
+<text x='40.0' y='251.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>202606241032)</text>
+<text x='40.0' y='277.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>NOT IN THIS REPOSITORY</text>
+<path d='M428.4,160.4 L439.6,171.6 M428.4,171.6 L439.6,160.4' fill='none' stroke='#ffa657' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M240.0,295.0 L240.0,323.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='24' y='327' width='432' height='128' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='40.0' y='362.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>2 · Migration filter</text>
+<text x='40.0' y='385.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN and RU bodies only</text>
+<text x='40.0' y='413.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>image records: metadata only, no binaries</text>
+<text x='40.0' y='439.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>IN THIS REPOSITORY</text>
+<path d='M427.0,351.0 L431.7,355.9 L441.0,346.1' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M240.0,457.0 L240.0,485.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='24' y='489' width='432' height='128' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40.0' y='524.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>3 · documents/&lt;slug&gt;/</text>
+<text x='40.0' y='547.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>29 folders: card, bodies, index, metadata, images</text>
+<text x='40.0' y='575.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>traceability to the source id</text>
+<text x='40.0' y='601.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>IN THIS REPOSITORY</text>
+<path d='M427.0,513.0 L431.7,517.9 L441.0,508.1' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<path d='M240.0,619.0 L240.0,647.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='24' y='651' width='432' height='128' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='40.0' y='686.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>4 · Topics and catalog</text>
+<text x='40.0' y='709.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>9 topic pages + documents/README.md</text>
+<text x='40.0' y='737.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>entered from README.md</text>
+<text x='40.0' y='763.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>IN THIS REPOSITORY</text>
+<path d='M427.0,675.0 L431.7,679.9 L441.0,670.1' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<line x1='24' y1='813.0' x2='456' y2='813.0' stroke='#2a3b78' stroke-width='1'/>
+<text x='24.0' y='837.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>The exports are named in metadata.yaml</text>
+<text x='24.0' y='859.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(source_exports); the three source export files are not</text>
+<text x='24.0' y='881.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>in this repository.</text>
+</svg>
