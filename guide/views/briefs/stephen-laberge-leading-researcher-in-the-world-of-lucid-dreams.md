@@ -22,14 +22,20 @@ The article presents Stephen LaBerge as the leading lucid-dream researcher: he d
 
 A profile of one researcher. The article names LaBerge, MILD, reality checks and the early communication experiments, but gives no publication, year or reference for any of them; the experiments are identified only from background knowledge. Claims about his later findings, beliefs, influence and current work carry no support. Author as printed: Irina Bukach; translation and editing credit: Mykhailo Kapustin.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-laberge-communication-proof` | supports | stated | E1 | The article says that LaBerge and colleagues ran experiments in which participants communicated freely with researchers from a lucid dream. |
-| `f-laberge-existence-confirmed` | supports | stated | E1 | The article says that these experiments confirmed lucid dreaming as a real phenomenon ('proof of the existence of lucid dreams'). |
-| `f-laberge-methods-attributed` | supports | stated | E0 | The article says that LaBerge developed several key methods (MILD, reality checks, cycle adjustment) that helped reach the goal of becoming aware during sleep. |
-| `f-laberge-methods-effective-widespread` | supports | stated | E1 | The article says that MILD and reality testing proved effective in helping people learn to become aware of dreams and have become widely used in the lucid dreaming community. |
-| `f-laberge-profound-influence` | supports | proven | E0 | The article says that LaBerge's research has had a profound and long-lasting impact on the study of dreams and the psychology of consciousness. |
-| `f-laberge-therapy-beliefs` | qualifies | stated | E0 | The article says that LaBerge believed lucid dreams could be used to solve problems, reduce stress and treat certain types of insomnia. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-laberge-communication-proof` · supports · stated · E1<br>
+  The article says that LaBerge and colleagues ran experiments in which participants communicated freely with researchers from a lucid dream.
+- `f-laberge-existence-confirmed` · supports · stated · E1<br>
+  The article says that these experiments confirmed lucid dreaming as a real phenomenon ('proof of the existence of lucid dreams').
+- `f-laberge-methods-attributed` · supports · stated · E0<br>
+  The article says that LaBerge developed several key methods (MILD, reality checks, cycle adjustment) that helped reach the goal of becoming aware during sleep.
+- `f-laberge-methods-effective-widespread` · supports · stated · E1<br>
+  The article says that MILD and reality testing proved effective in helping people learn to become aware of dreams and have become widely used in the lucid dreaming community.
+- `f-laberge-profound-influence` · supports · proven · E0<br>
+  The article says that LaBerge's research has had a profound and long-lasting impact on the study of dreams and the psychology of consciousness.
+- `f-laberge-therapy-beliefs` · qualifies · stated · E0<br>
+  The article says that LaBerge believed lucid dreams could be used to solve problems, reduce stress and treat certain types of insomnia.
 
 ## Can it be quoted outward?
 

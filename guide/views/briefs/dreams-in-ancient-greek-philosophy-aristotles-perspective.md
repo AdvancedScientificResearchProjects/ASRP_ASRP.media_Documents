@@ -22,13 +22,18 @@ Aristotle studied sleep and dreams: he described sleep physiology, classified dr
 
 A summary of Aristotle's views on sleep and dreams. It leans on Aristotle throughout but cites no passage, edition or translation; the two named works ('On Dreams', 'On Predictions in Dreams') are identified only from background knowledge. The sleep-physiology paragraph names no work at all, and the 'enypnion' reading is the article's own. The only explicit cross-reference is to another ASRP.media article. Credits as printed: author Anna Budanova; translation and editing Mykhailo Kapustin.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-arist-classification-four-types` | supports | stated | E0 | The article says that Aristotle classifies dreams into ordinary dreams, dream visions, prophetic dreams and dreams related to health condition. |
-| `f-arist-sleep-physiology-analysis` | supports | stated | E0 | The article says that Aristotle analysed the physiology of sleep in detail, describing the state of the body, breathing and heart rate during sleep. |
-| `f-arist-enypnion-awareness-control` | supports | stated | E0 | The article says that Aristotle discusses dreams in which consciousness becomes aware of what is happening during sleep, calls this 'enypnion', and explains how in such dreams consciousness can control events. |
-| `f-arist-prophetic-dreams` | supports | stated | E0 | The article says that Aristotle attached special importance to prophetic dreams as a means of predicting future events or making decisions. |
-| `f-arist-predictive-dreams-convey-info` | supports | stated | E1 | The article says that Aristotle asserts predictive dreams can carry information about future events and treats them as possible predictions and warnings for decisions and planning. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-arist-classification-four-types` · supports · stated · E0<br>
+  The article says that Aristotle classifies dreams into ordinary dreams, dream visions, prophetic dreams and dreams related to health condition.
+- `f-arist-sleep-physiology-analysis` · supports · stated · E0<br>
+  The article says that Aristotle analysed the physiology of sleep in detail, describing the state of the body, breathing and heart rate during sleep.
+- `f-arist-enypnion-awareness-control` · supports · stated · E0<br>
+  The article says that Aristotle discusses dreams in which consciousness becomes aware of what is happening during sleep, calls this 'enypnion', and explains how in such dreams consciousness can control events.
+- `f-arist-prophetic-dreams` · supports · stated · E0<br>
+  The article says that Aristotle attached special importance to prophetic dreams as a means of predicting future events or making decisions.
+- `f-arist-predictive-dreams-convey-info` · supports · stated · E1<br>
+  The article says that Aristotle asserts predictive dreams can carry information about future events and treats them as possible predictions and warnings for decisions and planning.
 
 ## Can it be quoted outward?
 

@@ -22,15 +22,22 @@ Two professors (Fan and Tan) say that after about two years of work they cannot 
 
 The speakers are two professors identified only by surname; most statements are their own experience and expectations (own-text, E0 or E1). Named outside support is thin: Stephen LaBerge is named for one remark, and "previous research" and "recent studies" (AI and fMRI dream decoding) are not identified. The research under Denis Banchenko is ASRP's own. The questions lean on an earlier ASRP.media article and on the speakers' ResearchGate profile, neither identified. The speakers themselves state two limits: no laboratory induction yet and too few participants.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-fantan-no-lab-induction` | qualifies | proven | E1 | The interviewees say they are still trying to induce lucid dreams at home and have not yet managed to induce them in laboratory conditions. |
-| `f-fantan-purposeful-ld-memory` | hypothesis_source | proven | E0 | The interviewees believe that lucid dreams induced for a specific purpose, such as test rehearsal, can be a powerful tool for improving memory, and that the key is to keep a clear goal in the dream. |
-| `f-fantan-bci-lucid-hypothesis` | hypothesis_source | proven | E0 | The interviewees believe that combining AI and fMRI dream decoding, or an imagined-movement brain-computer interface, with lucid dreaming could advance understanding of brain activity, artificial limbs and virtual reality. |
-| `f-fantan-combine-four-sections` | hypothesis_source | stated | E0 | The interviewees believe, from earlier research, that a combination of methods from all four sections of the classification system is likely the most effective way to induce lucid dreams. |
-| `f-fantan-sample-size-limit` | qualifies | proven | E0 | The interviewees say the biggest challenge is how hard it is to induce lucid dreams and keep lucidity, which limits their sample size and slows their studies; they say a much larger number of participants is needed. |
-| `f-fantan-final-phase-practices` | supports | proven | E1 | The interviewees say that in the final phase of research under Denis Banchenko their team did practices for two months aimed at stimulating lucid dreaming, with some progress in overcoming the "First Gates". |
-| `f-fantan-answer-duplicates-budanova` | qualifies | proven | E0 | The answer given to Professors Fan and Tan about the research phase and vivid dreams (lines 23-24) is, apart from small wording, the same text as an answer attributed to Anna Budanova in another ASRP.media piece (lines 25-26 there). |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-fantan-no-lab-induction` · qualifies · proven · E1<br>
+  The interviewees say they are still trying to induce lucid dreams at home and have not yet managed to induce them in laboratory conditions.
+- `f-fantan-purposeful-ld-memory` · hypothesis_source · proven · E0<br>
+  The interviewees believe that lucid dreams induced for a specific purpose, such as test rehearsal, can be a powerful tool for improving memory, and that the key is to keep a clear goal in the dream.
+- `f-fantan-bci-lucid-hypothesis` · hypothesis_source · proven · E0<br>
+  The interviewees believe that combining AI and fMRI dream decoding, or an imagined-movement brain-computer interface, with lucid dreaming could advance understanding of brain activity, artificial limbs and virtual reality.
+- `f-fantan-combine-four-sections` · hypothesis_source · stated · E0<br>
+  The interviewees believe, from earlier research, that a combination of methods from all four sections of the classification system is likely the most effective way to induce lucid dreams.
+- `f-fantan-sample-size-limit` · qualifies · proven · E0<br>
+  The interviewees say the biggest challenge is how hard it is to induce lucid dreams and keep lucidity, which limits their sample size and slows their studies; they say a much larger number of participants is needed.
+- `f-fantan-final-phase-practices` · supports · proven · E1<br>
+  The interviewees say that in the final phase of research under Denis Banchenko their team did practices for two months aimed at stimulating lucid dreaming, with some progress in overcoming the "First Gates".
+- `f-fantan-answer-duplicates-budanova` · qualifies · proven · E0<br>
+  The answer given to Professors Fan and Tan about the research phase and vivid dreams (lines 23-24) is, apart from small wording, the same text as an answer attributed to Anna Budanova in another ASRP.media piece (lines 25-26 there).
 
 ## Can it be quoted outward?
 

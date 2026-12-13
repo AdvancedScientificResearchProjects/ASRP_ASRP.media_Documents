@@ -22,15 +22,22 @@ The Banchenko Algorithm is a set of seven practices (diet, day mode, breathing, 
 
 A short ASRP description of ASRP's own method. It rests on no cited work: the only references are pointers to other ASRP.media articles (diary, reality check, history, one participant's story), one named co-developer, and an unnamed 'study' and 'study participants'. No numbers, no participant counts, no measures; the article gives no content of the diet, routine or exercises.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-banch-alg-seven-components` | supports | proven | E0 | The article lists seven components of the algorithm: special diet, day mode, breathing practices, special motor activity, exercises for hands and visual practices, a dream diary, and repeating 10 unreal actions with reality checks. |
-| `f-banch-alg-effect-duration-depth` | supports | stated | E0 | The article says that the Banchenko Algorithm includes methods that help increase the duration and depth of lucid dreams. |
-| `f-banch-alg-ten-actions` | supports | proven | E0 | The article calls the repetition of 10 short unreal actions at a specific time interval, with reality checks, a key moment of the algorithm that strengthens lucidity in dreams. |
-| `f-banch-alg-quick-prep-no-inclination` | supports | stated | E0 | The article says that the algorithm gives quick preparation for both small and large groups, does not require a special inclination towards lucid dreaming, and can be used without prior training. |
-| `f-banch-alg-participants-experience` | supports | stated | E1 | The article says that the personal experience of the study participants confirms that the algorithm can be applied without disconnecting from everyday responsibilities, and points to an article on one participant's experience. |
-| `f-banch-alg-health-benefits` | supports | proven | E0 | The article says that the methods and practices can help the reader enter the world of lucid dreaming and gain benefits for physical and psychological well-being. |
-| `f-banch-alg-unique-approach` | supports | proven | E0 | The article calls the Banchenko Algorithm a unique approach to achieving lucid dreams and improving health. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-banch-alg-seven-components` · supports · proven · E0<br>
+  The article lists seven components of the algorithm: special diet, day mode, breathing practices, special motor activity, exercises for hands and visual practices, a dream diary, and repeating 10 unreal actions with reality checks.
+- `f-banch-alg-effect-duration-depth` · supports · stated · E0<br>
+  The article says that the Banchenko Algorithm includes methods that help increase the duration and depth of lucid dreams.
+- `f-banch-alg-ten-actions` · supports · proven · E0<br>
+  The article calls the repetition of 10 short unreal actions at a specific time interval, with reality checks, a key moment of the algorithm that strengthens lucidity in dreams.
+- `f-banch-alg-quick-prep-no-inclination` · supports · stated · E0<br>
+  The article says that the algorithm gives quick preparation for both small and large groups, does not require a special inclination towards lucid dreaming, and can be used without prior training.
+- `f-banch-alg-participants-experience` · supports · stated · E1<br>
+  The article says that the personal experience of the study participants confirms that the algorithm can be applied without disconnecting from everyday responsibilities, and points to an article on one participant's experience.
+- `f-banch-alg-health-benefits` · supports · proven · E0<br>
+  The article says that the methods and practices can help the reader enter the world of lucid dreaming and gain benefits for physical and psychological well-being.
+- `f-banch-alg-unique-approach` · supports · proven · E0<br>
+  The article calls the Banchenko Algorithm a unique approach to achieving lucid dreams and improving health.
 
 ## Can it be quoted outward?
 

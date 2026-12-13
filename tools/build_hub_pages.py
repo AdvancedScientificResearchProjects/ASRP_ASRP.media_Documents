@@ -6,7 +6,7 @@
 
 The catalog lists all pieces (export folders and folders saved from the live site) by topic, in date order, with links
 to their texts and to their brief in the knowledge views (guide/views/, tools/build_knowledge_views.py), and shows the
-pictures of tools/build_hub_visuals.py. Every number comes from tools/hub_facts.py. The showcase pages of the export
+pictures of tools/build_hub_visuals.py (with their phone twins, tools/mobile_pictures.py). Every number comes from tools/hub_facts.py. The showcase pages of the export
 documents (README.md, guide/*.md written at the showcase, documents/README.md, topics/*.md) are not touched.
 """
 import os
@@ -14,6 +14,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import hub_facts  # noqa: E402
+import mobile_pictures  # noqa: E402
 from build_hub_visuals import GENRE_NAME, TOPIC_NAME  # noqa: E402
 
 ROOT = hub_facts.ROOT
@@ -49,13 +50,14 @@ def catalog(lang):
     o.append(" · ".join("[%s (%d)](#%s)" % (TOPIC_NAME[t][i], n, t) for t, n in H["topics_by_slug"].items()) + "\n")
     for t, n in H["topics_by_slug"].items():
         o.append('<a id="%s"></a>\n## %s · %d\n' % (t, TOPIC_NAME[t][i], n))
-        o.append("| # | %s | %s | %s | %s | %s |" % (("Date", "Piece", "Genre", "Text", "Brief") if en else ("Дата", "Материал", "Жанр", "Текст", "Бриф")))
-        o.append("|---:|---|---|---|---|---|")
+        # two columns, so the table fits a phone (390 px): date, genre, texts and brief are stacked under the title
+        o.append("| # | %s |" % ("Piece · date · genre · text · brief" if en else "Материал · дата · жанр · текст · бриф"))
+        o.append("|---:|---|")
         for p in [p for p in H["pieces"] if p["topic"] == t]:
             s = p["slug"]
             src = "" if p["kind"] == "export" else (" · live site" if en else " · с сайта")
-            o.append("| %d | %s | [%s](../documents/%s/) | %s%s | [EN](../documents/%s/content.en.md) · [RU](../documents/%s/content.ru.md) | [%s](views/briefs/%s%s.md) |"
-                     % (num[s], p["date"], cell(p["title_en"] if en else p["title_ru"]), s, GENRE_NAME[p["genre"]][i], src, s, s,
+            o.append("| %d | [%s](../documents/%s/)<br>%s · %s%s<br>[EN](../documents/%s/content.en.md) · [RU](../documents/%s/content.ru.md) · [%s](views/briefs/%s%s.md) |"
+                     % (num[s], cell(p["title_en"] if en else p["title_ru"]), s, p["date"], GENRE_NAME[p["genre"]][i], src, s, s,
                         "brief" if en else "бриф", s, sfx))
         o.append("")
     o.append("## " + ("Two languages" if en else "Два языка") + "\n")
@@ -71,7 +73,10 @@ def catalog(lang):
 
 
 def outputs():
-    return {"guide/CATALOG.md": catalog("en"), "guide/CATALOG.ru.md": catalog("ru")}
+    # pictures get their phone twin (<picture><source media="(max-width: 600px)">) and a folded figure description,
+    # the same markup tools/mobile_pictures.py gives the hand-written pages
+    return {p: mobile_pictures.phone_markup(t, os.path.join(ROOT, p))
+            for p, t in (("guide/CATALOG.md", catalog("en")), ("guide/CATALOG.ru.md", catalog("ru")))}
 
 
 def main():

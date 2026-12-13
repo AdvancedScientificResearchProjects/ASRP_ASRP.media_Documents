@@ -22,20 +22,32 @@ Denis Banshenko says that a collective 'dark side', made of fear, profit and ins
 
 A long interview in which one speaker, the founder of ASRP, answers in his own voice. Most statements are his unsupported assertions or hypotheses (extraterrestrial civilizations, the tertiary market, time-travel control, ASRP.art as inter-civilizational currency). About 25 works are named or linked (arXiv, PubMed, PMC, JSTOR, MDPI, newspaper pages, Wikipedia, a White House page, a Rarible token, one ASRP paper), but none was opened here, and the links often point to adjacent material (short-video research, a book on Nazi occultism) rather than to the specific claim. Unnamed 'closed sources', 'reports' and 'futurological scenarios' carry several of the strongest claims. The speaker hedges some statements ('presumably', 'it seems to me', 'hypothesis') and states others as established fact.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-dark-darkside-definition` | supports | proven | E0 | Banshenko defines 'The Dark Side of the Force' as a collective image of all ideas, concepts and mental programs based on the basest human desires, and calls it the smartest opponent of humanity as a species. |
-| `f-dark-science-blocks-topics` | supports | proven | E0 | Banshenko says that managing attention is one of the tools with which official science blocks certain topics and popularizes others, distorting people's worldview in favor of certain groups. |
-| `f-dark-own-media-system` | supports | proven | E0 | Banshenko says that his independent research group created its own media system to give a voice to everyone who has something to say, not only to those close to the emperor. |
-| `f-dark-civs-blocked-topic` | supports | proven | E0 | Banshenko says that official science blocks the topic of the existence and demise of several prehistoric high-tech civilizations, which he states as a fact and reads as showing cyclicality of technological development and the doom of our civilization. |
-| `f-dark-civs-could-have-existed` | supports | stated | E1 | Banshenko says that geophysical reports from the Laboratory of Alternative History (Dmitry Pavlov), the Keka Institute of Space Research's work on technosignatures and the 2018 Silurian-hypothesis article by Schmidt and Frank confirm that such civilizations could have existed and left preserved anomalies. |
-| `f-dark-et-established-fact` | supports | proven | E0 | Banshenko says that the existence of highly developed extraterrestrial civilizations with technological, energy and cultural superiority over modern humanity is an established fact. |
-| `f-dark-parallel-infrastructure` | supports | stated | E1 | Banshenko says that an illegal parallel civilizational infrastructure operates on Earth, supporting a tertiary market for extraterrestrial artifacts outside the jurisdiction of both earthly and extraterrestrial regulators. |
-| `f-dark-hyperbolic-currency` | supports | proven | E0 | Banshenko says that transactions in this market use an abstract currency based on hyperbolic energy-informational fields, with no correlation to earthly monetary systems, and that alternative forms of compensation include biological material within licensed quotas, art objects and ancient artifacts, and leasing of planetary infrastructure including hidden bases. |
-| `f-dark-asrp-art-platform` | hypothesis_source | proven | E0 | Banshenko says that the project ASRP.art forms a systemic platform for integrating earthly civilization into the interstellar economy through objectifying the cognitive value of works of art, paving the way to legal partial access to the extraterrestrial trading system. |
-| `f-dark-two-gravities-blocked` | supports | proven | E0 | Banshenko says that another blocked topic is the fact of the existence of two types of gravity. |
-| `f-dark-time-tabooed-control` | supports | stated | E0 | Banshenko says that official science claims the topic is unexplored and dangerous to discuss, that the tabooing is due not to lack of data but to a necessity for control over civilizational development, and that in a number of closed sources it is recorded that control over information on time-travel technologies is exercised from the future itself. |
-| `f-dark-future-structures` | supports | proven | E0 | Banshenko says that the official tabooing of time travel is not a result of lack of knowledge but a form of civilizational policy, in which structures from the future play the key role and do not allow modern humanity to acquire knowledge that could change basic parameters of civilizational development. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-dark-darkside-definition` · supports · proven · E0<br>
+  Banshenko defines 'The Dark Side of the Force' as a collective image of all ideas, concepts and mental programs based on the basest human desires, and calls it the smartest opponent of humanity as a species.
+- `f-dark-science-blocks-topics` · supports · proven · E0<br>
+  Banshenko says that managing attention is one of the tools with which official science blocks certain topics and popularizes others, distorting people's worldview in favor of certain groups.
+- `f-dark-own-media-system` · supports · proven · E0<br>
+  Banshenko says that his independent research group created its own media system to give a voice to everyone who has something to say, not only to those close to the emperor.
+- `f-dark-civs-blocked-topic` · supports · proven · E0<br>
+  Banshenko says that official science blocks the topic of the existence and demise of several prehistoric high-tech civilizations, which he states as a fact and reads as showing cyclicality of technological development and the doom of our civilization.
+- `f-dark-civs-could-have-existed` · supports · stated · E1<br>
+  Banshenko says that geophysical reports from the Laboratory of Alternative History (Dmitry Pavlov), the Keka Institute of Space Research's work on technosignatures and the 2018 Silurian-hypothesis article by Schmidt and Frank confirm that such civilizations could have existed and left preserved anomalies.
+- `f-dark-et-established-fact` · supports · proven · E0<br>
+  Banshenko says that the existence of highly developed extraterrestrial civilizations with technological, energy and cultural superiority over modern humanity is an established fact.
+- `f-dark-parallel-infrastructure` · supports · stated · E1<br>
+  Banshenko says that an illegal parallel civilizational infrastructure operates on Earth, supporting a tertiary market for extraterrestrial artifacts outside the jurisdiction of both earthly and extraterrestrial regulators.
+- `f-dark-hyperbolic-currency` · supports · proven · E0<br>
+  Banshenko says that transactions in this market use an abstract currency based on hyperbolic energy-informational fields, with no correlation to earthly monetary systems, and that alternative forms of compensation include biological material within licensed quotas, art objects and ancient artifacts, and leasing of planetary infrastructure including hidden bases.
+- `f-dark-asrp-art-platform` · hypothesis_source · proven · E0<br>
+  Banshenko says that the project ASRP.art forms a systemic platform for integrating earthly civilization into the interstellar economy through objectifying the cognitive value of works of art, paving the way to legal partial access to the extraterrestrial trading system.
+- `f-dark-two-gravities-blocked` · supports · proven · E0<br>
+  Banshenko says that another blocked topic is the fact of the existence of two types of gravity.
+- `f-dark-time-tabooed-control` · supports · stated · E0<br>
+  Banshenko says that official science claims the topic is unexplored and dangerous to discuss, that the tabooing is due not to lack of data but to a necessity for control over civilizational development, and that in a number of closed sources it is recorded that control over information on time-travel technologies is exercised from the future itself.
+- `f-dark-future-structures` · supports · proven · E0<br>
+  Banshenko says that the official tabooing of time travel is not a result of lack of knowledge but a form of civilizational policy, in which structures from the future play the key role and do not allow modern humanity to acquire knowledge that could change basic parameters of civilizational development.
 
 ## Can it be quoted outward?
 

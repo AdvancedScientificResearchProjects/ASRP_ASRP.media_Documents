@@ -22,16 +22,24 @@ Vladimir Dorokhov says that a shared-dream observation in his youth led him to s
 
 A first-person interview. Almost everything rests on the interviewee's own memory and professional opinion (own-text, speaker voice), with no data, sample sizes or results shown. Three outside items are named without references: an engineer's informal experiments, a Russian-journal article of the team (marked [7]) and a joint four-laboratory paper from which the team's part was removed. The strongest claim, the first official recognition, is a stated belief with no document. The text itself admits a single-participant sample and the unverifiable nature of the shared-dream story.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-dorokhov-enter-dream-influence` | supports | proven | E0 | Dorokhov says that through dialogue with a sleeper one can enter the dream, receive responses from the dreamer and even influence them, which he calls an entirely different level of dream research. |
-| `f-dorokhov-first-official-recognition` | supports | proven | E0 | Dorokhov says that in his belief this was the first official recognition of the phenomenon of lucid dreams in his country, and that a dissertation on them was officially approved at the academic level for the first time. |
-| `f-dorokhov-shared-dream-observed` | supports | proven | E1 | Vladimir Dorokhov says that while building a store in the Kirov region he heard two sleeping workmates talk to each other in their sleep about carrying a stretcher, and concluded they were having a shared dream. |
-| `f-dorokhov-lab-then-internet` | supports | proven | E1 | Dorokhov says that part of the research was done in the institute's laboratory, after which the subject and experimenter established a connection over the internet and most experiments ran at home. |
-| `f-dorokhov-single-participant` | qualifies | proven | E1 | Dorokhov says that the team ran a considerable number of experiments with one experienced dreamer and could not find another person of similar expertise, so the results come from a single participant. |
-| `f-dorokhov-no-experienced-dreamers` | qualifies | proven | E0 | Dorokhov says that the main obstacle is finding experienced dreamers and experimenters with psychological or physiological training who can work with equipment and are highly motivated, and that his lab currently has no such people. |
-| `f-dorokhov-portion-removed` | qualifies | proven | E1 | Dorokhov says that his team's portion was removed and the joint article was published without them, though a preliminary version with their results [7] still exists. |
-| `f-dorokhov-dialogue-powerful-tool` | supports | proven | E0 | Dorokhov says that the possibility of dialogue with a dreamer is a powerful tool for investigating the neurophysiological mechanisms of consciousness. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-dorokhov-enter-dream-influence` · supports · proven · E0<br>
+  Dorokhov says that through dialogue with a sleeper one can enter the dream, receive responses from the dreamer and even influence them, which he calls an entirely different level of dream research.
+- `f-dorokhov-first-official-recognition` · supports · proven · E0<br>
+  Dorokhov says that in his belief this was the first official recognition of the phenomenon of lucid dreams in his country, and that a dissertation on them was officially approved at the academic level for the first time.
+- `f-dorokhov-shared-dream-observed` · supports · proven · E1<br>
+  Vladimir Dorokhov says that while building a store in the Kirov region he heard two sleeping workmates talk to each other in their sleep about carrying a stretcher, and concluded they were having a shared dream.
+- `f-dorokhov-lab-then-internet` · supports · proven · E1<br>
+  Dorokhov says that part of the research was done in the institute's laboratory, after which the subject and experimenter established a connection over the internet and most experiments ran at home.
+- `f-dorokhov-single-participant` · qualifies · proven · E1<br>
+  Dorokhov says that the team ran a considerable number of experiments with one experienced dreamer and could not find another person of similar expertise, so the results come from a single participant.
+- `f-dorokhov-no-experienced-dreamers` · qualifies · proven · E0<br>
+  Dorokhov says that the main obstacle is finding experienced dreamers and experimenters with psychological or physiological training who can work with equipment and are highly motivated, and that his lab currently has no such people.
+- `f-dorokhov-portion-removed` · qualifies · proven · E1<br>
+  Dorokhov says that his team's portion was removed and the joint article was published without them, though a preliminary version with their results [7] still exists.
+- `f-dorokhov-dialogue-powerful-tool` · supports · proven · E0<br>
+  Dorokhov says that the possibility of dialogue with a dreamer is a powerful tool for investigating the neurophysiological mechanisms of consciousness.
 
 ## Can it be quoted outward?
 

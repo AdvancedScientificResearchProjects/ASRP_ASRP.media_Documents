@@ -22,22 +22,36 @@ Irina Grivtsova says that stress can be corrected without drugs by listening, on
 
 One interviewee speaking about her own method; the editor's questions carry no content. The evidence is her own practice (six anonymous case examples, 'a 15-year research period' with no data) and general statements attributed to unnamed 'studies' or 'facts, they are published'. Named works are only a handful of names and dates (Jouvet, Berger 1928, Monroe 1975, the Yerkes-Dodson law, Pythagoras, seven Russian scientists) with popular links, never a paper. One answer (lines 268-270) reads as copied from a text about hyperventilation training. The Banchenko algorithm is linked to a wiki page.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-stress-method-binaural-stress` | supports | proven | E0 | Grivtsova says that her centre proposes an alternative method of recovery from any type of stress through rehabilitation of emotional-affective disorders using binaural rhythms. |
-| `f-stress-effective-any-addiction` | supports | proven | E0 | Grivtsova says that the method is effective for overcoming any types of addiction and depressive states, relieving anxiety and correcting emotional burnout. |
-| `f-stress-highly-effective-no-contraindications` | supports | proven | E0 | Asked about limitations, Grivtsova says that neurotraining with alpha rhythm is a highly effective method that restores the psyche without medication or surgery and has no contraindications and no negative consequences. |
-| `f-stress-alpha-unparalleled-control` | supports | proven | E0 | Grivtsova says that alpha neurotraining gives an unparalleled opportunity to control the psycho-emotional state without medication, without external suggestion and without forming dependence. |
-| `f-stress-fifteen-years-effective` | supports | stated | E1 | Grivtsova says that a 15-year research period shows that the proposed rehabilitation method is effective in reducing anxiety and stress states, and that clinical status, psychophysiological indicators and mental well-being of clients improve. |
-| `f-stress-ex1-st-petersburg` | supports | proven | E1 | Grivtsova reports as an example from her practice: example 1 (St. Petersburg): a child left with a diagnosis of mental development delay after a car accident at 11 months, brought to the centre at 11 years, after a four-month course memorises a poem in seven minutes with two repetitions instead of four days and takes up sport, reading and writing music. |
-| `f-stress-ex3-tomsk-clinical-death` | supports | proven | E1 | Grivtsova reports as an example from her practice: example 3 (Tomsk): a 6-year-old girl who had clinical death in her first year spoke after four days of listening to the neurotrack, and after two months was, in Grivtsova's words, fully restored. |
-| `f-stress-own-version-individual-frequencies` | supports | proven | E0 | Grivtsova says that her centre uses its own version of binaural-rhythm rehabilitation, with rhythms chosen to match the individual's own brain frequency characteristics and the typology of negative changes of functional state, with frequency chosen manually. |
-| `f-stress-entrainment-range` | supports | stated | E0 | Grivtsova says that EEG studies have established that the brain follows rhythmic stimuli (weak electric current, light flashes, sound clicks) within its natural range of 0.5-42 Hz, most easily at 10-25 Hz, and that training can widen this to the whole range; she presents this as the basis of an effective brain-training system. |
-| `f-stress-alpha-protects-from-stress` | supports | stated | E0 | Grivtsova says it is known that alpha rhythms create conditions for normal mental and emotional activity and that the alpha rhythm is, figuratively, a powerful protection against stress. |
-| `f-stress-banchenko-includes-grivtsova-method` | supports | stated | E1 | Grivtsova says that the Banchenko algorithm includes her methodology, aimed at achieving lucid dreams through sequential stages of preparation including work with attention, visualisation and cognitive processes; a link tooltip adds that the algorithm was developed and researched by Denis Banchenko for twenty years. |
-| `f-stress-incons-no-panacea-vs-any-stress` | undermines | proven | E0 | The interview says that no method suits every client and each has limitations, yet also says that the method works for any type of stress, any addiction, and has no contraindications or negative consequences. |
-| `f-stress-incons-no-medication-vs-comprehensive` | qualifies | proven | E0 | The interview says both that the method restores the psyche without medication or surgery with no contraindications, and that a stable effect can only be achieved through comprehensive therapy that includes treatment of somatic pathology. |
-| `f-stress-doubts-from-ignorance` | qualifies | proven | E0 | Grivtsova says that all doubts and objections come from ignorance and that a patient who receives a detailed analysis is amazed at how simple and brilliant everything is. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-stress-method-binaural-stress` · supports · proven · E0<br>
+  Grivtsova says that her centre proposes an alternative method of recovery from any type of stress through rehabilitation of emotional-affective disorders using binaural rhythms.
+- `f-stress-effective-any-addiction` · supports · proven · E0<br>
+  Grivtsova says that the method is effective for overcoming any types of addiction and depressive states, relieving anxiety and correcting emotional burnout.
+- `f-stress-highly-effective-no-contraindications` · supports · proven · E0<br>
+  Asked about limitations, Grivtsova says that neurotraining with alpha rhythm is a highly effective method that restores the psyche without medication or surgery and has no contraindications and no negative consequences.
+- `f-stress-alpha-unparalleled-control` · supports · proven · E0<br>
+  Grivtsova says that alpha neurotraining gives an unparalleled opportunity to control the psycho-emotional state without medication, without external suggestion and without forming dependence.
+- `f-stress-fifteen-years-effective` · supports · stated · E1<br>
+  Grivtsova says that a 15-year research period shows that the proposed rehabilitation method is effective in reducing anxiety and stress states, and that clinical status, psychophysiological indicators and mental well-being of clients improve.
+- `f-stress-ex1-st-petersburg` · supports · proven · E1<br>
+  Grivtsova reports as an example from her practice: example 1 (St. Petersburg): a child left with a diagnosis of mental development delay after a car accident at 11 months, brought to the centre at 11 years, after a four-month course memorises a poem in seven minutes with two repetitions instead of four days and takes up sport, reading and writing music.
+- `f-stress-ex3-tomsk-clinical-death` · supports · proven · E1<br>
+  Grivtsova reports as an example from her practice: example 3 (Tomsk): a 6-year-old girl who had clinical death in her first year spoke after four days of listening to the neurotrack, and after two months was, in Grivtsova's words, fully restored.
+- `f-stress-own-version-individual-frequencies` · supports · proven · E0<br>
+  Grivtsova says that her centre uses its own version of binaural-rhythm rehabilitation, with rhythms chosen to match the individual's own brain frequency characteristics and the typology of negative changes of functional state, with frequency chosen manually.
+- `f-stress-entrainment-range` · supports · stated · E0<br>
+  Grivtsova says that EEG studies have established that the brain follows rhythmic stimuli (weak electric current, light flashes, sound clicks) within its natural range of 0.5-42 Hz, most easily at 10-25 Hz, and that training can widen this to the whole range; she presents this as the basis of an effective brain-training system.
+- `f-stress-alpha-protects-from-stress` · supports · stated · E0<br>
+  Grivtsova says it is known that alpha rhythms create conditions for normal mental and emotional activity and that the alpha rhythm is, figuratively, a powerful protection against stress.
+- `f-stress-banchenko-includes-grivtsova-method` · supports · stated · E1<br>
+  Grivtsova says that the Banchenko algorithm includes her methodology, aimed at achieving lucid dreams through sequential stages of preparation including work with attention, visualisation and cognitive processes; a link tooltip adds that the algorithm was developed and researched by Denis Banchenko for twenty years.
+- `f-stress-incons-no-panacea-vs-any-stress` · undermines · proven · E0<br>
+  The interview says that no method suits every client and each has limitations, yet also says that the method works for any type of stress, any addiction, and has no contraindications or negative consequences.
+- `f-stress-incons-no-medication-vs-comprehensive` · qualifies · proven · E0<br>
+  The interview says both that the method restores the psyche without medication or surgery with no contraindications, and that a stable effect can only be achieved through comprehensive therapy that includes treatment of somatic pathology.
+- `f-stress-doubts-from-ignorance` · qualifies · proven · E0<br>
+  Grivtsova says that all doubts and objections come from ignorance and that a patient who receives a detailed analysis is amazed at how simple and brilliant everything is.
 
 ## Can it be quoted outward?
 

@@ -16,7 +16,7 @@
 ## Исправить
 
 - **Неверное число:** исправьте файлы, из которых оно считается, а не страницу.
-- **Рисунок:** меняйте генератор (`tools/build_visuals.py` для рисунков витрины, `tools/build_hub_visuals.py` для рисунков всех материалов), не SVG.
+- **Рисунок:** меняйте генератор (`tools/build_visuals.py` для рисунков витрины, `tools/build_hub_visuals.py` для рисунков всех материалов), не SVG. У каждого рисунка есть телефонный двойник `ИМЯ-mobile.<язык>.svg`, его рисует тот же генератор; `tools/mobile_pictures.py` предлагает его на страницах и добавляет свёрнутое описание рисунка ([проверка на телефоне](qa/PHONE_CHECK.ru.md)).
 - **Запись знаний:** через процесс уголка; статус руками не повышается.
 - **Страница:** меняйте английскую и русскую страницу вместе; они должны говорить одно и то же.
 
@@ -27,6 +27,7 @@ python3 tools/build_visuals.py
 python3 tools/build_hub_visuals.py
 python3 tools/build_hub_pages.py
 python3 tools/build_knowledge_views.py
+python3 tools/mobile_pictures.py
 python3 tools/verify_no_loss.py
 python3 -I -m unittest discover -s tests -v
 ```

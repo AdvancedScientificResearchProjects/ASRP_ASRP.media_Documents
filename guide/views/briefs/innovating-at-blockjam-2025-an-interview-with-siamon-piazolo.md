@@ -22,14 +22,20 @@ Siamon Piazolo, a co-founder of THETA EuroCon, says that BlockJam stands out by 
 
 An interview in which every substantive statement is the guest's own statement of fact, opinion or intention; the host's questions and closing carry the editor's voice. Nothing is cited and no data or documents are shown; only LinkedIn pages are linked, none opened.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-siamon-five-days` | supports | proven | E0 | Siamon Piazolo says that the key difference of BlockJam is that it lasts five days instead of 24 or 48 hours. |
-| `f-siamon-incubator-after` | supports | proven | E0 | Siamon Piazolo says that an incubator program afterwards is designed to turn projects into actual startups rather than hackathon prototypes. |
-| `f-siamon-incubator-prize` | supports | proven | E0 | Siamon Piazolo says that winners get six months in the incubator with funding and the organisers' support. |
-| `f-siamon-project-to-startup` | hypothesis_source | proven | E0 | Siamon Piazolo says that through the incubator a hackathon project can really turn into a startup. |
-| `f-siamon-edge-cloud-goal` | supports | proven | E0 | Siamon Piazolo says that the goal for Theta Edge Cloud is to keep onboarding more users and to let startups build directly on top of the platform. |
-| `f-siamon-double-participants` | supports | proven | E0 | Siamon Piazolo says that the ambition for next year is to double the number of participants. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-siamon-five-days` · supports · proven · E0<br>
+  Siamon Piazolo says that the key difference of BlockJam is that it lasts five days instead of 24 or 48 hours.
+- `f-siamon-incubator-after` · supports · proven · E0<br>
+  Siamon Piazolo says that an incubator program afterwards is designed to turn projects into actual startups rather than hackathon prototypes.
+- `f-siamon-incubator-prize` · supports · proven · E0<br>
+  Siamon Piazolo says that winners get six months in the incubator with funding and the organisers' support.
+- `f-siamon-project-to-startup` · hypothesis_source · proven · E0<br>
+  Siamon Piazolo says that through the incubator a hackathon project can really turn into a startup.
+- `f-siamon-edge-cloud-goal` · supports · proven · E0<br>
+  Siamon Piazolo says that the goal for Theta Edge Cloud is to keep onboarding more users and to let startups build directly on top of the platform.
+- `f-siamon-double-participants` · supports · proven · E0<br>
+  Siamon Piazolo says that the ambition for next year is to double the number of participants.
 
 ## Can it be quoted outward?
 

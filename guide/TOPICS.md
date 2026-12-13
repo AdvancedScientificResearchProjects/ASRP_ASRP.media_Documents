@@ -2,7 +2,13 @@
 
 [Guide](README.md) · [Русский](TOPICS.ru.md) · [Front page](../README.md)
 
-![Documents per topic](assets/diagrams/topics-map.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/topics-map-mobile.en.svg"><img src="assets/diagrams/topics-map.en.svg" alt="Documents per topic"></picture>
+
+<details><summary>Figure description</summary>
+
+Horizontal bars, one per topic, counted from documents/\*/metadata.yaml: Lucid Dreaming 10; Technology and AI 5; History and Philosophy 4; Health and Sleep 3; BlockJam 2025 2; UAP and Cosmology 2; Art and Culture 1; Markets and Web3 1; Research Methods 1. Total 29 documents.
+
+</details>
 
 ## The nine topics
 

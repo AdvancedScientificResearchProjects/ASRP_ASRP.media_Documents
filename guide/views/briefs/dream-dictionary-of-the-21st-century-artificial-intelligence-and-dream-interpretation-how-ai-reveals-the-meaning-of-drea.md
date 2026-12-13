@@ -22,17 +22,26 @@ The article presents the AI dream book Arcanum12th (with a Telegram bot) as a to
 
 A promotional piece for an ASRP product. Its only named support is an ASRP study of the Banchenko Algorithm "published in a British journal"; no title, DOI, author or year is given. Everything else is the publisher's own description of product features and benefits, with no user data, accuracy figures or evaluation. One statement admits that a feature (advice on lucid-dreaming practice) is not yet available.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-dict-model-trained-in-study` | supports | stated | E1 | The article says that the ASRP team developed, trained and tested a software model during a scientific study of a method for stimulating the frequency of lucid dreaming, the "Banchenko Algorithm". |
-| `f-dict-study-published-brain-nerves` | supports | stated | E1 | The article says that the results of that study were published in the "prestigious British scientific journal" "Brain and Nerves" and are open for public review. |
-| `f-dict-arcanum-years-international-team` | supports | stated | E0 | The article says that Arcanum12th is the result of years of research and work by an international team of scientists. |
-| `f-dict-diary-electronic-assistant` | supports | stated | E0 | The article says that with AI the dream diary becomes an electronic assistant that stores dreams, analyses them and keeps statistics. |
-| `f-dict-compare-common-symbols` | supports | stated | E0 | The article says that Arcanum12th reveals common symbols and themes in the dreams of different people and gives statistics on such coincidences. |
-| `f-dict-use-shows-stress` | hypothesis_source | stated | E0 | The article says that regular use of Arcanum12th can draw attention to a suppressed emotional state or stress. |
-| `f-dict-tool-self-discovery` | supports | stated | E0 | The article says that the dream book is a powerful tool for self-discovery that helps a person understand their own emotions and needs. |
-| `f-dict-advice-function-not-yet` | qualifies | stated | E0 | The article admits that the function giving information and advice on lucid-dreaming practice does not exist yet and is only expected "soon". |
-| `f-dict-lucid-practice-helper-now` | supports | stated | E0 | The article says that for lucid-dreaming practice the tool can now help create a dream journal, record recurring objects and effective techniques and assess dream detail. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-dict-model-trained-in-study` · supports · stated · E1<br>
+  The article says that the ASRP team developed, trained and tested a software model during a scientific study of a method for stimulating the frequency of lucid dreaming, the "Banchenko Algorithm".
+- `f-dict-study-published-brain-nerves` · supports · stated · E1<br>
+  The article says that the results of that study were published in the "prestigious British scientific journal" "Brain and Nerves" and are open for public review.
+- `f-dict-arcanum-years-international-team` · supports · stated · E0<br>
+  The article says that Arcanum12th is the result of years of research and work by an international team of scientists.
+- `f-dict-diary-electronic-assistant` · supports · stated · E0<br>
+  The article says that with AI the dream diary becomes an electronic assistant that stores dreams, analyses them and keeps statistics.
+- `f-dict-compare-common-symbols` · supports · stated · E0<br>
+  The article says that Arcanum12th reveals common symbols and themes in the dreams of different people and gives statistics on such coincidences.
+- `f-dict-use-shows-stress` · hypothesis_source · stated · E0<br>
+  The article says that regular use of Arcanum12th can draw attention to a suppressed emotional state or stress.
+- `f-dict-tool-self-discovery` · supports · stated · E0<br>
+  The article says that the dream book is a powerful tool for self-discovery that helps a person understand their own emotions and needs.
+- `f-dict-advice-function-not-yet` · qualifies · stated · E0<br>
+  The article admits that the function giving information and advice on lucid-dreaming practice does not exist yet and is only expected "soon".
+- `f-dict-lucid-practice-helper-now` · supports · stated · E0<br>
+  The article says that for lucid-dreaming practice the tool can now help create a dream journal, record recurring objects and effective techniques and assess dream detail.
 
 ## Can it be quoted outward?
 

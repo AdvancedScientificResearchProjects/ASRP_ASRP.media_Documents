@@ -1,6 +1,12 @@
 <p align="right"><a href="README.md">English</a> · <b>Русский</b></p>
 
-<p align="center"><img src="guide/assets/banner/hero-banner.ru.svg" alt="Хаб медиа-документов ASRP: 29 документов, 9 тем, тексты EN и RU" width="100%"></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="guide/assets/banner/hero-banner-mobile.ru.svg"><img src="guide/assets/banner/hero-banner.ru.svg" alt="Хаб медиа-документов ASRP: 29 документов, 9 тем, тексты EN и RU" width="100%"></picture></p>
+
+<details><summary>Описание рисунка</summary>
+
+Сгенерированная иллюстрация, не скриншот. Кольцо хаба с 9 узлами-темами, точки показывают число документов темы (10, 5, 4, 3, 2, 2, 1, 1, 1), заголовок и три числа, посчитанные по репозиторию: 29 документов в 9 темах, тексты на английском и русском, 36 записей о метаданных изображений без бинарных файлов.
+
+</details>
 
 # ХАБ МЕДИА-ДОКУМЕНТОВ ASRP
 
@@ -41,7 +47,13 @@
 | **Нет в репозитории** | результатов, данных, протоколов, патентных документов, файлов экспорта источника |
 | **Видимость** | публичный |
 
-![Документов по темам](guide/assets/diagrams/topics-map.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/topics-map-mobile.ru.svg"><img src="guide/assets/diagrams/topics-map.ru.svg" alt="Документов по темам"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Горизонтальные полосы по темам, посчитаны по documents/\*/metadata.yaml: Осознанные сновидения 10; Технологии и ИИ 5; История и философия 4; Здоровье и сон 3; BlockJam 2025 2; UAP и космология 2; Искусство и культура 1; Рынки и Web3 1; Методы исследований 1. Всего 29 документов.
+
+</details>
 
 <!-- legacy-anchors --><a name="quick-navigation--быстрая-навигация"></a>
 ## Быстрая навигация
@@ -128,7 +140,13 @@ asrp.media-documents/
 
 Каждая папка `documents/<slug>/` самодостаточна. Файлы `README.md` — это карточки-сводки, а не полные тексты статей; полные тексты находятся в `content.en.md` / `content.ru.md`. Файлы `metadata.yaml` сохраняют трассировку источника (имена файлов экспорта, исходные ID, языковые строки). Экспорты-источники, на которые ссылается трассировка: `documents_202606241032.json`, `documents_content_202606241032.json`, `document_draft_contents_202606241032.json`.
 
-![Одна папка документа](guide/assets/diagrams/doc-anatomy.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/doc-anatomy-mobile.ru.svg"><img src="guide/assets/diagrams/doc-anatomy.ru.svg" alt="Одна папка документа"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Папка documents/&lt;slug&gt;/ из пяти частей: README.md карточка, content.en.md английский текст, content.ru.md русский текст, index.md оба языка на одной странице, metadata.yaml трассировка источника, images/&lt;имя&gt;/metadata.yaml записи об изображениях. Количество: 29 карточек, 29 английских текстов, 29 русских текстов, 29 страниц index, 36 записей об изображениях.
+
+</details>
 
 Полная страница: [guide/NAVIGATION.ru.md](guide/NAVIGATION.ru.md)
 
@@ -136,7 +154,13 @@ asrp.media-documents/
 
 Статьи — опубликованные медиатексты. Репозиторий сам показывает свою структуру и трассировку; то, что говорят статьи (патентная заявка, свидетельство на товарный знак, польза метода для здоровья, «закрытые архивы»), приписано их авторам и не подтверждено документом в этом репозитории. Заявка не является патентом.
 
-![Три слоя: показано, сказано, нет здесь](guide/assets/diagrams/evidence-layers.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/evidence-layers-mobile.ru.svg"><img src="guide/assets/diagrams/evidence-layers.ru.svg" alt="Три слоя: показано, сказано, нет здесь"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Три колонки. Слева показано репозиторием: 29 папок документов, 9 тем, 18 интервью, 9 статей, 2 исследовательских текстов, метаданные трассировки. В центре сказано внутри статей и приписано их авторам: заявления о патенте, товарном знаке, здоровье и засекреченном архиве, ни одно не подтверждено документом здесь. Справа чего нет в репозитории: файлов экспорта, изображений, документов о патентах и товарном знаке.
+
+</details>
 
 Полная страница: [guide/CLAIMS.ru.md](guide/CLAIMS.ru.md)
 

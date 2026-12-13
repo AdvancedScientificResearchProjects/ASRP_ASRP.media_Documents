@@ -22,16 +22,24 @@ Mikhail Raduga says that his laboratory has lost one or two years but that the f
 
 An interview with one speaker; every substantive statement is his own, with no data, references, titles or sample sizes. Two numbers (almost twice as many papers; up to 88% of people) lean on unnamed literature. The breakthroughs of 2022 and the accepted papers are claimed but not described. The speaker declines two premises of the questions (Crimea; the loss of participants' abilities) and the idea of combining researchers. The Russian text abbreviates a lucid dream as "ОС" (checked in content.ru.md); the English translation renders it as "OS"/"operating system".
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-rad-main-task-connect-wake-dream` | supports | proven | E0 | The speaker says the main task of these experiments is to connect the realms of wakefulness and dreaming. |
-| `f-rad-2022-technological-breakthroughs` | supports | proven | E0 | The speaker says that in 2022 the laboratory achieved several technological breakthroughs in connecting the dream world and the physical world; no result is described. |
-| `f-rad-works-accepted-awaiting-publication` | supports | proven | E0 | The speaker says most of these works are either accepted in international scientific journals and awaiting publication, or under review and revision; no title or journal is given. |
-| `f-rad-boom-twice-papers` | supports | stated | E0 | The speaker says there is a real boom in his field: last year almost twice as many scientific papers were published as the year before. |
-| `f-rad-88-percent-encountered` | supports | stated | E0 | The speaker says that lucid dreams and related dissociative phenomena (sleep paralysis, false awakenings, out-of-body experiences) are very common: up to 88% of people have met them at least once. |
-| `f-rad-market-niche-until-device` | supports | proven | E0 | The speaker says that until a "magical" device lets anyone enter the OS easily, it will remain a niche topic with a relatively small market. |
-| `f-rad-fantastic-tech-os-communication` | hypothesis_source | proven | E0 | Asked about the most fantastic technology from this research, the speaker names communication between people inside the "operating system" (OS) and access to it through a button; in the Russian text "ОС" is the abbreviation for a lucid dream. |
-| `f-rad-research-lost-years` | qualifies | proven | E1 | Asked how the slowdown will affect research, the speaker says that his research has lost one or two years, a severe blow to the whole field; he does not confirm that participants lost their abilities. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-rad-main-task-connect-wake-dream` · supports · proven · E0<br>
+  The speaker says the main task of these experiments is to connect the realms of wakefulness and dreaming.
+- `f-rad-2022-technological-breakthroughs` · supports · proven · E0<br>
+  The speaker says that in 2022 the laboratory achieved several technological breakthroughs in connecting the dream world and the physical world; no result is described.
+- `f-rad-works-accepted-awaiting-publication` · supports · proven · E0<br>
+  The speaker says most of these works are either accepted in international scientific journals and awaiting publication, or under review and revision; no title or journal is given.
+- `f-rad-boom-twice-papers` · supports · stated · E0<br>
+  The speaker says there is a real boom in his field: last year almost twice as many scientific papers were published as the year before.
+- `f-rad-88-percent-encountered` · supports · stated · E0<br>
+  The speaker says that lucid dreams and related dissociative phenomena (sleep paralysis, false awakenings, out-of-body experiences) are very common: up to 88% of people have met them at least once.
+- `f-rad-market-niche-until-device` · supports · proven · E0<br>
+  The speaker says that until a "magical" device lets anyone enter the OS easily, it will remain a niche topic with a relatively small market.
+- `f-rad-fantastic-tech-os-communication` · hypothesis_source · proven · E0<br>
+  Asked about the most fantastic technology from this research, the speaker names communication between people inside the "operating system" (OS) and access to it through a button; in the Russian text "ОС" is the abbreviation for a lucid dream.
+- `f-rad-research-lost-years` · qualifies · proven · E1<br>
+  Asked how the slowdown will affect research, the speaker says that his research has lost one or two years, a severe blow to the whole field; he does not confirm that participants lost their abilities.
 
 ## Can it be quoted outward?
 

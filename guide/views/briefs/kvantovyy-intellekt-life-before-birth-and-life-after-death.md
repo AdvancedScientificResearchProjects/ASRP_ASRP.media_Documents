@@ -22,12 +22,16 @@ Dr. Alireza Sepehri's hypothesis, as the piece retells and he states it, is that
 
 An interview with one physicist plus an editorial introduction that retells his theory. Almost everything is the speaker's own hypothesis or the introduction's retelling of it; his publications are named only as "over a hundred articles" and none is itemised or cited. Support offered in the text is unnamed (reports on sperm-egg flash, comas, deathbed observations, prophetic dreams) plus two editor's parallels with religious texts (Book of the Dead, Kabbalah). The one external study (xenon in mice, 2020) sits in a question and the answer does not explain it. No data, test or falsifying observation is given; the closing answer asks for an open mind toward the theory.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-qi-every-being-unique-qi` | supports | stated | E0 | The introduction says every being has a unique quantum intelligence that enters our world at the birth of the primary cell. |
-| `f-qi-evidence-comas-prophetic-dreams` | qualifies | stated | E0 | The introduction says that reports of patients coming out of comas, observations of people at the moment of death, and prophetic dreams may serve as evidence of the theory. |
-| `f-qi-source-of-life-cure` | supports | proven | E0 | Sepehri says quantum intelligence is the source of life and that, if its mechanism is understood, it will be able to cure most diseases. |
-| `f-qi-brain-as-instrument` | supports | proven | E0 | Sepehri says the brain and nerves can be seen as an analyser and an instrument that quantum intelligence uses for its purposes. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-qi-every-being-unique-qi` · supports · stated · E0<br>
+  The introduction says every being has a unique quantum intelligence that enters our world at the birth of the primary cell.
+- `f-qi-evidence-comas-prophetic-dreams` · qualifies · stated · E0<br>
+  The introduction says that reports of patients coming out of comas, observations of people at the moment of death, and prophetic dreams may serve as evidence of the theory.
+- `f-qi-source-of-life-cure` · supports · proven · E0<br>
+  Sepehri says quantum intelligence is the source of life and that, if its mechanism is understood, it will be able to cure most diseases.
+- `f-qi-brain-as-instrument` · supports · proven · E0<br>
+  Sepehri says the brain and nerves can be seen as an analyser and an instrument that quantum intelligence uses for its purposes.
 
 ## Can it be quoted outward?
 

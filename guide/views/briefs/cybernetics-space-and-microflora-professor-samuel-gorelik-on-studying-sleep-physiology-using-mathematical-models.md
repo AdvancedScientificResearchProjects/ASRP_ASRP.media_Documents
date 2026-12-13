@@ -22,19 +22,30 @@ Professor Gorelik argues that science begins with mathematical description, that
 
 A long expert interview in which almost every statement is the speaker's own opinion, hypothesis or textbook-style recollection (circadian rhythms, thermodynamics, ergodic theory), with named works only in passing (Wiener, a book by Tsukkerman and Glezer, de Mairan 1729, Perelman) and no data. He marks his Bermuda Triangle and microflora ideas as hypotheses, says the answer on isolation experiments was not found in the literature, and asks for repeated testing; he declines several premises (since the 1960s, shared dreams, astrology as a discipline, entropy discovery). The closing claims about a technological solution against aging and a patented monitoring system have no data and carry a call for co-investors.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-gor-no-one-approached-scientifically` | supports | proven | E0 | The speaker says he clearly understands that no one has ever approached the study of sleep and dreams from a scientific point of view, only descriptions of observed facts. |
-| `f-gor-sleep-study-linked-to-cybernetics` | supports | proven | E0 | The speaker asserts that the study of sleep is inseparably linked to the scientific work that began after cybernetics emerged. |
-| `f-gor-stance-test-hypothesis-first` | qualifies | proven | E0 | The speaker says that until a hypothesis is objectively formulated and its consequences tested and confirmed by direct or indirect experiment, the topic should be approached with great caution. |
-| `f-gor-stance-repeat-tests-before-confidence` | qualifies | proven | E0 | The speaker says that such facts must be tested repeatedly and under different conditions, and only after that can one speak confidently. |
-| `f-gor-external-rhythms-influence-sleep` | supports | stated | E0 | The speaker says that the effect of external rhythmic influences on sleep phases, their duration and intensity is a scientific conclusion derived from proven statements and facts, not a raw hypothesis; no source is named. |
-| `f-gor-microflora-maintains-rhythm-darkness` | hypothesis_source | proven | E0 | The speaker suggests that microflora could be the factor that let the circadian rhythm persist for long in complete darkness and isolation, so the purity of isolation experiments needs checking. |
-| `f-gor-bermuda-alpha-hypothesis` | hypothesis_source | proven | E0 | The speaker states, as his own long-standing unconfirmed hypothesis, that in the "Bermuda Triangle" sound vibrations occur at alpha-range frequencies (12-14 Hz) and their multiples. |
-| `f-gor-desync-causes-disorders` | supports | proven | E0 | The speaker says that disruption of synchronisation between internal and external rhythms is one of the most important factors in disturbed sleep, behaviour and, as a result, illness. |
-| `f-gor-inconsistency-science-studied-dreams` | undermines | proven | E0 | The speaker says that science has studied dreams since its inception, and also that no one has ever approached the study of sleep and dreams from a scientific point of view; the text does not reconcile the two (the first may mean the "passive" study). |
-| `f-gor-shared-dreams-not-understood` | qualifies | stated | E0 | Asked about the nature of shared dreaming, the speaker does not endorse the phenomenon and says he does not quite understand how shared dreams can be exactly as described in Dorokhov's interviews and other sources. |
-| `f-gor-math-fundamental-language` | supports | proven | E0 | The speaker says that mathematics is the fundamental language for describing phenomena. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-gor-no-one-approached-scientifically` · supports · proven · E0<br>
+  The speaker says he clearly understands that no one has ever approached the study of sleep and dreams from a scientific point of view, only descriptions of observed facts.
+- `f-gor-sleep-study-linked-to-cybernetics` · supports · proven · E0<br>
+  The speaker asserts that the study of sleep is inseparably linked to the scientific work that began after cybernetics emerged.
+- `f-gor-stance-test-hypothesis-first` · qualifies · proven · E0<br>
+  The speaker says that until a hypothesis is objectively formulated and its consequences tested and confirmed by direct or indirect experiment, the topic should be approached with great caution.
+- `f-gor-stance-repeat-tests-before-confidence` · qualifies · proven · E0<br>
+  The speaker says that such facts must be tested repeatedly and under different conditions, and only after that can one speak confidently.
+- `f-gor-external-rhythms-influence-sleep` · supports · stated · E0<br>
+  The speaker says that the effect of external rhythmic influences on sleep phases, their duration and intensity is a scientific conclusion derived from proven statements and facts, not a raw hypothesis; no source is named.
+- `f-gor-microflora-maintains-rhythm-darkness` · hypothesis_source · proven · E0<br>
+  The speaker suggests that microflora could be the factor that let the circadian rhythm persist for long in complete darkness and isolation, so the purity of isolation experiments needs checking.
+- `f-gor-bermuda-alpha-hypothesis` · hypothesis_source · proven · E0<br>
+  The speaker states, as his own long-standing unconfirmed hypothesis, that in the "Bermuda Triangle" sound vibrations occur at alpha-range frequencies (12-14 Hz) and their multiples.
+- `f-gor-desync-causes-disorders` · supports · proven · E0<br>
+  The speaker says that disruption of synchronisation between internal and external rhythms is one of the most important factors in disturbed sleep, behaviour and, as a result, illness.
+- `f-gor-inconsistency-science-studied-dreams` · undermines · proven · E0<br>
+  The speaker says that science has studied dreams since its inception, and also that no one has ever approached the study of sleep and dreams from a scientific point of view; the text does not reconcile the two (the first may mean the "passive" study).
+- `f-gor-shared-dreams-not-understood` · qualifies · stated · E0<br>
+  Asked about the nature of shared dreaming, the speaker does not endorse the phenomenon and says he does not quite understand how shared dreams can be exactly as described in Dorokhov's interviews and other sources.
+- `f-gor-math-fundamental-language` · supports · proven · E0<br>
+  The speaker says that mathematics is the fundamental language for describing phenomena.
 
 ## Can it be quoted outward?
 

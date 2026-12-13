@@ -22,17 +22,26 @@ Daniel Erlacher says that lucid dreamers can improve simple motor skills by prac
 
 An expert interview with a sport scientist. Nearly every claim is the interviewee's report of his own research (dissertation studies, athlete surveys, a Japanese survey, an open-ended survey of lucid-dream uses) with no title, year, sample size or reference. Only people and traditions are named (Stephen LaBerge, the Senoi, an unnamed woman researcher), without works. The speaker repeatedly limits himself (not a psychologist; hard to say; not sure). The interviewer's questions carry several premises the speaker does not endorse.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-erlacher-finger-tapping` | supports | stated | E1 | Erlacher says that his studies showed that for simple movements such as finger tapping, lucid dreaming can be used to make motor learning more efficient. |
-| `f-erlacher-survey-20pct` | supports | stated | E1 | Erlacher says that in the population his team surveyed at least 20% frequently experience lucid dreams, and that among them about 20% also used them for sports performance. |
-| `f-erlacher-uses-survey` | supports | stated | E1 | Erlacher says that an open-ended survey of lucid dreamers found that in 80% of cases they use lucid dreaming for entertainment, followed by dealing with nightmares and creative inspiration or problem solving, with skill training such as sport or piano in fourth or fifth place. |
-| `f-erlacher-no-100pct` | supports | proven | E0 | Erlacher says that none of the cue stimuli gives a 100% guarantee of lucid dreaming, and that no perfect lucid-dream induction device exists yet; it will take more time. |
-| `f-erlacher-intensity-problem` | supports | proven | E0 | Erlacher says that cue-based induction faces a threshold problem: the cue must be strong enough to intrude into the dream but not so strong that the sleeper wakes, so finding the right intensity is very difficult. |
-| `f-erlacher-recognition-problem` | supports | proven | E0 | Erlacher says that a second problem of cue induction is that the dreamer must recognise the cue once it is integrated into the dream and draw the right conclusion, which still needs cognitive effort. |
-| `f-erlacher-not-more-lucid-natural` | qualifies | proven | E0 | Asked whether lucid dreaming is a natural human ability lost through industrialization, Erlacher does not confirm it: he says that natural-environment people do not seem to have more lucid dreams, though perhaps nobody has looked thoroughly enough, and that it is really difficult to answer. |
-| `f-erlacher-japan-fewer` | qualifies | stated | E1 | Erlacher says that in the joint survey with Japanese colleagues, which expected more lucid dreams in traditional, inward-oriented Asian cultures, the Japanese respondents reported fewer lucid dreams than their European counterparts. |
-| `f-erlacher-athletes-not-expert` | qualifies | proven | E0 | Asked about using lucid dreaming for other kinds of learning, Erlacher says that he studies athletes and is not a psychologist or an expert in this field. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-erlacher-finger-tapping` · supports · stated · E1<br>
+  Erlacher says that his studies showed that for simple movements such as finger tapping, lucid dreaming can be used to make motor learning more efficient.
+- `f-erlacher-survey-20pct` · supports · stated · E1<br>
+  Erlacher says that in the population his team surveyed at least 20% frequently experience lucid dreams, and that among them about 20% also used them for sports performance.
+- `f-erlacher-uses-survey` · supports · stated · E1<br>
+  Erlacher says that an open-ended survey of lucid dreamers found that in 80% of cases they use lucid dreaming for entertainment, followed by dealing with nightmares and creative inspiration or problem solving, with skill training such as sport or piano in fourth or fifth place.
+- `f-erlacher-no-100pct` · supports · proven · E0<br>
+  Erlacher says that none of the cue stimuli gives a 100% guarantee of lucid dreaming, and that no perfect lucid-dream induction device exists yet; it will take more time.
+- `f-erlacher-intensity-problem` · supports · proven · E0<br>
+  Erlacher says that cue-based induction faces a threshold problem: the cue must be strong enough to intrude into the dream but not so strong that the sleeper wakes, so finding the right intensity is very difficult.
+- `f-erlacher-recognition-problem` · supports · proven · E0<br>
+  Erlacher says that a second problem of cue induction is that the dreamer must recognise the cue once it is integrated into the dream and draw the right conclusion, which still needs cognitive effort.
+- `f-erlacher-not-more-lucid-natural` · qualifies · proven · E0<br>
+  Asked whether lucid dreaming is a natural human ability lost through industrialization, Erlacher does not confirm it: he says that natural-environment people do not seem to have more lucid dreams, though perhaps nobody has looked thoroughly enough, and that it is really difficult to answer.
+- `f-erlacher-japan-fewer` · qualifies · stated · E1<br>
+  Erlacher says that in the joint survey with Japanese colleagues, which expected more lucid dreams in traditional, inward-oriented Asian cultures, the Japanese respondents reported fewer lucid dreams than their European counterparts.
+- `f-erlacher-athletes-not-expert` · qualifies · proven · E0<br>
+  Asked about using lucid dreaming for other kinds of learning, Erlacher says that he studies athletes and is not a psychologist or an expert in this field.
 
 ## Can it be quoted outward?
 

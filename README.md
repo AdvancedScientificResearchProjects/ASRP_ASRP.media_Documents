@@ -1,6 +1,12 @@
 <p align="right"><b>English</b> · <a href="README.ru.md">Русский</a></p>
 
-<p align="center"><img src="guide/assets/banner/hero-banner.en.svg" alt="ASRP Media Documents Knowledge Hub: 29 documents, 9 topics, EN and RU bodies" width="100%"></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="guide/assets/banner/hero-banner-mobile.en.svg"><img src="guide/assets/banner/hero-banner.en.svg" alt="ASRP Media Documents Knowledge Hub: 29 documents, 9 topics, EN and RU bodies" width="100%"></picture></p>
+
+<details><summary>Figure description</summary>
+
+Generated illustration, not a screenshot. A hub ring with 9 topic nodes whose dots count the documents of each topic (10, 5, 4, 3, 2, 2, 1, 1, 1), the title, and three figures computed from the repository: 29 documents in 9 topics, English and Russian bodies, 36 image metadata records without binaries.
+
+</details>
 
 # ASRP MEDIA DOCUMENTS KNOWLEDGE HUB
 
@@ -41,7 +47,13 @@ This repository is a media/knowledge catalog. It is **not** an experimental stud
 | **Not in this repository** | results, datasets, protocols, patent documents, the source export files |
 | **Visibility** | public |
 
-![Documents per topic](guide/assets/diagrams/topics-map.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/topics-map-mobile.en.svg"><img src="guide/assets/diagrams/topics-map.en.svg" alt="Documents per topic"></picture>
+
+<details><summary>Figure description</summary>
+
+Horizontal bars, one per topic, counted from documents/\*/metadata.yaml: Lucid Dreaming 10; Technology and AI 5; History and Philosophy 4; Health and Sleep 3; BlockJam 2025 2; UAP and Cosmology 2; Art and Culture 1; Markets and Web3 1; Research Methods 1. Total 29 documents.
+
+</details>
 
 <!-- legacy-anchors --><a name="quick-navigation--быстрая-навигация"></a>
 ## Quick navigation
@@ -128,7 +140,13 @@ asrp.media-documents/
 
 Each `documents/<slug>/` folder is self-contained. `README.md` files are summary cards, not full article bodies — full bodies live in `content.en.md` / `content.ru.md`. `metadata.yaml` files preserve source traceability (export filenames, source IDs, language rows). Source exports referenced by traceability: `documents_202606241032.json`, `documents_content_202606241032.json`, `document_draft_contents_202606241032.json`.
 
-![One document folder](guide/assets/diagrams/doc-anatomy.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/doc-anatomy-mobile.en.svg"><img src="guide/assets/diagrams/doc-anatomy.en.svg" alt="One document folder"></picture>
+
+<details><summary>Figure description</summary>
+
+A folder documents/&lt;slug&gt;/ with five parts: README.md summary card, content.en.md English body, content.ru.md Russian body, index.md both languages in one page, metadata.yaml source traceability, and images/&lt;name&gt;/metadata.yaml image records. Counts: 29 cards, 29 English bodies, 29 Russian bodies, 29 index pages, 36 image records.
+
+</details>
 
 Full page: [guide/NAVIGATION.md](guide/NAVIGATION.md)
 
@@ -136,7 +154,13 @@ Full page: [guide/NAVIGATION.md](guide/NAVIGATION.md)
 
 The articles are published media texts. What the repository itself shows is its structure and traceability; what the articles say (a patent application, a trademark certificate, health benefits of a method, "classified archives") is attributed to their authors and is not backed by a document in this repository. An application is not a granted patent.
 
-![Three layers: shown, said, not here](guide/assets/diagrams/evidence-layers.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/evidence-layers-mobile.en.svg"><img src="guide/assets/diagrams/evidence-layers.en.svg" alt="Three layers: shown, said, not here"></picture>
+
+<details><summary>Figure description</summary>
+
+Three columns. Left, shown by the repository: 29 document folders, 9 topics, 18 interviews, 9 articles, 2 research pieces, traceability metadata. Middle, said inside articles and attributed to their authors: patent, trademark, health and classified-archive statements, none backed by a document here. Right, not in the repository: the export files, image binaries, patent and trademark documents.
+
+</details>
 
 Full page: [guide/CLAIMS.md](guide/CLAIMS.md)
 

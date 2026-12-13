@@ -22,18 +22,28 @@ Anna Budanova, a participant in an ASRP two-month lucid-dreaming research course
 
 First-person interview answers by a course participant: personal experience throughout, one oral seminar, a named course and methodology of ASRP, Castaneda's terms (a book named by title), and a film comparison. No data, counts or measurements appear; the algorithm is named only in the editor's question. The dream narrative is a personal account whose claim to describe a real place is not checked in the text.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-anna-two-months-techniques` | supports | proven | E1 | Anna Budanova says that for two months the team had practised daily a series of techniques aimed at stimulating entry into lucid dreaming, and by then could see some progress in overcoming the 'First Gates'. |
-| `f-anna-practices-vividness` | supports | proven | E0 | Anna Budanova says that one particular effect of these practices is an increase in the vividness and duration of realistic dreams. |
-| `f-anna-dreams-more-vivid` | supports | proven | E1 | Anna Budanova says that during the research the nature of her dreams changed: they became more vivid, narrative and longer. |
-| `f-anna-reality-check-transfer` | hypothesis_source | proven | E0 | Anna Budanova says that developing the habit of analysing the surrounding world and doing reality checks gradually transfers to dreams and leads to a stage that precedes lucid dreams. |
-| `f-anna-first-ld` | supports | proven | E1 | Anna Budanova says that her first lucid dream during the course began when letters in a chronicle she was flipping through started to blur, dance and glow. |
-| `f-anna-priorities-reevaluated` | supports | proven | E1 | Anna Budanova says that the main result of her participation in the research was a complete reevaluation of life priorities, with many unnecessary and false thoughts and habits gone. |
-| `f-anna-barrier-hard` | qualifies | proven | E1 | Anna Budanova says that crossing the barrier of self-awareness in a dream was quite challenging. |
-| `f-anna-assemblage-needed` | hypothesis_source | stated | E0 | Anna Budanova says that shifting the assemblage point is precisely what is needed to master the art of lucid dreaming. |
-| `f-anna-assemblage-shift-felt` | supports | stated | E1 | Anna Budanova says that she felt on her own skin an abrupt shift of the assemblage point and realised that the world is much more malleable than we imagine, being the result of rigid perceptions fixed in one position. |
-| `f-anna-no-check-result` | qualifies | proven | E0 | The text reports the idea of checking whether the place exists but gives no result of such a check; it only says that an artist made a depiction, so whether the place exists is left open. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-anna-two-months-techniques` · supports · proven · E1<br>
+  Anna Budanova says that for two months the team had practised daily a series of techniques aimed at stimulating entry into lucid dreaming, and by then could see some progress in overcoming the 'First Gates'.
+- `f-anna-practices-vividness` · supports · proven · E0<br>
+  Anna Budanova says that one particular effect of these practices is an increase in the vividness and duration of realistic dreams.
+- `f-anna-dreams-more-vivid` · supports · proven · E1<br>
+  Anna Budanova says that during the research the nature of her dreams changed: they became more vivid, narrative and longer.
+- `f-anna-reality-check-transfer` · hypothesis_source · proven · E0<br>
+  Anna Budanova says that developing the habit of analysing the surrounding world and doing reality checks gradually transfers to dreams and leads to a stage that precedes lucid dreams.
+- `f-anna-first-ld` · supports · proven · E1<br>
+  Anna Budanova says that her first lucid dream during the course began when letters in a chronicle she was flipping through started to blur, dance and glow.
+- `f-anna-priorities-reevaluated` · supports · proven · E1<br>
+  Anna Budanova says that the main result of her participation in the research was a complete reevaluation of life priorities, with many unnecessary and false thoughts and habits gone.
+- `f-anna-barrier-hard` · qualifies · proven · E1<br>
+  Anna Budanova says that crossing the barrier of self-awareness in a dream was quite challenging.
+- `f-anna-assemblage-needed` · hypothesis_source · stated · E0<br>
+  Anna Budanova says that shifting the assemblage point is precisely what is needed to master the art of lucid dreaming.
+- `f-anna-assemblage-shift-felt` · supports · stated · E1<br>
+  Anna Budanova says that she felt on her own skin an abrupt shift of the assemblage point and realised that the world is much more malleable than we imagine, being the result of rigid perceptions fixed in one position.
+- `f-anna-no-check-result` · qualifies · proven · E0<br>
+  The text reports the idea of checking whether the place exists but gives no result of such a check; it only says that an artist made a depiction, so whether the place exists is left open.
 
 ## Can it be quoted outward?
 

@@ -22,15 +22,22 @@ Michael Schredl says that dreaming is a real subjective experience produced by t
 
 The article is an expert interview in three questions. Most statements are the interviewee's professional opinion with no reference. Two works are named explicitly (the Real-time dialogue paper with only a footnote marker and no reference; the Lüth, Schmitt and Schredl 2021 paper with a full citation, co-authored by the interviewee). No data, sample sizes or effect sizes are given. The inconclusiveness of the substance and food evidence is stated without any study named.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-schredl-not-separate-reality` | supports | proven | E0 | Schredl says that, as a psychologist, he does not think dreaming is a separate reality. |
-| `f-schredl-dream-is-real-experience` | supports | proven | E0 | Schredl says that a dream must still be regarded as a real experience, because the dreamer almost always believes they are awake and experiences the dream actions as in waking life. |
-| `f-schredl-dream-study-consciousness` | supports | proven | E0 | Schredl says that studying dreams can help to understand how consciousness works and that this is fundamental science. |
-| `f-schredl-dream-study-clinical` | supports | proven | E0 | Schredl says that, as clinical science, studying dreams helps to understand how intensely waking life affects a person, especially when dreams have become bad with frequent nightmares. |
-| `f-schredl-realtime-dialogue-significance` | supports | stated | E0 | Schredl names 'Real-time dialogue between experimenters and dreamers during REM sleep' as a key work in fundamental dream research and says it shows the possibilities of dream consciousness and the dreaming brain and gives a completely new understanding of dreaming. |
-| `f-schredl-lueth-30-minutes-relief` | supports | stated | E1 | The article retells that researchers found a 30-minute intervention session may be sufficient for significant relief from nightmares (stated as 'may be sufficient'; no sample or effect size given). |
-| `f-schredl-substances-food-inconclusive` | qualifies | stated | E0 | Schredl says that scientific data on the influence of substances and types of food on lucid dreaming is inconclusive, so he makes no recommendations; he does not endorse the interviewer's premise of a pharmacology or food market for lucid dreaming. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-schredl-not-separate-reality` · supports · proven · E0<br>
+  Schredl says that, as a psychologist, he does not think dreaming is a separate reality.
+- `f-schredl-dream-is-real-experience` · supports · proven · E0<br>
+  Schredl says that a dream must still be regarded as a real experience, because the dreamer almost always believes they are awake and experiences the dream actions as in waking life.
+- `f-schredl-dream-study-consciousness` · supports · proven · E0<br>
+  Schredl says that studying dreams can help to understand how consciousness works and that this is fundamental science.
+- `f-schredl-dream-study-clinical` · supports · proven · E0<br>
+  Schredl says that, as clinical science, studying dreams helps to understand how intensely waking life affects a person, especially when dreams have become bad with frequent nightmares.
+- `f-schredl-realtime-dialogue-significance` · supports · stated · E0<br>
+  Schredl names 'Real-time dialogue between experimenters and dreamers during REM sleep' as a key work in fundamental dream research and says it shows the possibilities of dream consciousness and the dreaming brain and gives a completely new understanding of dreaming.
+- `f-schredl-lueth-30-minutes-relief` · supports · stated · E1<br>
+  The article retells that researchers found a 30-minute intervention session may be sufficient for significant relief from nightmares (stated as 'may be sufficient'; no sample or effect size given).
+- `f-schredl-substances-food-inconclusive` · qualifies · stated · E0<br>
+  Schredl says that scientific data on the influence of substances and types of food on lucid dreaming is inconclusive, so he makes no recommendations; he does not endorse the interviewer's premise of a pharmacology or food market for lucid dreaming.
 
 ## Can it be quoted outward?
 

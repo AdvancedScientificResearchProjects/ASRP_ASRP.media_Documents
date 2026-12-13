@@ -22,13 +22,18 @@ The article teaches that lucid dreaming can be learned with regular practice: re
 
 A short practice guide in the author's voice. Nothing is cited: no study, author or data. Only the MILD technique is named (acronym expanded, no origin). The effects are asserted with hedges ('can help'). The piece ends by recommending the ASRP-affiliated Arcanum12th channel.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-lifehacks-reality-check-carryover` | supports | proven | E0 | The article says that if reality checks are done regularly in everyday life, the habit carries over into dreams and the dreamer becomes aware of dreaming faster. |
-| `f-lifehacks-reality-check-method` | supports | proven | E0 | The article teaches the reality check: constantly check whether you are dreaming, for example by switching the light on and off or trying to pierce your palm with a finger to see whether you feel pain. |
-| `f-lifehacks-mild-helps` | supports | stated | E1 | The article says that techniques such as MILD can help the mind become more conscious during sleep. |
-| `f-lifehacks-meditation` | supports | proven | E0 | The article says that regular meditation and contemplation can improve the ability to have lucid dreams. |
-| `f-lifehacks-patience` | qualifies | proven | E0 | The article says that achieving lucid dreaming may take time and patience, and that one should not be discouraged if the result does not come right away; consistent practice and perseverance can help master the skill. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-lifehacks-reality-check-carryover` · supports · proven · E0<br>
+  The article says that if reality checks are done regularly in everyday life, the habit carries over into dreams and the dreamer becomes aware of dreaming faster.
+- `f-lifehacks-reality-check-method` · supports · proven · E0<br>
+  The article teaches the reality check: constantly check whether you are dreaming, for example by switching the light on and off or trying to pierce your palm with a finger to see whether you feel pain.
+- `f-lifehacks-mild-helps` · supports · stated · E1<br>
+  The article says that techniques such as MILD can help the mind become more conscious during sleep.
+- `f-lifehacks-meditation` · supports · proven · E0<br>
+  The article says that regular meditation and contemplation can improve the ability to have lucid dreams.
+- `f-lifehacks-patience` · qualifies · proven · E0<br>
+  The article says that achieving lucid dreaming may take time and patience, and that one should not be discouraged if the result does not come right away; consistent practice and perseverance can help master the skill.
 
 ## Can it be quoted outward?
 

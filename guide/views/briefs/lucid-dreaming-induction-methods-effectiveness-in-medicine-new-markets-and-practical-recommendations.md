@@ -22,12 +22,16 @@ The page presents a video interview in which Denis Banchenko, founder of ASRP, r
 
 A page with a title, a description and a two-sentence video caption; the interview itself is a video that was not transcribed, so no statement of the speaker is recorded. The page rests on the named but unlinked interview, on the founder's unnamed method, and on unnamed research said to confirm effectiveness. The title promises medicine, markets and recommendations that the printed text does not contain.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-induct-founder-reveals-method` | supports | stated | E0 | The caption says that Denis Banchenko, founder of ASRP, reveals the secrets of his unique method of inducing lucid dreams in the video. |
-| `f-induct-research-confirms-effectiveness` | supports | stated | E0 | The description says scientific research confirms the effectiveness of lucid dreams in psychotherapy, sports and education. |
-| `f-induct-approach-can-change-life` | supports | stated | E0 | The caption says the approach can help the viewer enter new worlds during sleep and change their life. |
-| `f-induct-title-promises-scope` | qualifies | proven | E0 | The title announces that the piece covers induction methods of lucid dreams, their effectiveness in medicine, the formation of new markets and practical recommendations. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-induct-founder-reveals-method` · supports · stated · E0<br>
+  The caption says that Denis Banchenko, founder of ASRP, reveals the secrets of his unique method of inducing lucid dreams in the video.
+- `f-induct-research-confirms-effectiveness` · supports · stated · E0<br>
+  The description says scientific research confirms the effectiveness of lucid dreams in psychotherapy, sports and education.
+- `f-induct-approach-can-change-life` · supports · stated · E0<br>
+  The caption says the approach can help the viewer enter new worlds during sleep and change their life.
+- `f-induct-title-promises-scope` · qualifies · proven · E0<br>
+  The title announces that the piece covers induction methods of lucid dreams, their effectiveness in medicine, the formation of new markets and practical recommendations.
 
 ## Can it be quoted outward?
 

@@ -22,14 +22,20 @@ The article sketches the history of dream and lucid-dream research as a line fro
 
 A very short popular survey. It names Freud and LaBerge without a work, retells unnamed fMRI/EEG findings and a PTSD application, and points to two other ASRP.media articles (LaBerge, neurophysiological methods). No dates beyond 'early 20th century' and 'the 1980s', no references. Despite the title, no ancient culture is discussed.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-hist-ld-freud-royal-road` | supports | stated | E1 | The article says that Freud, in the early 20th century, developed the theory that dreams are the 'royal road to the unconscious' and proposed methods of dream analysis to uncover hidden desires and conflicts. |
-| `f-hist-ld-laberge-first-systematic` | supports | stated | E1 | The article says that Stephen LaBerge, an American psychologist, is considered one of the first researchers to explore lucid dreaming systematically, in the 1980s, and that significant progress in the field came only in the late 20th century. |
-| `f-hist-ld-laberge-techniques` | supports | stated | E1 | The article says that LaBerge developed methodologies and techniques that let people take an active part in their dreams and even control their content, and that daily reality checks helped people become aware of dreaming. |
-| `f-hist-ld-neuro-regions-distinct` | supports | stated | E0 | The article says that one key finding is that lucid dreaming is characterised by activation of specific brain regions, which it takes to confirm that lucid dreams differ from ordinary dreams and are genuine. |
-| `f-hist-ld-ptsd-application` | supports | stated | E0 | The article says that one example of practical application is the use of lucid dreaming as a tool for treating post-traumatic stress disorder (PTSD) and developing self-improvement skills. |
-| `f-hist-ld-future-more-accessible` | supports | proven | E0 | The article says that with modern methods and technologies our ability to be aware of and control our own dreams has become more accessible and understandable, opening new horizons for understanding dreams. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-hist-ld-freud-royal-road` · supports · stated · E1<br>
+  The article says that Freud, in the early 20th century, developed the theory that dreams are the 'royal road to the unconscious' and proposed methods of dream analysis to uncover hidden desires and conflicts.
+- `f-hist-ld-laberge-first-systematic` · supports · stated · E1<br>
+  The article says that Stephen LaBerge, an American psychologist, is considered one of the first researchers to explore lucid dreaming systematically, in the 1980s, and that significant progress in the field came only in the late 20th century.
+- `f-hist-ld-laberge-techniques` · supports · stated · E1<br>
+  The article says that LaBerge developed methodologies and techniques that let people take an active part in their dreams and even control their content, and that daily reality checks helped people become aware of dreaming.
+- `f-hist-ld-neuro-regions-distinct` · supports · stated · E0<br>
+  The article says that one key finding is that lucid dreaming is characterised by activation of specific brain regions, which it takes to confirm that lucid dreams differ from ordinary dreams and are genuine.
+- `f-hist-ld-ptsd-application` · supports · stated · E0<br>
+  The article says that one example of practical application is the use of lucid dreaming as a tool for treating post-traumatic stress disorder (PTSD) and developing self-improvement skills.
+- `f-hist-ld-future-more-accessible` · supports · proven · E0<br>
+  The article says that with modern methods and technologies our ability to be aware of and control our own dreams has become more accessible and understandable, opening new horizons for understanding dreams.
 
 ## Can it be quoted outward?
 

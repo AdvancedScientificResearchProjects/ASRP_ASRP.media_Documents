@@ -22,19 +22,30 @@ Ilya Blokhin says that dreams, lucid dreams included, work like augmented realit
 
 The article is an interview with Ilya Blokhin, so most statements are the speaker's own opinion, hypothesis or experience with no data shown. Roughly a dozen works are cited, most with a printed citation: his own papers and co-authored sleep studies, Voss 2014, Agaltsov and Garyaev 1996, Raduga 2021, LaBerge's book and Soviet-era works named in the interviewer's question. None was opened. Several factual statements (growth of publications, US soldier practice, field intensities, retinal mechanism) name nothing. The cell model and the claim that it works in practice rest on the speaker alone, and he states that the model cannot be tested at present.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-blokhin-ar-reports-not-scientific-data` | supports | stated | E1 | Blokhin says that dreamers' reports of what they saw in dreams cannot be treated as scientific data or used to build theories because they do not meet Popper's criterion of falsification. |
-| `f-blokhin-ar-dream-cell-model` | supports | proven | E0 | Blokhin says he formulated a hypothetical model of dream structure: one person can 'hold' only a few objects in perception, so large vivid dream 'locations' need several people consolidating their perceptual abilities, like computers joined in a network. |
-| `f-blokhin-ar-model-valid-by-usefulness` | qualifies | proven | E0 | Blokhin says the model stays valuable as long as it is beneficial, as the Rutherford planetary atom is, though electrons are not planets: a convenient model that yields good results in practice, not a claim of literal truth. |
-| `f-blokhin-ar-cell-model-not-testable-yet` | qualifies | stated | E1 | Blokhin says that to test the cell model by Popper's criterion one would need to know by what mechanisms people could 'unite', which is not known, so the way must still be paved. |
-| `f-blokhin-ar-methodology-unclear` | supports | proven | E0 | Blokhin says that it is not entirely clear what needs to be researched, and that without a formulated methodology a researcher is only an enthusiast who moves science by subjective discretion. |
-| `f-blokhin-ar-geomagnetic-influence-hypothesis` | hypothesis_source | proven | E0 | Blokhin says the dream-geomagnetism work became the basis of the hypothesis that sleep and dreams in humans can be influenced by electromagnetic fields of geomagnetic origin. |
-| `f-blokhin-ar-complete-intercellular-glow` | hypothesis_source | proven | E0 | Blokhin says that combining these cellular and intercellular phenomena gives complete intercellular communication with all living biological structures 'glowing', and that electromagnetic communication between cells can exist only in the far visible and ultraviolet ranges. |
-| `f-blokhin-ar-no-em-telepathy` | qualifies | proven | E0 | Blokhin says this intercellular glow is very weak and does not go beyond the body, so there is no need to talk about 'telepathic' processes, at least not with electromagnetic processes as the basis. |
-| `f-blokhin-ar-letter-shows-doors` | supports | proven | E0 | Blokhin says he believes the Augustine letter is evidence of the ancient question of studying lucid dreams and shows what doors such study opens. |
-| `f-blokhin-ar-cell-model-works-in-practice` | supports | proven | E1 | Blokhin says that in practice the principles of the cell model 'work perfectly' and help the dreamer navigate inside the dream and structure the practice. |
-| `f-blokhin-ar-sleep-cube-device` | supports | proven | E0 | Blokhin says that, based on these studies, his team developed a device (here called 'Sleep Cube') that helps with falling asleep, deep sleep and even lucid dreaming; no data on the device are shown. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-blokhin-ar-reports-not-scientific-data` · supports · stated · E1<br>
+  Blokhin says that dreamers' reports of what they saw in dreams cannot be treated as scientific data or used to build theories because they do not meet Popper's criterion of falsification.
+- `f-blokhin-ar-dream-cell-model` · supports · proven · E0<br>
+  Blokhin says he formulated a hypothetical model of dream structure: one person can 'hold' only a few objects in perception, so large vivid dream 'locations' need several people consolidating their perceptual abilities, like computers joined in a network.
+- `f-blokhin-ar-model-valid-by-usefulness` · qualifies · proven · E0<br>
+  Blokhin says the model stays valuable as long as it is beneficial, as the Rutherford planetary atom is, though electrons are not planets: a convenient model that yields good results in practice, not a claim of literal truth.
+- `f-blokhin-ar-cell-model-not-testable-yet` · qualifies · stated · E1<br>
+  Blokhin says that to test the cell model by Popper's criterion one would need to know by what mechanisms people could 'unite', which is not known, so the way must still be paved.
+- `f-blokhin-ar-methodology-unclear` · supports · proven · E0<br>
+  Blokhin says that it is not entirely clear what needs to be researched, and that without a formulated methodology a researcher is only an enthusiast who moves science by subjective discretion.
+- `f-blokhin-ar-geomagnetic-influence-hypothesis` · hypothesis_source · proven · E0<br>
+  Blokhin says the dream-geomagnetism work became the basis of the hypothesis that sleep and dreams in humans can be influenced by electromagnetic fields of geomagnetic origin.
+- `f-blokhin-ar-complete-intercellular-glow` · hypothesis_source · proven · E0<br>
+  Blokhin says that combining these cellular and intercellular phenomena gives complete intercellular communication with all living biological structures 'glowing', and that electromagnetic communication between cells can exist only in the far visible and ultraviolet ranges.
+- `f-blokhin-ar-no-em-telepathy` · qualifies · proven · E0<br>
+  Blokhin says this intercellular glow is very weak and does not go beyond the body, so there is no need to talk about 'telepathic' processes, at least not with electromagnetic processes as the basis.
+- `f-blokhin-ar-letter-shows-doors` · supports · proven · E0<br>
+  Blokhin says he believes the Augustine letter is evidence of the ancient question of studying lucid dreams and shows what doors such study opens.
+- `f-blokhin-ar-cell-model-works-in-practice` · supports · proven · E1<br>
+  Blokhin says that in practice the principles of the cell model 'work perfectly' and help the dreamer navigate inside the dream and structure the practice.
+- `f-blokhin-ar-sleep-cube-device` · supports · proven · E0<br>
+  Blokhin says that, based on these studies, his team developed a device (here called 'Sleep Cube') that helps with falling asleep, deep sleep and even lucid dreaming; no data on the device are shown.
 
 ## Can it be quoted outward?
 

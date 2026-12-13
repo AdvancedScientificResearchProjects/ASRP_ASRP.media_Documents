@@ -22,15 +22,22 @@ In an interview Dmitry Nelin describes the 'Sandbox' as the personal world of a 
 
 One interviewee speaking from his own experience and from the lore of the lucid-dreaming community (Dream Hackers, Lovecraft Map, astral reconnaissance, Castaneda). Nothing is cited with a reference; works and communities are named only. All claims are the interviewee's assertions or personal accounts with no data. Credits are inconsistent: the title names Dmitry Nelin, the answers are labelled Anna Budanova, the material is credited to Tatiana Burilova; translation and editing Mykhailo Kapustin.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-nel-sandbox-definition` | supports | proven | E0 | Nelin says that the 'Sandbox' is a person's inner, personal world, a dream that has become lucid but keeps the visual look of a normal dream. |
-| `f-nel-most-never-leave` | supports | proven | E0 | Nelin says that most dreamers never leave the boundaries of their Sandbox. |
-| `f-nel-why-stay-in-sandbox` | supports | proven | E0 | Nelin says that dreamers stay in the Sandbox first because of a protective system of consciousness that tries to prevent awareness, and second because of their own disbelief. |
-| `f-nel-map-cannot-exist` | supports | proven | E0 | Asked about 'Archetypal' locations that are the same for all dreamers, Nelin does not confirm it; he says a complete map does not exist and cannot be created because locations change position, vanish and new ones appear. |
-| `f-nel-transition-points` | supports | proven | E0 | Nelin says that to deepen a dream he uses any transition points: mirrors, very rarely doors, and usually portals he creates himself. |
-| `f-nel-portal-practice-advice` | supports | proven | E0 | Nelin recommends filling one's perception board with portals and believing they exist, and watching fantasy films and playing games. |
-| `f-nel-double-position-outcomes` | supports | proven | E0 | Nelin says that after using the double position he can wake in a brighter, more controllable lucid dream (a changed dream level), in a regular dream, in complete darkness between dreams, or in reality. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-nel-sandbox-definition` · supports · proven · E0<br>
+  Nelin says that the 'Sandbox' is a person's inner, personal world, a dream that has become lucid but keeps the visual look of a normal dream.
+- `f-nel-most-never-leave` · supports · proven · E0<br>
+  Nelin says that most dreamers never leave the boundaries of their Sandbox.
+- `f-nel-why-stay-in-sandbox` · supports · proven · E0<br>
+  Nelin says that dreamers stay in the Sandbox first because of a protective system of consciousness that tries to prevent awareness, and second because of their own disbelief.
+- `f-nel-map-cannot-exist` · supports · proven · E0<br>
+  Asked about 'Archetypal' locations that are the same for all dreamers, Nelin does not confirm it; he says a complete map does not exist and cannot be created because locations change position, vanish and new ones appear.
+- `f-nel-transition-points` · supports · proven · E0<br>
+  Nelin says that to deepen a dream he uses any transition points: mirrors, very rarely doors, and usually portals he creates himself.
+- `f-nel-portal-practice-advice` · supports · proven · E0<br>
+  Nelin recommends filling one's perception board with portals and believing they exist, and watching fantasy films and playing games.
+- `f-nel-double-position-outcomes` · supports · proven · E0<br>
+  Nelin says that after using the double position he can wake in a brighter, more controllable lucid dream (a changed dream level), in a regular dream, in complete darkness between dreams, or in reality.
 
 ## Can it be quoted outward?
 

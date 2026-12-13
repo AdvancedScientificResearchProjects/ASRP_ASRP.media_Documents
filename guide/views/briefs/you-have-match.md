@@ -22,18 +22,28 @@ Two researchers, Denis Banshenko (ASRP) and Alexandra Bernadotte (Rebis), discus
 
 An interview-style piece with two speakers and an editor's connecting voice. Almost everything rests on the speakers' own statements and on product or project pages linked (bIIrёzka, HyperCortex, GFS, the Strategy centre, a ResearchGate method paper) and described in tooltips; none of these was opened. ASRP's own GFS, GMS, dream-synchronisation and Grivtsova-method work is named as the basis for Banshenko's side. The Noetic random-number-generator conference, the employee-dream research, the neuron-loss theory and the flies-in-a-jar experiment are unreferenced. No data, sample sizes or results are shown anywhere; the speakers name conditions (labelled data, learnability of tests) and open questions (state transfer).
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-match-states-recordable` | supports | proven | E0 | Banchenko says that he and Bernadotte share the idea that special states of consciousness can be recorded, stored and used for commercial purposes. |
-| `f-match-bir-implemented-sync` | supports | stated | E0 | Banchenko says that bIIrёzka already implements technologies for synchronising brain rhythms that help assess whether a person suits a team. |
-| `f-match-bir-editor-objective` | supports | stated | E0 | The editor says the colour indication helps determine quickly and objectively whether a new employee is compatible with the team. No validation of the compatibility measure is shown. |
-| `f-match-transfer-open` | qualifies | proven | E0 | Banchenko says that the question of transferring states of consciousness from one person to another remains open. |
-| `f-match-hr-database-matching` | hypothesis_source | proven | E0 | Banchenko suggests that rhythms recorded in the game could be stored in a database and matched automatically by AI to other teams (he names Google, Apple and Starlink as an illustration), without replaying with each team. He puts it as a question. |
-| `f-match-hr-labeled-data-needed` | qualifies | proven | E0 | Bernadotte says that storing data on brain reactions to stimuli needs precisely labelled reactions to specific stimuli, under conditions as precise and identical as possible. |
-| `f-match-hr-test-learnable-cheating` | qualifies | proven | E0 | Bernadotte says that with labelled data the test loses spontaneity and candidates can learn the correct reactions, which is a limit of the proposal. |
-| `f-match-employee-dreams-pattern` | supports | stated | E1 | Banchenko says that, in research with several teams where employees' dreams were processed, a pattern appeared: before a person consciously decides (resignation, leaking confidential information, internal conflict) the subconscious has already formed intentions. No data, team names or method are shown. |
-| `f-match-gms-sale-of-states` | supports | stated | E0 | The text says that the Global Mental System, of which GFS became a part, allows the storage, exchange, purchase and sale of transcendental states of consciousness; it is given as an existing capability, with no demonstration. |
-| `f-match-bir-game-compatibility` | supports | stated | E0 | Bernadotte says that during the game bIIrёzka analyses whether participants suit each other, for example by whether their brains react synchronously to the same jokes. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-match-states-recordable` · supports · proven · E0<br>
+  Banchenko says that he and Bernadotte share the idea that special states of consciousness can be recorded, stored and used for commercial purposes.
+- `f-match-bir-implemented-sync` · supports · stated · E0<br>
+  Banchenko says that bIIrёzka already implements technologies for synchronising brain rhythms that help assess whether a person suits a team.
+- `f-match-bir-editor-objective` · supports · stated · E0<br>
+  The editor says the colour indication helps determine quickly and objectively whether a new employee is compatible with the team. No validation of the compatibility measure is shown.
+- `f-match-transfer-open` · qualifies · proven · E0<br>
+  Banchenko says that the question of transferring states of consciousness from one person to another remains open.
+- `f-match-hr-database-matching` · hypothesis_source · proven · E0<br>
+  Banchenko suggests that rhythms recorded in the game could be stored in a database and matched automatically by AI to other teams (he names Google, Apple and Starlink as an illustration), without replaying with each team. He puts it as a question.
+- `f-match-hr-labeled-data-needed` · qualifies · proven · E0<br>
+  Bernadotte says that storing data on brain reactions to stimuli needs precisely labelled reactions to specific stimuli, under conditions as precise and identical as possible.
+- `f-match-hr-test-learnable-cheating` · qualifies · proven · E0<br>
+  Bernadotte says that with labelled data the test loses spontaneity and candidates can learn the correct reactions, which is a limit of the proposal.
+- `f-match-employee-dreams-pattern` · supports · stated · E1<br>
+  Banchenko says that, in research with several teams where employees' dreams were processed, a pattern appeared: before a person consciously decides (resignation, leaking confidential information, internal conflict) the subconscious has already formed intentions. No data, team names or method are shown.
+- `f-match-gms-sale-of-states` · supports · stated · E0<br>
+  The text says that the Global Mental System, of which GFS became a part, allows the storage, exchange, purchase and sale of transcendental states of consciousness; it is given as an existing capability, with no demonstration.
+- `f-match-bir-game-compatibility` · supports · stated · E0<br>
+  Bernadotte says that during the game bIIrёzka analyses whether participants suit each other, for example by whether their brains react synchronously to the same jokes.
 
 ## Can it be quoted outward?
 

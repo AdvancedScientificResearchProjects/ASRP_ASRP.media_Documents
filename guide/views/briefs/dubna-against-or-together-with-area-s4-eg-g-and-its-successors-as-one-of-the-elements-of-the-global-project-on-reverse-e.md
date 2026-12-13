@@ -22,15 +22,22 @@ The article frames an interview with a JINR Dubna representative on superheavy e
 
 Two layers. The interview itself is one unnamed JINR representative's statements on the synthesis of elements 114-118, the new factory and the uses of the research; these are assertions with no references, though the facts are checkable in nuclear-physics literature. The framing and the editorial note rest on Lazar's claims (two web pages linked), game mentions, an unpublished 2021 recording and an unpublished psychological-linguistic examination; the examination's interpretation is an ASRP.media reading, not shown data. No author is credited.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-dub-no-practical-application` | supports | proven | E0 | The JINR speaker says there will be no practical application for the superheavy elements themselves: only single atoms living fractions of a second are obtained, and even stable isotopes would exist in negligible quantity. |
-| `f-dub-lazar-question-declined` | qualifies | proven | E0 | Asked about Bob Lazar's theory that element 115 could be spacecraft fuel, the JINR speaker does not confirm or discuss it; the reply printed after the question says only that quantities are far too small for practical application. |
-| `f-dub-single-atoms` | supports | proven | E0 | The JINR speaker says the heaviest elements were obtained in very small quantities, single atoms, one per week or even per month, which was enough to prove they can be made and to study basic properties. |
-| `f-dub-exam-indirect-evidence` | hypothesis_source | stated | E0 | The editorial note concludes that the speech break is indirect but indicative evidence of current research or classified directions related to element 115 and its supposed energy or technological properties, and calls this likely rather than certain. |
-| `f-dub-exam-speech-shift` | supports | stated | E1 | The editorial note reports that after the Lazar/element-115 question the interviewee's average sound power and intonation variability decreased and pauses and fillers increased, with fewer extended answers and more formal formulations. |
-| `f-dub-lazar-1989-claim` | supports | stated | E1 | The article says that in 1989 Bob Lazar claimed the existence of element 115 (a stable isotope) with unique properties used in top-secret government projects. |
-| `f-dub-2010-synthesis` | supports | stated | E1 | The article says that in 2010 an international team at JINR Dubna synthesised element 115 and officially confirmed its existence; it was named Moscovium (Mc) after the Moscow region. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-dub-no-practical-application` · supports · proven · E0<br>
+  The JINR speaker says there will be no practical application for the superheavy elements themselves: only single atoms living fractions of a second are obtained, and even stable isotopes would exist in negligible quantity.
+- `f-dub-lazar-question-declined` · qualifies · proven · E0<br>
+  Asked about Bob Lazar's theory that element 115 could be spacecraft fuel, the JINR speaker does not confirm or discuss it; the reply printed after the question says only that quantities are far too small for practical application.
+- `f-dub-single-atoms` · supports · proven · E0<br>
+  The JINR speaker says the heaviest elements were obtained in very small quantities, single atoms, one per week or even per month, which was enough to prove they can be made and to study basic properties.
+- `f-dub-exam-indirect-evidence` · hypothesis_source · stated · E0<br>
+  The editorial note concludes that the speech break is indirect but indicative evidence of current research or classified directions related to element 115 and its supposed energy or technological properties, and calls this likely rather than certain.
+- `f-dub-exam-speech-shift` · supports · stated · E1<br>
+  The editorial note reports that after the Lazar/element-115 question the interviewee's average sound power and intonation variability decreased and pauses and fillers increased, with fewer extended answers and more formal formulations.
+- `f-dub-lazar-1989-claim` · supports · stated · E1<br>
+  The article says that in 1989 Bob Lazar claimed the existence of element 115 (a stable isotope) with unique properties used in top-secret government projects.
+- `f-dub-2010-synthesis` · supports · stated · E1<br>
+  The article says that in 2010 an international team at JINR Dubna synthesised element 115 and officially confirmed its existence; it was named Moscovium (Mc) after the Moscow region.
 
 ## Can it be quoted outward?
 

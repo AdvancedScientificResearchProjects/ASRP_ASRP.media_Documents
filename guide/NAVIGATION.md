@@ -24,7 +24,13 @@ asrp.media-documents/
 ├── tools/, tests/                # showcase tooling and the no-loss gate
 ```
 
-![One document folder](assets/diagrams/doc-anatomy.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/doc-anatomy-mobile.en.svg"><img src="assets/diagrams/doc-anatomy.en.svg" alt="One document folder"></picture>
+
+<details><summary>Figure description</summary>
+
+A folder documents/&lt;slug&gt;/ with five parts: README.md summary card, content.en.md English body, content.ru.md Russian body, index.md both languages in one page, metadata.yaml source traceability, and images/&lt;name&gt;/metadata.yaml image records. Counts: 29 cards, 29 English bodies, 29 Russian bodies, 29 index pages, 36 image records.
+
+</details>
 
 ## What one document folder holds
 

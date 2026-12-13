@@ -22,18 +22,28 @@ Ivan Saveliev tells his path from experimental biophysics through DNA-resonance 
 
 A long first-person interview. Almost everything rests on the interviewee's own experience and opinion: biography (personal-account), philosophy of science, readings of ancient texts and a set of hypotheses about DNA resonance, DNA motion, dreams as bodily experience and AI. Named works are few and mostly book titles (Schmidt, Nicholas of Cusa), one PubMed link and one website of DNA-resonance articles; no scientific claim about DNA or dreams is tied to a specific study, and figures (7-11% or 92% of DNA understood) are unreferenced and differ within the text. The interviewee is a scientific assistant of the ASRP head, so the piece is not independent of ASRP. Several hypotheses are marked by the interviewee himself as hard or almost impossible to test.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-saveliev-one-path-nonlinear-time` | supports | proven | E0 | Saveliev says that his winding path through physiology, computational genomics and studies of consciousness, dreams and reincarnation is, seen from the perspective of nonlinear time, one holistic and harmonious path. |
-| `f-saveliev-dna-resonance-possible` | supports | stated | E0 | Saveliev says that, based on his work with Rempel and his own views, resonant phenomena are possible in DNA, where signals run and information is transformed. |
-| `f-saveliev-dna-information-carrier` | supports | proven | E0 | Saveliev says that DNA is a material carrier containing information, and so is the surrounding world: in a static view matter is like photographic film on which different images of information can be printed. |
-| `f-saveliev-dreams-derivative-of-bodily-experience` | supports | proven | E0 | Saveliev says that as a scientist he considers dreams not so much the work of consciousness as a derivative of bodily experience, and that the body is a much more powerful functional-computational unit than the brain. |
-| `f-saveliev-body-does-not-sleep` | supports | proven | E0 | Saveliev says that from the point of view of biophysics and biology the body does not sleep: it produces and sees dreams, which is the same activity as daytime with certain limits on movement and rhythms. |
-| `f-saveliev-brain-not-organ-of-dreaming` | supports | proven | E0 | Saveliev says that because the brain functions equally, though differently, during sleep and wakefulness, one cannot say the brain is the organ of dreaming, since the brain has a much broader functionality. |
-| `f-saveliev-dreams-immaterial-asset` | supports | proven | E0 | Saveliev says that dreams are an immaterial asset of the perception of the world by the human being, with no known material carrier, which nevertheless leave an imprint on material carriers such as hormones, health status and diseases. |
-| `f-saveliev-check-dream-quality-on-dna` | supports | proven | E0 | Saveliev says that the first obvious step, discussed with Banchenko, is to check how the quality of dreams, their degree of awareness and other factors affect the functioning of DNA, which is technically almost impossible, but that asking the question aloud is already useful. |
-| `f-saveliev-dna-dream-test-technically-infeasible` | qualifies | proven | E0 | Saveliev says that testing the effect of dream quality and awareness on DNA is extremely difficult and technically almost impossible at present (a self-limiting statement). |
-| `f-saveliev-dreams-correlate-with-reality` | hypothesis_source | stated | E0 | Saveliev says that studies already conducted indicate that dreams correlate very strongly with material reality although they have no material carrier of their own. (No study is named.) |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-saveliev-one-path-nonlinear-time` · supports · proven · E0<br>
+  Saveliev says that his winding path through physiology, computational genomics and studies of consciousness, dreams and reincarnation is, seen from the perspective of nonlinear time, one holistic and harmonious path.
+- `f-saveliev-dna-resonance-possible` · supports · stated · E0<br>
+  Saveliev says that, based on his work with Rempel and his own views, resonant phenomena are possible in DNA, where signals run and information is transformed.
+- `f-saveliev-dna-information-carrier` · supports · proven · E0<br>
+  Saveliev says that DNA is a material carrier containing information, and so is the surrounding world: in a static view matter is like photographic film on which different images of information can be printed.
+- `f-saveliev-dreams-derivative-of-bodily-experience` · supports · proven · E0<br>
+  Saveliev says that as a scientist he considers dreams not so much the work of consciousness as a derivative of bodily experience, and that the body is a much more powerful functional-computational unit than the brain.
+- `f-saveliev-body-does-not-sleep` · supports · proven · E0<br>
+  Saveliev says that from the point of view of biophysics and biology the body does not sleep: it produces and sees dreams, which is the same activity as daytime with certain limits on movement and rhythms.
+- `f-saveliev-brain-not-organ-of-dreaming` · supports · proven · E0<br>
+  Saveliev says that because the brain functions equally, though differently, during sleep and wakefulness, one cannot say the brain is the organ of dreaming, since the brain has a much broader functionality.
+- `f-saveliev-dreams-immaterial-asset` · supports · proven · E0<br>
+  Saveliev says that dreams are an immaterial asset of the perception of the world by the human being, with no known material carrier, which nevertheless leave an imprint on material carriers such as hormones, health status and diseases.
+- `f-saveliev-check-dream-quality-on-dna` · supports · proven · E0<br>
+  Saveliev says that the first obvious step, discussed with Banchenko, is to check how the quality of dreams, their degree of awareness and other factors affect the functioning of DNA, which is technically almost impossible, but that asking the question aloud is already useful.
+- `f-saveliev-dna-dream-test-technically-infeasible` · qualifies · proven · E0<br>
+  Saveliev says that testing the effect of dream quality and awareness on DNA is extremely difficult and technically almost impossible at present (a self-limiting statement).
+- `f-saveliev-dreams-correlate-with-reality` · hypothesis_source · stated · E0<br>
+  Saveliev says that studies already conducted indicate that dreams correlate very strongly with material reality although they have no material carrier of their own. (No study is named.)
 
 ## Can it be quoted outward?
 

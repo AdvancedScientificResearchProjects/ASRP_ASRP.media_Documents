@@ -16,7 +16,7 @@ The hub keeps published texts as they are and records what they say. You add or 
 ## Fix something
 
 - **A number looks wrong:** fix the files it is computed from, not the page.
-- **A picture:** change the generator (`tools/build_visuals.py` for the showcase pictures, `tools/build_hub_visuals.py` for the pictures of all pieces), never the SVG.
+- **A picture:** change the generator (`tools/build_visuals.py` for the showcase pictures, `tools/build_hub_visuals.py` for the pictures of all pieces), never the SVG. Each picture has a phone twin `NAME-mobile.<lang>.svg` drawn by the same generator; `tools/mobile_pictures.py` offers it on pages and adds the folded figure description ([phone checklist](qa/PHONE_CHECK.md)).
 - **A knowledge record:** follow the corner process; a status is never raised by hand.
 - **A page:** change the English and the Russian page together; both must say the same.
 
@@ -27,6 +27,7 @@ python3 tools/build_visuals.py
 python3 tools/build_hub_visuals.py
 python3 tools/build_hub_pages.py
 python3 tools/build_knowledge_views.py
+python3 tools/mobile_pictures.py
 python3 tools/verify_no_loss.py
 python3 -I -m unittest discover -s tests -v
 ```

@@ -22,14 +22,20 @@ Chang Cao, a co-organizer of THETA EuroCon, says that BlockJam stands out by its
 
 An interview in which every substantive statement is the guest's own opinion or account; the host's questions and framing carry the editor's voice. Nothing is cited and no data, numbers beyond dates, or documents are shown. Only LinkedIn pages are linked, none opened.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-chang-five-days` | supports | proven | E0 | Chang Cao says that BlockJam differs from other hackathons first of all by lasting five days instead of two or three. |
-| `f-chang-real-problems` | supports | proven | E0 | Chang Cao says that the key benefit for participants is working on real-life problems rather than artificial ones. |
-| `f-chang-network-leverage` | supports | proven | E0 | Chang Cao says that without a network even a person with great ideas or the ability to build software lacks impact and leverage, so building a network with key people in the crypto or AI space is among the most important factors. |
-| `f-chang-why-event` | supports | proven | E1 | Chang Cao says that the founders chose to organise an event to share and spread their vision of the whole Theta ecosystem. |
-| `f-chang-need-users` | supports | proven | E0 | Chang Cao says that every crypto and AI project needs people who use its ecosystem and infrastructure, which is a reason for the hackathon. |
-| `f-chang-no-edge-cloud-plans` | qualifies | proven | E0 | Asked about future plans for the conference and the Edge Cloud platform, the speaker does not describe any plans for Edge Cloud; he answers with the reasons for founding the conference and a hope for growth. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-chang-five-days` · supports · proven · E0<br>
+  Chang Cao says that BlockJam differs from other hackathons first of all by lasting five days instead of two or three.
+- `f-chang-real-problems` · supports · proven · E0<br>
+  Chang Cao says that the key benefit for participants is working on real-life problems rather than artificial ones.
+- `f-chang-network-leverage` · supports · proven · E0<br>
+  Chang Cao says that without a network even a person with great ideas or the ability to build software lacks impact and leverage, so building a network with key people in the crypto or AI space is among the most important factors.
+- `f-chang-why-event` · supports · proven · E1<br>
+  Chang Cao says that the founders chose to organise an event to share and spread their vision of the whole Theta ecosystem.
+- `f-chang-need-users` · supports · proven · E0<br>
+  Chang Cao says that every crypto and AI project needs people who use its ecosystem and infrastructure, which is a reason for the hackathon.
+- `f-chang-no-edge-cloud-plans` · qualifies · proven · E0<br>
+  Asked about future plans for the conference and the Edge Cloud platform, the speaker does not describe any plans for Edge Cloud; he answers with the reasons for founding the conference and a hope for growth.
 
 ## Can it be quoted outward?
 

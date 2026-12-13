@@ -24,7 +24,13 @@ asrp.media-documents/
 ├── tools/, tests/                # инструменты витрины и проверка без потерь
 ```
 
-![Одна папка документа](assets/diagrams/doc-anatomy.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/doc-anatomy-mobile.ru.svg"><img src="assets/diagrams/doc-anatomy.ru.svg" alt="Одна папка документа"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Папка documents/&lt;slug&gt;/ из пяти частей: README.md карточка, content.en.md английский текст, content.ru.md русский текст, index.md оба языка на одной странице, metadata.yaml трассировка источника, images/&lt;имя&gt;/metadata.yaml записи об изображениях. Количество: 29 карточек, 29 английских текстов, 29 русских текстов, 29 страниц index, 36 записей об изображениях.
+
+</details>
 
 ## Что в папке документа
 

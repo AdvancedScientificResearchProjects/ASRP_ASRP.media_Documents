@@ -22,13 +22,18 @@ The article says that five neurophysiological methods (MRI, fNIRS, EMG, fMRI, EC
 
 The article is a short overview of five methods. It names no study, author, year, sample or reference for any result: every result is introduced by 'researchers have discovered' or 'studies show' and is recorded against one catch-all implicit source. The only named pointer is to another ASRP.media interview (Chinese scientists), for the 'dreams as medicine' idea. The article is a translation (translation and editing credit only; no author printed).
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-neurophys-unique-state-like-wakefulness` | supports | stated | E0 | The article concludes that these methods confirm that in lucid dreams the brain can be in a unique state similar to wakefulness with a high level of awareness. |
-| `f-neurophys-ecog-wake-like-activity` | supports | stated | E0 | The article says that ECoG studies confirm that during lucid dreams the brain can show activity similar to wakefulness, especially in areas responsible for consciousness and self-awareness. |
-| `f-neurophys-planning-regions-logic` | supports | stated | E0 | The article says that brain parts responsible for planning and decision-making can be activated during lucid dreaming, which it takes to confirm that a person is capable of logical thinking and self-control in dreams. |
-| `f-neurophys-fnirs-awareness-attention` | supports | stated | E0 | The article says that studies using fNIRS have shown increased brain activity during lucid dreaming in areas associated with awareness and attention. |
-| `f-neurophys-fmri-varies-with-awareness` | supports | stated | E0 | The article says that fMRI studies found brain activity in certain areas varying with the level of self-awareness and control a person has in the dream. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-neurophys-unique-state-like-wakefulness` · supports · stated · E0<br>
+  The article concludes that these methods confirm that in lucid dreams the brain can be in a unique state similar to wakefulness with a high level of awareness.
+- `f-neurophys-ecog-wake-like-activity` · supports · stated · E0<br>
+  The article says that ECoG studies confirm that during lucid dreams the brain can show activity similar to wakefulness, especially in areas responsible for consciousness and self-awareness.
+- `f-neurophys-planning-regions-logic` · supports · stated · E0<br>
+  The article says that brain parts responsible for planning and decision-making can be activated during lucid dreaming, which it takes to confirm that a person is capable of logical thinking and self-control in dreams.
+- `f-neurophys-fnirs-awareness-attention` · supports · stated · E0<br>
+  The article says that studies using fNIRS have shown increased brain activity during lucid dreaming in areas associated with awareness and attention.
+- `f-neurophys-fmri-varies-with-awareness` · supports · stated · E0<br>
+  The article says that fMRI studies found brain activity in certain areas varying with the level of self-awareness and control a person has in the dream.
 
 ## Can it be quoted outward?
 

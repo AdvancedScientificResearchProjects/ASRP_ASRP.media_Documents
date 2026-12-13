@@ -59,6 +59,18 @@ def table(head, rows, none):
     return "\n".join(out) + "\n"
 
 
+def items(rows, none):
+    """A list instead of a wide table, so the view fits a phone (390 px): each row is (head, facts, text), shown as
+    `- head · fact · fact` with the long text on its own line under it."""
+    if not rows:
+        return none + "\n"
+    out = []
+    for head, facts, text in rows:
+        line = "- " + " · ".join([head] + [cell(f) for f in facts if cell(f)])
+        out.append(line + ("<br>\n  " + cell(text) if cell(text) else ""))
+    return "\n".join(out) + "\n"
+
+
 # ------------------------------------------------------------------ model
 class Corner:
     def __init__(self, pieces, findings, sources, claims, public, today):
@@ -259,7 +271,14 @@ def render_index(h, lang):
     rows = [[piece_link(h, p["slug"], lang), n, core, st["proven"], st["stated"], st["open"]] + [lv[k] for k in LEVELS] for p, n, core, st, lv in ev]
     tot = [("**Total**" if en else "**Всего**"), sum(r[1] for r in rows), sum(r[2] for r in rows), sum(r[3] for r in rows), sum(r[4] for r in rows),
            sum(r[5] for r in rows)] + [sum(r[6 + i] for r in rows) for i in range(5)]
-    o.append(table(["Piece" if en else "Материал", "Findings" if en else "Выводов", "core", "proven", "stated", "open"] + LEVELS, rows + [tot], ""))
+
+    def counts(r):  # the ten numbers of a row stacked in one cell, so the table fits a phone; a label and its number never part
+        pair = lambda k, v: "%s\u00a0%d" % (k, v)  # noqa: E731
+        return "<br>".join(" · ".join(pair(k, v) for k, v in line) for line in (
+            [("all" if en else "всего", r[1]), ("core", r[2])], [("proven", r[3]), ("stated", r[4]), ("open", r[5])],
+            [(k, r[6 + i]) for i, k in enumerate(LEVELS[:2])], [(k, r[8 + i]) for i, k in enumerate(LEVELS[2:])]))
+    o.append(table(["Piece" if en else "Материал", "Findings: record, level" if en else "Выводы: запись, уровень"],
+                   [[r[0], counts(r)] for r in rows + [tot]], ""))
 
     o.append('<a id="weak-supports"></a>\n## %s\n' % ("Weak supports" if en else "Слабые опоры"))
     o.append(("Pieces whose thesis rests only on E0 findings (`rests_on` with relation `supports`): the piece says it, nothing is shown. "
@@ -282,8 +301,8 @@ def render_index(h, lang):
         res = {"pass": ("passed", "прошло"), "fail": ("failed, open", "не прошло, open")}.get(sem, (sem, sem))[I[lang]]
         rows.append(["`%s`" % c["id"], note_field(c, "kind"), ", ".join(str(h.num[d]) for d in docs), res,
                      c["claim_en"] if en else c["claim_ru"]])
-    o.append(table(["Claim" if en else "Утверждение", "Kind" if en else "Вид", "Pieces" if en else "Материалы",
-                    "Check" if en else "Проверка", "Wording" if en else "Формулировка"], rows, "None." if en else "Нет."))
+    o.append(items([(r[0], [r[1], ("pieces " if en else "материалы ") + r[2], "**%s**" % r[3]], r[4]) for r in rows],
+                   "None." if en else "Нет."))
     o.append(("Why each failed claim failed (the checker's note, English):\n" if en else
               "Почему не прошли (пояснение проверяющего, на английском):\n"))
     for c, sem, _ in cl:
@@ -302,8 +321,7 @@ def render_index(h, lang):
         fid = m["finding"].split(":", 1)[1]
         f = h.fid.get(fid)
         rows.append(["`%s`" % c["id"], "`%s`" % fid, piece_link(h, f["_doc"], lang) if f else "", (m.get("note_en") if en else m.get("note_ru")) or ""])
-    o.append(table(["Claim" if en else "Утверждение", "Finding" if en else "Вывод", "Piece" if en else "Материал", "Note" if en else "Пояснение"],
-                   rows, "None." if en else "Нет."))
+    o.append(items([(r[0], [r[1], r[2]], r[3]) for r in rows], "None." if en else "Нет."))
     o.append(table(["Piece" if en else "Материал", "Inconsistencies" if en else "Противоречий"],
                    [[piece_link(h, s, lang), n] for s, n in sorted(inc.items(), key=lambda x: h.num[x[0]])], ""))
 
@@ -337,8 +355,7 @@ def render_index(h, lang):
               % ", ".join("%s %d" % (k, v) for k, v in sorted(kinds.items()))) if en else
              ("Связи между материалами (`links_internal`): %s. Ниже — все, кроме `related`.\n"
               % ", ".join("%s %d" % (k, v) for k, v in sorted(kinds.items()))))
-    o.append(table(["From" if en else "Откуда", "Link" if en else "Связь", "To" if en else "Куда"],
-                   [[piece_link(h, p["slug"], lang), REL.get(rel, (rel, rel))[I[lang]], piece_link(h, t, lang)]
+    o.append(items([(piece_link(h, p["slug"], lang), [], "→ *%s* → %s" % (REL.get(rel, (rel, rel))[I[lang]], piece_link(h, t, lang)))
                     for p, t, rel, _ in links if rel != "related"], "None." if en else "Нет."))
 
     o.append('<a id="stale"></a>\n## %s\n' % ("Stale" if en else "Устаревшее"))
@@ -385,9 +402,10 @@ def render_brief(h, p, lang):
     for r in sup:
         f = h.fid.get(r["finding"])
         if f:
-            rows.append(["`%s`" % f["id"], r["relation"], f["record_status"], f["evidence_level"], f["claim_en"] if en else f["claim_ru"]])
-    o.append(table(["Finding" if en else "Вывод", "Relation" if en else "Связь", "Record" if en else "Запись", "Level" if en else "Уровень",
-                    "Claim" if en else "Формулировка"], rows, "No finding is linked." if en else "Связанных выводов нет."))
+            rows.append(("`%s`" % f["id"], [r["relation"], f["record_status"], f["evidence_level"]], f["claim_en"] if en else f["claim_ru"]))
+    o.append(("Each line: finding · relation · record · level, then the claim.\n") if en else
+             ("Каждая строка: вывод · связь · запись · уровень, затем формулировка.\n"))
+    o.append(items(rows, "No finding is linked." if en else "Связанных выводов нет."))
     o.append("## %s\n" % ("Can it be quoted outward?" if en else "Можно ли цитировать наружу?"))
     ext = sum(f.get("external") == "ok" for f in fs)
     o.append(("Findings cleared for outward use (`external: ok`): %d of %d. Quote the piece as what it says, attributed to its speaker "

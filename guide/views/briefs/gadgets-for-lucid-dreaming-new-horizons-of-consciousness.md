@@ -22,14 +22,20 @@ The article presents eight classes of lucid-dream gadgets (masks, EEG headbands,
 
 A short survey with no data and no product names. Each device class is said to rest on research, but only through unnumbered-reference footnote markers [1]-[8] (no marker [5], no reference list) or the catch-all 'based on research'. Only LaBerge (as an inspiration for masks) and Denis Banchenko (for the bot) are named. The bot section is ASRP's own product statement. Three dates are internally inconsistent.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-gadgets-based-on-research` | supports | stated | E0 | The article says the gadgets it surveys are based on research in the field of dreams, psychology and brain activity; it names none of that research. |
-| `f-gadgets-expected-accessible` | supports | proven | E0 | The article expects that gadgets for lucid-dream stimulation will become more accessible and part of everyday life as technology and research advance, as personal devices or parts of sleep systems. |
-| `f-gadgets-masks-signals` | supports | stated | E1 | The article says such masks use light or sound signals to 'awaken' consciousness in a dream, with footnote [1] and no reference list. |
-| `f-gadgets-eeg-headbands` | supports | stated | E1 | The article says EEG headsets were developed in the 2010s on the basis of years of research on brain activity in sleep; they detect REM sleep and use signals to stimulate lucid dreaming (footnote [2]). |
-| `f-gadgets-bot-functions` | supports | proven | E0 | The article says the bot works as a dream journal, analyses and deciphers dreams, finds similarities between users' dreams and keeps statistics of such matches; no accuracy or data are given. |
-| `f-gadgets-bot-based-on-banchenko` | supports | stated | E1 | The article says the bot is based on the research of Denis Banchenko and points to the article on the Banchenko Algorithm, described as a method that stimulates lucid dreaming and benefits health. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-gadgets-based-on-research` · supports · stated · E0<br>
+  The article says the gadgets it surveys are based on research in the field of dreams, psychology and brain activity; it names none of that research.
+- `f-gadgets-expected-accessible` · supports · proven · E0<br>
+  The article expects that gadgets for lucid-dream stimulation will become more accessible and part of everyday life as technology and research advance, as personal devices or parts of sleep systems.
+- `f-gadgets-masks-signals` · supports · stated · E1<br>
+  The article says such masks use light or sound signals to 'awaken' consciousness in a dream, with footnote [1] and no reference list.
+- `f-gadgets-eeg-headbands` · supports · stated · E1<br>
+  The article says EEG headsets were developed in the 2010s on the basis of years of research on brain activity in sleep; they detect REM sleep and use signals to stimulate lucid dreaming (footnote [2]).
+- `f-gadgets-bot-functions` · supports · proven · E0<br>
+  The article says the bot works as a dream journal, analyses and deciphers dreams, finds similarities between users' dreams and keeps statistics of such matches; no accuracy or data are given.
+- `f-gadgets-bot-based-on-banchenko` · supports · stated · E1<br>
+  The article says the bot is based on the research of Denis Banchenko and points to the article on the Banchenko Algorithm, described as a method that stimulates lucid dreaming and benefits health.
 
 ## Can it be quoted outward?
 

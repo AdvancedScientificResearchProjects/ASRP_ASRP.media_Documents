@@ -2,7 +2,13 @@
 
 [Руководство](README.ru.md) · [English](TOPICS.md) · [Главная страница](../README.ru.md)
 
-![Документов по темам](assets/diagrams/topics-map.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/topics-map-mobile.ru.svg"><img src="assets/diagrams/topics-map.ru.svg" alt="Документов по темам"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Горизонтальные полосы по темам, посчитаны по documents/\*/metadata.yaml: Осознанные сновидения 10; Технологии и ИИ 5; История и философия 4; Здоровье и сон 3; BlockJam 2025 2; UAP и космология 2; Искусство и культура 1; Рынки и Web3 1; Методы исследований 1. Всего 29 документов.
+
+</details>
 
 ## Девять тем
 

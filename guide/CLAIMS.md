@@ -2,7 +2,13 @@
 
 [Guide](README.md) · [Русский](CLAIMS.ru.md) · [Front page](../README.md)
 
-![Three layers: shown, said, not here](assets/diagrams/evidence-layers.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/evidence-layers-mobile.en.svg"><img src="assets/diagrams/evidence-layers.en.svg" alt="Three layers: shown, said, not here"></picture>
+
+<details><summary>Figure description</summary>
+
+Three columns. Left, shown by the repository: 29 document folders, 9 topics, 18 interviews, 9 articles, 2 research pieces, traceability metadata. Middle, said inside articles and attributed to their authors: patent, trademark, health and classified-archive statements, none backed by a document here. Right, not in the repository: the export files, image binaries, patent and trademark documents.
+
+</details>
 
 The articles are published media texts. This page separates three things and never blends them: what the repository **shows** (structure, counts, traceability), what the articles **say** (attributed to their authors), and what is **not here** (documents that would back those statements). An application is not a granted patent.
 

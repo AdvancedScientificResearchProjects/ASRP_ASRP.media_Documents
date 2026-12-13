@@ -22,15 +22,22 @@ The piece summarises a journal paper that proposes NFTs, and IP-NFTs in particul
 
 A section-by-section summary of one Moscow Economic Journal paper (title, journal and DOI printed; not opened), written by the piece's author with an editor. All statements are the paper as retold; no figures, methods or results of the paper are reproduced. The one concrete example (a 2022 university biomedical project funded by NFTs) has no reference. A second outlet review is listed by title only.
 
-| Finding | Relation | Record | Level | Claim |
-|---|---|---|---|---|
-| `f-mkt-conclusion-blockchain-potential` | supports | proven | E0 | The summary concludes that blockchain has significant potential for the "Banchenko Market" and for academic research on lucid dreaming; it shows no data for this. |
-| `f-mkt-ipnft-revolutionary-tool` | supports | stated | E0 | The summary says IP-NFTs are considered a tool able to change the way research is funded. |
-| `f-mkt-ipnft-mechanism` | supports | stated | E1 | The summary says IP-NFTs give rights to intellectual property and control access to data, so researchers and companies can raise funds without grant applications or starting a company. |
-| `f-mkt-nft-2022-university-project` | supports | stated | E0 | The summary says that NFTs were successfully used in 2022 to finance a university biomedical project; the project is not named. |
-| `f-mkt-market-analysis-products` | supports | stated | E1 | The summary says the source paper analyses the "Banchenko Market", including sales of medicines, devices, herbal remedies and related products; no figures are given. |
-| `f-mkt-four-nft-models` | supports | stated | E1 | The summary says the source paper closes with four NFT-based business models: NFT creation, an NFT marketplace, companies offering their own NFTs, and computer games with NFT sales. |
-| `f-mkt-nft-new-funding-way` | supports | stated | E1 | The summary says the source paper presents non-fungible tokens (NFTs) as a new way of funding academic research projects. |
+Each line: finding · relation · record · level, then the claim.
+
+- `f-mkt-conclusion-blockchain-potential` · supports · proven · E0<br>
+  The summary concludes that blockchain has significant potential for the "Banchenko Market" and for academic research on lucid dreaming; it shows no data for this.
+- `f-mkt-ipnft-revolutionary-tool` · supports · stated · E0<br>
+  The summary says IP-NFTs are considered a tool able to change the way research is funded.
+- `f-mkt-ipnft-mechanism` · supports · stated · E1<br>
+  The summary says IP-NFTs give rights to intellectual property and control access to data, so researchers and companies can raise funds without grant applications or starting a company.
+- `f-mkt-nft-2022-university-project` · supports · stated · E0<br>
+  The summary says that NFTs were successfully used in 2022 to finance a university biomedical project; the project is not named.
+- `f-mkt-market-analysis-products` · supports · stated · E1<br>
+  The summary says the source paper analyses the "Banchenko Market", including sales of medicines, devices, herbal remedies and related products; no figures are given.
+- `f-mkt-four-nft-models` · supports · stated · E1<br>
+  The summary says the source paper closes with four NFT-based business models: NFT creation, an NFT marketplace, companies offering their own NFTs, and computer games with NFT sales.
+- `f-mkt-nft-new-funding-way` · supports · stated · E1<br>
+  The summary says the source paper presents non-fungible tokens (NFTs) as a new way of funding academic research projects.
 
 ## Can it be quoted outward?
 

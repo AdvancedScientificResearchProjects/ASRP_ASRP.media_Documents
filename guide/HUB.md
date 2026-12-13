@@ -6,7 +6,13 @@
 
 `asrp.media-documents` is a **bilingual (EN / RU) navigation hub** for **29 migrated ASRP media, SMM, and publication articles** (18 interviews, 9 articles, 2 research pieces). It is a media/knowledge catalog, **not** an experimental study. The repository is public.
 
-![How the hub was made](assets/diagrams/hub-flow.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/hub-flow-mobile.en.svg"><img src="assets/diagrams/hub-flow.en.svg" alt="How the hub was made"></picture>
+
+<details><summary>Figure description</summary>
+
+Four stages left to right. Stage 1: three source export files named in metadata.yaml, not stored in this repository (listed in .gitignore). Stage 2: migration filter, English and Russian bodies only, image metadata only. Stage 3: 29 documents/&lt;slug&gt;/ folders. Stage 4: 9 topic pages and the documents catalog, entered from README.md.
+
+</details>
 
 ## Where the documents came from
 
