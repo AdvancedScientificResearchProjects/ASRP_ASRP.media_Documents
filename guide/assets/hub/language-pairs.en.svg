@@ -1,184 +1,186 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1027" width="1200" height="1027" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1017" width="1000" height="1017" role="img" aria-labelledby="t d">
 <title id="t">Two languages, piece by piece</title>
 <desc id="d">Word counts of the English and Russian text of each of the 31 pieces, in date order (number = catalog number). English 73,613 words, Russian 61,584 words in total.</desc>
-<style>.f-bg{fill:#fbf8f1}.s-bg{stroke:#fbf8f1}.f-panel{fill:#f2ece0}.s-panel{stroke:#f2ece0}.f-rule{fill:#d6ccb8}.s-rule{stroke:#d6ccb8}.f-ink{fill:#1f1b14}.s-ink{stroke:#1f1b14}.f-muted{fill:#5b5345}.s-muted{stroke:#5b5345}.f-interview{fill:#a63d28}.s-interview{stroke:#a63d28}.f-explainer{fill:#1d6a86}.s-explainer{stroke:#1d6a86}.f-practice-guide{fill:#7a5a00}.s-practice-guide{stroke:#7a5a00}.f-e0{fill:#8c8270}.s-e0{stroke:#8c8270}.f-e1{fill:#1d6a86}.s-e1{stroke:#1d6a86}.f-pass{fill:#2f6b2f}.s-pass{stroke:#2f6b2f}.f-fail{fill:#a63d28}.s-fail{stroke:#a63d28}.f-en{fill:#1d6a86}.s-en{stroke:#1d6a86}.f-ru{fill:#a63d28}.s-ru{stroke:#a63d28}@media (prefers-color-scheme: dark){.f-bg{fill:#17140f}.s-bg{stroke:#17140f}.f-panel{fill:#221e17}.s-panel{stroke:#221e17}.f-rule{fill:#463f32}.s-rule{stroke:#463f32}.f-ink{fill:#f3ede1}.s-ink{stroke:#f3ede1}.f-muted{fill:#bdb39f}.s-muted{stroke:#bdb39f}.f-interview{fill:#f0896b}.s-interview{stroke:#f0896b}.f-explainer{fill:#72c6e4}.s-explainer{stroke:#72c6e4}.f-practice-guide{fill:#e5bf52}.s-practice-guide{stroke:#e5bf52}.f-e0{fill:#9d927c}.s-e0{stroke:#9d927c}.f-e1{fill:#72c6e4}.s-e1{stroke:#72c6e4}.f-pass{fill:#8fd18f}.s-pass{stroke:#8fd18f}.f-fail{fill:#f0896b}.s-fail{stroke:#f0896b}.f-en{fill:#72c6e4}.s-en{stroke:#72c6e4}.f-ru{fill:#f0896b}.s-ru{stroke:#f0896b}}</style>
-<rect class='f-bg s-rule' x='0.5' y='0.5' width='1199' height='1026' rx='14' stroke-width='1'/>
-<text x='28.0' y='46.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' font-weight='800' text-anchor='start'>Two languages, piece by piece</text>
-<text x='28.0' y='74.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='400' text-anchor='start'>Words per piece in each language. Total: EN 73,613 · RU 61,584.</text>
-<circle cx='34' cy='100' r='6' class='f-en'/>
-<text x='46.0' y='105.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>English text</text>
-<rect x='228' y='94' width='11' height='11' class='f-ru'/>
-<text x='246.0' y='105.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>Russian text</text>
-<line x1='330.0' y1='142' x2='330.0' y2='923' class='s-rule' stroke-width='1'/>
-<text x='330.0' y='134.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0</text>
-<line x1='422.4' y1='142' x2='422.4' y2='923' class='s-rule' stroke-width='1'/>
-<text x='422.4' y='134.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>2,000</text>
-<line x1='514.8' y1='142' x2='514.8' y2='923' class='s-rule' stroke-width='1'/>
-<text x='514.8' y='134.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>4,000</text>
-<line x1='607.1' y1='142' x2='607.1' y2='923' class='s-rule' stroke-width='1'/>
-<text x='607.1' y='134.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>6,000</text>
-<line x1='699.5' y1='142' x2='699.5' y2='923' class='s-rule' stroke-width='1'/>
-<text x='699.5' y='134.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>8,000</text>
-<line x1='791.9' y1='142' x2='791.9' y2='923' class='s-rule' stroke-width='1'/>
-<text x='791.9' y='134.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>10,000</text>
-<line x1='884.3' y1='142' x2='884.3' y2='923' class='s-rule' stroke-width='1'/>
-<text x='884.3' y='134.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>12,000</text>
-<text x='28.0' y='165.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>1 · 2023-03-10 · interview</text>
-<line x1='354.0' y1='160' x2='359.7' y2='160' class='s-muted' stroke-width='2'/>
-<rect x='349.0' y='155.0' width='10' height='10' class='f-ru'/>
-<circle cx='359.7' cy='160' r='5.5' class='f-en'/>
-<text x='918.0' y='165.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 644 · RU 519</text>
-<text x='28.0' y='190.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>2 · 2023-03-10 · interview</text>
-<line x1='353.8' y1='185' x2='357.3' y2='185' class='s-muted' stroke-width='2'/>
-<rect x='348.8' y='180.0' width='10' height='10' class='f-ru'/>
-<circle cx='357.3' cy='185' r='5.5' class='f-en'/>
-<text x='918.0' y='190.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 590 · RU 516</text>
-<text x='28.0' y='215.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>3 · 2023-03-27 · interview</text>
-<line x1='404.0' y1='210' x2='415.5' y2='210' class='s-muted' stroke-width='2'/>
-<rect x='399.0' y='205.0' width='10' height='10' class='f-ru'/>
-<circle cx='415.5' cy='210' r='5.5' class='f-en'/>
-<text x='918.0' y='215.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 1,851 · RU 1,603</text>
-<text x='28.0' y='240.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>4 · 2023-04-18 · interview</text>
-<line x1='380.7' y1='235' x2='388.4' y2='235' class='s-muted' stroke-width='2'/>
-<rect x='375.7' y='230.0' width='10' height='10' class='f-ru'/>
-<circle cx='388.4' cy='235' r='5.5' class='f-en'/>
-<text x='918.0' y='240.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 1,264 · RU 1,097</text>
-<text x='28.0' y='265.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>5 · 2023-04-26 · interview</text>
-<line x1='446.2' y1='260' x2='468.1' y2='260' class='s-muted' stroke-width='2'/>
-<rect x='441.2' y='255.0' width='10' height='10' class='f-ru'/>
-<circle cx='468.1' cy='260' r='5.5' class='f-en'/>
-<text x='918.0' y='265.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 2,989 · RU 2,516</text>
-<text x='28.0' y='290.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>6 · 2023-05-18 · interview</text>
-<line x1='372.1' y1='285' x2='380.3' y2='285' class='s-muted' stroke-width='2'/>
-<rect x='367.1' y='280.0' width='10' height='10' class='f-ru'/>
-<circle cx='380.3' cy='285' r='5.5' class='f-en'/>
-<text x='918.0' y='290.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 1,089 · RU 912</text>
-<text x='28.0' y='315.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>7 · 2023-05-25 · interview</text>
-<line x1='471.8' y1='310' x2='498.8' y2='310' class='s-muted' stroke-width='2'/>
-<rect x='466.8' y='305.0' width='10' height='10' class='f-ru'/>
-<circle cx='498.8' cy='310' r='5.5' class='f-en'/>
-<text x='918.0' y='315.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 3,654 · RU 3,070</text>
-<text x='28.0' y='340.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>8 · 2023-05-28 · interview</text>
-<line x1='421.0' y1='335' x2='438.7' y2='335' class='s-muted' stroke-width='2'/>
-<rect x='416.0' y='330.0' width='10' height='10' class='f-ru'/>
-<circle cx='438.7' cy='335' r='5.5' class='f-en'/>
-<text x='918.0' y='340.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 2,354 · RU 1,971</text>
-<text x='28.0' y='365.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>9 · 2023-06-01 · interview</text>
-<line x1='375.0' y1='360' x2='380.6' y2='360' class='s-muted' stroke-width='2'/>
-<rect x='370.0' y='355.0' width='10' height='10' class='f-ru'/>
-<circle cx='380.6' cy='360' r='5.5' class='f-en'/>
-<text x='918.0' y='365.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 1,095 · RU 975</text>
-<text x='28.0' y='390.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>10 · 2023-09-11 · explainer</text>
-<line x1='352.4' y1='385' x2='356.4' y2='385' class='s-muted' stroke-width='2'/>
-<rect x='347.4' y='380.0' width='10' height='10' class='f-ru'/>
-<circle cx='356.4' cy='385' r='5.5' class='f-en'/>
-<text x='918.0' y='390.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 572 · RU 484</text>
-<text x='28.0' y='415.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>11 · 2023-09-14 · explainer</text>
-<line x1='348.5' y1='410' x2='350.6' y2='410' class='s-muted' stroke-width='2'/>
-<rect x='343.5' y='405.0' width='10' height='10' class='f-ru'/>
-<circle cx='350.6' cy='410' r='5.5' class='f-en'/>
-<text x='918.0' y='415.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 447 · RU 400</text>
-<text x='28.0' y='440.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>12 · 2023-09-15 · guide</text>
-<line x1='348.3' y1='435' x2='350.9' y2='435' class='s-muted' stroke-width='2'/>
-<rect x='343.3' y='430.0' width='10' height='10' class='f-ru'/>
-<circle cx='350.9' cy='435' r='5.5' class='f-en'/>
-<text x='918.0' y='440.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 452 · RU 397</text>
-<text x='28.0' y='465.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>13 · 2023-09-16 · explainer</text>
-<line x1='346.4' y1='460' x2='349.8' y2='460' class='s-muted' stroke-width='2'/>
-<rect x='341.4' y='455.0' width='10' height='10' class='f-ru'/>
-<circle cx='349.8' cy='460' r='5.5' class='f-en'/>
-<text x='918.0' y='465.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 428 · RU 355</text>
-<text x='28.0' y='490.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>14 · 2023-09-17 · explainer</text>
-<line x1='357.8' y1='485' x2='361.4' y2='485' class='s-muted' stroke-width='2'/>
-<rect x='352.8' y='480.0' width='10' height='10' class='f-ru'/>
-<circle cx='361.4' cy='485' r='5.5' class='f-en'/>
-<text x='918.0' y='490.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 680 · RU 602</text>
-<text x='28.0' y='515.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>15 · 2023-09-20 · explainer</text>
-<line x1='354.9' y1='510' x2='356.3' y2='510' class='s-muted' stroke-width='2'/>
-<rect x='349.9' y='505.0' width='10' height='10' class='f-ru'/>
-<circle cx='356.3' cy='510' r='5.5' class='f-en'/>
-<text x='918.0' y='515.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 569 · RU 539</text>
-<text x='28.0' y='540.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>16 · 2023-09-21 · explainer</text>
-<line x1='350.1' y1='535' x2='355.3' y2='535' class='s-muted' stroke-width='2'/>
-<rect x='345.1' y='530.0' width='10' height='10' class='f-ru'/>
-<circle cx='355.3' cy='535' r='5.5' class='f-en'/>
-<text x='918.0' y='540.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 548 · RU 436</text>
-<text x='28.0' y='565.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>17 · 2023-09-27 · explainer</text>
-<line x1='350.2' y1='560' x2='353.4' y2='560' class='s-muted' stroke-width='2'/>
-<rect x='345.2' y='555.0' width='10' height='10' class='f-ru'/>
-<circle cx='353.4' cy='560' r='5.5' class='f-en'/>
-<text x='918.0' y='565.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 507 · RU 437</text>
-<text x='28.0' y='590.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>18 · 2023-10-04 · explainer</text>
-<line x1='348.1' y1='585' x2='352.0' y2='585' class='s-muted' stroke-width='2'/>
-<rect x='343.1' y='580.0' width='10' height='10' class='f-ru'/>
-<circle cx='352.0' cy='585' r='5.5' class='f-en'/>
-<text x='918.0' y='590.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 477 · RU 391</text>
-<text x='28.0' y='615.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>19 · 2023-10-09 · guide</text>
-<line x1='344.9' y1='610' x2='347.2' y2='610' class='s-muted' stroke-width='2'/>
-<rect x='339.9' y='605.0' width='10' height='10' class='f-ru'/>
-<circle cx='347.2' cy='610' r='5.5' class='f-en'/>
-<text x='918.0' y='615.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 372 · RU 322</text>
-<text x='28.0' y='640.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>20 · 2023-11-06 · interview</text>
-<line x1='467.1' y1='635' x2='478.0' y2='635' class='s-muted' stroke-width='2'/>
-<rect x='462.1' y='630.0' width='10' height='10' class='f-ru'/>
-<circle cx='478.0' cy='635' r='5.5' class='f-en'/>
-<text x='918.0' y='640.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 3,205 · RU 2,969</text>
-<text x='28.0' y='665.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>21 · 2024-10-06 · interview</text>
-<line x1='532.0' y1='660' x2='583.1' y2='660' class='s-muted' stroke-width='2'/>
-<rect x='527.0' y='655.0' width='10' height='10' class='f-ru'/>
-<circle cx='583.1' cy='660' r='5.5' class='f-en'/>
-<text x='918.0' y='665.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 5,479 · RU 4,373</text>
-<text x='28.0' y='690.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>22 · 2024-12-18 · interview</text>
-<line x1='635.0' y1='685' x2='691.5' y2='685' class='s-muted' stroke-width='2'/>
-<rect x='630.0' y='680.0' width='10' height='10' class='f-ru'/>
-<circle cx='691.5' cy='685' r='5.5' class='f-en'/>
-<text x='918.0' y='690.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 7,826 · RU 6,602</text>
-<text x='28.0' y='715.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>23 · 2024-12-26 · interview</text>
-<line x1='556.8' y1='710' x2='622.8' y2='710' class='s-muted' stroke-width='2'/>
-<rect x='551.8' y='705.0' width='10' height='10' class='f-ru'/>
-<circle cx='622.8' cy='710' r='5.5' class='f-en'/>
-<text x='918.0' y='715.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 6,339 · RU 4,909</text>
-<text x='28.0' y='740.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>24 · 2025-03-05 · interview</text>
-<line x1='395.7' y1='735' x2='414.9' y2='735' class='s-muted' stroke-width='2'/>
-<rect x='390.7' y='730.0' width='10' height='10' class='f-ru'/>
-<circle cx='414.9' cy='735' r='5.5' class='f-en'/>
-<text x='918.0' y='740.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 1,839 · RU 1,423</text>
-<text x='28.0' y='765.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>25 · 2025-03-06 · interview</text>
-<line x1='334.8' y1='760' x2='335.3' y2='760' class='s-muted' stroke-width='2'/>
-<rect x='329.8' y='755.0' width='10' height='10' class='f-ru'/>
-<circle cx='335.3' cy='760' r='5.5' class='f-en'/>
-<text x='918.0' y='765.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 114 · RU 103 · caption only</text>
-<text x='28.0' y='790.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>26 · 2025-03-12 · interview</text>
-<line x1='799.8' y1='785' x2='900.0' y2='785' class='s-muted' stroke-width='2'/>
-<rect x='794.8' y='780.0' width='10' height='10' class='f-ru'/>
-<circle cx='900.0' cy='785' r='5.5' class='f-en'/>
-<text x='918.0' y='790.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 12,340 · RU 10,170</text>
-<text x='28.0' y='815.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>27 · 2025-07-09 · interview</text>
-<line x1='605.4' y1='810' x2='648.0' y2='810' class='s-muted' stroke-width='2'/>
-<rect x='600.4' y='805.0' width='10' height='10' class='f-ru'/>
-<circle cx='648.0' cy='810' r='5.5' class='f-en'/>
-<text x='918.0' y='815.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 6,885 · RU 5,963</text>
-<text x='28.0' y='840.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>28 · 2025-08-10 · interview</text>
-<line x1='561.6' y1='835' x2='605.1' y2='835' class='s-muted' stroke-width='2'/>
-<rect x='556.6' y='830.0' width='10' height='10' class='f-ru'/>
-<circle cx='605.1' cy='835' r='5.5' class='f-en'/>
-<text x='918.0' y='840.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 5,955 · RU 5,014</text>
-<text x='28.0' y='865.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>29 · 2025-09-10 · interview</text>
-<line x1='356.2' y1='860' x2='363.4' y2='860' class='s-muted' stroke-width='2'/>
-<rect x='351.2' y='855.0' width='10' height='10' class='f-ru'/>
-<circle cx='363.4' cy='860' r='5.5' class='f-en'/>
-<text x='918.0' y='865.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 723 · RU 568</text>
-<text x='28.0' y='890.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>30 · 2025-10-07 · interview</text>
-<line x1='345.8' y1='885' x2='347.2' y2='885' class='s-muted' stroke-width='2'/>
-<rect x='340.8' y='880.0' width='10' height='10' class='f-ru'/>
-<circle cx='347.2' cy='885' r='5.5' class='f-en'/>
-<text x='918.0' y='890.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 373 · RU 342</text>
-<text x='28.0' y='915.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>31 · 2025-12-09 · interview</text>
-<line x1='404.2' y1='910' x2='420.2' y2='910' class='s-muted' stroke-width='2'/>
-<rect x='399.2' y='905.0' width='10' height='10' class='f-ru'/>
-<circle cx='420.2' cy='910' r='5.5' class='f-en'/>
-<text x='918.0' y='915.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>EN 1,953 · RU 1,606</text>
-<text x='28.0' y='961.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>Source: content.en.md and content.ru.md of each folder, words split</text>
-<text x='28.0' y='980.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>on spaces. 'Caption only': the page is a video with a short caption;</text>
-<text x='28.0' y='999.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>its meta.yaml records that the video was not transcribed.</text>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1000' height='1017' rx='18' fill='url(#bg)'/>
+
+<text x='24.0' y='46.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Two languages, piece by piece</text>
+<text x='24.0' y='72.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Words per piece in each language. Total: EN 73,613 · RU 61,584</text>
+<text x='976.0' y='46.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>LANGUAGES</text>
+<circle cx='30' cy='100' r='6' fill='#4ecdc4'/>
+<text x='42.0' y='105.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>English text</text>
+<rect x='150.8' y='94' width='11' height='11' fill='#ffa657'/>
+<text x='168.8' y='105.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>Russian text</text>
+<line x1='260.0' y1='136' x2='260.0' y2='915' stroke='#2a3b78' stroke-width='1'/>
+<text x='260.0' y='128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0</text>
+<line x1='336.2' y1='136' x2='336.2' y2='915' stroke='#2a3b78' stroke-width='1'/>
+<text x='336.2' y='128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2,000</text>
+<line x1='412.4' y1='136' x2='412.4' y2='915' stroke='#2a3b78' stroke-width='1'/>
+<text x='412.4' y='128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4,000</text>
+<line x1='488.5' y1='136' x2='488.5' y2='915' stroke='#2a3b78' stroke-width='1'/>
+<text x='488.5' y='128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>6,000</text>
+<line x1='564.7' y1='136' x2='564.7' y2='915' stroke='#2a3b78' stroke-width='1'/>
+<text x='564.7' y='128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>8,000</text>
+<line x1='640.9' y1='136' x2='640.9' y2='915' stroke='#2a3b78' stroke-width='1'/>
+<text x='640.9' y='128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>10,000</text>
+<line x1='717.1' y1='136' x2='717.1' y2='915' stroke='#2a3b78' stroke-width='1'/>
+<text x='717.1' y='128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>12,000</text>
+<text x='24.0' y='159.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>1 · 2023-03-10 · interview</text>
+<line x1='279.8' y1='154' x2='284.5' y2='154' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='274.8' y='149.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='284.5' cy='154' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='159.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 644 · RU 519</text>
+<text x='24.0' y='184.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>2 · 2023-03-10 · interview</text>
+<line x1='279.7' y1='179' x2='282.5' y2='179' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='274.7' y='174.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='282.5' cy='179' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='184.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 590 · RU 516</text>
+<text x='24.0' y='209.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>3 · 2023-03-27 · interview</text>
+<line x1='321.1' y1='204' x2='330.5' y2='204' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='316.1' y='199.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='330.5' cy='204' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='209.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 1,851 · RU 1,603</text>
+<text x='24.0' y='234.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>4 · 2023-04-18 · interview</text>
+<line x1='301.8' y1='229' x2='308.1' y2='229' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='296.8' y='224.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='308.1' cy='229' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='234.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 1,264 · RU 1,097</text>
+<text x='24.0' y='259.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>5 · 2023-04-26 · interview</text>
+<line x1='355.8' y1='254' x2='373.8' y2='254' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='350.8' y='249.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='373.8' cy='254' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='259.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 2,989 · RU 2,516</text>
+<text x='24.0' y='284.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>6 · 2023-05-18 · interview</text>
+<line x1='294.7' y1='279' x2='301.5' y2='279' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='289.7' y='274.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='301.5' cy='279' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='284.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 1,089 · RU 912</text>
+<text x='24.0' y='309.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>7 · 2023-05-25 · interview</text>
+<line x1='376.9' y1='304' x2='399.2' y2='304' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='371.9' y='299.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='399.2' cy='304' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='309.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 3,654 · RU 3,070</text>
+<text x='24.0' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>8 · 2023-05-28 · interview</text>
+<line x1='335.1' y1='329' x2='349.7' y2='329' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='330.1' y='324.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='349.7' cy='329' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 2,354 · RU 1,971</text>
+<text x='24.0' y='359.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>9 · 2023-06-01 · interview</text>
+<line x1='297.1' y1='354' x2='301.7' y2='354' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='292.1' y='349.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='301.7' cy='354' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='359.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 1,095 · RU 975</text>
+<text x='24.0' y='384.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>10 · 2023-09-11 · explainer</text>
+<line x1='278.4' y1='379' x2='281.8' y2='379' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='273.4' y='374.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='281.8' cy='379' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='384.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 572 · RU 484</text>
+<text x='24.0' y='409.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>11 · 2023-09-14 · explainer</text>
+<line x1='275.2' y1='404' x2='277.0' y2='404' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='270.2' y='399.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='277.0' cy='404' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='409.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 447 · RU 400</text>
+<text x='24.0' y='434.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>12 · 2023-09-15 · guide</text>
+<line x1='275.1' y1='429' x2='277.2' y2='429' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='270.1' y='424.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='277.2' cy='429' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='434.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 452 · RU 397</text>
+<text x='24.0' y='459.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>13 · 2023-09-16 · explainer</text>
+<line x1='273.5' y1='454' x2='276.3' y2='454' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='268.5' y='449.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='276.3' cy='454' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='459.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 428 · RU 355</text>
+<text x='24.0' y='484.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>14 · 2023-09-17 · explainer</text>
+<line x1='282.9' y1='479' x2='285.9' y2='479' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='277.9' y='474.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='285.9' cy='479' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='484.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 680 · RU 602</text>
+<text x='24.0' y='509.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>15 · 2023-09-20 · explainer</text>
+<line x1='280.5' y1='504' x2='281.7' y2='504' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='275.5' y='499.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='281.7' cy='504' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='509.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 569 · RU 539</text>
+<text x='24.0' y='534.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>16 · 2023-09-21 · explainer</text>
+<line x1='276.6' y1='529' x2='280.9' y2='529' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='271.6' y='524.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='280.9' cy='529' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='534.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 548 · RU 436</text>
+<text x='24.0' y='559.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>17 · 2023-09-27 · explainer</text>
+<line x1='276.6' y1='554' x2='279.3' y2='554' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='271.6' y='549.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='279.3' cy='554' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='559.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 507 · RU 437</text>
+<text x='24.0' y='584.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>18 · 2023-10-04 · explainer</text>
+<line x1='274.9' y1='579' x2='278.2' y2='579' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='269.9' y='574.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='278.2' cy='579' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='584.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 477 · RU 391</text>
+<text x='24.0' y='609.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>19 · 2023-10-09 · guide</text>
+<line x1='272.3' y1='604' x2='274.2' y2='604' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='267.3' y='599.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='274.2' cy='604' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='609.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 372 · RU 322</text>
+<text x='24.0' y='634.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>20 · 2023-11-06 · interview</text>
+<line x1='373.1' y1='629' x2='382.1' y2='629' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='368.1' y='624.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='382.1' cy='629' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='634.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 3,205 · RU 2,969</text>
+<text x='24.0' y='659.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>21 · 2024-10-06 · interview</text>
+<line x1='426.6' y1='654' x2='468.7' y2='654' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='421.6' y='649.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='468.7' cy='654' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='659.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 5,479 · RU 4,373</text>
+<text x='24.0' y='684.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>22 · 2024-12-18 · interview</text>
+<line x1='511.5' y1='679' x2='558.1' y2='679' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='506.5' y='674.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='558.1' cy='679' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='684.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 7,826 · RU 6,602</text>
+<text x='24.0' y='709.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>23 · 2024-12-26 · interview</text>
+<line x1='447.0' y1='704' x2='501.4' y2='704' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='442.0' y='699.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='501.4' cy='704' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='709.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 6,339 · RU 4,909</text>
+<text x='24.0' y='734.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>24 · 2025-03-05 · interview</text>
+<line x1='314.2' y1='729' x2='330.0' y2='729' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='309.2' y='724.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='330.0' cy='729' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='734.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 1,839 · RU 1,423</text>
+<text x='24.0' y='759.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>25 · 2025-03-06 · interview</text>
+<line x1='263.9' y1='754' x2='264.3' y2='754' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='258.9' y='749.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='264.3' cy='754' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='759.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 114 · RU 103 · caption only</text>
+<text x='24.0' y='784.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>26 · 2025-03-12 · interview</text>
+<line x1='647.4' y1='779' x2='730.0' y2='779' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='642.4' y='774.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='730.0' cy='779' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='784.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 12,340 · RU 10,170</text>
+<text x='24.0' y='809.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>27 · 2025-07-09 · interview</text>
+<line x1='487.1' y1='804' x2='522.2' y2='804' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='482.1' y='799.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='522.2' cy='804' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='809.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 6,885 · RU 5,963</text>
+<text x='24.0' y='834.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>28 · 2025-08-10 · interview</text>
+<line x1='451.0' y1='829' x2='486.8' y2='829' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='446.0' y='824.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='486.8' cy='829' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='834.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 5,955 · RU 5,014</text>
+<text x='24.0' y='859.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>29 · 2025-09-10 · interview</text>
+<line x1='281.6' y1='854' x2='287.5' y2='854' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='276.6' y='849.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='287.5' cy='854' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='859.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 723 · RU 568</text>
+<text x='24.0' y='884.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>30 · 2025-10-07 · interview</text>
+<line x1='273.0' y1='879' x2='274.2' y2='879' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='268.0' y='874.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='274.2' cy='879' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='884.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 373 · RU 342</text>
+<text x='24.0' y='909.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='400'>31 · 2025-12-09 · interview</text>
+<line x1='321.2' y1='904' x2='334.4' y2='904' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='316.2' y='899.0' width='10' height='10' fill='#ffa657'/>
+<circle cx='334.4' cy='904' r='5.5' fill='#4ecdc4'/>
+<text x='750.0' y='909.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>EN 1,953 · RU 1,606</text>
+<text x='24.0' y='949.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: content.en.md and content.ru.md of each folder, words split</text>
+<text x='24.0' y='969.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>on spaces. 'Caption only': the page is a video with a short caption;</text>
+<text x='24.0' y='989.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>its meta.yaml records that the video was not transcribed.</text>
 </svg>

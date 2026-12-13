@@ -1,127 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 699" width="1200" height="699" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 699" width="1000" height="699" role="img" aria-labelledby="t d">
 <title id="t">Whose words, and how strong</title>
-<desc id="d">Findings of the knowledge corner (1280) by voice and evidence level: Interviewees E0 675, E1 193; Editor E0 133, E1 51; Author E0 101, E1 27; Voice not assigned E0 91, E1 9. Levels E2 to E4 hold no finding. Hub claims across pieces: 46, of which 29 passed the independent check and 17 failed it and are marked open.</desc>
-<style>.f-bg{fill:#fbf8f1}.s-bg{stroke:#fbf8f1}.f-panel{fill:#f2ece0}.s-panel{stroke:#f2ece0}.f-rule{fill:#d6ccb8}.s-rule{stroke:#d6ccb8}.f-ink{fill:#1f1b14}.s-ink{stroke:#1f1b14}.f-muted{fill:#5b5345}.s-muted{stroke:#5b5345}.f-interview{fill:#a63d28}.s-interview{stroke:#a63d28}.f-explainer{fill:#1d6a86}.s-explainer{stroke:#1d6a86}.f-practice-guide{fill:#7a5a00}.s-practice-guide{stroke:#7a5a00}.f-e0{fill:#8c8270}.s-e0{stroke:#8c8270}.f-e1{fill:#1d6a86}.s-e1{stroke:#1d6a86}.f-pass{fill:#2f6b2f}.s-pass{stroke:#2f6b2f}.f-fail{fill:#a63d28}.s-fail{stroke:#a63d28}.f-en{fill:#1d6a86}.s-en{stroke:#1d6a86}.f-ru{fill:#a63d28}.s-ru{stroke:#a63d28}@media (prefers-color-scheme: dark){.f-bg{fill:#17140f}.s-bg{stroke:#17140f}.f-panel{fill:#221e17}.s-panel{stroke:#221e17}.f-rule{fill:#463f32}.s-rule{stroke:#463f32}.f-ink{fill:#f3ede1}.s-ink{stroke:#f3ede1}.f-muted{fill:#bdb39f}.s-muted{stroke:#bdb39f}.f-interview{fill:#f0896b}.s-interview{stroke:#f0896b}.f-explainer{fill:#72c6e4}.s-explainer{stroke:#72c6e4}.f-practice-guide{fill:#e5bf52}.s-practice-guide{stroke:#e5bf52}.f-e0{fill:#9d927c}.s-e0{stroke:#9d927c}.f-e1{fill:#72c6e4}.s-e1{stroke:#72c6e4}.f-pass{fill:#8fd18f}.s-pass{stroke:#8fd18f}.f-fail{fill:#f0896b}.s-fail{stroke:#f0896b}.f-en{fill:#72c6e4}.s-en{stroke:#72c6e4}.f-ru{fill:#f0896b}.s-ru{stroke:#f0896b}}</style>
-<rect class='f-bg s-rule' x='0.5' y='0.5' width='1199' height='698' rx='14' stroke-width='1'/>
-<text x='28.0' y='46.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' font-weight='800' text-anchor='start'>Whose words, and how strong</text>
-<text x='28.0' y='76.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='400' text-anchor='start'>1,280 findings record what the pieces say. Rows: who says it.</text>
-<text x='28.0' y='97.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='400' text-anchor='start'>Columns: how strong the support is, from E0 (said, nothing shown) to</text>
-<text x='28.0' y='118.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='400' text-anchor='start'>E4 (several independent studies).</text>
-<text x='386.0' y='156.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='middle'>E0</text>
-<text x='558.0' y='156.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='middle'>E1</text>
-<text x='730.0' y='156.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='middle'>E2</text>
-<text x='902.0' y='156.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='middle'>E3</text>
-<text x='1074.0' y='156.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='middle'>E4</text>
-<text x='28.0' y='199.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>Interviewees</text>
-<text x='282.0' y='199.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>868</text>
-<rect x='304' y='172' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<rect x='314' y='202' width='144.0' height='8' rx='3' class='f-e0'/>
-<text x='314.0' y='194.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='start'>675</text>
-<rect x='476' y='172' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<rect x='486' y='202' width='41.2' height='8' rx='3' class='f-e1'/>
-<text x='486.0' y='194.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='start'>193</text>
-<rect x='648' y='172' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='730.0' y='199.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<rect x='820' y='172' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='902.0' y='199.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<rect x='992' y='172' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='1074.0' y='199.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<text x='28.0' y='251.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>Editor</text>
-<text x='282.0' y='251.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>184</text>
-<rect x='304' y='224' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<rect x='314' y='254' width='28.4' height='8' rx='3' class='f-e0'/>
-<text x='314.0' y='246.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='start'>133</text>
-<rect x='476' y='224' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<rect x='486' y='254' width='10.9' height='8' rx='3' class='f-e1'/>
-<text x='486.0' y='246.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='start'>51</text>
-<rect x='648' y='224' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='730.0' y='251.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<rect x='820' y='224' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='902.0' y='251.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<rect x='992' y='224' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='1074.0' y='251.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<text x='28.0' y='303.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>Author</text>
-<text x='282.0' y='303.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>128</text>
-<rect x='304' y='276' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<rect x='314' y='306' width='21.5' height='8' rx='3' class='f-e0'/>
-<text x='314.0' y='298.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='start'>101</text>
-<rect x='476' y='276' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<rect x='486' y='306' width='5.8' height='8' rx='3' class='f-e1'/>
-<text x='486.0' y='298.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='start'>27</text>
-<rect x='648' y='276' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='730.0' y='303.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<rect x='820' y='276' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='902.0' y='303.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<rect x='992' y='276' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='1074.0' y='303.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<text x='28.0' y='355.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>Voice not assigned</text>
-<text x='282.0' y='355.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='end'>100</text>
-<rect x='304' y='328' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<rect x='314' y='358' width='19.4' height='8' rx='3' class='f-e0'/>
-<text x='314.0' y='350.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='start'>91</text>
-<rect x='476' y='328' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<rect x='486' y='358' width='2.0' height='8' rx='3' class='f-e1'/>
-<text x='486.0' y='350.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='700' text-anchor='start'>9</text>
-<rect x='648' y='328' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='730.0' y='355.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<rect x='820' y='328' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='902.0' y='355.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<rect x='992' y='328' width='164' height='44' rx='6' class='f-panel s-rule' stroke-width='1'/>
-<text x='1074.0' y='355.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='middle'>0 · none</text>
-<text x='28.0' y='410.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='400' text-anchor='start'>Is the record right? 688 proven (the piece really says it, confirmed</text>
-<text x='28.0' y='431.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='400' text-anchor='start'>by a second agent; this does not make it true) · 492 stated (rests</text>
-<text x='28.0' y='452.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='400' text-anchor='start'>on a retelling) · 100 open (rejected by the checker, kept for</text>
-<text x='28.0' y='473.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='400' text-anchor='start'>audit).</text>
-<text x='28.0' y='520.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' font-weight='800' text-anchor='start'>Claims that join several pieces: 46</text>
-<rect x='28' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='52' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='76' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='100' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='124' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='148' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='172' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='196' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='220' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='244' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='268' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='292' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='316' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='340' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='364' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='388' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='412' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='436' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='460' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='484' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='508' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='532' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='556' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='580' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='604' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='628' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='652' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='676' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='700' y='538' width='18' height='18' rx='3' class='f-pass'/>
-<rect x='725' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M729 543L737 551M737 543L729 551' class='s-fail' stroke-width='2'/>
-<rect x='749' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M753 543L761 551M761 543L753 551' class='s-fail' stroke-width='2'/>
-<rect x='773' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M777 543L785 551M785 543L777 551' class='s-fail' stroke-width='2'/>
-<rect x='797' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M801 543L809 551M809 543L801 551' class='s-fail' stroke-width='2'/>
-<rect x='821' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M825 543L833 551M833 543L825 551' class='s-fail' stroke-width='2'/>
-<rect x='845' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M849 543L857 551M857 543L849 551' class='s-fail' stroke-width='2'/>
-<rect x='869' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M873 543L881 551M881 543L873 551' class='s-fail' stroke-width='2'/>
-<rect x='893' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M897 543L905 551M905 543L897 551' class='s-fail' stroke-width='2'/>
-<rect x='917' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M921 543L929 551M929 543L921 551' class='s-fail' stroke-width='2'/>
-<rect x='941' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M945 543L953 551M953 543L945 551' class='s-fail' stroke-width='2'/>
-<rect x='965' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M969 543L977 551M977 543L969 551' class='s-fail' stroke-width='2'/>
-<rect x='989' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M993 543L1001 551M1001 543L993 551' class='s-fail' stroke-width='2'/>
-<rect x='1013' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M1017 543L1025 551M1025 543L1017 551' class='s-fail' stroke-width='2'/>
-<rect x='1037' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M1041 543L1049 551M1049 543L1041 551' class='s-fail' stroke-width='2'/>
-<rect x='1061' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M1065 543L1073 551M1073 543L1065 551' class='s-fail' stroke-width='2'/>
-<rect x='1085' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M1089 543L1097 551M1097 543L1089 551' class='s-fail' stroke-width='2'/>
-<rect x='1109' y='539' width='16' height='16' rx='3' class='f-bg s-fail' stroke-width='2'/><path d='M1113 543L1121 551M1121 543L1113 551' class='s-fail' stroke-width='2'/>
-<text x='28.0' y='582.0' class='f-ink' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' font-weight='600' text-anchor='start'>filled: 29 passed the second check · crossed: 17 failed, now open</text>
-<text x='28.0' y='612.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>Source: knowledge/findings/*.yaml (voice, evidence_level,</text>
-<text x='28.0' y='631.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>record_status), knowledge/claims.yaml (verification.semantic).</text>
-<text x='28.0' y='650.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>Nothing here is cleared for outward use: external is 'no' on every</text>
-<text x='28.0' y='669.0' class='f-muted' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' font-weight='400' text-anchor='start'>finding.</text>
+<desc id="d">Findings of the knowledge corner (1280) by voice and evidence level: Interviewees E0 675, E1 193; Editor E0 133, E1 51; Author E0 101, E1 27; Voice not assigned E0 91, E1 9. Levels E2 to E4 hold no finding. Record status: 688 proven, 492 stated, 100 open. Hub claims across pieces: 46, of which 29 passed the independent check and 17 failed it and are marked open.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1000' height='699' rx='18' fill='url(#bg)'/>
+
+<text x='24.0' y='46.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Whose words, and how strong</text>
+<text x='24.0' y='72.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>1,280 findings of the knowledge corner, by voice and evidence level</text>
+<text x='976.0' y='46.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>VOICES</text>
+<text x='24.0' y='104.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Rows: who says it. Columns: how strong the support is, from E0</text>
+<text x='24.0' y='126.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(said, nothing shown) to E4 (several independent studies).</text>
+<text x='340.6' y='174.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='middle' font-weight='700'>E0</text>
+<text x='481.8' y='174.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='middle' font-weight='700'>E1</text>
+<text x='623.0' y='174.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='middle' font-weight='700'>E2</text>
+<text x='764.2' y='174.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='middle' font-weight='700'>E3</text>
+<text x='905.4' y='174.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='middle' font-weight='700'>E4</text>
+<text x='24.0' y='219.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='600'>Interviewees</text>
+<text x='254.0' y='219.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='700'>868</text>
+<rect x='274.0' y='190' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<rect x='284.0' y='224' width='113.2' height='8' rx='3' fill='#ffa657'/>
+<text x='284.0' y='213.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>675</text>
+<rect x='415.2' y='190' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<rect x='425.2' y='224' width='32.4' height='8' rx='3' fill='#6f9bff'/>
+<text x='425.2' y='213.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>193</text>
+<rect x='556.4' y='190' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='623.0' y='219.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<rect x='697.6' y='190' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='764.2' y='219.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<rect x='838.8' y='190' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='905.4' y='219.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<text x='24.0' y='275.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='600'>Editor</text>
+<text x='254.0' y='275.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='700'>184</text>
+<rect x='274.0' y='246' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<rect x='284.0' y='280' width='22.3' height='8' rx='3' fill='#ffa657'/>
+<text x='284.0' y='269.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>133</text>
+<rect x='415.2' y='246' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<rect x='425.2' y='280' width='8.6' height='8' rx='3' fill='#6f9bff'/>
+<text x='425.2' y='269.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>51</text>
+<rect x='556.4' y='246' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='623.0' y='275.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<rect x='697.6' y='246' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='764.2' y='275.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<rect x='838.8' y='246' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='905.4' y='275.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<text x='24.0' y='331.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='600'>Author</text>
+<text x='254.0' y='331.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='700'>128</text>
+<rect x='274.0' y='302' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<rect x='284.0' y='336' width='16.9' height='8' rx='3' fill='#ffa657'/>
+<text x='284.0' y='325.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>101</text>
+<rect x='415.2' y='302' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<rect x='425.2' y='336' width='4.5' height='8' rx='3' fill='#6f9bff'/>
+<text x='425.2' y='325.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>27</text>
+<rect x='556.4' y='302' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='623.0' y='331.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<rect x='697.6' y='302' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='764.2' y='331.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<rect x='838.8' y='302' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='905.4' y='331.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<text x='24.0' y='387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='600'>Voice not assigned</text>
+<text x='254.0' y='387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='700'>100</text>
+<rect x='274.0' y='358' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<rect x='284.0' y='392' width='15.3' height='8' rx='3' fill='#ffa657'/>
+<text x='284.0' y='381.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>91</text>
+<rect x='415.2' y='358' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<rect x='425.2' y='392' width='3.0' height='8' rx='3' fill='#6f9bff'/>
+<text x='425.2' y='381.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>9</text>
+<rect x='556.4' y='358' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='623.0' y='387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<rect x='697.6' y='358' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='764.2' y='387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<rect x='838.8' y='358' width='133.2' height='48' rx='8' fill='#0b1430' stroke='#2a3b78'/>
+<text x='905.4' y='387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 · none</text>
+<text x='24.0' y='444.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Is the record right? 688 proven (the piece really says it, confirmed</text>
+<text x='24.0' y='466.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>by a second agent; this does not make it true) · 492 stated (rests</text>
+<text x='24.0' y='488.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>on a retelling) · 100 open (rejected by the check, kept for audit).</text>
+<text x='24.0' y='526.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Claims that join several pieces: 46</text>
+<rect x='24.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='43.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='62.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='81.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='100.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='119.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='138.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='157.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='176.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='195.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='214.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='233.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='252.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='271.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='290.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='309.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='328.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='347.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='366.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='385.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='404.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='423.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='442.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='461.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='480.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='499.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='518.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='537.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='556.0' y='540' width='15' height='15' rx='3' fill='#34d399'/>
+<rect x='576.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M580.0 545L585.0 550M585.0 545L580.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='595.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M599.0 545L604.0 550M604.0 545L599.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='614.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M618.0 545L623.0 550M623.0 545L618.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='633.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M637.0 545L642.0 550M642.0 545L637.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='652.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M656.0 545L661.0 550M661.0 545L656.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='671.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M675.0 545L680.0 550M680.0 545L675.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='690.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M694.0 545L699.0 550M699.0 545L694.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='709.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M713.0 545L718.0 550M718.0 545L713.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='728.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M732.0 545L737.0 550M737.0 545L732.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='747.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M751.0 545L756.0 550M756.0 545L751.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='766.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M770.0 545L775.0 550M775.0 545L770.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='785.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M789.0 545L794.0 550M794.0 545L789.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='804.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M808.0 545L813.0 550M813.0 545L808.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='823.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M827.0 545L832.0 550M832.0 545L827.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='842.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M846.0 545L851.0 550M851.0 545L846.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='861.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M865.0 545L870.0 550M870.0 545L865.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='880.0' y='541' width='13' height='13' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M884.0 545L889.0 550M889.0 545L884.0 550' stroke='#ffa657' stroke-width='2'/>
+<rect x='24' y='569' width='14' height='14' rx='3' fill='#34d399'/>
+<text x='46.0' y='581.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>filled: 29 passed the second check</text>
+<rect x='311.6' y='569' width='14' height='14' rx='3' fill='#070b18' stroke='#ffa657' stroke-width='2'/><path d='M315.6 573L321.6 579M321.6 573L315.6 579' stroke='#ffa657' stroke-width='2'/>
+<text x='333.6' y='581.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>crossed: 17 failed it, now open</text>
+<text x='24.0' y='613.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: knowledge/findings/*.yaml (voice, evidence_level,</text>
+<text x='24.0' y='633.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>record_status), knowledge/claims.yaml (verification.semantic).</text>
+<text x='24.0' y='653.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Nothing here is cleared for outward use: external is 'no' on every</text>
+<text x='24.0' y='673.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>finding.</text>
 </svg>
