@@ -2,9 +2,7 @@
 
 [Guide](README.md) · [Русский](CLAIMS.ru.md) · [Front page](../README.md)
 
-> Scope: this page describes the <!--n:export_docs-->29<!--/n--> pieces migrated from the platform export (state of 2026-11-20). The <!--n:live_docs-->2<!--/n--> pieces saved from the live site on 2026-12-11, and the full list of <!--n:docs-->31<!--/n-->, are in the [catalog](CATALOG.md).
-
-![Whose words, and how strong: findings by voice and evidence level](assets/hub/voices.en.svg)
+![Three layers: shown, said, not here](assets/diagrams/evidence-layers.en.svg)
 
 The articles are published media texts. This page separates three things and never blends them: what the repository **shows** (structure, counts, traceability), what the articles **say** (attributed to their authors), and what is **not here** (documents that would back those statements). An application is not a granted patent.
 
@@ -12,8 +10,7 @@ The articles are published media texts. This page separates three things and nev
 
 | Fact | Source |
 |---|---|
-| <!--n:export_docs-->29<!--/n--> export document folders, <!--n:metadata_topics-->9<!--/n--> topics, <!--n:interview-->18<!--/n--> interviews, <!--n:article-->9<!--/n--> articles, <!--n:research-->2<!--/n--> research pieces | `metadata.yaml` (`migrated_documents_count: <!--n:metadata_docs-->29<!--/n-->`, `topics_count: <!--n:metadata_topics-->9<!--/n-->`, `source_type_counts`) |
-| What each piece says, sentence by sentence, with quote and line: <!--n:corner_findings-->1280<!--/n--> findings, none above evidence level E1 | `knowledge/findings/*.yaml`; per piece: [knowledge views](../views/README.md) |
+| 29 document folders, 9 topics, 18 interviews, 9 articles, 2 research pieces | `metadata.yaml` (`migrated_documents_count: 29`, `topics_count: 9`, `source_type_counts`) |
 | English and Russian bodies for every document | `documents/*/content.en.md`, `content.ru.md` |
 | Source id and timestamps per document | `documents/*/metadata.yaml` |
 | No image files, metadata only | `documents/*/images/*/metadata.yaml` (`binary_in_export: false`) |

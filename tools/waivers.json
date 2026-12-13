@@ -84,16 +84,6 @@
    "check": "H4_identifiers_missing",
    "match": "sources/knowledge/media-documents",
    "reason": "Catalog-tooling marker of the old README (a passport line that points to another repository's mount path). It is not content of this hub and is not carried onto the new pages; it stays byte for byte in archive/README_2026-11-19_pre-showcase.md and the same keys remain in metadata.yaml."
-  },
-  {
-   "check": "H9_content_files_changed",
-   "match": "\\tmetadata.yaml\"",
-   "reason": "Recorded decision 2026-12-12 (hub presentation): metadata.yaml is the machine-readable passport read by the central ASRP knowledge base, so its counts must match the files (ASRP repository standard section 2). Every key of the tag is kept byte for byte; only a block written by tools/build_pages.py is appended at the end (current counts and pointers). tests/test_hub.py checks that the part before that block is identical to the tag."
-  },
-  {
-   "check": "H10_sha256_differs_from_tag",
-   "match": "\"metadata.yaml\"",
-   "reason": "Recorded decision 2026-12-12 (hub presentation): metadata.yaml is the machine-readable passport read by the central ASRP knowledge base, so its counts must match the files (ASRP repository standard section 2). Every key of the tag is kept byte for byte; only a block written by tools/build_pages.py is appended at the end (current counts and pointers). tests/test_hub.py checks that the part before that block is identical to the tag."
   }
  ]
 }

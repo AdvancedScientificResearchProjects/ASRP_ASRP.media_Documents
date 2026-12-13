@@ -6,15 +6,14 @@ Machine-readable knowledge of this repository under the ASRP knowledge standard 
 
 | | |
 |---|---|
-| Document records (`documents/`) | <!--n:corner_documents-->31<!--/n--> |
-| Findings (`findings/`) | <!--n:corner_findings-->1280<!--/n--> — core <!--n:corner_core-->239<!--/n-->, raw <!--n:corner_raw-->1041<!--/n--> |
-| Record status | proven <!--n:corner_record_status_proven-->688<!--/n--> · stated <!--n:corner_record_status_stated-->492<!--/n--> · open <!--n:corner_record_status_open-->100<!--/n--> |
-| Basis | own-text <!--n:corner_basis_own_text-->753<!--/n--> · study-text <!--n:corner_basis_study_text-->527<!--/n--> |
-| Sources (`sources.yaml`) | <!--n:corner_sources-->235<!--/n--> (from 237 before merging duplicates, per `manifest.yaml`) — resolved <!--n:corner_sources_resolution_resolved-->70<!--/n--> · probable <!--n:corner_sources_resolution_probable-->32<!--/n--> · unresolved <!--n:corner_sources_resolution_unresolved-->133<!--/n--> |
-| Runs (`runs/`) | <!--n:corner_runs-->30<!--/n--> files |
-| Hub claims (`claims.yaml`) | <!--n:corner_claims-->46<!--/n--> — passed the verifier <!--n:corner_claims_pass-->29<!--/n--> · failed (open) <!--n:corner_claims_fail-->17<!--/n--> |
+| Document records (`documents/`) | 31 |
+| Findings (`findings/`) | 1153 — core 239, raw 914 |
+| Record status | proven 665 · stated 388 · open 100 |
+| Basis | own-text 730 · study-text 423 |
+| Sources (`sources.yaml`) | 235 (from 237 before merging duplicates) — resolved 69 · probable 31 · unresolved 135 |
+| Runs (`runs/`) | extract 16 · semantic 12 |
 
-Counts in this table are computed from the record files by `tools/build_pages.py` (never typed); `tests/test_hub.py` checks them against `manifest.yaml`. Readable views of this corner: [`views/`](../views/README.md). `manifest.yaml` holds the assembly counts, the map of merged source ids (`source_aliases`) and documents not extracted.
+`manifest.yaml` holds the counts, the map of merged source ids (`source_aliases`) and documents not extracted.
 Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory (0 errors at assembly).
 
 ## How it was made

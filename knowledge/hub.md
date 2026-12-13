@@ -1,10 +1,10 @@
 # Hub map — media-documents
-
-> Note (2026-12-12): the counts in this map were computed at the 2026-12-09 assembly, before source checks added findings. Current counts are generated from the files in [`README.md`](README.md) (Contents) and [`../views/README.md`](../views/README.md); the Russian reading of the claims is in [`../views/README.ru.md`](../views/README.ru.md#claims). Claim ids, wording and statuses below are unchanged.
+Карта хаба — media-documents
 
 Readable map of `knowledge/claims.yaml` (46 hub claims) over 31 ASRP.media documents published 2023-03-10 to 2025-12-09. Every number below is computed from the files of this corner (`documents/*/metadata.yaml` for dates, `knowledge/`); none is estimated. Claims were written by agent:opus:run-media-documents-0701 and checked by a different agent (agent:sonnet:run-media-documents-0702, 2026-12-09): 29 pass the semantic check and stay `stated`; 17 fail it and are marked **open** (record_status open in the registry notes; the reason and the narrower wording that would hold are in each claim's `verification.notes`). Open claims are not to be quoted as stated. The map records what the corpus says and what it rests on; it does not judge whether a teaching is true.
 
 ## 1. What the corpus thinks, in short
+Коротко: что думает корпус
 
 - The corpus is mostly interviews about lucid dreaming and consciousness: interview 21, explainer 8, practice-guide 2; 2023: 20, 2024: 3, 2025: 8 by year of publication.
 - Its recurring teaching is practical: lucid dreaming is learnable through reality checks, MILD and a dream diary (`c-reality-checks-carry-over-into-dreams` (open), `c-mild-taught-the-same-way-without-source`, `c-dream-diary-as-the-base-tool`); the outside figure it leans on most is LaBerge (`c-laberge-is-the-reference-figure` (open)).
@@ -13,10 +13,12 @@ Readable map of `knowledge/claims.yaml` (46 hub claims) over 31 ASRP.media docum
 - Own voice dominates the evidence: 711 of 1109 findings are `own-text`, 398 retell a source; evidence levels E0 834, E1 275, nothing above E1.
 
 ## 2. Themes and claims
+Темы и утверждения
 
 46 claims (29 stated, 17 open after verification); by kind: recurring-idea 15, tension 8, gap 6, chain 4, shared-source 3, stronger-than-study 3, drift 3, presentation-over-time 2, basis 2. They name 281 member links to 216 distinct findings of this corner (148 of them core) from 29 of 31 documents, and 28 links to research ids in 17 claims.
 
 ### A. Lucid dreaming: practice, induction, evidence
+А. Осознанные сны: практика, индукция, доказательства
 
 - `c-reality-checks-carry-over-into-dreams` (recurring-idea, 6 docs, E0, **open**) — Five documents teach the same induction step: reality checks done regularly while awake become a habit that carries over into the dream and triggers lucidity; the wording is nearly identical (pierce the palm with a finger, check whether you are dreaming), but only the LaBerge profile and the history piece attribute it to LaBerge, the algorithm article points to the LaBerge profile, and the life-hacks guide and the course participant state it as their own. **Open: failed the verifier pass; see `verification.notes` in the registry for the narrower wording that would hold.**
 - `c-mild-taught-the-same-way-without-source` (recurring-idea, 2 docs, E0) — Two documents teach MILD in the same form (repeat a phrase such as 'I realise that I am dreaming' before sleep) and say it helps; the LaBerge profile names LaBerge as its developer, the life-hacks guide names no origin, and neither cites the study that introduced or tested it.
@@ -32,6 +34,7 @@ Readable map of `knowledge/claims.yaml` (46 hub claims) over 31 ASRP.media docum
 - `c-dream-diary-as-the-base-tool` (recurring-idea, 3 docs, E0, **open**) — The dream diary is the shared base tool of the ASRP practice texts: it is one of the seven parts of the Banchenko algorithm, and the AI dream book and the Telegram bot are both presented as a diary turned into an analysing assistant that keeps statistics of matches between users' dreams. **Open: failed the verifier pass; see `verification.notes` in the registry for the narrower wording that would hold.**
 
 ### B. ASRP's programme, products and the research behind them
+Б. Программа ASRP, продукты и исследования за ними
 
 - `c-banchenko-algorithm-presented-as-working-method` (chain, 7 docs, E0) — Six documents name the Banchenko algorithm and present it as a working lucid-dream method (the leading method, increases duration and depth, benefits health, basis of the bot and the AI model, includes Grivtsova's method), and a seventh retells two months of practice under Banchenko's research; none gives a participant count, a rate or a measure. The research hub records the report behind it as 18 volunteers, 11 dropouts and success judged by self-report, so these articles retell the programme's claim, not a shown result.
 - `c-algorithm-articles-stronger-than-study` (stronger-than-study, 4 docs, E0) — Where the articles go beyond the study: they say the algorithm works without any inclination or training, is 'the leading method' and has a positive effect on health, while the report the research hub records lost 11 of 18 volunteers and judged success by self-report, and the ASRP-connected scientists interviewed say they have not yet induced lucid dreams in the laboratory.
@@ -52,6 +55,7 @@ Readable map of `knowledge/claims.yaml` (46 hub claims) over 31 ASRP.media docum
 - `c-asrp-self-presentation-shifts-over-time` (presentation-over-time, 6 docs, E0, **open**) — ASRP's picture of itself moves with the dates of the corpus: in 2023 it appears through methods and products (the algorithm, the AI dream book, the bot) built by 'an international team of scientists'; in 2024 through markets, states of consciousness, art and partners (Neiry; no own devices); in 2025 as an independent research group with its own media and journal facing a 'dark side' that blocks topics, holding a 'classified archive' and commissioning examinations; and in late 2025 as a technology host at a blockchain conference. **Open: failed the verifier pass; see `verification.notes` in the registry for the narrower wording that would hold.**
 
 ### C. Hidden knowledge, civilizations, fields, the nature of dreams
+В. Скрытое знание, цивилизации, поля, природа сна
 
 - `c-official-science-blocks-topics` (recurring-idea, 3 docs, E0, **open**) — Two 2025 ASRP interviews assert that official science or secrecy hides topics (prehistoric high-tech civilizations, two kinds of gravity, time travel, element 115 work), and the evidence offered is unnamed 'closed sources' or an unpublished ASRP speech examination; the physicists who speak in the corpus (the JINR representative, Pavlov) do not confirm these readings. **Open: failed the verifier pass; see `verification.notes` in the registry for the narrower wording that would hold.**
 - `c-advanced-ancient-civilizations-hedged-vs-asserted` (tension, 2 docs, E0, **open**) — Advanced prehistoric or extraterrestrial civilizations recur in two 2025 interviews with different certainty: Pavlov puts the pyramids as devices at 'extremely high' probability, says his theory is unfinished and is 'extremely skeptical' of reports of alien craft, while Banshenko calls the existence of superior extraterrestrial civilizations 'an established fact' and cites Pavlov's laboratory reports as confirmation. Stance differs; the quotes do not strictly contradict. **Open: failed the verifier pass; see `verification.notes` in the registry for the narrower wording that would hold.**
@@ -63,6 +67,7 @@ Readable map of `knowledge/claims.yaml` (46 hub claims) over 31 ASRP.media docum
 - `c-castaneda-as-vocabulary` (shared-source, 2 docs, E0) — Carlos Castaneda's books supply the vocabulary of two lucid-dreaming interviews: the course participant explains her experience as a shift of the assemblage point and names his Emissary, and the interviewer of Nelin names Castaneda's 'double position' as a dream-control technique; neither treats the books as evidence, they serve as a frame.
 
 ### D. How the corpus speaks: sources, gaps, consistency
+Г. Как говорит корпус: источники, пробелы, согласованность
 
 - `c-guests-decline-the-questions-premises` (recurring-idea, 8 docs, E0) — A pattern across eight interviews: the editor's question carries a premise (participants lost their abilities, shared dreams are established, archetypal dream locations exist, lucid dreaming is a lost natural ability, a food or substance market for lucid dreams, brain sand as hyperbolic lenses, Lazar's fuel theory, anyone can sell dream art) and the guest does not endorse it.
 - `c-speakers-label-own-ideas-as-untested` (recurring-idea, 5 docs, E0, **open**) — Outside experts in the corpus repeatedly mark the limits of their own claims: Gorelik asks for objective testing and repeated tests before confidence, Blokhin says his model cannot yet be tested and is valued only for usefulness, Saveliev calls the dream-DNA test technically almost impossible, Pavlov says his theory is unfinished and keeps imagination within it; the 2025 Banshenko interview, by contrast, states several unsourced claims as established fact. **Open: failed the verifier pass; see `verification.notes` in the registry for the narrower wording that would hold.**
@@ -75,6 +80,7 @@ Readable map of `knowledge/claims.yaml` (46 hub claims) over 31 ASRP.media docum
 - `c-health-claims-without-evidence` (gap, 4 docs, E0) — Health benefits are claimed in three documents with no measure: the algorithm 'benefits physical and psychological well-being', the bot rests on a method with 'a positive impact on health', alpha neurotraining corrects any addiction and has no contraindications, and anonymous case examples are offered as support; the one interviewee asked about substances and food for lucid dreaming says the data are inconclusive.
 
 ## 3. Source base
+Источниковая база
 
 Sources: 226 records. By kind: other 41, web 33, unspecified 31, article 27, interview 24, media-article 16, book 15, asrp-study 13, tradition 7, video 4, preprint 4, report 4, course 2, oral-teaching 2, thesis 1, personal-experience 1, patent-application 1.
 Attribution: named 95, explicit 81, implicit 29, speaker 21. Resolution: unresolved 130, resolved 68, probable 28.
@@ -104,6 +110,7 @@ Source records are kept per document, so one work cited by several documents app
 What everything hangs on: the speaker's own word (`own-text` 711 of 1109 findings) and unnamed literature (22 of 29 documents lean on at least one implicit source). Documents with no explicit or named outside source at all: 1 (d-raduga-connect-dreams-and-reality). Cited works were not opened in this corner (only 68 of 226 sources are identified as resolved); appraisal belongs to research corners (K15).
 
 ## 4. Bridges to research
+Мосты к исследованиям
 
 From the document records: 61 links_research in 22 documents; relations same_topic 43, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 41, direct 20. Rows are ordered by publication date.
 
@@ -175,6 +182,7 @@ Claims that bridge to research (`links_research` in the registry are members wit
 Where the article is stronger than the study: `c-algorithm-articles-stronger-than-study`, `c-sync-brain-rhythms-stronger-than-pilot`, `c-grivtsova-method-retold-without-limits`. Each names the research claim that records the weaker result.
 
 ## 5. Tensions
+Напряжения
 
 Differences of stance are recorded as `tension`, not `contradicts`: no claim in the registry asserts that two quoted statements of different documents cannot both hold. Contradictions inside one document are collected in `c-texts-contradict-themselves`.
 
@@ -191,6 +199,7 @@ Differences of stance are recorded as `tension`, not `contradicts`: no claim in 
 - `c-texts-contradict-themselves` (tension): `stress-kills-how-to-bring-the-brain-ba`, `hyperbolic-fields-and-pyramids-of-giza`, `want-to-control-your-dreams-6-life-hac`, `you-have-match`, `dubna-element-115-jinr-interview`, `gorelik-cybernetics-space-microflora`.
 
 ## 6. Gaps
+Пробелы
 
 - `c-brain-imaging-confirms-lucidity-unnamed-studies` — 2 documents.
 - `c-patent-mentions-unverified` — 3 documents.
@@ -211,6 +220,7 @@ ASRP во времени
 See `c-asrp-self-presentation-shifts-over-time` (open: the shift is confounded by genre and speaker), `c-asrp-art-framing-escalates-over-time`, `c-algorithm-content-drifts-across-documents` and `c-grivtsova-method-attribution-drifts` (open: a difference of emphasis, not a drift).
 
 ## 8. Not expressible in the registry format
+Невыразимо в формате реестра
 
 `claims.schema.json` allows per claim only `id, claim_en/ru, members[finding, relation, note_en/ru], notes_en/ru, verification, as_of, origin, same_as`. The brief asked for more; this is how each field was carried:
 
@@ -223,6 +233,7 @@ See `c-asrp-self-presentation-shifts-over-time` (open: the shift is confounded b
 - Members that retell ASRP research use `explains` (K22) even where they are instances of a gap or a presentation claim.
 
 ## 9. For the owner
+Для владельца
 
 - `c-same-answer-under-two-speakers`: two published interviews carry the same answer under different speakers (finding `f-fantan-answer-duplicates-budanova`). Which speaker the text belongs to is an editorial question.
 - `c-patent-mentions-unverified`: patent wording (application KZ 327274; 'patented' without number; a HyperCortex patent without number). Patents go through owner/proposals before any outside use.
@@ -233,6 +244,7 @@ See `c-asrp-self-presentation-shifts-over-time` (open: the shift is confounded b
 - `c-hyperbolic-fields-from-one-author`, `c-advanced-ancient-civilizations-hedged-vs-asserted`, `c-official-science-blocks-topics`: Pavlov's own interview holds ancient alien devices as extremely probable; whether Dmitry Pavlov of Banshenko's cited reports is the interviewee is not shown. The owner may say.
 
 ## 10. Sources opened (2026-12-11)
+Открытые источники (2026-12-11)
 
 Until now the sources of this corner were judged from metadata only. On 2026-12-11 one agent opened the 47 sources of reading batches src-22 to src-26 and compared what each article says a source says with the source itself; a second agent re-opened the sources and checked every comparison. 175 comparisons passed that check and are recorded; 17 did not pass and stay open (listed in `runs/run-media-documents-1001.yaml`, not recorded as results).
 
@@ -243,12 +255,14 @@ Verdicts of the recorded comparisons: supported 18, partly 50, not in text read 
 Each comparison where text was reached is a `claim-check` finding next to the finding it checks (76 new findings, all `stated`); the checked finding's scope names the verdict. Not-checkable comparisons are noted only in the checked finding's scope. Nothing became `proven`: a source retold by an article stays `stated` (K13). 18 source appraisals now rest on the text read (full text or abstract) and carry a citation-fidelity grade; design and evidence level were not re-graded.
 
 ### Contradicted
+Источник противоречит
 
 - `element-115-synthesis-literature-implicit` (Reports of the synthesis and naming of element 115 (no reference given)) — `f-dub-2010-synthesis`, check `f-dub-2010-synthesis-srccheck`: The first synthesis report is dated 2004, not 2010 (Crossref record; the paper itself was not read), and official recognition came with the 2016 IUPAC/IUPAP report; nothing opened supports 2010.
 - `mej-nft-literature-implicit` (IP-NFT for Researchers: A New Biomedical Funding Paradigm (Molecule blog, 2021-08-19; reference 3 of the journal paper)) — `f-mkt-nft-2022-university-project`, check `f-mkt-nft-2022-university-project-srccheck`: The reference behind the sentence (a Molecule blog post) is dated August 2021, not 2022; the article repeats the journal paper's wrong year, and the post shows a funding transaction, not a successful project.
 - `schmidt-frank-silurian-2018` (The Silurian hypothesis: would it be possible to detect an industrial civilization in the geological record?) — `f-dark-civs-could-have-existed`, check `f-dark-civs-could-have-existed-srccheck`: The paper takes the opposite position to 'confirms': the authors strongly doubt that any earlier industrial civilisation existed and propose only how one could be looked for; the finding records the speaker's words correctly.
 
 ### Not in the text read (full text)
+Нет в прочитанном тексте
 
 - `aristotle-on-dreams` (Aristotle, On Dreams (the work the article calls 'On Dreams')) — `f-arist-classification-four-types`, check `f-arist-classification-four-types-srccheck`: On Dreams has no four-part classification of dreams.
 - `aristotle-on-dreams` (Aristotle, On Dreams (the work the article calls 'On Dreams')) — `f-arist-prophetic-dreams`, check `f-arist-prophetic-dreams-srccheck`: Prophetic dreams are not treated in On Dreams; they are in On Prophesying by Dreams, where Aristotle is sceptical.
@@ -257,6 +271,7 @@ Each comparison where text was reached is a `claim-check` finding next to the fi
 - `aristotle-sleep-writings` (Aristotle's writings on the physiology of sleep (no work named)) — `f-arist-memory-consolidation`, check `f-arist-memory-consolidation-srccheck`: No idea of memory consolidation in either text; it is a modern concept read into Aristotle.
 
 ### Most material 'partly' cases
+Самые существенные случаи «отчасти»
 
 - `aristotle-on-dreams` (Aristotle, On Dreams (the work the article calls 'On Dreams')) — `f-arist-enypnion-controllable-state`, `f-arist-enypnion-awareness-control`, check `f-arist-enypnion-controllable-state-srccheck`: Awareness of dreaming while asleep is mentioned in passing; enypnion just means dream, and no passage on controlling dream events was found.
 - `aristotle-on-predictions-in-dreams` (Aristotle, 'On Predictions in Dreams' (Greek title as printed: Περὶ τῶν ἐνυπνίων)) — `f-arist-predictive-dreams-convey-info`, check `f-arist-predictive-dreams-convey-info-srccheck`: Aristotle allows some dreams to be signs or causes (mostly of bodily states) but calls most prophetic dreams coincidences and says dreams are not sent by God; the article is stronger.

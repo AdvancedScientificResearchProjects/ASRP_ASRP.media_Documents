@@ -82,15 +82,12 @@ def new_files():
 
 
 def tracked_markdown():
-    """Links are checked in the reader pages (README*.md, SECURITY*, CONTRIBUTING*, AGENTS.md, guide/, views/, the
-    corner's README and hub map). The archived README is a
+    """Links are checked in the showcase pages only (README*.md, guide/). The archived README is a
     byte-identical snapshot: its relative links were written for the repository root and cannot resolve
     from archive/ (H1 pins its content, so they are not rewritten)."""
     out = subprocess.run(["git", "ls-files", "-co", "--exclude-standard", "*.md"],
                          capture_output=True, text=True).stdout.split("\n")
-    pages = ("README.md", "README.ru.md", "SECURITY.md", "SECURITY.ru.md", "CONTRIBUTING.md", "CONTRIBUTING.ru.md", "AGENTS.md",
-             "knowledge/README.md", "knowledge/hub.md")
-    return [f for f in out if f in pages or f.startswith(("guide/", "views/"))]
+    return [f for f in out if f in ("README.md", "README.ru.md") or f.startswith("guide/")]
 
 
 def anchors_of(path):
