@@ -2,5 +2,6 @@
 <title>the hub</title>
 <desc>Navigation icon: the hub.</desc>
 <rect x="2" y="2" width="60" height="60" rx="12" fill="#101826" stroke="#4ecdc4" stroke-width="3"/>
+<rect x='28' y='28' width='8' height='8' rx='4' fill='#ffcf5c'/><rect x='30' y='12' width='4' height='4' rx='2' fill='#a78bfa'/>
 <g fill='none' stroke='#4ecdc4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='6'/><circle cx='32' cy='14' r='4'/><circle cx='49' cy='26' r='4'/><circle cx='43' cy='47' r='4'/><circle cx='21' cy='47' r='4'/><circle cx='15' cy='26' r='4'/><path d='M32 26V18M38 30l8-3M36 37l5 7M28 37l-5 7M26 30l-8-3'/></g>
 </svg>

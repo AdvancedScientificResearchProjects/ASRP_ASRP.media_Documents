@@ -6,7 +6,8 @@ Rules enforced here (ASRP visual standard):
   * every SVG gets <title>, <desc>, viewBox, role="img";
   * text is measured and must fit its container: `text(..., box=px)` aborts the build otherwise;
   * nothing below FS_MIN (13 px); labels longer than 70 characters must be wrapped (`wrap`);
-  * a status is always written as a word and paired with a shape glyph, never colour alone;
+  * a status is always written as a word and paired with a drawn shape (`Canvas.mark`), never colour or a
+    font symbol alone (symbols such as check marks are missing from the fonts the audit measures);
   * colours, radii and font sizes come from the token block, not from ad hoc literals.
 """
 import math
@@ -186,6 +187,19 @@ class Canvas:
             lines = label if isinstance(label, (list, tuple)) else [label]
             for i, ln in enumerate(lines):
                 self.o.append(text("%.1f" % lx, "%.1f" % (ly + i * 17), ln, FS_SMALL, label_color or INK, anchor, 600, 0, label_box))
+
+    def mark(self, kind, cx, cy, color, r=7):
+        """A drawn status shape (no font glyph): 'yes' check, 'no' cross, 'said' diamond. It only pairs with a
+        status written as words; it never carries the status alone."""
+        if kind == "yes":
+            d = "M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f" % (cx - r, cy, cx - r / 3, cy + r * 0.7, cx + r, cy - r * 0.7)
+        elif kind == "no":
+            d = "M%.1f,%.1f L%.1f,%.1f M%.1f,%.1f L%.1f,%.1f" % (cx - r * 0.8, cy - r * 0.8, cx + r * 0.8, cy + r * 0.8,
+                                                                cx - r * 0.8, cy + r * 0.8, cx + r * 0.8, cy - r * 0.8)
+        else:
+            d = "M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f L%.1f,%.1fz" % (cx, cy - r, cx + r, cy, cx, cy + r, cx - r, cy)
+        self.o.append("<path d='%s' fill='none' stroke='%s' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>"
+                      % (d, color))
 
     def label(self, x, y, s, size=FS_SMALL, color=MUTED, anchor="start", weight=400, box=None):
         self.o.append(text(x, y, s, size, color, anchor, weight, 0, box))

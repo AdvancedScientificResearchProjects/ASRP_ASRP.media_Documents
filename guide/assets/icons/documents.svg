@@ -2,5 +2,6 @@
 <title>documents</title>
 <desc>Navigation icon: documents.</desc>
 <rect x="2" y="2" width="60" height="60" rx="12" fill="#101826" stroke="#a78bfa" stroke-width="3"/>
+<rect x='23' y='43' width='8' height='4' rx='2' fill='#4ecdc4'/><rect x='33' y='43' width='8' height='4' rx='2' fill='#ffcf5c'/>
 <g fill='none' stroke='#a78bfa' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><rect x='16' y='12' width='32' height='40' rx='4'/><path d='M23 22h18M23 30h18M23 38h10'/></g>
 </svg>

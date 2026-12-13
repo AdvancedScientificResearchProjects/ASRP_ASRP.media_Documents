@@ -2,5 +2,6 @@
 <title>figures</title>
 <desc>Navigation icon: figures.</desc>
 <rect x="2" y="2" width="60" height="60" rx="12" fill="#101826" stroke="#4ecdc4" stroke-width="3"/>
+<rect x='39' y='22' width='6' height='6' rx='3' fill='#ffcf5c'/><rect x='16' y='42' width='32' height='3' rx='1.5' fill='#6f9bff'/>
 <g fill='none' stroke='#4ecdc4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><rect x='12' y='16' width='40' height='32' rx='4'/><path d='M12 38l11-10 9 8 7-6 13 10'/><circle cx='42' cy='25' r='3'/></g>
 </svg>

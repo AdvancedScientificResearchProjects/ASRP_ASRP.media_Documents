@@ -2,5 +2,6 @@
 <title>topics</title>
 <desc>Navigation icon: topics.</desc>
 <rect x="2" y="2" width="60" height="60" rx="12" fill="#101826" stroke="#ffcf5c" stroke-width="3"/>
+<rect x='17' y='18' width='8' height='8' rx='1.5' fill='#4ecdc4'/><rect x='39' y='39' width='8' height='8' rx='1.5' fill='#a78bfa'/>
 <g fill='none' stroke='#ffcf5c' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><rect x='13' y='14' width='16' height='16' rx='3'/><rect x='35' y='14' width='16' height='16' rx='3'/><rect x='13' y='36' width='16' height='14' rx='3'/><rect x='35' y='36' width='16' height='14' rx='3'/></g>
 </svg>

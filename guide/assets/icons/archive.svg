@@ -2,5 +2,6 @@
 <title>archive</title>
 <desc>Navigation icon: archive.</desc>
 <rect x="2" y="2" width="60" height="60" rx="12" fill="#101826" stroke="#8ea0d6" stroke-width="3"/>
+<rect x='26' y='18' width='12' height='3' rx='1.5' fill='#ffcf5c'/><rect x='26' y='40' width='12' height='4' rx='1' fill='#4ecdc4'/>
 <g fill='none' stroke='#8ea0d6' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><rect x='12' y='14' width='40' height='11' rx='3'/><path d='M16 25v25h32V25M26 34h12'/></g>
 </svg>
