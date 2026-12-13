@@ -1,0 +1,969 @@
+{
+ "summary": {
+  "schema": "asrp.mobile_audit.v1",
+  "viewport": [
+   390,
+   844
+  ],
+  "pages": 88,
+  "pages_with_issues": 12,
+  "issues_by_kind": {
+   "table_scroll": 16,
+   "code_scroll": 6
+  },
+  "thresholds": {
+   "min_text_px": 9.0,
+   "max_table_screens": 1.0,
+   "tall_row_px": 400
+  },
+  "note": "Local approximation of GitHub Markdown rendering at phone width; not GitHub itself."
+ },
+ "pages": [
+  {
+   "page": "README.md",
+   "screens_tall": 14.4,
+   "screens_tall_open": 15.3,
+   "folded_blocks": 4,
+   "tables": 9,
+   "pictures": 25,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 3,
+     "under": "Quick navigation",
+     "columns": 4,
+     "screens": 1.28
+    },
+    {
+     "kind": "table_scroll",
+     "table": 5,
+     "under": "Data Classification",
+     "columns": 4,
+     "screens": 1.08
+    },
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 2.31
+    }
+   ]
+  },
+  {
+   "page": "README.ru.md",
+   "screens_tall": 15.4,
+   "screens_tall_open": 16.4,
+   "folded_blocks": 4,
+   "tables": 9,
+   "pictures": 25,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 3,
+     "under": "Быстрая навигация",
+     "columns": 4,
+     "screens": 1.44
+    },
+    {
+     "kind": "table_scroll",
+     "table": 4,
+     "under": "Документы по темам",
+     "columns": 3,
+     "screens": 1.12
+    },
+    {
+     "kind": "table_scroll",
+     "table": 5,
+     "under": "Классификация данных",
+     "columns": 4,
+     "screens": 1.62
+    },
+    {
+     "kind": "table_scroll",
+     "table": 6,
+     "under": "Связанные исследовательские репозитории",
+     "columns": 3,
+     "screens": 1.28
+    },
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 2.26
+    }
+   ]
+  },
+  {
+   "page": "guide/CATALOG.md",
+   "screens_tall": 11.7,
+   "screens_tall_open": 12.4,
+   "folded_blocks": 4,
+   "tables": 9,
+   "pictures": 4,
+   "issues": []
+  },
+  {
+   "page": "guide/CATALOG.ru.md",
+   "screens_tall": 12.6,
+   "screens_tall_open": 13.3,
+   "folded_blocks": 4,
+   "tables": 9,
+   "pictures": 4,
+   "issues": []
+  },
+  {
+   "page": "guide/CLAIMS.md",
+   "screens_tall": 4.6,
+   "screens_tall_open": 4.9,
+   "folded_blocks": 1,
+   "tables": 2,
+   "pictures": 1,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 1,
+     "under": "What the repository shows",
+     "columns": 2,
+     "screens": 1.07
+    },
+    {
+     "kind": "table_scroll",
+     "table": 2,
+     "under": "What the articles say (statement, quote, evidence in the repository)",
+     "columns": 4,
+     "screens": 1.64
+    }
+   ]
+  },
+  {
+   "page": "guide/CLAIMS.ru.md",
+   "screens_tall": 4.5,
+   "screens_tall_open": 4.8,
+   "folded_blocks": 1,
+   "tables": 2,
+   "pictures": 1,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 1,
+     "under": "Что показывает репозиторий",
+     "columns": 2,
+     "screens": 1.24
+    },
+    {
+     "kind": "table_scroll",
+     "table": 2,
+     "under": "Что говорят статьи (заявление, цитата, подтверждение в репозитории)",
+     "columns": 4,
+     "screens": 1.92
+    }
+   ]
+  },
+  {
+   "page": "guide/CONTRIBUTING.md",
+   "screens_tall": 2.3,
+   "screens_tall_open": 2.3,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": [
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 1.07
+    }
+   ]
+  },
+  {
+   "page": "guide/CONTRIBUTING.ru.md",
+   "screens_tall": 2.6,
+   "screens_tall_open": 2.6,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": [
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 1.07
+    }
+   ]
+  },
+  {
+   "page": "guide/ECOSYSTEM.md",
+   "screens_tall": 2.3,
+   "screens_tall_open": 2.3,
+   "folded_blocks": 0,
+   "tables": 2,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/ECOSYSTEM.ru.md",
+   "screens_tall": 2.4,
+   "screens_tall_open": 2.4,
+   "folded_blocks": 0,
+   "tables": 2,
+   "pictures": 0,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 1,
+     "under": "Связанные репозитории (как их перечислял прежний README)",
+     "columns": 3,
+     "screens": 1.29
+    }
+   ]
+  },
+  {
+   "page": "guide/FIGURES.md",
+   "screens_tall": 1.4,
+   "screens_tall_open": 1.4,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/FIGURES.ru.md",
+   "screens_tall": 1.4,
+   "screens_tall_open": 1.4,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 1,
+     "under": "Иллюстрации",
+     "columns": 3,
+     "screens": 1.12
+    }
+   ]
+  },
+  {
+   "page": "guide/HUB.md",
+   "screens_tall": 3.3,
+   "screens_tall_open": 3.5,
+   "folded_blocks": 1,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "guide/HUB.ru.md",
+   "screens_tall": 3.6,
+   "screens_tall_open": 3.8,
+   "folded_blocks": 1,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "guide/NAVIGATION.md",
+   "screens_tall": 3.1,
+   "screens_tall_open": 3.3,
+   "folded_blocks": 1,
+   "tables": 1,
+   "pictures": 1,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 1,
+     "under": "What one document folder holds",
+     "columns": 2,
+     "screens": 1.23
+    },
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 1.8
+    }
+   ]
+  },
+  {
+   "page": "guide/NAVIGATION.ru.md",
+   "screens_tall": 3.1,
+   "screens_tall_open": 3.4,
+   "folded_blocks": 1,
+   "tables": 1,
+   "pictures": 1,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 1,
+     "under": "Что в папке документа",
+     "columns": 2,
+     "screens": 1.21
+    },
+    {
+     "kind": "code_scroll",
+     "block": 1,
+     "screens": 1.92
+    }
+   ]
+  },
+  {
+   "page": "guide/OPEN-QUESTIONS.md",
+   "screens_tall": 1.2,
+   "screens_tall_open": 1.2,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/OPEN-QUESTIONS.ru.md",
+   "screens_tall": 1.3,
+   "screens_tall_open": 1.3,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/README.md",
+   "screens_tall": 1.6,
+   "screens_tall_open": 1.6,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 7,
+   "issues": []
+  },
+  {
+   "page": "guide/README.ru.md",
+   "screens_tall": 1.8,
+   "screens_tall_open": 1.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 7,
+   "issues": []
+  },
+  {
+   "page": "guide/TOPICS.md",
+   "screens_tall": 2.9,
+   "screens_tall_open": 3.1,
+   "folded_blocks": 1,
+   "tables": 2,
+   "pictures": 1,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 1,
+     "under": "The nine topics",
+     "columns": 4,
+     "screens": 1.29
+    }
+   ]
+  },
+  {
+   "page": "guide/TOPICS.ru.md",
+   "screens_tall": 2.9,
+   "screens_tall_open": 3.1,
+   "folded_blocks": 1,
+   "tables": 2,
+   "pictures": 1,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 1,
+     "under": "Девять тем",
+     "columns": 4,
+     "screens": 1.41
+    }
+   ]
+  },
+  {
+   "page": "guide/views/README.md",
+   "screens_tall": 46.6,
+   "screens_tall_open": 46.6,
+   "folded_blocks": 0,
+   "tables": 5,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/README.ru.md",
+   "screens_tall": 50.4,
+   "screens_tall_open": 50.4,
+   "folded_blocks": 0,
+   "tables": 5,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.md",
+   "screens_tall": 4.3,
+   "screens_tall_open": 4.3,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t.ru.md",
+   "screens_tall": 4.7,
+   "screens_tall_open": 4.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people.md",
+   "screens_tall": 4.5,
+   "screens_tall_open": 4.5,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people.ru.md",
+   "screens_tall": 4.9,
+   "screens_tall_open": 4.9,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas.md",
+   "screens_tall": 5.8,
+   "screens_tall_open": 5.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas.ru.md",
+   "screens_tall": 6.2,
+   "screens_tall_open": 6.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke.md",
+   "screens_tall": 3.7,
+   "screens_tall_open": 3.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke.ru.md",
+   "screens_tall": 4.2,
+   "screens_tall_open": 4.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid.md",
+   "screens_tall": 4.0,
+   "screens_tall_open": 4.0,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid.ru.md",
+   "screens_tall": 4.3,
+   "screens_tall_open": 4.3,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models.md",
+   "screens_tall": 5.0,
+   "screens_tall_open": 5.0,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models.ru.md",
+   "screens_tall": 5.5,
+   "screens_tall_open": 5.5,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea.md",
+   "screens_tall": 4.0,
+   "screens_tall_open": 4.0,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea.ru.md",
+   "screens_tall": 4.4,
+   "screens_tall_open": 4.4,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/dreams-in-ancient-greek-philosophy-aristotles-perspective.md",
+   "screens_tall": 3.4,
+   "screens_tall_open": 3.4,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/dreams-in-ancient-greek-philosophy-aristotles-perspective.ru.md",
+   "screens_tall": 3.6,
+   "screens_tall_open": 3.6,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e.md",
+   "screens_tall": 4.8,
+   "screens_tall_open": 4.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e.ru.md",
+   "screens_tall": 5.3,
+   "screens_tall_open": 5.3,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel.md",
+   "screens_tall": 3.8,
+   "screens_tall_open": 3.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel.ru.md",
+   "screens_tall": 4.1,
+   "screens_tall_open": 4.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/gadgets-for-lucid-dreaming-new-horizons-of-consciousness.md",
+   "screens_tall": 3.6,
+   "screens_tall_open": 3.6,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/gadgets-for-lucid-dreaming-new-horizons-of-consciousness.ru.md",
+   "screens_tall": 3.8,
+   "screens_tall_open": 3.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space.md",
+   "screens_tall": 5.1,
+   "screens_tall_open": 5.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space.ru.md",
+   "screens_tall": 5.7,
+   "screens_tall_open": 5.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science.md",
+   "screens_tall": 3.2,
+   "screens_tall_open": 3.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science.ru.md",
+   "screens_tall": 3.7,
+   "screens_tall_open": 3.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health.md",
+   "screens_tall": 4.1,
+   "screens_tall_open": 4.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health.ru.md",
+   "screens_tall": 4.5,
+   "screens_tall_open": 4.5,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/innovating-at-blockjam-2025-an-interview-with-chang-cao.md",
+   "screens_tall": 2.9,
+   "screens_tall_open": 2.9,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/innovating-at-blockjam-2025-an-interview-with-chang-cao.ru.md",
+   "screens_tall": 3.1,
+   "screens_tall_open": 3.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo.md",
+   "screens_tall": 2.8,
+   "screens_tall_open": 2.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo.ru.md",
+   "screens_tall": 3.1,
+   "screens_tall_open": 3.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research.md",
+   "screens_tall": 4.2,
+   "screens_tall_open": 4.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research.ru.md",
+   "screens_tall": 4.5,
+   "screens_tall_open": 4.5,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/kvantovyy-intellekt-life-before-birth-and-life-after-death.md",
+   "screens_tall": 3.4,
+   "screens_tall_open": 3.4,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/kvantovyy-intellekt-life-before-birth-and-life-after-death.ru.md",
+   "screens_tall": 3.8,
+   "screens_tall_open": 3.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations.md",
+   "screens_tall": 3.2,
+   "screens_tall_open": 3.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations.ru.md",
+   "screens_tall": 3.7,
+   "screens_tall_open": 3.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/lucid-dreams-neurophysiological-research-methods.md",
+   "screens_tall": 3.2,
+   "screens_tall_open": 3.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/lucid-dreams-neurophysiological-research-methods.ru.md",
+   "screens_tall": 3.7,
+   "screens_tall_open": 3.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko.md",
+   "screens_tall": 6.1,
+   "screens_tall_open": 6.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko.ru.md",
+   "screens_tall": 6.8,
+   "screens_tall_open": 6.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams.md",
+   "screens_tall": 5.1,
+   "screens_tall_open": 5.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams.ru.md",
+   "screens_tall": 5.4,
+   "screens_tall_open": 5.4,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams.md",
+   "screens_tall": 3.3,
+   "screens_tall_open": 3.3,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams.ru.md",
+   "screens_tall": 3.6,
+   "screens_tall_open": 3.6,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/stress-kills-how-to-bring-the-brain-back-to-normal-life.md",
+   "screens_tall": 6.0,
+   "screens_tall_open": 6.0,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/stress-kills-how-to-bring-the-brain-back-to-normal-life.ru.md",
+   "screens_tall": 6.8,
+   "screens_tall_open": 6.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health.md",
+   "screens_tall": 3.8,
+   "screens_tall_open": 3.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health.ru.md",
+   "screens_tall": 4.2,
+   "screens_tall_open": 4.2,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science.md",
+   "screens_tall": 3.4,
+   "screens_tall_open": 3.4,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science.ru.md",
+   "screens_tall": 3.8,
+   "screens_tall_open": 3.8,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help.md",
+   "screens_tall": 3.7,
+   "screens_tall_open": 3.7,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help.ru.md",
+   "screens_tall": 3.9,
+   "screens_tall_open": 3.9,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc.md",
+   "screens_tall": 5.4,
+   "screens_tall_open": 5.4,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc.ru.md",
+   "screens_tall": 6.1,
+   "screens_tall_open": 6.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla.md",
+   "screens_tall": 4.5,
+   "screens_tall_open": 4.5,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla.ru.md",
+   "screens_tall": 5.0,
+   "screens_tall_open": 5.0,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming.md",
+   "screens_tall": 3.0,
+   "screens_tall_open": 3.0,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming.ru.md",
+   "screens_tall": 3.3,
+   "screens_tall_open": 3.3,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/you-have-match.md",
+   "screens_tall": 5.1,
+   "screens_tall_open": 5.1,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/briefs/you-have-match.ru.md",
+   "screens_tall": 5.6,
+   "screens_tall_open": 5.6,
+   "folded_blocks": 0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/changes.md",
+   "screens_tall": 1.0,
+   "screens_tall_open": 1.0,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "guide/views/changes.ru.md",
+   "screens_tall": 1.0,
+   "screens_tall_open": 1.0,
+   "folded_blocks": 0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  }
+ ]
+}
