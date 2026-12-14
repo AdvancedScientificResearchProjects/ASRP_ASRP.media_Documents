@@ -1,0 +1,92 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-kvantovyy-intellekt-life-before-birth-and-after
+  path: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death
+  title_en: Quantum Intelligence - Life Before Birth and Life After Death
+  title_ru: Квантовый интеллект - жизнь до рождения и жизнь после смерти
+  genre: interview
+  topic: uap-and-cosmology
+  thesis_en: Dr. Alireza Sepehri's hypothesis, as the piece retells and he states it, is that a unified quantum intelligence
+    exists from the start of the universe, enters each being at the birth of the primary cell from a white-hole region, passes
+    to a black-hole region at death, so that death does not exist; the brain and DNA are its instruments, and understanding
+    it could cure disease.
+  thesis_ru: 'Гипотеза д-ра Алирезы Сепехри в изложении материала и в его собственных словах: единый квантовый интеллект существует
+    с начала Вселенной, входит в каждое существо при рождении первичной клетки из области белой дыры и при смерти переходит
+    в область чёрной дыры, так что смерти нет; мозг и ДНК лишь его инструменты, а понимание этого могло бы излечивать болезни.'
+  author_en: Оксана Головина — Independent science journalist, ASRP.media (name printed in Cyrillic in the English version)
+  series: null
+  rests_on:
+  - finding: f-qi-every-being-unique-qi
+    relation: supports
+  - finding: f-qi-evidence-comas-prophetic-dreams
+    relation: qualifies
+  - finding: f-qi-source-of-life-cure
+    relation: supports
+  - finding: f-qi-brain-as-instrument
+    relation: supports
+  source_base_en: An interview with one physicist plus an editorial introduction that retells his theory. Almost everything
+    is the speaker's own hypothesis or the introduction's retelling of it; his publications are named only as "over a hundred
+    articles" and none is itemised or cited. Support offered in the text is unnamed (reports on sperm-egg flash, comas, deathbed
+    observations, prophetic dreams) plus two editor's parallels with religious texts (Book of the Dead, Kabbalah). The one
+    external study (xenon in mice, 2020) sits in a question and the answer does not explain it. No data, test or falsifying
+    observation is given; the closing answer asks for an open mind toward the theory.
+  source_base_ru: Интервью с одним физиком и редакционное введение, пересказывающее его теорию. Почти всё это собственные
+    гипотезы собеседника или их пересказ во введении; его публикации названы только как «более ста статей», ни одна не указана
+    и не процитирована. Подтверждения в тексте безымянны (сообщения о вспышке при оплодотворении, комах, наблюдениях в момент
+    смерти, пророческих снах) плюс две параллели редактора с религиозными текстами (Книга мёртвых, каббала). Единственная
+    внешняя работа (ксенон у мышей, 2020) стоит в вопросе, и ответ её не объясняет. Данных, проверки и опровергающего наблюдения
+    нет; в последнем ответе собеседник призывает к открытому уму по отношению к теории.
+  shielding_en: The closing answer says that studying quantum intelligence requires an open mind and a willingness to challenge
+    traditional perspectives, and the opening answer calls life before birth and after death "taboo" in current science, which
+    frames the lack of mainstream acceptance as a bias rather than a gap in evidence.
+  shielding_ru: В последнем ответе сказано, что изучение квантового интеллекта требует открытого ума и готовности оспаривать
+    традиционные взгляды, а ранее жизнь до рождения и после смерти названа «табуированной» в современной науке, что подаёт
+    отсутствие признания как предвзятость, а не как нехватку доказательств.
+  links_internal:
+  - document: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas
+    relation: related
+    note_en: That article quotes the same researcher by name ("our colleague-scientist from Iran") on transferring states
+      of consciousness between biological objects; the two pieces share a named person, not an argument.
+    note_ru: Та статья называет того же исследователя («наш коллега-учёный из Ирана») в связи с переносом состояний сознания
+      между биологическими объектами; общее здесь имя, а не аргумент.
+    evidence: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:23
+  links_research:
+  - target: research-hub:c-dream-forecasting-mechanism-hypotheses-untested
+    relation: same_topic
+    strength: thematic
+    note_en: 'The shared ASRP whitepaper also offers a quantum-intelligence mechanism (white hole before life, black hole
+      after death) which the research hub records as untested; this interview states the same picture in its originator''s
+      words. Weakest link: same topic, not the same text.'
+    note_ru: 'Общий белый документ ASRP тоже предлагает механизм квантового интеллекта (белая дыра до жизни, чёрная дыра после
+      смерти), который исследовательский хаб отмечает как непроверенный; это интервью излагает ту же картину словами её автора.
+      Слабейшая связь: та же тема, не тот же текст.'
+  links_other_hubs:
+  - target: 'person: Alireza Sepehri (researcher, ResearchGate profile linked on the page)'
+    relation: mentions
+    note_en: Interviewee; his profile is linked in the page HTML.
+    note_ru: Интервьюируемый; ссылка на его профиль есть в HTML страницы.
+  open_questions_en:
+  - Itemise the "over a hundred articles" and identify which ones state the quantum-intelligence theory; the page links a
+    ResearchGate profile that was not opened.
+  - The text gives no test that could show the theory false; the interviewer's question about experiments is answered with
+    adjacent research only.
+  - The xenon answer does not explain the cited result; a later run could check the 2020 study and what it reports.
+  - Check whether the sperm-egg flash is described as the text says in the literature it leans on (unnamed).
+  - Compare the white-hole and black-hole picture with the shared ASRP whitepaper sections 15.1 and 15.2 and decide whether
+    the corner-hub link should be stronger.
+  open_questions_ru:
+  - Перечислить «более ста статей» и определить, в каких из них изложена теория квантового интеллекта; профиль ResearchGate
+    на странице не открывался.
+  - В тексте нет проверки, способной показать теорию ложной; на вопрос об экспериментах дан ответ только о смежных исследованиях.
+  - Ответ о ксеноне не объясняет приведённый результат; в следующем прогоне можно найти исследование 2020 года и посмотреть,
+    что в нём сообщено.
+  - Проверить, описана ли вспышка при оплодотворении в литературе (неназванной) так, как говорит текст.
+  - Сравнить картину белой и чёрной дыры с разделами 15.1 и 15.2 общего белого документа ASRP и решить, нужна ли более сильная
+    связь с хабом.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801

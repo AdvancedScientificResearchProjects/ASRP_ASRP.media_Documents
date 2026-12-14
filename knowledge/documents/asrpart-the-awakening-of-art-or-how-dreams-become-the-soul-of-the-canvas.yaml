@@ -1,0 +1,216 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-asrpart-awakening-of-art-dreams-soul-of-the-canvas
+  path: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas
+  title_en: 'ASRP.art: Awakening art or how a dream becomes the soul of the canvas'
+  title_ru: 'ASRP.art: Пробуждение искусства, или Как сон становится душой холста'
+  genre: interview
+  topic: art-and-culture
+  author_en: Oksana Golovina
+  author_ru: Оксана Головина
+  series: null
+  thesis_en: 'Banshenko and Ovsyannikova (ASRP) present ASRP.art: artworks made in altered states are said to carry the creator''s
+    state to the viewer, this impact can be measured with neurointerfaces, and its measured strength can set the price of
+    the work on a planned NFT platform; the piece shows no data and the platform is described as planned.'
+  thesis_ru: 'Баншенко и Овсянникова (ASRP) представляют ASRP.art: произведения, созданные в изменённых состояниях, якобы
+    передают зрителю состояние автора, это воздействие измеримо нейроинтерфейсами, а измеренная сила воздействия может задавать
+    цену на планируемой NFT-платформе; данных материал не показывает, платформа описана как планируемая.'
+  rests_on:
+  - finding: f-art-technology-basis-transfer
+    relation: supports
+  - finding: f-art-transmitted-state-gives-value
+    relation: hypothesis_source
+  - finding: f-art-impact-strength-sets-value
+    relation: supports
+  - finding: f-art-neurointerface-fixes-changes
+    relation: supports
+  - finding: f-art-artwork-as-substrate
+    relation: hypothesis_source
+  - finding: f-art-first-subject-three-paintings
+    relation: supports
+  - finding: f-art-price-by-impact-on-consciousness
+    relation: supports
+  - finding: f-art-two-level-analysis
+    relation: supports
+  - finding: f-art-digitize-states-into-tokens
+    relation: hypothesis_source
+  - finding: f-art-entanglement-analogy-state
+    relation: hypothesis_source
+  - finding: f-art-evaluation-subjective
+    relation: supports
+  - finding: f-art-large-study-preparing
+    relation: qualifies
+  - finding: f-art-not-anyone-can-sell
+    relation: qualifies
+  source_base_en: 'An interview with two ASRP founders and an editor''s connecting voice. Nearly all statements rest on the
+    speakers'' own words: no experiment, sample, measurement or result is shown, and the single scientific citation (brain-rhythm
+    synchronisation in gamers) is linked but not described. Named artists, the Neiry devices, a Kaplan study of Tibetan practices,
+    a Sepahri quote, the ASRP preprint, the patent application and the trademark are named or linked; none was opened. The
+    mandala and teacher-to-student transfer practices are unreferenced. The speakers themselves say a large study is still
+    being prepared and that not everyone can reach the needed state.'
+  source_base_ru: 'Интервью с двумя основателями ASRP и связующим голосом редактора. Почти все утверждения опираются на слова
+    самих собеседников: эксперимента, выборки, измерений и результатов нет, а единственная научная ссылка (синхронизация ритмов
+    мозга у геймеров) дана ссылкой без описания. Названы или даны ссылками художники, устройства Neiry, исследование Каплана
+    о тибетских практиках, цитата Сепахри, препринт ASRP, заявка на патент и товарный знак; ничего не открывалось. Практики
+    мандалы и передачи от учителя к ученику без ссылок. Сами собеседники говорят, что крупное исследование только готовится
+    и что не каждый способен достичь нужного состояния.'
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+    relation: related
+    note_en: Interview with the same ASRP researcher; it also discusses ASRP.art. No textual link in this piece.
+    note_ru: Интервью с тем же исследователем ASRP; там тоже обсуждается ASRP.art. Текстовой связи в этом материале нет.
+    evidence: thematic
+  - document: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke
+    relation: related
+    note_en: This piece names the Banchenko-Market preprint title and plans an NFT platform; the other article is about NFTs,
+      lucid dreaming and the Banchenko market.
+    note_ru: Этот материал называет препринт о Banchenko-Market и планирует NFT-платформу; другая статья посвящена NFT, осознанным
+      снам и рынку Banchenko.
+    evidence: content.en.md:63
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: This piece calls Banshenko's Algorithm the leading lucid-dream method; the other article describes the algorithm.
+      No textual link between the articles.
+    note_ru: Этот материал называет Алгоритм Баншенко ведущим методом осознанных снов; другая статья описывает алгоритм. Текстовой
+      связи между статьями нет.
+    evidence: content.en.md:17
+  - document: documents/you-have-match
+    relation: related
+    note_en: Also names ASRP's GFS and GMS and neurointerface work; no textual link.
+    note_ru: Тоже называет GFS и GMS ASRP и работу с нейроинтерфейсами; текстовой связи нет.
+    evidence: thematic
+  links_research:
+  - target: axionetic-art:t-main
+    relation: hypothesis_source
+    strength: thematic
+    finding: f-art-technology-basis-transfer
+    note_en: The piece states that an artwork can transmit the creator's state to the viewer; the study turns this into a
+      hypothesis it calls not validated.
+    note_ru: Материал утверждает, что произведение может передавать зрителю состояние автора; исследование делает из этого
+      гипотезу, которую называет не подтверждённой.
+  - target: axionetic-art:p-6
+    relation: disputed_by
+    strength: thematic
+    finding: f-art-entanglement-analogy-state
+    note_en: The piece says the state of consciousness itself is transmitted between author and viewer; the study reads response
+      similarity only as correspondence of measurable parameters, not as transfer.
+    note_ru: Материал говорит, что между автором и зрителем передаётся само состояние сознания; исследование читает сходство
+      реакций лишь как соответствие измеримых параметров, а не как перенос.
+  - target: research-hub:c-dream-market-not-deployed
+    relation: same_topic
+    strength: thematic
+    finding: null
+    note_en: Banshenko describes the NFT platform and certification centre as still to be deployed; the hub claim says the
+      exchange is a concept, not an operating market. Same topic; Ovsyannikova's mention of ASRP.exchange does not state that
+      it operates.
+    note_ru: Баншенко описывает NFT-платформу и центр сертификации как ещё не развёрнутые; утверждение хаба говорит, что биржа
+      это концепция, а не работающий рынок. Одна тема; упоминание ASRP.exchange у Овсянниковой не говорит, что она работает.
+  - target: research-hub:c-gms-gfs-single-shared-whitepaper
+    relation: same_topic
+    strength: direct
+    finding: f-art-preprint-gms-gfs-banchenko-market
+    note_en: The preprint named here is probably the shared GMS/GFS whitepaper; identified from the title only.
+    note_ru: Названный препринт, вероятно, общий whitepaper GMS/GFS; определено только по названию.
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: qualifies
+    strength: direct
+    finding: f-art-patent-application-327274
+    note_en: The piece cites an ASRP.art patent application; the hub claim says every ecosystem patent item is an application,
+      not a granted patent.
+    note_ru: Материал приводит заявку на патент ASRP.art; утверждение хаба говорит, что все патентные позиции экосистемы это
+      заявки, а не выданные патенты.
+  - target: gms:f-p2-ecosystem-asrp-art-patent-number-mismatch
+    relation: qualifies
+    strength: direct
+    finding: f-art-patent-application-327274
+    note_en: The research study records that this media piece cites number 327274 of 18.11.2024 and that the number is not
+      tied to another ASRP.art identifier.
+    note_ru: Исследование фиксирует, что этот медиа-материал приводит номер 327274 от 18.11.2024 и что номер не связан с другим
+      идентификатором ASRP.art.
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    strength: direct
+    finding: f-art-patent-application-327274
+    note_en: The patent application is offered with the project's claims; the hub claim says an application is not scientific
+      validation.
+    note_ru: Заявка на патент приводится рядом с утверждениями проекта; утверждение хаба говорит, что заявка не является научным
+      подтверждением.
+  - target: research-hub:c-eeg-states-of-consciousness-measurable
+    relation: qualifies
+    strength: thematic
+    finding: f-art-neurointerface-fixes-changes
+    note_en: The piece says neurointerface rhythms objectively measure an artwork's impact on consciousness; the hub claim
+      says the EEG-methods literature says EEG alone does not settle states of consciousness.
+    note_ru: Материал говорит, что ритмы нейроинтерфейса объективно измеряют воздействие произведения на сознание; утверждение
+      хаба говорит, что литература по методам ЭЭГ не считает ЭЭГ одну достаточной для состояний сознания.
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: qualifies
+    strength: direct
+    finding: f-art-algorithm-leading-method
+    note_en: The piece calls the Banchenko algorithm the leading lucid-dream method; the hub claim records it from 18 volunteers
+      (7 completed) judged by self-report.
+    note_ru: Материал называет алгоритм Банченко ведущим методом осознанных снов; утверждение хаба фиксирует его по 18 добровольцам
+      (7 завершили) с оценкой по самоотчёту.
+  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    relation: same_topic
+    strength: thematic
+    finding: f-art-transfer-states-direction
+    note_en: Both treat the transfer of a state between people as a hypothesis-generating idea, not an established result.
+    note_ru: Оба рассматривают перенос состояния между людьми как идею для порождения гипотез, а не установленный результат.
+  links_other_hubs:
+  - target: 'course: Lucid Dreams: The First Transcendental Gates (Arcanum12th)'
+    relation: promotes
+    note_en: Banshenko presents the course as the way to develop the needed skill.
+    note_ru: Баншенко представляет курс как способ развить нужное умение.
+  - target: 'product: ASRP.art'
+    relation: promotes
+    note_en: The project the interview presents.
+    note_ru: Проект, который представляет интервью.
+  - target: 'product: ASRP.exchange'
+    relation: mentions
+    note_en: Named as the platform for trading state tokens.
+    note_ru: Названа как платформа торговли токенами состояний.
+  - target: 'product: Neiry portable neurointerfaces (WaveRox)'
+    relation: mentions
+    note_en: Named as the group's neurointerface partner.
+    note_ru: Названы как партнёр группы по нейроинтерфейсам.
+  - target: 'media: Russian Gallery XXI, No. 6 of 2024, pp. 67-69'
+    relation: cites
+    note_en: Banshenko's earlier article that first mentioned ASRP.art.
+    note_ru: Более ранняя статья Баншенко, впервые упомянувшая ASRP.art.
+  - target: 'patent-application: KZ 327274 of 18.11.2024'
+    relation: mentions
+    note_en: Filing on a system for evaluating artworks through states of consciousness; an application, not a granted patent.
+    note_ru: Заявка на систему оценки произведений через состояния сознания; заявка, а не выданный патент.
+  open_questions_en:
+  - What data stand behind the claim that the three paintings reproduce a state of consciousness; was any EEG or other measurement
+    taken of the creator or of viewers?
+  - Which study of gamers' brain rhythms is linked (title, authors, year) and does it say that states were united through
+    visual images?
+  - Is the ASRP.exchange platform operating (Ovsyannikova) or still to be deployed (Banshenko), and what are the Rarible tokens
+    behind the painting titles?
+  - Is the ResearchGate preprint the shared GMS/GFS whitepaper, and which journal is reviewing it?
+  - Which Kaplan work and which practice sources stand behind the mandala account, and where does the Sepahri quote come from?
+  - What is the status of patent application 327274, and which spelling of the speakers' names (Banshenko, Banshchenko, Banchenko)
+    is canonical?
+  open_questions_ru:
+  - Какие данные стоят за утверждением, что три картины воспроизводят состояние сознания; измерялись ли ЭЭГ или иное у автора
+    или у зрителей?
+  - Какое именно исследование ритмов мозга геймеров дано ссылкой (название, авторы, год) и говорит ли оно, что состояния объединялись
+    через зрительные образы?
+  - Работает ли платформа ASRP.exchange (Овсянникова) или ещё только будет развёрнута (Баншенко) и что за токены Rarible стоят
+    за названиями картин?
+  - Совпадает ли препринт на ResearchGate с общим whitepaper GMS/GFS и какой журнал его рецензирует?
+  - Какая работа Каплана и какие источники практик стоят за рассказом о мандале и откуда цитата Сепахри?
+  - Каков статус заявки 327274 и какое написание имён собеседников (Banshenko, Banshchenko, Banchenko) каноническое?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] privacy sweep 2026-12-09: links_research to research-hub:c-dream-market-not-deployed: finding cleared;
+      open question dropped (removed content: personal data / funding / legal-entity).'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0501

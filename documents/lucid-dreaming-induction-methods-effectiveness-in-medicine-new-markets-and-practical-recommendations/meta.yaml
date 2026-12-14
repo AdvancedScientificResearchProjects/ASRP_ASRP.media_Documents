@@ -1,0 +1,38 @@
+slug: lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations
+url_en: "https://asrp.media/en/interviews/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations"
+url_ru: "https://asrp.media/ru/interviews/osoznannye-snovideniya-metody-induktsii-effektivnost-v-meditsine-novye-rynki-i-prakticheskie-rekomendatsii"
+section: interviews
+title_en_h1: "Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations"
+title_ru_h1: "Осознанные сновидения: методы индукции, эффективность их применения в медицине, формирование новых рынков и практические рекомендации"
+date_printed_en: "Published March 6, 2025"
+date_printed_ru: "Опубликовано 6 марта 2025 г."
+date_api_publishDate: "2025-03-06T07:25:06.805Z"
+date_api_updatedAt: "2025-07-15T15:59:42.606Z"
+author_as_printed:
+  - "Оксана Головина — Независимый научный журналист, ASRP.media / Independent science journalist, ASRP.media"
+  - "Денис Гриценко — Независимый научный журналист, ASRP.media / Independent science journalist, ASRP.media (API: role co_author)"
+interviewee_as_in_description: "Денис Банченко («основатель компании ASRP» по тексту страницы)"
+description_says: "…в интервью с Денисом Гриценко из «Известий» / in an interview with Denis Gritsenko from 'Izvestia'"
+body_on_page:
+  ru: "Только подпись к видео («Видео-интервью: Осознанные сны и их возможности» + 2 предложения). Само интервью — видеофайл https://asrp.media/storage/documents/a69e496a-6d5f-4a6f-a2c3-ef037f5337d3/gritsenko-banchenko.mp4 (video/mp4, 93 812 137 байт, на собственном хостинге asrp.media). Видео не скачивалось и не расшифровывалось."
+  en: "Английского тела нет: в <article> только карточка-ссылка «From the 'dark side of the force' to the light of knowledge of the new era: interview with Denis Banchenko / Learn more» (ведёт на другой материал). В API freeContents только ru."
+access_as_shown: "open (API: access.mode open; free false, premium false)"
+metrics_on_page: {likes: 1, views: 4286, reads: 430}
+external_links_on_page: []     # ссылки на iz.ru / «Известия» на странице нет
+external_primary_source: null
+primary_source_match: "не проверено: первоисточник не найден"
+primary_source_search:
+  - "iz.ru/author/denis-gritcenko (открыта) — в последних 20 статьях автора ничего про осознанные сны/Банченко"
+  - "iz.ru/search?text=Банченко (открыта) — 2 результата: новость «Две игровые комнаты открыли в детской больнице в ЛНР» (2025-02-25, не открывал) и статья «Магнитные бури в сентябре 2024-го…» (2024-09-04; ИСТИННЫЙ материал Известий с комментарием Дениса Банченко, но другой темы, не это интервью)"
+  - "iz.ru/search?text=осознанные сновидения (открыта) — 26 материалов, без видеоинтервью с Банченко среди первых 10"
+  - "Bing «Известия Гриценко Банченко осознанные сновидения интервью iz.ru» — Известий в выдаче нет"
+  - "На странице Гриценко подписан как «независимый научный журналист, ASRP.media», а не сотрудник Известий: утверждение «из Известий» не подтверждено ничем, кроме описания самой страницы."
+related_independent_find:
+  url: "https://iz.ru/1753126/naina-kurbanova/magnitnye-buri-v-sentiabre-2024-go-uzhasnye-dni-dlia-meteozavisimykh"
+  title: "Магнитные бури в сентябре 2024-го: ужасные дни для метеозависимых"
+  date: 2024-09-04
+  author: "Наина Курбанова (по URL)"
+  quote: "Ученые Ирина Гривцова из Международного исследовательского центра человеческого фактора (МИЦ ЧФ) «Стратегия» и Денис Банченко из Перспективных Научно-Исследовательских Разработок (ПНИР) рассказали «Известиям», что сентябрь 2024 года действительно ожидается активным с точки зрения геомагнитных явлений"
+  screenshot: "izvestia-search-banchenko-article.png"
+how_saved: "content.ru.md — из публичного JSON страницы (HTML→текст без правок); совпадает с текстом <article> в браузере. screenshot-ru.png, screenshot-en.png — страницы."
+checked: 2026-12-09

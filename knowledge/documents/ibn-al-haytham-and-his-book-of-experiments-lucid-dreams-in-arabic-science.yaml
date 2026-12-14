@@ -1,0 +1,71 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-ibn-al-haytham-book-of-experiments-lucid-dreams
+  title_en: 'Ibn al-Haytham and His "Book of Experiments": Lucid Dreams in Arabic Science'
+  title_ru: 'Ибн аль-Хайсам и его «Книга опытов»: осознанные сновидения в арабской науке'
+  genre: explainer
+  topic: history-and-philosophy
+  thesis_en: The article says the Arab scholar Al-Hazen (Ibn al-Haytham), known for optics, described his own lucid dream
+    in his "Book of Experiments", making him one of the first scientific describers of lucid dreaming and a starting point
+    for later research; it quotes no passage to show this.
+  thesis_ru: Статья говорит, что арабский учёный Аль-Хазен (Ибн аль-Хайсам), известный оптикой, описал в «Книге опытов» собственное
+    осознанное сновидение, став одним из первых научных описателей осознанных снов и отправной точкой для дальнейших исследований;
+    ни одного отрывка в подтверждение не приводится.
+  rests_on:
+  - finding: f-haytham-own-lucid-dream-described
+    relation: supports
+  - finding: f-haytham-first-scientific-description
+    relation: supports
+  - finding: f-haytham-dream-control-fly-teleport
+    relation: supports
+  - finding: f-haytham-starting-point-for-research
+    relation: supports
+  - finding: f-haytham-alias-kitab-al-manazir
+    relation: supports
+  - finding: f-haytham-section-title-inconsistency
+    relation: qualifies
+  source_base_en: The piece rests on one named work, the "Book of Experiments" (called also Kitab al-Manazir), and on unattributed
+    common knowledge about Al-Hazen's optics and influence. It cites no edition, translation, passage or modern historian.
+    The two ASRP.media articles it points to (LaBerge, history of research) are cross-references, not support for the claims.
+    The lucid-dream account itself is retold without a quote.
+  source_base_ru: Статья опирается на один названный труд — «Книгу опытов» (она же Китаб аль-Маназир) — и на неподписанные
+    общеизвестные сведения об оптике и влиянии Аль-Хазена. Издание, перевод, отрывок и современный историк не названы. Две
+    статьи ASRP.media, на которые она ссылается (LaBerge, история исследований), — перекрёстные отсылки, а не подтверждение.
+    Само описание осознанного сна пересказано без цитаты.
+  author_en: 'Irina Bukach (translation and editing: Mykhailo Kapustin)'
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
+    relation: cites
+    note_en: Points to the LaBerge article for his induction methods.
+    note_ru: Отсылает к статье о LaBerge за его методами вызывания осознанных снов.
+    evidence: content.en.md:23
+  - document: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
+    relation: cites
+    note_en: Points to the history article for the history of scientific interest in lucid dreaming.
+    note_ru: Отсылает к статье об истории исследований за историей научного интереса к осознанным снам.
+    evidence: content.en.md:24
+  links_research: []
+  links_other_hubs: []
+  open_questions_en:
+  - Does the Book of Optics (Kitab al-Manazir) contain a lucid-dream account at all? The text equates it with a "Book of Experiments",
+    which needs checking against an edition.
+  - 'Which section is meant: "Experiments with Dreams" or "Experiments with Books" (both named for the same section)?'
+  - The article's claim that Al-Hazen was a starting point for modern lucid-dreaming research has no named historian behind
+    it.
+  open_questions_ru:
+  - Есть ли в «Книге оптики» (Китаб аль-Маназир) описание осознанного сна вообще? Текст приравнивает её к «Книге опытов»,
+    это нужно сверить с изданием.
+  - 'Какой раздел имеется в виду: «Эксперименты со снами» или «Эксперименты с книгами» (оба названия относятся к одному разделу)?'
+  - За утверждением, что Аль-Хазен — отправная точка современных исследований осознанных снов, не стоит ни один названный
+    историк.
+  path: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306

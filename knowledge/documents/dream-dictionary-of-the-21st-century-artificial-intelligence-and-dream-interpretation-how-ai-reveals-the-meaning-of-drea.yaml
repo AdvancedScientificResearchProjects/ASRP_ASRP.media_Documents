@@ -1,0 +1,100 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-dream-dictionary-21st-century-ai
+  title_en: 'Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation. How AI reveals the meaning
+    of dreams and changes the concept of "Dream Journal"'
+  title_ru: 'Сонник XXI века: искусственный интеллект и толкование снов. Как ИИ раскрывает смысл снов и меняет понятие «Дневник
+    снов»'
+  genre: explainer
+  topic: technology-and-ai
+  author_en: null
+  series: null
+  thesis_en: The article presents the AI dream book Arcanum12th (with a Telegram bot) as a tool that turns the dream diary
+    into an analysing assistant for self-knowledge, emotional state and lucid-dreaming practice; it rests on an unnamed ASRP
+    study and shows no data.
+  thesis_ru: Статья представляет ИИ-сонник Arcanum12th (с Telegram-ботом) как инструмент, превращающий дневник снов в анализирующего
+    помощника для самопознания, эмоционального состояния и практики осознанных снов; она опирается на безымянное исследование
+    ASRP и не показывает данных.
+  rests_on:
+  - finding: f-dict-model-trained-in-study
+    relation: supports
+  - finding: f-dict-study-published-brain-nerves
+    relation: supports
+  - finding: f-dict-arcanum-years-international-team
+    relation: supports
+  - finding: f-dict-diary-electronic-assistant
+    relation: supports
+  - finding: f-dict-compare-common-symbols
+    relation: supports
+  - finding: f-dict-use-shows-stress
+    relation: hypothesis_source
+  - finding: f-dict-tool-self-discovery
+    relation: supports
+  - finding: f-dict-advice-function-not-yet
+    relation: qualifies
+  - finding: f-dict-lucid-practice-helper-now
+    relation: supports
+  shielding_en: null
+  shielding_ru: null
+  source_base_en: A promotional piece for an ASRP product. Its only named support is an ASRP study of the Banchenko Algorithm
+    "published in a British journal"; no title, DOI, author or year is given. Everything else is the publisher's own description
+    of product features and benefits, with no user data, accuracy figures or evaluation. One statement admits that a feature
+    (advice on lucid-dreaming practice) is not yet available.
+  source_base_ru: Рекламный материал о продукте ASRP. Единственная названная опора это исследование ASRP об «Алгоритме Банченко»,
+    «опубликованное в британском журнале»; названия, DOI, автора и года нет. Всё остальное это собственное описание функций
+    и пользы продукта издателем, без данных пользователей, показателей точности и оценки. Одно утверждение признаёт, что функции
+    (советы по практике осознанных снов) пока нет.
+  links_internal:
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: That article cites this one by title and presents the same Banchenko Algorithm; this article does not name it.
+    note_ru: Та статья ссылается на эту по названию и излагает тот же Алгоритм Банченко; эта статья её не называет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: direct
+    finding: f-dict-model-trained-in-study
+    note_en: The article names the Banchenko Algorithm study; it reports no results, so it neither repeats nor tests the hub
+      claim about induction.
+    note_ru: Статья называет исследование Алгоритма Банченко; результатов она не приводит, поэтому не повторяет и не проверяет
+      утверждение хаба об индукции.
+  - target: research-hub:c-ai-dream-matching-unpublished
+    relation: qualifies
+    strength: direct
+    finding: f-dict-model-trained-in-study
+    note_en: The article says the model was developed, trained and tested; the hub claim says its code, training data and
+      hold-out check are unpublished, so the accuracy is not shown.
+    note_ru: Статья говорит, что модель разработана, обучена и проверена; утверждение хаба говорит, что её код, обучающие
+      данные и отложенная проверка не опубликованы, поэтому точность не показана.
+  - target: research-hub:c-kapustin-matching-algorithm-unverifiable
+    relation: qualifies
+    strength: direct
+    finding: f-dict-telegram-bot-kapustin-model
+    note_en: The article says the bot is based on the Kapustin model; the hub claim says the performance of that model cannot
+      be checked.
+    note_ru: Статья говорит, что бот основан на модели Капустина; утверждение хаба говорит, что качество этой модели проверить
+      нельзя.
+  links_other_hubs:
+  - target: 'product: Arcanum12th Telegram bot'
+    relation: promotes
+    note_en: The closing lines send the reader to the bot.
+    note_ru: Заключительные строки отправляют читателя к боту.
+  open_questions_en:
+  - Which publication is "Brain and Nerves", and is it the same paper as the ASRP dream study in the research hub (DOI, authors,
+    year)?
+  - Is any accuracy, user or evaluation data for Arcanum12th published?
+  - What is the "Kapustin model" and where is it described?
+  open_questions_ru:
+  - Какая публикация скрывается за «Brain and Nerves» и совпадает ли она с исследованием ASRP о снах в исследовательском хабе
+    (DOI, авторы, год)?
+  - Опубликованы ли данные о точности, пользователях или оценке Arcanum12th?
+  - Что такое «модель Капустина» и где она описана?
+  path: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502

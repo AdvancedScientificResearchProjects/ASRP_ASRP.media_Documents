@@ -1,0 +1,25 @@
+slug: kvantovyy-intellekt-life-before-birth-and-life-after-death
+url_en: "https://asrp.media/en/interviews/kvantovyy-intellekt-life-before-birth-and-life-after-death"
+url_ru: "https://asrp.media/ru/interviews/kvantovyy-intellekt-zhizn-do-rozhdeniya-i-zhizn-posle-smerti"
+section: interviews
+title_en_h1: "Quantum Intelligence - Life Before Birth and Life After Death"
+title_ru_h1: "Квантовый интеллект - жизнь до рождения и жизнь после смерти"
+title_ru_browser_tab: "Квантовый интеллект - что это такое и какие перспективы он несет человечеству"   # seoTitle; en tab: "Quantum Intelligence - What Is It and What Prospects Does It Hold for Humanity?"
+date_printed_en: "Published March 5, 2025"
+date_printed_ru: "Опубликовано 5 марта 2025 г."
+date_api_publishDate: "2025-03-05T21:21:29.917Z"
+date_api_updatedAt: "2025-06-23T16:30:54.102Z"
+author_as_printed:
+  ru: "Оксана Головина — Независимый научный журналист, ASRP.media"
+  en: "Оксана Головина — Independent science journalist, ASRP.media"   # имя в en-версии напечатано кириллицей
+interviewee_as_in_text: "Dr. Alireza Sepehri (доктор Алиреза Сепехри), physicist; ссылки на его профиль ResearchGate в тексте"
+access_as_shown: "Свободный доступ / Free access (API: access.mode open, free true)"
+metrics_on_page: {likes: 2, views: 2882, reads: 240}
+content_languages_available: [ru, en, fa, es]      # в API freeContents; сохранены ru и en (+ сырой HTML всех 4 в raw/)
+external_links_in_text:
+  - "https://www.researchgate.net/profile/Alireza-Sepehri-2/research"
+  - "https://www.researchgate.net/profile/Alireza-Sepehri-2/4"
+external_primary_source: null
+primary_source_match: "не применимо — ссылки на первоисточник (Известия или иной) на странице нет; текст подан как собственное интервью ASRP.media"
+how_saved: "Тело — из публичного JSON, который страница сама загружает (https://asrp.media/bff/media-public/public/documents/<slug>), HTML→текст без правок. Для en проверено в браузере: текст <article> совпал с content.en.md посимвольно (без пробелов, 9972 знака). raw/ — исходные HTML и JSON."
+checked: 2026-12-09

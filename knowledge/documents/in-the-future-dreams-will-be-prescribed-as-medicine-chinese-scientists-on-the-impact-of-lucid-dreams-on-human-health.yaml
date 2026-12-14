@@ -1,0 +1,94 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-dreams-prescribed-as-medicine-chinese-scientists
+  title_en: In the future, dreams will be prescribed as medicine. Chinese scientists on the impact of lucid dreams on human
+    health.
+  title_ru: В будущем сновидения будут прописывать как лекарство. Китайские учёные о влиянии осознанных снов на здоровье человека.
+  genre: interview
+  topic: health-and-sleep
+  thesis_en: Two professors (Fan and Tan) say that after about two years of work they cannot yet induce lucid dreams in the
+    laboratory, but expect goal-directed lucid dreaming to help memory and, combined with AI/fMRI dream decoding and brain-computer
+    interfaces, to advance brain science, prosthetics and virtual reality. The text does not say that dreams will be prescribed
+    as medicine.
+  thesis_ru: Два профессора (Фан и Тан) говорят, что после примерно двух лет работы они пока не могут вызвать осознанные сны
+    в лаборатории, но ожидают, что целенаправленные осознанные сны помогут памяти, а в сочетании с расшифровкой снов ИИ и
+    фМРТ и интерфейсами мозг–компьютер продвинут науку о мозге, протезирование и виртуальную реальность. В тексте нет утверждения,
+    что сны будут «прописывать как лекарство».
+  rests_on:
+  - finding: f-fantan-no-lab-induction
+    relation: qualifies
+  - finding: f-fantan-purposeful-ld-memory
+    relation: hypothesis_source
+  - finding: f-fantan-bci-lucid-hypothesis
+    relation: hypothesis_source
+  - finding: f-fantan-combine-four-sections
+    relation: hypothesis_source
+  - finding: f-fantan-sample-size-limit
+    relation: qualifies
+  - finding: f-fantan-final-phase-practices
+    relation: supports
+  - finding: f-fantan-answer-duplicates-budanova
+    relation: qualifies
+  source_base_en: 'The speakers are two professors identified only by surname; most statements are their own experience and
+    expectations (own-text, E0 or E1). Named outside support is thin: Stephen LaBerge is named for one remark, and "previous
+    research" and "recent studies" (AI and fMRI dream decoding) are not identified. The research under Denis Banchenko is
+    ASRP''s own. The questions lean on an earlier ASRP.media article and on the speakers'' ResearchGate profile, neither identified.
+    The speakers themselves state two limits: no laboratory induction yet and too few participants.'
+  source_base_ru: 'Говорят два профессора, известные только по фамилиям; большинство утверждений — их собственный опыт и ожидания
+    (own-text, E0 или E1). Внешняя опора скудна: Стивен ЛаБерж назван ради одного замечания, а «прежние исследования» и «недавние
+    исследования» (расшифровка снов с ИИ и фМРТ) не определены. Исследование под руководством Дениса Банченко — собственное
+    исследование ASRP. Вопросы опираются на прежнюю статью ASRP.media и на профиль собеседников на ResearchGate, ни то ни
+    другое не определено. Сами собеседники называют два ограничения: пока нет лабораторного вызывания и мало участников.'
+  author_en: 'Irina Bukach (translation and editing: Mykhailo Kapustin)'
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research
+    relation: repeats_idea
+    note_en: The research-phase and vivid-dream answer here (lines 23-24) matches an answer by Anna Budanova in that interview
+      almost word for word (checked by comparing the two passages); this text does not name the other article.
+    note_ru: Ответ об этапе исследования и ярких снах здесь (строки 23-24) почти дословно совпадает с ответом Анны Буданове
+      в том интервью (проверено сравнением обоих фрагментов); этот текст другую статью не называет.
+    evidence: thematic
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: The questions refer to an earlier ASRP.media article with induction methods and a diet; this article on the Banchenko
+      algorithm is a candidate but the text does not name it.
+    note_ru: Вопросы ссылаются на прежнюю статью ASRP.media с методами вызывания и диетой; статья об алгоритме Банченко —
+      кандидат, но текст её не называет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: thematic
+    note_en: The speakers took part in practices under Banchenko and say lucid dreams were not yet induced in the laboratory;
+      the hub claim says the algorithm induces lucid dreams, judged by self-report.
+    note_ru: Собеседники участвовали в практиках под руководством Банченко и говорят, что осознанные сны в лаборатории пока
+      не вызваны; утверждение хаба — что алгоритм вызывает осознанные сны, оцениваемые по самоотчёту.
+    finding: f-fantan-no-lab-induction
+  links_other_hubs:
+  - target: 'media: ASRP.media article on induction methods and diet (not identified)'
+    relation: cites
+    note_en: Questions refer to "the article" and its diet.
+    note_ru: Вопросы ссылаются на «статью» и её диету.
+  open_questions_en:
+  - Who are Professors Fan and Tan (first names, institutions)? The text gives only surnames; the title calls them Chinese
+    scientists.
+  - The title says dreams will be prescribed as medicine, but no answer in the text says so; the metadata title may be an
+    editorial headline.
+  - Why does the answer attributed to Fan and Tan repeat the Budanova interview word for word? Which speaker is the original?
+  - Which earlier ASRP.media article and which four-section classification do the questions mean?
+  open_questions_ru:
+  - Кто такие профессора Фан и Тан (имена, организации)? В тексте только фамилии; в заголовке они названы китайскими учёными.
+  - В заголовке сказано, что сны будут прописывать как лекарство, но ни в одном ответе этого нет; заголовок может быть редакторским.
+  - Почему ответ, приписанный Фан и Тан, дословно повторяет интервью Буданова? Кто из говорящих первоисточник?
+  - Какую прежнюю статью ASRP.media и какую классификацию из четырёх разделов имеют в виду вопросы?
+  path: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0306

@@ -1,0 +1,109 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0802
+date: '2026-12-11'
+corner: media-documents
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death
+  sha256: null
+- path: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations
+  sha256: null
+outputs:
+- path: knowledge/findings/kvantovyy-intellekt-life-before-birth-and-life-after-death.yaml
+  sha256: null
+- path: knowledge/findings/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations.yaml
+  sha256: null
+counts:
+  findings_checked: 44
+  passed: 18
+  failed: 26
+  promoted_core: 8
+  sources_added: 0
+  links_removed: 0
+documents:
+- path: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death
+  findings_checked: 37
+  passed: 13
+  failed: 24
+  failed_ids:
+  - f-qi-credentials
+  - f-qi-string-theory-work
+  - f-qi-zero-universes-proven
+  - f-qi-origin-of-life-quantum-intelligence
+  - f-qi-four-areas
+  - f-qi-white-hole-habitat
+  - f-qi-white-hole-formation
+  - f-qi-entry-by-acceleration
+  - f-qi-curved-spacetime-transfer
+  - f-qi-transition-at-death
+  - f-qi-no-death
+  - f-qi-dead-enter-brain-asleep
+  - f-qi-taboo-before-after-life
+  - f-qi-dna-as-instrument
+  - f-qi-gene-circuit-em-waves
+  - f-qi-xenon-mice-2020
+  - f-qi-chemicals-phone-analogy
+  - f-qi-qi-animates-robots
+  - f-qi-humanity-fascinated-by-tech
+  - f-qi-medicine-ai-prediction
+  - f-qi-research-teams-quantum-coherence
+  - f-qi-perception-extrasensory-prediction
+  - f-qi-decade-forecast
+  - f-qi-open-mind-stance
+  promoted_core: 4
+  sources_added: 0
+  links_removed: 0
+  normalised_fields:
+  - record_status proven for passing own-text
+  - independence.asrp_affiliated unknown for implicit or un-itemised sources
+  - tier raw for open findings
+  - rests_on without failed findings
+  notes_en: '24 of 37 findings failed, almost all because the claim merges several statements or adds words (condition, consequence,
+    list, subject) that the quote does not contain; the quote was left as written, so the writer must split or extend them.
+    Normalised: own-text passes set proven, study-text kept stated; affiliation of findings resting on Sepehri''s un-itemised
+    publications or on the implicit literature set to unknown (he is a co-author of the shared ASRP whitepaper, so ''no''
+    was unsupported). Core: four findings that pass and carry the thesis; the three hypothesis/causal ones have falsifiability,
+    alternatives and assumptions. Rests_on lost the six failed findings. Links checked: the same-researcher link to the ASRP
+    art article holds (line 23 names the same ResearchGate profile); the same_topic link to the whitepaper mechanism claim
+    holds as the weakest link. No link removed.'
+  notes_ru: 'Не прошли 24 из 37 находок: в большинстве утверждение объединяет несколько высказываний или содержит слова (условие,
+    следствие, перечень, подлежащее), которых нет в цитате; цитаты оставлены как есть, автору записи нужно разбить находки
+    или расширить цитату. Нормализовано: own-text с проверкой — proven, study-text остаётся stated; аффилированность находок,
+    опирающихся на неперечисленные публикации Сепехри или неявную литературу, поставлена unknown (он соавтор общего белого
+    документа ASRP, поэтому «no» ничем не подкреплено). Ядро: четыре прошедшие находки, на которых стоит тезис; у трёх гипотез
+    и причинных утверждений заполнены опровержимость, альтернативы и допущения. Из rests_on убраны шесть непрошедших находок.
+    Связи проверены: связь с арт-статьёй ASRP по тому же исследователю держится (строка 23 даёт тот же профиль ResearchGate);
+    связь same_topic с утверждением хаба о механизме белого документа держится как самая слабая. Связей не удалено.'
+- path: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations
+  findings_checked: 7
+  passed: 5
+  failed: 2
+  failed_ids:
+  - f-induct-video-interview-caption
+  - f-induct-developed-method-izvestia
+  promoted_core: 4
+  sources_added: 0
+  links_removed: 0
+  normalised_fields:
+  - record_status proven for passing own-text
+  - independence.asrp_affiliated unknown for implicit or un-itemised sources
+  - tier raw for open findings
+  - rests_on without failed findings
+  notes_en: '2 of 7 findings failed: the video-caption finding adds an inference from absence; the Izvestia finding names
+    an outlet that the quote (ending at ''from'') does not contain. Own-text passes set proven; affiliation of the implicit-literature
+    finding set to unknown. Core: four passing findings; the causal ''approach can change life'' finding has falsifiability,
+    alternatives and assumptions. Rests_on lost the Izvestia finding. Links checked and kept: the card on content.en.md:8
+    matches the title of the other Banchenko interview; the algorithm article is a thematic related link; the hub claim on
+    the Banchenko algorithm stays as same_topic only (the caption does not name the algorithm). Source banchenko-induction-method
+    has asrp_ref ''research-hub'', not a slug or global id; a human should set it or confirm the identification.'
+  notes_ru: 'Не прошли 2 из 7 находок: находка о подписи к видео добавляет вывод из отсутствия; находка об «Известиях» называет
+    издание, которого нет в цитате (она обрывается на «from»). Own-text с проверкой — proven; аффилированность находки о неявной
+    литературе — unknown. Ядро: четыре прошедшие находки; у причинной находки «подход может изменить жизнь» заполнены опровержимость,
+    альтернативы и допущения. Из rests_on убрана находка об «Известиях». Связи проверены и сохранены: карточка в content.en.md:8
+    совпадает с заголовком другого интервью Банченко; статья об алгоритме — тематическая связь related; утверждение хаба об
+    алгоритме Банченко остаётся только same_topic (подпись алгоритм не называет). У источника banchenko-induction-method asrp_ref
+    равен «research-hub», это не slug и не глобальный id; нужно, чтобы человек задал его или подтвердил определение.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

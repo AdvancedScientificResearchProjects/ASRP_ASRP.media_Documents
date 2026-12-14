@@ -1,0 +1,160 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-ot-temnoj-storony-sily-banchenko-interview
+  path: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+  title_en: 'From the ''dark side of the force'' to the light of knowledge of the new era: interview with Denis Banchenko'
+  title_ru: 'От «тёмной стороны силы» к свету знаний нового времени: интервью с Денисом Банченко'
+  genre: interview
+  topic: lucid-dreaming
+  author_en: null
+  series: null
+  thesis_en: Denis Banshenko says that a collective 'dark side', made of fear, profit and institutional self-interest, blocks
+    topics such as prehistoric high-tech civilizations, extraterrestrial contact and a hidden technology market, two types
+    of gravity and time travel; the answer he offers is ASRP's own independent media, with ASRP.art pictured as a platform
+    for joining Earth to an interstellar economy; almost all of it is stated without data or a source.
+  thesis_ru: Денис Баншенко говорит, что собирательная «тёмная сторона», состоящая из страха, выгоды и институциональных интересов,
+    блокирует такие темы, как доисторические высокотехнологичные цивилизации, внеземные контакты и скрытый рынок технологий,
+    два типа гравитации и путешествия во времени; ответом он называет независимые медиа ASRP, а ASRP.art представляет платформой
+    для включения Земли в межзвёздную экономику; почти всё сказано без данных и источника.
+  shielding_en: On time travel the piece reads the absence of public data as deliberate control from the future, and describes
+    suppression of researchers as systematic, which protects those claims from being tested against the public record.
+  shielding_ru: О путешествиях во времени материал читает отсутствие публичных данных как намеренный контроль из будущего,
+    а подавление исследователей называет систематическим, что защищает эти утверждения от проверки публичной записью.
+  rests_on:
+  - finding: f-dark-darkside-definition
+    relation: supports
+  - finding: f-dark-science-blocks-topics
+    relation: supports
+  - finding: f-dark-own-media-system
+    relation: supports
+  - finding: f-dark-civs-blocked-topic
+    relation: supports
+  - finding: f-dark-civs-could-have-existed
+    relation: supports
+  - finding: f-dark-et-established-fact
+    relation: supports
+  - finding: f-dark-parallel-infrastructure
+    relation: supports
+  - finding: f-dark-hyperbolic-currency
+    relation: supports
+  - finding: f-dark-asrp-art-platform
+    relation: hypothesis_source
+  - finding: f-dark-two-gravities-blocked
+    relation: supports
+  - finding: f-dark-time-tabooed-control
+    relation: supports
+  - finding: f-dark-future-structures
+    relation: supports
+  source_base_en: A long interview in which one speaker, the founder of ASRP, answers in his own voice. Most statements are
+    his unsupported assertions or hypotheses (extraterrestrial civilizations, the tertiary market, time-travel control, ASRP.art
+    as inter-civilizational currency). About 25 works are named or linked (arXiv, PubMed, PMC, JSTOR, MDPI, newspaper pages,
+    Wikipedia, a White House page, a Rarible token, one ASRP paper), but none was opened here, and the links often point to
+    adjacent material (short-video research, a book on Nazi occultism) rather than to the specific claim. Unnamed 'closed
+    sources', 'reports' and 'futurological scenarios' carry several of the strongest claims. The speaker hedges some statements
+    ('presumably', 'it seems to me', 'hypothesis') and states others as established fact.
+  source_base_ru: Длинное интервью, в котором один собеседник, основатель ASRP, отвечает своим голосом. Большинство высказываний
+    это его утверждения или гипотезы без подтверждения (внеземные цивилизации, третичный рынок, контроль над путешествиями
+    во времени, ASRP.art как межцивилизационная валюта). Названо или дано ссылкой около 25 работ (arXiv, PubMed, PMC, JSTOR,
+    MDPI, газетные страницы, Википедия, страница Белого дома, токен Rarible, одна работа ASRP), но ни одна здесь не открывалась,
+    а ссылки часто ведут на смежный материал (исследования коротких видео, книга об оккультизме нацистов), а не на конкретное
+    утверждение. Неназванные «закрытые источники», «сообщения» и «футурологические сценарии» несут несколько самых сильных
+    утверждений. Часть высказываний собеседник оговаривает («по-видимому», «мне кажется», «гипотеза»), другие подаёт как установленный
+    факт.
+  links_internal:
+  - document: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e
+    relation: related
+    note_en: 'Same subject: EG&G, Bob Lazar and UAP reverse engineering; no textual link.'
+    note_ru: 'Тот же предмет: EG&G, Боб Лазар и обратная разработка НЛО; текстуальной связи нет.'
+    evidence: thematic
+  - document: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space
+    relation: related
+    note_en: Both lean on Dmitry Pavlov and hyperbolic fields and speak of ancient civilizations.
+    note_ru: Оба опираются на Дмитрия Павлова и гиперболические поля и говорят о древних цивилизациях.
+    evidence: content.en.md:82
+  - document: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas
+    relation: related
+    note_en: Both concern ASRP.art; this interview gives it a financial role.
+    note_ru: Оба касаются ASRP.art; в интервью ему отводится финансовая роль.
+    evidence: content.en.md:280
+  links_research:
+  - target: research-hub:c-dream-sync-changes-dream-content
+    relation: same_topic
+    strength: direct
+    finding: f-dark-dream-sync-memes
+    note_en: The speaker retells the aim of the ASRP dream-synchronisation article (synchronising brain rhythms by shared
+      memes), not a result. The hub claim reports diary counts in an 8-person pilot and no brain signal.
+    note_ru: Собеседник пересказывает цель статьи ASRP о синхронизации сновидений (синхронизация ритмов мозга общими мемами),
+      а не результат. Утверждение хаба сообщает дневниковые подсчёты в пилоте на 8 человек и не сигнал мозга.
+  - target: uap-reverse-engineering:t-main
+    relation: same_topic
+    strength: thematic
+    finding: null
+    note_en: Both concern UAP reverse engineering; the study tests one object with percipient and vision methods, while the
+      interview asserts corporate lines of reverse engineering without evidence.
+    note_ru: Оба касаются обратной разработки НЛО; исследование проверяет один объект методами перципиентов и машинного зрения,
+      а интервью утверждает корпоративные линии обратной разработки без доказательств.
+  - target: axionetic-art:t-main
+    relation: same_topic
+    strength: thematic
+    finding: f-dark-art-as-currency
+    note_en: Both give artworks an energy-informational or state-carrying property; the study frames it as an unvalidated
+      research hypothesis, the interview as a basis for a currency.
+    note_ru: Оба приписывают произведениям искусства энергоинформационное или несущее состояние свойство; исследование подаёт
+      это как непроверенную гипотезу, интервью как основу валюты.
+  - target: research-hub:c-hyperbolic-field-theory-supports-biological-effect
+    relation: same_topic
+    strength: thematic
+    finding: f-dark-new-theories
+    note_en: The speaker names the theory of hyperbolic fields as an expanding theory; the hub claim concerns the Pavlov-Kokarev
+      theory as a basis for emitter effects.
+    note_ru: Собеседник называет теорию гиперболических полей расширяющей теорией; утверждение хаба касается теории Павлова-Кокарева
+      как основы эффектов излучателя.
+  links_other_hubs:
+  - target: 'product: ASRP.art'
+    relation: promotes
+    note_en: Presented as a platform for integrating Earth into an interstellar economy.
+    note_ru: Представлен как платформа для интеграции Земли в межзвёздную экономику.
+  - target: 'journal: ASRP.science'
+    relation: mentions
+    note_en: The speaker is introduced as the creator of the journal.
+    note_ru: Собеседник представлен как создатель журнала.
+  - target: 'media: ASRP.media'
+    relation: mentions
+    note_en: Described as the group's own media system.
+    note_ru: Описан как собственная медиасистема группы.
+  - target: 'other: Bob Lazar interview; David Grusch testimony; Gravity Probe B'
+    relation: cites
+    note_en: Named external reference points for the UAP and gravity answers.
+    note_ru: Названные внешние опорные точки для ответов о НЛО и гравитации.
+  open_questions_en:
+  - Nearly every strong claim (extraterrestrial civilizations, the tertiary market, sanctions, implants, control of time travel
+    from the future) has no source or rests on unnamed 'closed sources'; a later run should ask the author for sources.
+  - About 25 linked or named works were not opened; resolve them, and check whether they say what the speaker says (the Silurian-hypothesis
+    paper, the White House page, the Rarible token, the short-video links).
+  - Lines 129-131 and 134-136 give the same paragraph twice in slightly different wording ('patient's biofield' and 'biopolars
+    based on ether'); check against content.ru.md and the recording.
+  - The surname is printed Banshenko in the text and Banchenko in the title and metadata; the same applies to the 'Keka Institute'
+    name; check the recording.
+  - The interviewer's questions at lines 186, 199 and 231 ask for facts, evidence and what he 'knows', and the answers give
+    assertions without evidence; confirm with the editor whether this is how the piece was meant to read.
+  open_questions_ru:
+  - Почти каждое сильное утверждение (внеземные цивилизации, третичный рынок, санкции, импланты, контроль над путешествиями
+    во времени из будущего) не имеет источника или опирается на неназванные «закрытые источники»; позднее стоит запросить
+    источники у автора.
+  - Около 25 названных или данных ссылкой работ не открывались; определить их и проверить, говорят ли они то, что говорит
+    собеседник (статья о силурийской гипотезе, страница Белого дома, токен Rarible, ссылки о коротких видео).
+  - Строки 129-131 и 134-136 дают один и тот же абзац дважды в слегка разных формулировках («биополе пациента» и «биополяры
+    на основе эфира»); сверить с content.ru.md и записью.
+  - Фамилия в тексте напечатана Banshenko, в заголовке и метаданных Banchenko; то же с названием «Keka Institute»; сверить
+    с записью.
+  - Вопросы ведущей в строках 186, 199 и 231 просят факты, доказательства и то, что он «знает», а ответы дают утверждения
+    без доказательств; уточнить у редакции, так ли материал задумывался.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] privacy sweep 2026-12-09: links_research to uap-reverse-engineering:t-main: finding cleared; open question
+      dropped (removed content: personal data / funding / legal-entity).'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0506

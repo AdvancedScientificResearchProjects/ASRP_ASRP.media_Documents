@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0307
+date: '2026-12-09'
+corner: media-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/lucid-dreams-neurophysiological-research-methods
+  sha256: null
+- path: documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
+  sha256: null
+outputs:
+- path: knowledge/findings/lucid-dreams-neurophysiological-research-methods.yaml
+  sha256: null
+- path: knowledge/findings/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams.yaml
+  sha256: null
+counts:
+  findings: 34
+notes: Writer run; the model is not recorded in `origin`.

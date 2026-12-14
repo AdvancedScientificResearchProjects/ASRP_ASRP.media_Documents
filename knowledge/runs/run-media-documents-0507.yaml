@@ -1,0 +1,16 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0507
+date: '2026-12-09'
+corner: media-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc
+  sha256: null
+outputs:
+- path: knowledge/findings/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc.yaml
+  sha256: null
+counts:
+  findings: 62
+notes: Writer run; the model is not recorded in `origin`.

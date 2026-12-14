@@ -1,0 +1,129 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  as_of: '2026-12-09'
+  author_en: null
+  genre: interview
+  id: d-hyperbolic-fields-and-pyramids-of-giza
+  links_internal:
+  - document: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+    evidence: thematic
+    note_en: Another ASRP.media interview that names Dmitry Pavlov among researchers whose reports support the idea of prehistoric
+      high-tech civilizations; this piece does not name it.
+    note_ru: Другое интервью ASRP.media, где Дмитрий Павлов назван среди исследователей, чьи доклады поддерживают идею доисторических
+      высокотехнологичных цивилизаций; этот материал его не называет.
+    relation: related
+  - document: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e
+    evidence: thematic
+    note_en: Same topic page (UAP and cosmology); both discuss non-standard physics and unidentified craft. No textual link.
+    note_ru: Та же тематическая страница (НЛО и космология); оба материала касаются нестандартной физики и неопознанных аппаратов.
+      Текстовой связи нет.
+    relation: related
+  links_other_hubs:
+  - note_en: Named as the source of research on crop circles and time curvature.
+    note_ru: Названа как источник исследований кругов на полях и кривизны времени.
+    relation: mentions
+    target: 'organisation: Cosmopoisk (Vadim Chernobrov)'
+  - note_en: Linked on every use of the term 'hyperbolic fields'.
+    note_ru: Ссылка стоит на каждом употреблении термина «гиперболические поля».
+    relation: cites
+    target: 'web: chronos.msu.ru Pavlov seminar page'
+  links_research:
+  - finding: f-pavlov-prophetic-dream-open
+    note_en: Pavlov says a prophetic dream is possible by his equations but that experiments are needed; the hub claim says
+      forecasting from dreams is claimed, not shown. The piece shows no dream data and does not name the claim, so the link
+      is topical only.
+    note_ru: Павлов говорит, что вещий сон возможен по его уравнениям, но нужны эксперименты; утверждение хаба говорит, что
+      прогноз по снам заявлен, но не показан. Данных о снах материал не приводит и утверждение не называет, поэтому связь
+      только тематическая.
+    relation: same_topic
+    strength: thematic
+    target: research-hub:c-dreams-forecast-events-unproven
+  - finding: null
+    note_en: The editors name an ASRP article on the predictive power of dreams as the background of their brain-sand question;
+      no result of it is retold.
+    note_ru: Редакция называет статью ASRP о предсказательной силе снов основой вопроса о мозговом песке; результаты статьи
+      не пересказываются.
+    relation: same_topic
+    strength: thematic
+    target: global-forecasting-system:t-main
+  - finding: null
+    note_en: The hub claim rests on the Pavlov-Kokarev hyperbolic-field theory as an independent basis; this interview is
+      the theory's author speaking, makes no biological claim, and is not independent of that group.
+    note_ru: Утверждение хаба опирается на теорию гиперболических полей Павлова-Кокарева как на независимую основу; в интервью
+      говорит автор теории, биологических утверждений нет, и оно не независимо от этой группы.
+    relation: same_topic
+    strength: thematic
+    target: research-hub:c-hyperbolic-field-theory-supports-biological-effect
+  open_questions_en:
+  - Is there any published description (protocol, instruments, numbers) of the quartz-clock impact trials and the laboratory
+    lens experiments?
+  - Which ASRP article on dream forecasting is meant at line 37, and does the piece intend to link it to the hyperbolic-field
+    theory?
+  - The same answer on experiments is printed twice under two near-identical questions (lines 161 and 169); which version
+    is canonical?
+  - The EN text and the RU text were not compared in this run beyond the quoted lines.
+  open_questions_ru:
+  - Есть ли опубликованное описание (протокол, приборы, числа) опытов с кварцевыми часами при ударах и лабораторных опытов
+    с линзами?
+  - Какая именно статья ASRP о прогнозировании по снам имеется в виду в строке 37 и хотел ли материал связать её с теорией
+    гиперболических полей?
+  - Один и тот же ответ об экспериментах напечатан дважды под двумя почти одинаковыми вопросами (строки 161 и 169); какая
+    версия каноническая?
+  - Английский и русский тексты в этом запуске не сверялись дальше цитируемых строк.
+  origin: agent:2026-12-09:run-media-documents-0504
+  path: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space
+  rests_on:
+  - finding: f-pavlov-pyramid-section
+    relation: supports
+  - finding: f-pavlov-pyramid-device-probability
+    relation: hypothesis_source
+  - finding: f-pavlov-remote-construction
+    relation: hypothesis_source
+  - finding: f-pavlov-pyramids-ruins
+    relation: hypothesis_source
+  - finding: f-pavlov-source-of-knowledge
+    relation: supports
+  - finding: f-pavlov-theory-incomplete
+    relation: qualifies
+  - finding: f-pavlov-lab-lens-new-matter
+    relation: supports
+  - finding: f-pavlov-quartz-clocks
+    relation: supports
+  - finding: f-pavlov-lab-data-inconsistency
+    relation: qualifies
+  - finding: f-pavlov-test-by-observation
+    relation: qualifies
+  - finding: f-pavlov-ufo-skeptic
+    relation: qualifies
+  - finding: f-pavlov-fantasy-within-science
+    relation: qualifies
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  source_base_en: 'An interview in which almost everything rests on one speaker''s own statements and on his group''s unpublished
+    theory, calculations and experiments (about 800 clock-and-impact trials; laboratory lens results). Named third-party material
+    is passing: Einstein, Friedmann, Penrose, Sakharov, the Drake formula, the James Webb telescope, Sklyarov and Chernobrov;
+    none is cited with a title or opened. The editors add ASRP''s dream-forecasting article and a few linked encyclopaedia
+    pages. The speaker repeatedly marks limits: the theory is incomplete, the brain and prophetic-dream links need experiments,
+    and he is ''extremely skeptical'' of UFO reports. Nothing is shown as data, protocol or publication.'
+  source_base_ru: 'Интервью, где почти всё опирается на слова одного собеседника и на неопубликованные теорию, расчёты и эксперименты
+    его группы (около 800 опытов с часами и ударами; результаты с лабораторными линзами). Сторонние работы упомянуты мимоходом:
+    Эйнштейн, Фридман, Пенроуз, Сахаров, формула Дрейка, телескоп Джеймса Уэбба, Скляров и Чернобров; ни одна не процитирована
+    с названием и не открывалась. Редакция добавляет статью ASRP о прогнозировании по снам и несколько ссылок на энциклопедии.
+    Собеседник неоднократно отмечает пределы: теория не закончена, связь с мозгом и вещими снами требует экспериментов, к
+    сообщениям о НЛО он «крайне скептичен». Данных, протоколов и публикаций не показано.'
+  thesis_en: In an ASRP.media interview, Dmitry Pavlov presents his hypercomplex-algebra and Finsler-geometry theory of hyperbolic
+    fields and argues that Egypt's high-tech pyramids are devices of a vanished advanced civilization, probably built remotely
+    through those fields; he also says the theory is unfinished, and reports laboratory results without showing data.
+  thesis_ru: В интервью ASRP.media Дмитрий Павлов излагает свою теорию гиперболических полей на основе гиперкомплексной алгебры
+    и финслеровой геометрии и утверждает, что высокотехнологичные пирамиды Египта — устройства исчезнувшей развитой цивилизации,
+    вероятно построенные дистанционно через эти поля; при этом он признаёт теорию незавершённой и приводит лабораторные результаты
+    без данных.
+  title_en: 'Hyperbolic Fields and the Pyramids of Giza: How Ancient Civilizations Influenced Time and Space'
+  title_ru: 'Гиперболические поля и пирамиды Гизы: как древние цивилизации влияли на время и пространство'
+  topic: uap-and-cosmology
+  verification:
+    semantic: pass
+    verified_at: '2026-12-09'
+    verified_by: agent:sonnet:run-media-documents-0604x

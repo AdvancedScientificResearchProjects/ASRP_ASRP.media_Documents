@@ -1,0 +1,117 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-gorelik-cybernetics-space-microflora
+  title_en: Cybernetics, space, and microflora. Professor Samuel Gorelik on studying sleep physiology using mathematical models.
+  title_ru: Кибернетика, космос и микрофлора. Профессор Самуил Горелик об изучении физиологии сна с помощью математических
+    моделей
+  genre: interview
+  topic: health-and-sleep
+  author_en: Marina Kutsina
+  series: null
+  thesis_en: Professor Gorelik argues that science begins with mathematical description, that the study of sleep has so far
+    been descriptive rather than scientific, and that cybernetic ideas (rhythms, resonance, entropy, control theory) offer
+    a route to it; he labels many of his own ideas as hypotheses and asks for repeated testing before any confident claim.
+  thesis_ru: Профессор Горелик утверждает, что наука начинается с математического описания, что изучение сна пока было скорее
+    описательным, чем научным, и что кибернетические идеи (ритмы, резонанс, энтропия, теория управления) открывают путь к
+    нему; многие свои идеи он сам называет гипотезами и просит многократной проверки перед уверенными утверждениями.
+  rests_on:
+  - finding: f-gor-no-one-approached-scientifically
+    relation: supports
+  - finding: f-gor-sleep-study-linked-to-cybernetics
+    relation: supports
+  - finding: f-gor-stance-test-hypothesis-first
+    relation: qualifies
+  - finding: f-gor-stance-repeat-tests-before-confidence
+    relation: qualifies
+  - finding: f-gor-external-rhythms-influence-sleep
+    relation: supports
+  - finding: f-gor-microflora-maintains-rhythm-darkness
+    relation: hypothesis_source
+  - finding: f-gor-bermuda-alpha-hypothesis
+    relation: hypothesis_source
+  - finding: f-gor-desync-causes-disorders
+    relation: supports
+  - finding: f-gor-inconsistency-science-studied-dreams
+    relation: undermines
+  - finding: f-gor-shared-dreams-not-understood
+    relation: qualifies
+  - finding: f-gor-math-fundamental-language
+    relation: supports
+  shielding_en: null
+  shielding_ru: null
+  source_base_en: A long expert interview in which almost every statement is the speaker's own opinion, hypothesis or textbook-style
+    recollection (circadian rhythms, thermodynamics, ergodic theory), with named works only in passing (Wiener, a book by
+    Tsukkerman and Glezer, de Mairan 1729, Perelman) and no data. He marks his Bermuda Triangle and microflora ideas as hypotheses,
+    says the answer on isolation experiments was not found in the literature, and asks for repeated testing; he declines several
+    premises (since the 1960s, shared dreams, astrology as a discipline, entropy discovery). The closing claims about a technological
+    solution against aging and a patented monitoring system have no data and carry a call for co-investors.
+  source_base_ru: Длинное экспертное интервью, где почти каждое утверждение это собственное мнение, гипотеза или учебниковое
+    воспоминание собеседника (циркадные ритмы, термодинамика, эргодическая теория), с работами, названными лишь вскользь (Винер,
+    книга Цуккермана и Глезера, де Меран 1729, Перельман), и без данных. Идеи о Бермудском треугольнике и микрофлоре он сам
+    называет гипотезами, говорит, что ответа об изоляционных экспериментах в литературе не нашёл, и просит многократной проверки;
+    он не принимает ряд посылок вопросов (с 1960-х, совместные сны, астрология как дисциплина, открытие связи энтропии). Заключительные
+    утверждения о технологии против старения и запатентованной системе мониторинга без данных и с призывом к соинвесторам.
+  links_internal:
+  - document: documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t
+    relation: cites
+    note_en: The question names the interview with Professor Dorokhov on shared dreaming; the speaker answers that he does
+      not quite understand how such dreams can be as described.
+    note_ru: Вопрос называет интервью с профессором Дороховым о совместных снах; собеседник отвечает, что не совсем понимает,
+      как такие сны могут быть такими, как описано.
+    evidence: content.en.md:17
+  - document: documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid
+    relation: related
+    note_en: Same ASRP.media interviewer (Marina Kutsina) and series; no textual link.
+    note_ru: Тот же интервьюер ASRP.media (Марина Куцина) и та же серия; текстовой связи нет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+    relation: same_topic
+    strength: thematic
+    finding: f-gor-em-resonance-cellular
+    note_en: The speaker says electromagnetic waves affect sleep through resonant effects at the cellular level; the hub records
+      that the electromagnetic channel proposed for dream synchronisation is a hypothesis no study tests.
+    note_ru: Собеседник говорит, что электромагнитные волны влияют на сон через резонансные эффекты на клеточном уровне; хаб
+      фиксирует, что электромагнитный канал, предлагаемый для синхронизации снов, это гипотеза, которую не проверяет ни одно
+      исследование.
+  - target: research-hub:c-dream-sync-changes-dream-content
+    relation: same_topic
+    strength: thematic
+    finding: f-gor-stance-test-hypothesis-first
+    note_en: The speaker comments on shared-dreaming claims and asks for tests before conclusions; the hub claim reports an
+      8-person pilot of group synchronisation and group-featuring dreams. Same topic, no direct bearing.
+    note_ru: Собеседник комментирует утверждения о совместных снах и просит проверок до выводов; утверждение хаба описывает
+      пилот на 8 людях о групповой синхронизации и снах с участием группы. Одна тема, прямой связи нет.
+  links_other_hubs:
+  - target: 'media: interview with Professor V. B. Dorokhov on shared dreaming (ASRP.media)'
+    relation: cites
+    note_en: Named in the question.
+    note_ru: Назван в вопросе.
+  - target: 'product: Gorelik team prenosology monitoring system (patent claimed, status unstated)'
+    relation: mentions
+    note_en: Named in the last answer; no details.
+    note_ru: Упомянута в последнем ответе; подробностей нет.
+  open_questions_en:
+  - Is the Wiener definition dated to the 1950s by the speaker (the book is usually dated 1948)?
+  - Which isolation experiment gave the 25-hour cycle, and which experiments gave the roughly 24-hour cycle?
+  - Which patents does the speaker mean, are they applications or granted, and who are the applicants?
+  - The answer moves from the Poincare conjecture proved by Perelman to Poincare's recurrence theorem without saying they
+    are different results; which one does the speaker mean for investing?
+  - Which popular article on ergodicity in investments was promised? No link is printed.
+  - Is the speaker's record of "more than 600 publications" documented anywhere?
+  open_questions_ru:
+  - Датирует ли собеседник определение Винера 1950-ми (книгу обычно датируют 1948 годом)?
+  - Какой изоляционный эксперимент дал 25-часовой цикл и какие дали примерно 24-часовой?
+  - Какие патенты имеются в виду, это заявки или выданные патенты и кто заявители?
+  - Ответ переходит от гипотезы Пуанкаре, доказанной Перельманом, к теореме Пуанкаре о возвращении, не говоря, что это разные
+    результаты; какую из них собеседник имеет в виду для инвестиций?
+  - Какая научно-популярная статья об эргодичности в инвестициях обещана? Ссылка не приведена.
+  - Подтверждены ли где-либо «более 600 публикаций» собеседника?
+  path: documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502

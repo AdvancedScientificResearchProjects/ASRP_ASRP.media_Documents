@@ -1,0 +1,104 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-blockchain-nfts-and-science-banchenko-market
+  title_en: Blockchain, NFTs, and Science. The growing interest in the topic of lucid dreaming and the formation of the "Banchenko
+    Market."
+  title_ru: Блокчейн, NFT и наука. Растущий интерес к теме осознанных сновидений и формирование «Рынка Банченко»
+  genre: explainer
+  topic: markets-and-web3
+  author_en: Anna Budanova
+  series: null
+  thesis_en: The piece summarises a journal paper that proposes NFTs, and IP-NFTs in particular, as a way to fund academic
+    research, ties this to a market of lucid-dream goods called the "Banchenko Market", and concludes that blockchain has
+    significant potential for that market and for lucid-dreaming research.
+  thesis_ru: Материал пересказывает журнальную статью, которая предлагает NFT, и в частности IP-NFT, как способ финансирования
+    академических исследований, связывает это с рынком товаров для осознанных снов под названием «Рынок Банченко» и заключает,
+    что у блокчейна значительный потенциал для этого рынка и исследований осознанных снов.
+  rests_on:
+  - finding: f-mkt-conclusion-blockchain-potential
+    relation: supports
+  - finding: f-mkt-ipnft-revolutionary-tool
+    relation: supports
+  - finding: f-mkt-ipnft-mechanism
+    relation: supports
+  - finding: f-mkt-nft-2022-university-project
+    relation: supports
+  - finding: f-mkt-market-analysis-products
+    relation: supports
+  - finding: f-mkt-four-nft-models
+    relation: supports
+  - finding: f-mkt-nft-new-funding-way
+    relation: supports
+  shielding_en: null
+  shielding_ru: null
+  source_base_en: A section-by-section summary of one Moscow Economic Journal paper (title, journal and DOI printed; not opened),
+    written by the piece's author with an editor. All statements are the paper as retold; no figures, methods or results of
+    the paper are reproduced. The one concrete example (a 2022 university biomedical project funded by NFTs) has no reference.
+    A second outlet review is listed by title only.
+  source_base_ru: Пересказ по разделам одной статьи Московского экономического журнала (название, журнал и DOI указаны; не
+    открывалась), написанный автором материала с редактором. Все утверждения это пересказ статьи; цифры, методы и результаты
+    статьи не воспроизводятся. Единственный конкретный пример (университетский биомедицинский проект 2022 года, финансированный
+    через NFT) без ссылки. Второй обзор другого издания указан только по названию.
+  links_internal:
+  - document: documents/you-have-match
+    relation: related
+    note_en: That interview previews a market for states of consciousness; same Banchenko-Market idea, no textual link from
+      this piece.
+    note_ru: То интервью анонсирует рынок состояний сознания; та же идея Banchenko-Market, текстовой связи из этого материала
+      нет.
+    evidence: thematic
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: This piece names the Banchenko Algorithm as one of the technologies discussed; that article presents the algorithm
+      itself.
+    note_ru: Этот материал называет Алгоритм Банченко среди обсуждаемых технологий; та статья излагает сам алгоритм.
+    evidence: content.en.md:23
+  links_research:
+  - target: research-hub:c-dream-market-not-deployed
+    relation: same_topic
+    strength: thematic
+    note_en: The piece treats a "Banchenko Market" as a field with real sales; the hub claim says the dream and consciousness-state
+      market is a concept, not an operating market.
+    note_ru: Материал подаёт «Рынок Банченко» как область с реальными продажами; утверждение хаба говорит, что рынок снов
+      и состояний сознания это концепция, а не работающий рынок.
+  - target: research-hub:c-asrp-names-reused-for-different-things
+    relation: same_topic
+    strength: direct
+    finding: f-mkt-market-analysis-products
+    note_en: The hub records that "Banchenko-Market" names an NFT research-funding model here and a consciousness-state marketplace
+      elsewhere; this piece names it as both a goods market and an NFT funding idea.
+    note_ru: Хаб фиксирует, что «Banchenko-Market» означает здесь модель NFT-финансирования исследований, а в других местах
+      рынок состояний сознания; этот материал называет его и рынком товаров, и идеей NFT-финансирования.
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: direct
+    finding: f-mkt-banchenko-algorithm-discussed
+    note_en: The piece only names the Banchenko Algorithm as a discussed technology; it reports no induction result.
+    note_ru: Материал лишь называет Алгоритм Банченко среди обсуждаемых технологий; результата индукции не приводит.
+  links_other_hubs:
+  - target: 'article: Moscow Economic Journal 8-2023, DOI 10.55186/2413046X_2023_8_8_414'
+    relation: cites
+    note_en: The paper this piece summarises.
+    note_ru: Статья, которую пересказывает материал.
+  - target: 'article: phasetoday, "Goods and services in the market of conscious dreams" (22 Sep 2023)'
+    relation: mentions
+    note_en: Listed as another review.
+    note_ru: Указан как другой обзор.
+  open_questions_en:
+  - Who wrote the Moscow Economic Journal paper, and is it an ASRP publication (the piece does not say)?
+  - Which university biomedical project funded by an NFT in 2022 is meant?
+  - What figures, if any, does the paper give for the pillow, herbal-tea and supplement markets?
+  - Whether the "Banchenko Market" is a real operating market or a concept is not stated in the summary.
+  open_questions_ru:
+  - Кто автор статьи Московского экономического журнала и является ли она публикацией ASRP (материал этого не говорит)?
+  - Какой университетский биомедицинский проект, финансированный через NFT в 2022 году, имеется в виду?
+  - Какие цифры, если они есть, статья даёт по рынкам подушек, травяных чаёв и добавок?
+  - Является ли «Рынок Банченко» действующим рынком или концепцией, в пересказе не сказано.
+  path: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0502

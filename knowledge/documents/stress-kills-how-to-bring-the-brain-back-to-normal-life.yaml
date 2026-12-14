@@ -1,0 +1,154 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-stress-kills-how-to-bring-the-brain-back-to-normal-life
+  path: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life
+  title_en: 'Stress Kills: How to Bring the Brain Back to Normal Life'
+  title_ru: 'Стресс убивает: как вернуть мозг к нормальной жизни'
+  genre: interview
+  topic: technology-and-ai
+  author_en: 'Sergey Khanin, Oksana Golovina (interviewee: Irina Grivtsova; translation and editing: Mykhailo Kapustin)'
+  series: null
+  thesis_en: Irina Grivtsova says that stress can be corrected without drugs by listening, on headphones, to binaural rhythms
+    matched to the person's EEG so as to raise alpha activity; she presents this method as effective and safe for children
+    and adults, supports it with six unnamed case examples and general neurophysiology, and links it to ASRP's Banchenko lucid-dream
+    algorithm.
+  thesis_ru: Ирина Гривцова говорит, что стресс можно корректировать без лекарств, слушая в наушниках бинауральные ритмы,
+    подобранные под ЭЭГ человека, чтобы повысить альфа-активность; она подаёт метод как эффективный и безопасный для детей
+    и взрослых, подкрепляет его шестью безымянными случаями и общей нейрофизиологией и связывает с алгоритмом осознанных снов
+    Банченко от ASRP.
+  rests_on:
+  - finding: f-stress-method-binaural-stress
+    relation: supports
+  - finding: f-stress-effective-any-addiction
+    relation: supports
+  - finding: f-stress-highly-effective-no-contraindications
+    relation: supports
+  - finding: f-stress-alpha-unparalleled-control
+    relation: supports
+  - finding: f-stress-fifteen-years-effective
+    relation: supports
+  - finding: f-stress-ex1-st-petersburg
+    relation: supports
+  - finding: f-stress-ex3-tomsk-clinical-death
+    relation: supports
+  - finding: f-stress-own-version-individual-frequencies
+    relation: supports
+  - finding: f-stress-entrainment-range
+    relation: supports
+  - finding: f-stress-alpha-protects-from-stress
+    relation: supports
+  - finding: f-stress-banchenko-includes-grivtsova-method
+    relation: supports
+  - finding: f-stress-incons-no-panacea-vs-any-stress
+    relation: undermines
+  - finding: f-stress-incons-no-medication-vs-comprehensive
+    relation: qualifies
+  - finding: f-stress-doubts-from-ignorance
+    relation: qualifies
+  source_base_en: One interviewee speaking about her own method; the editor's questions carry no content. The evidence is
+    her own practice (six anonymous case examples, 'a 15-year research period' with no data) and general statements attributed
+    to unnamed 'studies' or 'facts, they are published'. Named works are only a handful of names and dates (Jouvet, Berger
+    1928, Monroe 1975, the Yerkes-Dodson law, Pythagoras, seven Russian scientists) with popular links, never a paper. One
+    answer (lines 268-270) reads as copied from a text about hyperventilation training. The Banchenko algorithm is linked
+    to a wiki page.
+  source_base_ru: Одна собеседница говорит о собственном методе; вопросы редактора содержания не несут. Опора это её собственная
+    практика (шесть анонимных случаев, «15-летний период исследований» без данных) и общие утверждения, приписанные безымянным
+    «исследованиям» или «опубликованным фактам». Названные работы это лишь несколько имён и дат (Жуве, Бергер 1928, Монро
+    1975, закон Йеркса-Додсона, Пифагор, семь российских учёных) с популярными ссылками, ни разу не статья. Один ответ (строки
+    268-270) похож на скопированный из текста о гипервентиляционном тренинге. Алгоритм Банченко дан ссылкой на вики-страницу.
+  links_internal:
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: This interview ties its method to the Banchenko algorithm (spelled 'Banshenko'); the article on the algorithm
+      lists seven components and does not mention Grivtsova's method.
+    note_ru: Это интервью связывает свой метод с Алгоритмом Банченко (в написании «Banshenko»); статья об алгоритме перечисляет
+      семь компонентов и метод Гривцовой не упоминает.
+    evidence: content.en.md:292
+  - document: documents/you-have-match
+    relation: related
+    note_en: That interview mentions a joint study with Tomsk researchers around the same neurotraining centre ('Strategy');
+      this one does not mention that study.
+    note_ru: В том интервью упомянуто совместное исследование с томскими учёными вокруг того же центра нейротренинга («Стратегия»);
+      в этом оно не упомянуто.
+    evidence: thematic
+  - document: documents/lucid-dreams-neurophysiological-research-methods
+    relation: related
+    note_en: 'Same broad subject: neurophysiological methods for studying dreaming and sleep; no textual link.'
+    note_ru: 'Тот же круг тем: нейрофизиологические методы изучения сна и сновидений; текстовой связи нет.'
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-stress-correction-prerequisite-for-lucid-dreaming
+    relation: same_topic
+    strength: thematic
+    finding: f-stress-stress-hinders-lucid-awareness
+    note_en: 'The interviewee states the same premise: tension hinders lucid-dream awareness, so stress management comes first.
+      The hub claim records it as a premise of ASRP papers; neither shows data.'
+    note_ru: 'Собеседница выдвигает ту же посылку: напряжение мешает осознанности во сне, поэтому сначала управление стрессом.
+      Утверждение хаба фиксирует её как посылку работ ASRP; данных нет ни там, ни здесь.'
+  - target: research-hub:c-alpha-eeg-audio-normalises-stress
+    relation: same_topic
+    strength: thematic
+    finding: f-stress-fifteen-years-effective
+    note_en: The hub claim records that audio generated from a patient's own EEG normalises stress, as reported by Grivtsova
+      in an ASRP-published paper; the interview states the effectiveness without data and without naming that paper.
+    note_ru: Утверждение хаба фиксирует, что звук, сгенерированный по ЭЭГ пациента, нормализует стресс, по сообщению Гривцовой
+      в статье, опубликованной ASRP; интервью утверждает эффективность без данных и не называет эту статью.
+  - target: research-hub:c-grivtsova-alpha-method-weak-design
+    relation: same_topic
+    strength: thematic
+    finding: f-stress-highly-effective-no-contraindications
+    note_en: The hub claim says the method rests on one single-centre uncontrolled study of 25 mixed patients and that its
+      paper asks for larger studies; the interview presents the method as highly effective with no contraindications and states
+      no such limit.
+    note_ru: Утверждение хаба говорит, что метод опирается на одно одноцентровое неконтролируемое исследование 25 смешанных
+      пациентов и что в самой статье просят более крупных исследований; интервью подаёт метод как высокоэффективный без противопоказаний
+      и такого ограничения не называет.
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: direct
+    finding: f-stress-banchenko-includes-grivtsova-method
+    note_en: The interview names the Banchenko algorithm as a lucid-dream method that includes Grivtsova's methodology; the
+      hub claim records that the algorithm's effect rests on a small self-reported volunteer group.
+    note_ru: Интервью называет Алгоритм Банченко методом осознанных снов, включающим методику Гривцовой; утверждение хаба
+      фиксирует, что эффект алгоритма опирается на малую группу добровольцев с самоотчётом.
+  links_other_hubs:
+  - target: 'person: Irina Grivtsova (interviewee, director of a neuro-training centre); Sergey Khanin and Oksana Golovina
+      (authors); Mykhailo Kapustin (translation and editing)'
+    relation: mentions
+    note_en: Public credits as printed in the text.
+    note_ru: Публичные упоминания как напечатаны в тексте.
+  - target: 'company: International research centre ''Strategy'' (neurotraining, neuroofis.tilda.ws)'
+    relation: promotes
+    note_en: The interview presents the centre's method and plans; the text of record gives the centre only through links.
+    note_ru: Интервью представляет метод и планы центра; в тексте центр дан только через ссылки.
+  shielding_en: The interviewee says that all doubts and objections come from ignorance, so objections are treated as lack
+    of knowledge rather than as evidence.
+  shielding_ru: Собеседница говорит, что все сомнения и возражения идут от незнания, так что возражения трактуются как недостаток
+    знания, а не как свидетельство.
+  open_questions_en:
+  - Which paper, dataset and sample stand behind 'a 15-year research period'? Is it the 25-patient report in the research
+    hub?
+  - Lines 224-230 and 268-270 read like text from a dissertation or abstract on hyperventilation training; check the RU file
+    and the interviewee's source.
+  - The six case examples involve minors with medical diagnoses and cannot be traced; decide whether the claims about autism,
+    cerebral palsy and clinical death may be stated outside.
+  - Berger's sleep EEG date (1928), Monroe's 1975 proposal and the 'five phases' sleep model are given without references;
+    check against primary sources.
+  - '''Banshenko'' (here) and ''Banchenko'' (other articles) are the same name: confirm.'
+  - The RU file (312 lines) was not compared with the EN text for differences in substance.
+  open_questions_ru:
+  - Какие статья, данные и выборка стоят за «15-летним периодом исследований»? Это отчёт о 25 пациентах из хаба исследований?
+  - Строки 224-230 и 268-270 похожи на текст диссертации или автореферата о гипервентиляционном тренинге; проверить RU-файл
+    и источник собеседницы.
+  - Шесть случаев касаются несовершеннолетних с медицинскими диагнозами и непроверяемы; решить, можно ли озвучивать вовне
+    утверждения об аутизме, ДЦП и клинической смерти.
+  - Дата ЭЭГ сна Бергера (1928), предложение Монро 1975 года и модель «пяти фаз» сна даны без ссылок; сверить с первоисточниками.
+  - '«Banshenko» (здесь) и «Banchenko» (в других статьях) одно имя: подтвердить.'
+  - RU-файл (312 строк) с EN-текстом по существу не сравнивался.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0308

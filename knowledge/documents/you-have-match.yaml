@@ -1,0 +1,200 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-you-have-match
+  path: documents/you-have-match
+  title_en: You have - match!
+  title_ru: “У Вас - match!” Будущее HR и синхронизация состояний
+  genre: interview
+  topic: lucid-dreaming
+  author_en: null
+  series: null
+  thesis_en: Two researchers, Denis Banshenko (ASRP) and Alexandra Bernadotte (Rebis), discuss using brain-synchrony measurement
+    (the bIIrёzka game) to judge whether a new hire fits a team, and extend the idea to recording, collecting and possibly
+    transferring unique states of consciousness; the piece shows no data and its speakers themselves name open questions and
+    conditions.
+  thesis_ru: Два исследователя, Денис Баншенко (ASRP) и Александра Бернадотт (Rebis), обсуждают использование измерения синхронности
+    мозга (игра bIIrёzka) для оценки подходит ли новый сотрудник команде и распространяют идею на запись, накопление и возможный
+    перенос уникальных состояний сознания; материал не показывает данных, а сами собеседники называют открытые вопросы и условия.
+  rests_on:
+  - finding: f-match-states-recordable
+    relation: supports
+  - finding: f-match-bir-implemented-sync
+    relation: supports
+  - finding: f-match-bir-editor-objective
+    relation: supports
+  - finding: f-match-transfer-open
+    relation: qualifies
+  - finding: f-match-hr-database-matching
+    relation: hypothesis_source
+  - finding: f-match-hr-labeled-data-needed
+    relation: qualifies
+  - finding: f-match-hr-test-learnable-cheating
+    relation: qualifies
+  - finding: f-match-employee-dreams-pattern
+    relation: supports
+  - finding: f-match-gms-sale-of-states
+    relation: supports
+  - finding: f-match-bir-game-compatibility
+    relation: supports
+  source_base_en: An interview-style piece with two speakers and an editor's connecting voice. Almost everything rests on
+    the speakers' own statements and on product or project pages linked (bIIrёzka, HyperCortex, GFS, the Strategy centre,
+    a ResearchGate method paper) and described in tooltips; none of these was opened. ASRP's own GFS, GMS, dream-synchronisation
+    and Grivtsova-method work is named as the basis for Banshenko's side. The Noetic random-number-generator conference, the
+    employee-dream research, the neuron-loss theory and the flies-in-a-jar experiment are unreferenced. No data, sample sizes
+    or results are shown anywhere; the speakers name conditions (labelled data, learnability of tests) and open questions
+    (state transfer).
+  source_base_ru: Материал в форме интервью с двумя собеседниками и связующим голосом редактора. Почти всё опирается на слова
+    собеседников и на ссылки на страницы проектов (bIIrёzka, HyperCortex, GFS, центр Strategy, метод на ResearchGate), описанные
+    в подсказках; ни одна не открывалась. Собственные работы ASRP (GFS, GMS, синхронизация снов, метод Гривцовой) названы
+    основой для стороны Баншенко. Конференция Noetic по генераторам случайных чисел, исследование снов сотрудников, теория
+    потери нейронов и опыт с мухами в банке без ссылок. Данных, размеров выборок и результатов нигде нет; собеседники сами
+    называют условия (размеченные данные, обучаемость тестов) и открытые вопросы (перенос состояний).
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+    relation: related
+    note_en: Interview with the same ASRP researcher; it also mentions his dream-synchronisation method. No textual link.
+    note_ru: Интервью с тем же исследователем ASRP; там тоже упомянут его метод синхронизации снов. Текстовой связи нет.
+    evidence: thematic
+  - document: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life
+    relation: related
+    note_en: Presents the Grivtsova alpha-correction methodology that this piece describes as the Tomsk joint study; neither
+      names the other.
+    note_ru: Описывает методику альфа-коррекции Гривцовой, которую этот материал подаёт как совместное томское исследование;
+      друг друга они не называют.
+    evidence: thematic
+  - document: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas
+    relation: related
+    note_en: Also names ASRP's GFS and GMS as 'right-brain technologies'; no textual link.
+    note_ru: Тоже называет GFS и GMS проектами ASRP; текстовой связи нет.
+    evidence: thematic
+  - document: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke
+    relation: related
+    note_en: Banchenko-Market, a market built around dream and consciousness-state content, the idea Banshenko previews here
+      as the group's next article; this piece does not name it.
+    note_ru: Banchenko-Market, рынок вокруг снов и состояний сознания; эту идею Баншенко анонсирует здесь как следующую статью;
+      этот материал её не называет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-dreams-forecast-events-unproven
+    relation: same_topic
+    strength: thematic
+    finding: f-match-intentions-predictable
+    note_en: The piece says employee-dream data predict intentions; the hub claim is about forecasting events and markets
+      from dreams. Same topic (forecasting from dreams), not the same result.
+    note_ru: Материал говорит, что данные снов сотрудников предсказывают намерения; утверждение хаба о прогнозе событий и
+      рынков по снам. Та же тема (прогноз по снам), не тот же результат.
+  - target: research-hub:c-gfs-no-forecast-accuracy-shown
+    relation: qualifies
+    strength: direct
+    finding: f-match-gfs-tooltip-predicts
+    note_en: The article names GFS and says it predicts social and economic events; the hub claim says that no forecast accuracy
+      exists for GFS.
+    note_ru: Статья называет GFS и говорит, что она предсказывает социальные и экономические события; утверждение хаба говорит,
+      что точность прогноза GFS не показана.
+  - target: research-hub:c-gms-design-only-no-code
+    relation: disputed_by
+    strength: direct
+    finding: f-match-gms-sale-of-states
+    note_en: The article says GMS allows storage, exchange, purchase and sale of states; the hub claim says GMS exists only
+      as a design with no code or marketplace.
+    note_ru: Статья говорит, что GMS позволяет хранить, обменивать, покупать и продавать состояния; утверждение хаба говорит,
+      что GMS существует только как проект без кода и рынка.
+  - target: research-hub:c-dream-market-not-deployed
+    relation: same_topic
+    strength: thematic
+    finding: f-match-states-market-article
+    note_en: Banshenko previews an article on a market for states of consciousness; the hub claim says such a market is a
+      concept, not operating. The piece does not claim that it operates.
+    note_ru: Баншенко анонсирует статью о рынке состояний сознания; утверждение хаба говорит, что такой рынок это концепция,
+      а не работающая система. Материал не утверждает, что он работает.
+  - target: research-hub:c-ecosystem-dataflows-asserted-not-documented
+    relation: qualifies
+    strength: direct
+    finding: f-match-gfs-built-on-data
+    note_en: The piece says GFS was built from dream data and became part of GMS; the hub claim says such data flows between
+      ASRP parts are asserted from one side only.
+    note_ru: Материал говорит, что GFS построена на данных снов и стала частью GMS; утверждение хаба говорит, что такие потоки
+      данных между частями ASRP заявлены только с одной стороны.
+  - target: research-hub:c-alpha-eeg-audio-normalises-stress
+    relation: explains
+    strength: direct
+    finding: f-match-stress-method-eeg-alpha
+    note_en: The article retells the Grivtsova method (EEG alpha converted to binaural sound) that the hub claim records.
+    note_ru: Статья пересказывает метод Гривцовой (альфа-ЭЭГ в бинауральный звук), зафиксированный утверждением хаба.
+  - target: research-hub:c-grivtsova-alpha-method-weak-design
+    relation: qualifies
+    strength: direct
+    finding: f-match-stress-method-relaxation
+    note_en: The article says the method contributed to relaxation with no data; the hub claim says the method rests on one
+      uncontrolled single-centre study.
+    note_ru: Статья говорит, что метод способствовал расслаблению, без данных; утверждение хаба говорит, что метод опирается
+      на одно неконтролируемое исследование.
+  - target: research-hub:c-dream-sync-changes-dream-content
+    relation: explains
+    strength: direct
+    finding: f-match-sync-sleep-research
+    note_en: The speaker names the group's dream-synchronisation research through joint actions, films and games; the hub
+      claim records its pilot result.
+    note_ru: Собеседник называет исследование синхронизации снов через совместные действия, фильмы и игры; утверждение хаба
+      фиксирует результат его пилота.
+  - target: research-hub:c-sync-pilot-measured-no-brain-signal
+    relation: qualifies
+    strength: thematic
+    finding: f-match-sync-sleep-research
+    note_en: The piece uses 'synchronisation' for brain rhythms in bIIrёzka and for joint activities in the dream pilot; the
+      hub claim says the pilot measured no brain signal.
+    note_ru: Материал использует «синхронизацию» и для ритмов мозга в bIIrёzka, и для совместных действий в пилоте; утверждение
+      хаба говорит, что пилот не измерял сигнал мозга.
+  - target: research-hub:c-eeg-states-of-consciousness-measurable
+    relation: same_topic
+    strength: thematic
+    finding: f-match-states-recordable
+    note_en: Both treat special states of consciousness as recordable and transferable.
+    note_ru: Оба рассматривают особые состояния сознания как записываемые и переносимые.
+  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    relation: same_topic
+    strength: thematic
+    finding: f-match-lucid-flight-states-recorded
+    note_en: Banshenko proposes recording lucid-dream states with a neurointerface; the hub claim says ASRP studies judge
+      lucid dreams by self-report without EEG.
+    note_ru: Баншенко предлагает записывать состояния осознанного сна нейроинтерфейсом; утверждение хаба говорит, что в исследованиях
+      ASRP осознанность оценивается самоотчётом без ЭЭГ.
+  links_other_hubs:
+  - target: 'product: bIIrёzka (Rebis)'
+    relation: mentions
+    note_en: Neurointerface team-compatibility game described and recommended; not an ASRP product.
+    note_ru: Игра на нейроинтерфейсе для оценки совместимости в команде описана и рекомендована; не продукт ASRP.
+  - target: 'product: HyperCortex (Rebis, NeuroSputnik)'
+    relation: mentions
+    note_en: Directed neuroplasticity method described as complementing bIIrёzka.
+    note_ru: Метод направленной нейропластичности описан как дополняющий bIIrёzka.
+  - target: 'product: Global Forecasting System (ASRP)'
+    relation: mentions
+    note_en: Named as built from employee-dream data.
+    note_ru: Названа как построенная на данных снов сотрудников.
+  - target: 'product: Global Mental System (ASRP)'
+    relation: mentions
+    note_en: Named as a storage and exchange system for states of consciousness.
+    note_ru: Названа системой хранения и обмена состояниями сознания.
+  open_questions_en:
+  - Is the employee-dream research (team pattern before resignation or leaks) published anywhere, with data?
+  - Which study stands behind the 'deviations from probability' at the Noetic conference, and was it the same group?
+  - What evidence exists that bIIrёzka synchrony predicts team fit, and is the 2-million-ruble onboarding cost sourced?
+  - What patent does Bernadotte mean for HyperCortex, and is it an application or a granted patent?
+  - Which spelling of the speakers' names is canonical (Banshenko / Banchenko; Bernadotte / Bernadott)?
+  open_questions_ru:
+  - Опубликовано ли где-либо исследование снов сотрудников (паттерн перед увольнением или утечкой) с данными?
+  - Какое исследование стоит за «отклонениями от вероятности» на конференции Noetic и та же ли это группа?
+  - Какие данные показывают, что синхронность bIIrёzka предсказывает совместимость, и есть ли источник у цифры 2 млн рублей
+    на онбординг?
+  - О каком патенте на HyperCortex говорит Бернадотт и это заявка или выданный патент?
+  - Какое написание имён собеседников каноническое (Banshenko / Banchenko; Bernadotte / Bernadott)?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0310

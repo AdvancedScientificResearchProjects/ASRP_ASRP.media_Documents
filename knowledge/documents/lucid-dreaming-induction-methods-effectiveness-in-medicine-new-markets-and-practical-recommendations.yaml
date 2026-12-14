@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-lucid-dreaming-induction-methods-effectiveness-medicine
+  path: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations
+  title_en: 'Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations'
+  title_ru: 'Осознанные сновидения: методы индукции, эффективность их применения в медицине, формирование новых рынков и практические
+    рекомендации'
+  genre: interview
+  topic: lucid-dreaming
+  thesis_en: The page presents a video interview in which Denis Banchenko, founder of ASRP, reveals his own method of inducing
+    lucid dreams, and says in its description that research confirms the value of lucid dreams in psychotherapy, sports and
+    education; the interview itself is a video and is not transcribed in the repository.
+  thesis_ru: Страница представляет видеоинтервью, в котором Денис Банченко, основатель ASRP, раскрывает собственную методику
+    индукции осознанных снов, и сообщает в описании, что исследования подтверждают пользу осознанных снов в психотерапии,
+    спорте и образовании; само интервью это видео, и в репозитории оно не расшифровано.
+  author_en: Оксана Головина and Денис Гриценко — Independent science journalists, ASRP.media (as printed in meta.yaml)
+  series: null
+  rests_on:
+  - finding: f-induct-founder-reveals-method
+    relation: supports
+  - finding: f-induct-research-confirms-effectiveness
+    relation: supports
+  - finding: f-induct-approach-can-change-life
+    relation: supports
+  - finding: f-induct-title-promises-scope
+    relation: qualifies
+  source_base_en: A page with a title, a description and a two-sentence video caption; the interview itself is a video that
+    was not transcribed, so no statement of the speaker is recorded. The page rests on the named but unlinked interview, on
+    the founder's unnamed method, and on unnamed research said to confirm effectiveness. The title promises medicine, markets
+    and recommendations that the printed text does not contain.
+  source_base_ru: Страница с заголовком, описанием и подписью к видео из двух предложений; само интервью это видео, которое
+    не расшифровывалось, поэтому высказывания собеседника не записаны. Страница опирается на названное, но не приведённое
+    по ссылке интервью, на неназванную методику основателя и на неназванные исследования, якобы подтверждающие эффективность.
+    Заголовок обещает медицину, рынки и рекомендации, которых в напечатанном тексте нет.
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko
+    relation: related
+    note_en: The English page shows a link card to this other interview with Denis Banchenko instead of its own body text.
+    note_ru: Английская страница показывает карточку-ссылку на это другое интервью с Денисом Банченко вместо собственного
+      текста.
+    evidence: content.en.md:8
+  - document: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
+    relation: related
+    note_en: Another ASRP.media piece on the founder's method for stimulating lucid dreaming; the caption here does not name
+      the method, so the link is by topic.
+    note_ru: Другой материал ASRP.media о методе основателя по стимуляции осознанных снов; подпись здесь метод не называет,
+      поэтому связь тематическая.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    relation: same_topic
+    strength: thematic
+    note_en: The hub claim says the Banchenko algorithm induces lucid dreams, reported from 18 volunteers of whom 7 completed,
+      judged by self-report. The caption does not name the algorithm, so only the topic is shared.
+    note_ru: Заявление хаба говорит, что алгоритм Банченко индуцирует осознанные сны, по данным 18 добровольцев, из которых
+      завершили 7, оценка по самоотчёту. Подпись алгоритм не называет, поэтому общая только тема.
+  links_other_hubs:
+  - target: 'media: Izvestia (outlet named in the description)'
+    relation: mentions
+    note_en: The description names Izvestia as the interviewer's outlet; no link is printed.
+    note_ru: Описание называет «Известия» изданием интервьюера; ссылка не напечатана.
+  - target: 'organization: ASRP'
+    relation: mentions
+    note_en: The caption names Banchenko as the founder of ASRP.
+    note_ru: Подпись называет Банченко основателем ASRP.
+  open_questions_en:
+  - Transcribe the video (asrp.media storage, about 94 MB) and record the speaker's statements; none are recorded now.
+  - Identify the Izvestia piece, if any; a search of the outlet site did not find this interview, and the page byline calls
+    the interviewer an independent ASRP.media journalist.
+  - Decide whether the "unique method" is the Banchenko algorithm; the caption does not say.
+  - The English body is a link card to another interview, not a translation of this page; check whether an English version
+    is meant.
+  open_questions_ru:
+  - Расшифровать видео (хранилище asrp.media, около 94 МБ) и записать высказывания собеседника; сейчас их нет.
+  - Найти материал «Известий», если он есть; поиск по сайту издания это интервью не нашёл, а подпись страницы называет интервьюера
+    независимым журналистом ASRP.media.
+  - Решить, является ли «уникальная методика» алгоритмом Банченко; подпись этого не говорит.
+  - Английское тело это карточка-ссылка на другое интервью, а не перевод этой страницы; уточнить, предполагалась ли английская
+    версия.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0801

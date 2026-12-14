@@ -1,0 +1,16 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0504
+date: '2026-12-09'
+corner: media-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space
+  sha256: null
+outputs:
+- path: knowledge/findings/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space.yaml
+  sha256: null
+counts:
+  findings: 103
+notes: Writer run; the model is not recorded in `origin`.
