@@ -17,7 +17,7 @@ asrp.media-documents/
 ├── metadata.yaml                 # машиночитаемые метаданные хаба
 ├── documents/
 │   ├── README.md                 # полный каталог документов
-│   └── <slug>/                   # папка на статью (29)
+│   └── <slug>/                   # папка на статью (31)
 ├── topics/                       # индекс тем + 9 страниц тем
 ├── guide/                        # эти страницы (EN + RU) и сгенерированные SVG
 ├── archive/                      # прежний README, байт в байт
@@ -31,13 +31,13 @@ asrp.media-documents/
 | Файл | Что это |
 |---|---|
 | `README.md` | карточка-сводка: описание, статус/тип/id источника, даты публикации и обновления, ссылки |
-| `content.en.md`, `content.ru.md` | полный текст на одном языке (29 + 29 файлов) |
-| `index.md` | английский и русский тексты на одной странице (29 файлов) |
+| `content.en.md`, `content.ru.md` | полный текст на одном языке (31 + 31 файл) |
+| `index.md` | английский и русский тексты на одной странице (31 файлов) |
 | `metadata.yaml` | трассировка: `source_id`, `source_status`, `source_type`, `topic_slug`, даты, `source_languages_migrated` (язык, `content_row_id`), `source_title`, `source_slug`, `images`, `traceability` |
-| `images/<имя>/metadata.yaml` | запись об изображении: исходный путь, размер, ширина и высота, `binary_in_export: false`, `checksum: null` (36 записей, файлов изображений нет) |
+| `images/<имя>/metadata.yaml` | запись об изображении: исходный путь, размер, ширина и высота, `binary_in_export: false`, `checksum: null` (38 записей, файлов изображений нет) |
 
 ## Как читать `metadata.yaml`
 
 - `source_status: todo` или `published` — статус платформы, скопированный как есть; не считайте его состоянием проверки в этом репозитории.
-- `deleted_at: '1969-12-31T23:00:00.000Z'` стоит во всех 29 записях; похоже на пустую дату, записанную как значение эпохи Unix (см. [OPEN-QUESTIONS.ru.md](OPEN-QUESTIONS.ru.md)).
+- `deleted_at: '1969-12-31T23:00:00.000Z'` стоит в 29 записях (у двух записей с живого сайта — `1970-01-01T00:00:00.000Z`); похоже на пустую дату, записанную как значение эпохи Unix (см. [OPEN-QUESTIONS.ru.md](OPEN-QUESTIONS.ru.md)).
 - `non_migrated_languages` — числовые id языков строк источника, которые не мигрированы.

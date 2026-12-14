@@ -1,6 +1,6 @@
 <p align="right"><b>English</b> · <a href="README.ru.md">Русский</a></p>
 
-<p align="center"><img src="guide/assets/banner/hero-banner.en.svg" alt="ASRP Media Documents Knowledge Hub: 29 documents, 9 topics, EN and RU bodies" width="100%"></p>
+<p align="center"><img src="guide/assets/banner/hero-banner.en.svg" alt="ASRP Media Documents Knowledge Hub: 31 documents, 9 topics, EN and RU bodies" width="100%"></p>
 
 # ASRP MEDIA DOCUMENTS KNOWLEDGE HUB
 
@@ -8,7 +8,7 @@
 This repository is a media/knowledge catalog. It is **not** an experimental study and holds no protocols, datasets or results.
 
 <p align="center">
-<img alt="Documents" src="https://img.shields.io/badge/documents-29-blue"> <img alt="Topics" src="https://img.shields.io/badge/topics-9-informational"> <img alt="Languages" src="https://img.shields.io/badge/languages-EN%20%2B%20RU-brightgreen"> <img alt="Visibility" src="https://img.shields.io/badge/repository-public-lightgrey"> <img alt="Type" src="https://img.shields.io/badge/type-catalog%2C%20not%20a%20study-orange">
+<img alt="Documents" src="https://img.shields.io/badge/documents-31-blue"> <img alt="Topics" src="https://img.shields.io/badge/topics-9-informational"> <img alt="Languages" src="https://img.shields.io/badge/languages-EN%20%2B%20RU-brightgreen"> <img alt="Visibility" src="https://img.shields.io/badge/repository-public-lightgrey"> <img alt="Type" src="https://img.shields.io/badge/type-catalog%2C%20not%20a%20study-orange">
 </p>
 
 | Repository / Репозиторий | Status / Статус |
@@ -33,11 +33,11 @@ This repository is a media/knowledge catalog. It is **not** an experimental stud
 
 | | |
 |---|---|
-| **What it is** | a hub of **29 migrated documents**: 18 interviews, 9 articles, 2 research pieces |
-| **Topics** | 9 topics; the biggest is Lucid Dreaming (10 documents) |
+| **What it is** | a hub of **31 migrated documents**: 20 interviews, 9 articles, 2 research pieces |
+| **Topics** | 9 topics; the biggest is Lucid Dreaming (11 documents) |
 | **Languages** | an English and a Russian body for every document; both together on one `index.md` page |
-| **Source status** | 4 documents `published`, 25 `todo` in the platform export (status as copied, not interpreted) |
-| **Images** | 36 image metadata records, no image files |
+| **Source status** | 6 documents `published`, 25 `todo` in the platform export (status as copied, not interpreted) |
+| **Images** | 38 image metadata records, no image files |
 | **Not in this repository** | results, datasets, protocols, patent documents, the source export files |
 | **Visibility** | public |
 
@@ -62,11 +62,11 @@ Guide index: [guide/README.md](guide/README.md).
 <!-- legacy-anchors --><a name="overview--обзор"></a><a name="english"></a><a name="русский"></a>
 ## What this hub is
 
-This repository is a **bilingual (EN / RU) navigation hub** for **29 migrated ASRP media, SMM, and publication articles**. It is a media/knowledge catalog, **not** an experimental study — there are no protocols or experimental-design sections here.
+This repository is a **bilingual (EN / RU) navigation hub** for **31 migrated ASRP media, SMM, and publication articles**. It is a media/knowledge catalog, **not** an experimental study — there are no protocols or experimental-design sections here.
 
 Each migrated article lives in its own `documents/<slug>/` folder with a summary-card `README.md`, full bodies as `content.en.md` and/or `content.ru.md`, a traceability `metadata.yaml`, and image-metadata folders. Article bodies are preserved only for English and Russian source content; other languages from the original exports were intentionally not migrated. Image binaries were not present in the export, so image folders record metadata only (source paths and usage context).
 
-Navigation is topic-first: the **Topics index** and the **Documents catalog** are the central entry points. The hub groups the 29 documents across 9 practical themes — from lucid dreaming and sleep physiology to BlockJam 2025, Web3/markets, and UAP/cosmology.
+Navigation is topic-first: the **Topics index** and the **Documents catalog** are the central entry points. The hub groups the 31 documents across 9 practical themes — from lucid dreaming and sleep physiology to BlockJam 2025, Web3/markets, and UAP/cosmology.
 
 Full page: [guide/HUB.md](guide/HUB.md)
 
@@ -75,8 +75,8 @@ Full page: [guide/HUB.md](guide/HUB.md)
 
 | Topic | Docs | Lead file |
 |---|---:|---|
-| Lucid Dreaming | 10 | [`topics/lucid-dreaming.md`](topics/lucid-dreaming.md) |
-| Technology and AI | 5 | [`topics/technology-and-ai.md`](topics/technology-and-ai.md) |
+| Lucid Dreaming | 11 | [`topics/lucid-dreaming.md`](topics/lucid-dreaming.md) |
+| Technology and AI | 6 | [`topics/technology-and-ai.md`](topics/technology-and-ai.md) |
 | History and Philosophy | 4 | [`topics/history-and-philosophy.md`](topics/history-and-philosophy.md) |
 | Health and Sleep | 3 | [`topics/health-and-sleep.md`](topics/health-and-sleep.md) |
 | BlockJam 2025 | 2 | [`topics/blockjam-2025.md`](topics/blockjam-2025.md) |
@@ -84,7 +84,7 @@ Full page: [guide/HUB.md](guide/HUB.md)
 | Art and Culture | 1 | [`topics/art-and-culture.md`](topics/art-and-culture.md) |
 | Markets and Web3 | 1 | [`topics/markets-and-web3.md`](topics/markets-and-web3.md) |
 | Research Methods | 1 | [`topics/research-methods.md`](topics/research-methods.md) |
-| **Total** | **29** | [`topics/README.md`](topics/README.md) |
+| **Total** | **31** | [`topics/README.md`](topics/README.md) |
 
 Open any topic page for the list of articles in that theme, or use the full catalog below for the complete per-document index with source IDs, types, and status.
 
@@ -93,11 +93,11 @@ Full page: [guide/TOPICS.md](guide/TOPICS.md)
 <!-- legacy-anchors --><a name="documents-catalog--каталог-документов"></a>
 ## Documents catalog
 
-The complete catalog of all **29** migrated documents — each with a summary card and full EN / RU bodies — lives in [`documents/README.md`](documents/README.md). The catalog lists title, source type (`interview` / `article` / `research`), source status (`published` / `todo`), topic, available languages, and source ID.
+The complete catalog of all **31** migrated documents — each with a summary card and full EN / RU bodies — lives in [`documents/README.md`](documents/README.md). The catalog lists title, source type (`interview` / `article` / `research`), source status (`published` / `todo`), topic, available languages, and source ID.
 
-- **Interviews:** 18 · **Articles:** 9 · **Research:** 2
-- **Source status `published`:** 4 · **Source status `todo`:** 25
-- **Available translations:** English (EN) and Russian (RU) for every document
+- **Interviews:** 20 · **Articles:** 9 · **Research:** 2
+- **Source status `published`:** 6 · **Source status `todo`:** 25
+- **Available translations:** English (EN) and Russian (RU) for every document except one (RU only; its English file records a link card)
 
 Full page: [guide/TOPICS.md](guide/TOPICS.md)
 
@@ -110,7 +110,7 @@ asrp.media-documents/
 ├── metadata.yaml                 # machine-readable hub metadata
 ├── documents/
 │   ├── README.md                 # full documents catalog
-│   └── <slug>/                   # one folder per article (29)
+│   └── <slug>/                   # one folder per article (31)
 │       ├── README.md             # summary card
 │       ├── content.en.md         # English body
 │       ├── content.ru.md         # Russian body
@@ -212,7 +212,7 @@ This repository is a media/knowledge catalog of migrated editorial articles. Art
 ---
 
 **Last Updated:** July 2026
-**Status:** The hub actively catalogs 29 migrated bilingual articles across 9 topics.
+**Status:** The hub actively catalogs 31 migrated bilingual articles across 9 topics.
 
 **ASRP RESEARCH STANDARD v2.1**
 

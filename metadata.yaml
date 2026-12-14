@@ -6,11 +6,11 @@ title:
   ru: Хаб медиа-документов ASRP
 description:
   en: >-
-    Bilingual (EN/RU) navigation hub for 29 migrated ASRP media, SMM, and
+    Bilingual (EN/RU) navigation hub for 31 migrated ASRP media, SMM, and
     publication articles, organized across 9 topics. Media/knowledge catalog,
     not an experimental study.
   ru: >-
-    Двуязычный (EN/RU) навигационный хаб для 29 мигрированных медиа-, SMM- и
+    Двуязычный (EN/RU) навигационный хаб для 31 мигрированных медиа-, SMM- и
     публикационных статей ASRP, распределённых по 9 темам. Медиа-/знаниевый
     каталог, а не экспериментальное исследование.
 type: hub
@@ -19,13 +19,14 @@ status: active
 languages:
 - en
 - ru
-migrated_documents_count: 29
+# Key name kept: 2 of the 31 documents were added from the live site on 2026-12-09, not migrated from the database dump.
+migrated_documents_count: 31
 source_type_counts:
-  interview: 18
+  interview: 20
   article: 9
   research: 2
 source_status_counts:
-  published: 4
+  published: 6
   todo: 25
 topics_count: 9
 topics:

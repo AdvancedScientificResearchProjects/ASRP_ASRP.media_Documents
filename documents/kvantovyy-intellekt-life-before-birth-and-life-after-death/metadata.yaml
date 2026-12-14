@@ -1,0 +1,53 @@
+title: Quantum Intelligence - Life Before Birth and Life After Death
+source_id: 9300cee6-1769-413d-b5de-930c2477a6e4
+source_status: published
+source_type: interview
+topic: Technology and AI
+topic_slug: technology-and-ai
+active: true
+free: true
+premium: false
+exclusive: false
+publication_date: '2025-03-05T21:21:29.917Z'
+visible_since: null
+visible_until: null
+created_at: '2025-03-05T21:21:29.917Z'
+updated_at: '2025-06-23T16:30:54.102Z'
+deleted_at: '1970-01-01T00:00:00.000Z'
+available_translations:
+- en
+- ru
+source_languages_migrated:
+- language: en
+  created_at: '2025-03-06T17:07:20.648Z'
+  updated_at: '2025-03-06T17:07:20.648Z'
+- language: ru
+  created_at: '2025-03-06T17:07:20.648Z'
+  updated_at: '2025-03-06T17:07:20.648Z'
+source_title:
+  en: Quantum Intelligence - Life Before Birth and Life After Death
+  ru: Квантовый интеллект - жизнь до рождения и жизнь после смерти
+source_description:
+  en: Quantum Intelligence - a unique intersection of revolutionary technologies, each with the potential to fundamentally reshape our future.
+  ru: Квантовый интеллект - уникальное пересечение революционных технологий, каждая из которых обладает потенциалом кардинально изменить наше будущее.
+source_slug:
+  en: kvantovyy-intellekt-life-before-birth-and-life-after-death
+  ru: kvantovyy-intellekt-zhizn-do-rozhdeniya-i-zhizn-posle-smerti
+images:
+- slug: mpnwy9ws1wyp4i0clsus8-1280x720
+  metadata: images/mpnwy9ws1wyp4i0clsus8-1280x720/metadata.yaml
+  source_field: imageWeb
+  source: /documents/9300cee6-1769-413d-b5de-930c2477a6e4/mPNWY9wS1Wyp4i0cLSuS8_1280X720.webp
+- slug: mpnwy9ws1wyp4i0clsus8-1280x720
+  metadata: images/mpnwy9ws1wyp4i0clsus8-1280x720/metadata.yaml
+  source_field: imageMob
+  source: /documents/9300cee6-1769-413d-b5de-930c2477a6e4/mPNWY9wS1Wyp4i0cLSuS8_1280X720.webp
+traceability:
+  origin: live site, not the database dump
+  checked: '2026-12-09'
+  source_files:
+  - raw/document.json
+  note: This entry was added from the live asrp.media site (public API JSON saved in raw/document.json and the page itself), checked on 2026-12-09, not from the database dump. content_row_id and the dump file names are therefore absent; created_at/updated_at of each language row are taken from freeContents in the JSON. The API also holds Persian (fa) and Spanish (es) bodies; they are kept only as raw HTML in raw/ and are not migrated.
+  non_migrated_languages:
+  - fa
+  - es

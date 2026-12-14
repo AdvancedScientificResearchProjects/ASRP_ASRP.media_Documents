@@ -2,7 +2,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Front page](../README.md)
 
-This guide describes a **catalog of 29 migrated media documents**. It is not a study: the repository contains no experiments, datasets or results, so these pages describe content, structure and the evidence status of what the articles say.
+This guide describes a **catalog of 31 migrated media documents**. It is not a study: the repository contains no experiments, datasets or results, so these pages describe content, structure and the evidence status of what the articles say.
 
 | | Page | Read it when you want to know |
 |---|---|---|

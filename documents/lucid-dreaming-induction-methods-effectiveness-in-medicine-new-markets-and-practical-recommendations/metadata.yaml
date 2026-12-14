@@ -1,0 +1,46 @@
+title: 'Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations'
+source_id: a69e496a-6d5f-4a6f-a2c3-ef037f5337d3
+source_status: published
+source_type: interview
+topic: Lucid Dreaming
+topic_slug: lucid-dreaming
+active: true
+free: false
+premium: false
+exclusive: false
+publication_date: '2025-03-06T07:25:06.805Z'
+visible_since: null
+visible_until: null
+created_at: '2025-03-06T19:33:46.548Z'
+updated_at: '2025-07-15T15:59:42.606Z'
+deleted_at: '1970-01-01T00:00:00.000Z'
+available_translations:
+- ru
+source_languages_migrated:
+- language: ru
+  created_at: '2025-03-07T23:04:15.832Z'
+  updated_at: '2025-03-07T23:04:15.832Z'
+source_title:
+  en: 'Lucid Dreams: Induction Methods, Their Effectiveness in Medicine, New Market Formation, and Practical Recommendations'
+  ru: 'Осознанные сновидения: методы индукции, эффективность их применения в медицине, формирование новых рынков и практические рекомендации'
+source_description:
+  en: Learn how Denis Banchenko developed a method for inducing lucid dreams in an interview with Denis Gritsenko from 'Izvestia'. Discover scientific research confirming the effectiveness of lucid dreams in psychotherapy, sports, and education. Immerse yourself in the future of lucid dreaming and its role in technological advancements.
+  ru: Узнайте, как Денис Банченко разработал методику для индукции осознанных сновидений в интервью с Денисом Гриценко из «Известий». Откройте для себя научные исследования, подтверждающие эффективность осознанных снов в психотерапии, спорте и обучении. Погрузитесь в будущее осознанных сновидений и их роль в развитии технологий.
+source_slug:
+  en: lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations
+  ru: osoznannye-snovideniya-metody-induktsii-effektivnost-v-meditsine-novye-rynki-i-prakticheskie-rekomendatsii
+images:
+- slug: vllacnbm64xfkg607zn24-1280x720
+  metadata: images/vllacnbm64xfkg607zn24-1280x720/metadata.yaml
+  source_field: imageWeb
+  source: /documents/a69e496a-6d5f-4a6f-a2c3-ef037f5337d3/vlLAcnBM64XFKg607zN24_1280X720.webp
+- slug: vllacnbm64xfkg607zn24-1280x720
+  metadata: images/vllacnbm64xfkg607zn24-1280x720/metadata.yaml
+  source_field: imageMob
+  source: /documents/a69e496a-6d5f-4a6f-a2c3-ef037f5337d3/vlLAcnBM64XFKg607zN24_1280X720.webp
+traceability:
+  origin: live site, not the database dump
+  checked: '2026-12-09'
+  source_files:
+  - raw/document.json
+  note: This entry was added from the live asrp.media site (public API JSON saved in raw/document.json and the page itself), checked on 2026-12-09, not from the database dump. content_row_id and the dump file names are therefore absent; created_at/updated_at of each language row are taken from freeContents in the JSON. The API holds a Russian body only; content.en.md records the English page, which shows a link card and no body, so EN is not listed in available_translations.

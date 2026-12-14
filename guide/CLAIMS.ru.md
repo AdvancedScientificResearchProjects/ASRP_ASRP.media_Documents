@@ -10,7 +10,7 @@
 
 | Факт | Источник |
 |---|---|
-| 29 папок документов, 9 тем, 18 интервью, 9 статей, 2 исследовательских текста | `metadata.yaml` (`migrated_documents_count: 29`, `topics_count: 9`, `source_type_counts`) |
+| 31 папок документов, 9 тем, 20 интервью, 9 статей, 2 исследовательских текста | `metadata.yaml` (`migrated_documents_count: 31`, `topics_count: 9`, `source_type_counts`) |
 | Английский и русский тексты у каждого документа | `documents/*/content.en.md`, `content.ru.md` |
 | Исходный id и даты на документ | `documents/*/metadata.yaml` |
 | Нет файлов изображений, только метаданные | `documents/*/images/*/metadata.yaml` (`binary_in_export: false`) |
