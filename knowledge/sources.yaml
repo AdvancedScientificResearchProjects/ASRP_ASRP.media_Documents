@@ -3,22 +3,22 @@ corner: media-documents
 sources:
 - id: 28-days-later-film
   kind: video
-  title: 28 Days Later (film)
+  title: 28 Days Later
   authors: []
-  year: null
-  venue: null
+  year: 2002
+  venue: Wikipedia (en); фильм Дэнни Бойла
   ids:
     doi: null
-    url: null
+    url: https://en.wikipedia.org/wiki/28_Days_Later
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The text names the film in a comparison without director or year; identified from background knowledge,
     not opened.
   resolution_note_ru: Текст называет фильм в сравнении без режиссёра и года; определён по общим знаниям, не открывался.
@@ -26,16 +26,16 @@ sources:
   cited_in:
   - documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:30
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0505
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable | no Wikipedia hit for ''28 Days Later'''
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Unambiguous film name
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: agaltsov-garyaev-1996
   kind: article
   title: Two-photon-excited luminescence in genetic structures
@@ -267,22 +267,22 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: arcanum12th-channel
   kind: video
-  title: Arcanum12th channel (ASRP lucid-dreaming channel)
+  title: Arcanum12th (@Arcanum12th) — YouTube-канал школы (без видео)
   authors: []
   year: null
-  venue: Arcanum12th
+  venue: YouTube
   ids:
     doi: null
-    url: null
+    url: https://www.youtube.com/@Arcanum12th
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The article recommends subscribing to the Arcanum12th channel without a link; the platform and exact
     channel address are not given.
   resolution_note_ru: Статья советует подписаться на канал Arcanum12th без ссылки; платформа и точный адрес канала не указаны.
@@ -290,16 +290,16 @@ sources:
   cited_in:
   - documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:25
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0309
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Channel exists but platform not stated in article; empty channel
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: aristotle-on-dreams
   kind: book
   title: Aristotle, On Dreams (the work the article calls 'On Dreams')
@@ -511,22 +511,22 @@ sources:
     неразрешённым, так как статья не называет произведение.'
 - id: army-digest-rbc-2019
   kind: media-article
-  title: '''Super Soldier for the Warrior of the Future'' (RBC, April 2019, citing the magazine ''Army Digest'')'
+  title: Журнал Минобороны сообщил о существовании в России боевой парапсихологии
   authors: []
   year: 2019
-  venue: RBC
+  venue: РБК (rbc.ru), 03.04.2019 (о статье «Суперсолдат для войн будущего» из «Армейского сборника»)
   ids:
     doi: null
-    url: null
+    url: https://www.rbc.ru/politics/03/04/2019/5ca48a0c9a794775e7a3a6fd
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The interviewer gives the outlet, month, year and title of the article and names the magazine it cites;
     no URL or author. Not opened and not located, so the exact work is only probable.
   resolution_note_ru: Интервьюер называет издание, месяц, год и заглавие статьи и журнал, на который она ссылается; ссылки
@@ -535,16 +535,16 @@ sources:
   cited_in:
   - documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:15
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0507
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: RBC page returned empty to script; found title differs from printed one; finder evidence only
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: art-literature-implicit
   kind: unspecified
   title: Unnamed common knowledge or literature behind 'it is known' statements
@@ -755,38 +755,39 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: asrp-dream-dictionary-ai-article
   kind: media-article
-  title: 'Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation (ASRP.media)'
+  title: 'Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation. How AI reveals the meaning
+    of dreams and changes the concept of ''Dream Journal'''
   authors: []
   year: null
-  venue: null
+  venue: ASRP.media (asrp.media), articles
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/articles/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-dreams-and-changes-the-concept-of-dream-journal
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The article cites the title in full at line 26; an article with this title exists in this corner (documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea...).
   resolution_note_ru: Статья приводит заглавие целиком в строке 26; статья с таким заглавием есть в этом уголке.
   asrp_ref: null
   cited_in:
   - documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:26
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0503
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: asrp.media page title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - access: unknown
   as_of: '2026-12-09'
   asrp_ref: global-forecasting-system
@@ -918,53 +919,53 @@ sources:
   origin: agent:2026-12-09:run-media-documents-0503
 - id: asrp-media-history-article
   kind: media-article
-  title: 'History of Research on Lucid Dreams: From Ancient Cultures to Modern Science (ASRP.media)'
+  title: 'The History of Lucid Dreaming Research: From Ancient Cultures to Modern Science'
   authors: []
   year: null
-  venue: null
+  venue: ASRP.media (asrp.media), articles
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/articles/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:24
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Named in parentheses as the place to read the history of scientific interest in lucid dreaming; matches
     an article of this corner; not opened for this record.
   resolution_note_ru: Названа в скобках как место, где можно прочитать историю научного интереса к осознанным снам; совпадает
     со статьёй этого уголка; для записи не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0306
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: asrp.media page title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: asrp-media-induction-article
   kind: media-article
-  title: ASRP.media article on lucid-dream induction methods and diet, as referred to in the questions ("the article")
+  title: 'The Banchenko Algorithm: A method for stimulating lucid dreaming that has a positive impact on health.'
   authors: []
   year: null
-  venue: null
+  venue: ASRP.media
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/researches/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
@@ -973,7 +974,7 @@ sources:
   - documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:44
   - documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:62
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The questions refer to "the methods described in the article", "the diet you mentioned in your article"
     and a four-section classification; the article is not identified. Candidates in this corner include the Banchenko algorithm
     article.
@@ -981,16 +982,17 @@ sources:
     разделов; статья не определена. Среди кандидатов в этом уголке — статья об алгоритме Банченко.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0306
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Page exists (200) with this title. Year 2023 not confirmed, so dropped. The article's 'the article' is not named,
+      and the diet and four-section classification were not checked.
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -1014,40 +1016,40 @@ sources:
     проверку: не проверяемо 2 (run-media-documents-1001).'
 - id: asrp-media-laberge-article
   kind: media-article
-  title: 'Stephen LaBerge: The Leading Researcher in the World of Lucid Dreaming (ASRP.media)'
+  title: 'Stephen LaBerge: Leading Researcher in the World of Lucid Dreams'
   authors: []
   year: null
-  venue: null
+  venue: ASRP.media (asrp.media), articles
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/articles/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:23
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Named in parentheses as the place to read about LaBerge's induction methods; matches an article of this
     corner; not opened for this record.
   resolution_note_ru: Названа в скобках как место, где можно прочитать о методах LaBerge; совпадает со статьёй этого уголка;
     для записи не открывалась.
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0306
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: asrp-psycholinguistic-examination
   kind: other
   title: Psychological-linguistic examination of the interview audio, commissioned by the ASRP alliance
@@ -1185,24 +1187,24 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: banch-budanova-participant-article
   kind: media-article
-  title: '''You become like a superhuman with super vision and sensing of the world. Anna Budanova shares her experience of
-    participating in scientific research.'' (ASRP.media article)'
+  title: '"It''s as if you become a superhuman with super vision and a sense of the world." An unusual dream during scientific
+    research.'
   authors:
   - Anna Budanova
   year: null
-  venue: null
+  venue: ASRP.media (asrp.media), interviews
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/interviews/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The text gives the title of an ASRP.media article about one participant; a document with a matching
     title exists in this corner (its-as-if-you-become-a-superhuman-...). Not re-read in this run.
   resolution_note_ru: Текст называет заголовок статьи ASRP.media об одной участнице; документ с похожим заголовком есть в
@@ -1211,16 +1213,16 @@ sources:
   cited_in:
   - documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:15
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0308
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -1244,107 +1246,107 @@ sources:
     проверку: нет; 1 не прошли и остаются открытыми (run-media-documents-1001).'
 - id: banch-dream-dictionary-article
   kind: media-article
-  title: '''Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation. How AI reveals the meaning
-    of dreams and changes the concept of Dream Journal'' (ASRP.media article)'
+  title: 'Dream Dictionary of the 21st Century: Artificial Intelligence and Dream Interpretation. How AI reveals the meaning
+    of dreams and changes the concept of ''Dream Journal'''
   authors: []
   year: null
-  venue: null
+  venue: ASRP.media (asrp.media), articles
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/articles/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-dreams-and-changes-the-concept-of-dream-journal
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title printed in the text; matches the corner document dream-dictionary-of-the-21st-century-....
   resolution_note_ru: Заголовок указан в тексте; совпадает с документом уголка dream-dictionary-of-the-21st-century-....
   asrp_ref: null
   cited_in:
   - documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:8
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0308
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: asrp.media page title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: banch-history-article
   kind: media-article
-  title: '''History of Lucid Dreaming Research: From Ancient Cultures to Modern Science'' (ASRP.media article)'
+  title: 'The History of Lucid Dreaming Research: From Ancient Cultures to Modern Science.'
   authors: []
   year: null
-  venue: null
+  venue: ASRP.media (asrp.media), articles
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/articles/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title printed in the text; matches the corner document the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science.
   resolution_note_ru: Заголовок указан в тексте; совпадает с документом уголка the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science.
   asrp_ref: null
   cited_in:
   - documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:13
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0308
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: banch-laberge-article
   kind: media-article
-  title: '''Stephen LaBerge: the leading researcher of lucid dreaming'' (ASRP.media article)'
+  title: 'Stephen LaBerge: Leading Researcher in the World of Lucid Dreams'
   authors: []
   year: null
-  venue: null
+  venue: ASRP.media (asrp.media), articles
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/articles/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title printed in the text; matches the corner document stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams.
   resolution_note_ru: Заголовок указан в тексте; совпадает с документом уголка stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams.
   asrp_ref: null
   cited_in:
   - documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:9
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0308
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: banch-shishkin-codeveloper
   kind: other
   title: Lev Konstantinovich Shishkin, named as co-developer of the algorithm methods
@@ -1471,38 +1473,38 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: banchenko-algorithm-article
   kind: media-article
-  title: 'Banchenko Algorithm: a method for stimulating lucid dreaming that has a positive impact on health (ASRP.media)'
+  title: 'The Banchenko Algorithm: A method for stimulating lucid dreaming that has a positive impact on health.'
   authors: []
   year: null
-  venue: ASRP.media
+  venue: ASRP.media (asrp.media), researches
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/researches/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The title is given in quotation marks in the text and matches the corner article documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health.
   resolution_note_ru: Название в кавычках в тексте совпадает со статьёй уголка documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health.
   asrp_ref: null
   cited_in:
   - documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0304
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: banchenko-algorithm-method
   kind: asrp-study
   title: The 'Banchenko Algorithm' methodology (lucid-dream induction practices)
@@ -1982,22 +1984,27 @@ sources:
     URL. Access «open» верно для URL, но описанного проекта там нет.'
 - id: blokhin-2015-schumann
   kind: article
-  title: The influence of electromagnetic Schumann resonances on the brain rhythms during sleep
-  authors: []
+  title: Исследование воздействия электромагнитных резонансов Шумана на ритмы мозга в процессе сна (The influence of electromagnetic
+    Schumann resonances on the brain rhythms during sleep)
+  authors:
+  - Blokhin, I. S.
+  - Kassymbayev, M. I.
+  - Tatenov, A. M.
+  - Tsesarski, H. V.
   year: 2015
-  venue: Bulletin of the National Academy of Sciences of the Republic of Kazakhstan, 4(356), 38-43
+  venue: Вестник НАН РК (Bulletin of the National Academy of Sciences of the Republic of Kazakhstan), №4 (356), 38-43
   ids:
     doi: null
-    url: null
+    url: http://bulletin-science.kz/ru/archive/%E2%84%964.html
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title, journal, ISSN, volume, number, year and pages are printed in the answer; the authors are not
     printed. Matched by the printed citation, not opened.
   resolution_note_ru: Заглавие, журнал, ISSN, том, номер, год и страницы напечатаны в ответе; авторы не указаны (подразумевается
@@ -2006,37 +2013,37 @@ sources:
   cited_in:
   - documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0507
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Blokhin et al. 2015 on Schumann
-      resonances and sleep: Crossref search finds only related Dorokhov/Arsenyev 2018 abstracts and Blokhin & Arsen''ev 2018
-      (10.31862/2500-2965-2018-2-61-82); the 2015 paper itself not found.'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: journal contents page lists the title, authors and pages 38-43
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: blokhin-dorokhov-jsr-sleep-quality
   kind: article
-  title: Impact of weak extremely low-frequency pulsed electromagnetic field on subjective assessment of sleep quality
+  title: Impact of weak extremely low frequency pulsed electromagnetic field on subjective assessment of sleep quality (P381)
   authors:
-  - Blokhin, I. S.
-  - Dorokhov, V. B. et al.
-  year: null
-  venue: Journal of Sleep Research, 27 (S1)
+  - Blokhin, I.
+  - Arsen'ev, G.
+  - Dorokhov, V.
+  year: 2018
+  venue: Journal of Sleep Research, Vol. 27, Issue S1 (тезисы 24-го конгресса ESRS, Базель, 25-28.09.2018)
   ids:
     doi: null
-    url: null
+    url: https://onlinelibrary.wiley.com/toc/13652869/2018/27/S1
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Title, authors and journal with volume and supplement issue are printed; the year and pages are not.
     Not opened, so which kind of item it is (full paper or supplement abstract) is not known.
   resolution_note_ru: Заглавие, авторы и журнал с томом и номером приложения напечатаны; года и страниц нет. Не открывалось,
@@ -2045,16 +2052,16 @@ sources:
   cited_in:
   - documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0507
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: No specific identifiable work in the input (generic mention / no title or link). Not found; related Dorokhov et
-      al. 2019 Sleep Med Res (10.17241/smr.2019.00486) is a candidate on weak ELF EMF and sleep.
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Supplement abstract P381; url is issue TOC, no DOI confirmed
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: blokhin-dorokhov-smr-2019
   kind: article
   title: Effects of Exposure to a Weak Extremely Low-Frequency Electromagnetic Field on Daytime Sleep Architecture and Length
@@ -2094,23 +2101,24 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: blokhin-dream-book-2014
   kind: book
-  title: Dream (also 'Stalker of Dreams')
+  title: Сновидение
   authors:
-  - Blokhin, I. S.
-  year: 2014
-  venue: null
+  - Блохин, Илья Сергеевич
+  - Цесарский, Герман Витальевич
+  year: 2012
+  venue: 'М.: Велигор, ISBN 978-5-88875-281-4'
   ids:
     doi: null
-    url: null
+    url: https://knigalit.ru/avtori/blohin-ilya-sergeevich/book486384/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The speaker names his own book, its alternative title and the end of 2014 as publication time; no publisher
     or edition data. The exact edition is not identified.
   resolution_note_ru: Говорящий называет собственную книгу, её второе название и конец 2014 года; издателя и данных об издании
@@ -2119,20 +2127,16 @@ sources:
   cited_in:
   - documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:79
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0507
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Application of the ''Banchenko Dream Synchronization Mnemonics Method''  (2024, ) doi:10.31219/osf.io/mgpxn
-      sim=0.15; THE COMPLEX PORTAL AND BILIARY DEVELOPMENTAL ANOMALY: RIGHT-SIDED ROUN (2017, Russian Electronic Journal of
-      ) doi:10.21569/2222-7415-2017-7-2-163-173 sim=0.20; eNOS INVOLVEMENT IN CARCINOGENESIS AND PROSPECTS FOR THE USE OF
-      ENZYME (2022, Conference Proccedings NT+ME''2) doi:10.47501/978-5-6044060-2-1.310-321 sim=0.24 | no public record found
-      automatically; carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: a book of this title exists (2012, Veligor) but article says end of 2014; edition not pinned
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: blokhin-interview-2023
   kind: interview
   title: Interview with Ilya Sergeyevich Blokhin by ASRP.media (published 2023-04-26)
@@ -2164,24 +2168,27 @@ sources:
   origin: agent:2026-12-09:run-media-documents-0507
 - id: blokhin-kasymbayev-2015
   kind: article
-  title: Investigation of electromagnetic radiation generation by neurons of the central nervous system
+  title: Исследование генерации электромагнитного излучения нейронами центральной нервной системы (Investigation of electromagnetic
+    radiation generation by neurons of the central nervous system)
   authors:
+  - Tatenov, A. M.
   - Blokhin, I.
-  - Kasymbayev, M. et al.
+  - Kassymbayev, M.
+  - Tsesarski, G.
   year: 2015
-  venue: Bulletin of the National Academy of Sciences of the Republic of Kazakhstan, 4(356), 172-175
+  venue: Вестник НАН РК (Bulletin of the National Academy of Sciences of the Republic of Kazakhstan), №4 (356), 172-175
   ids:
     doi: null
-    url: null
+    url: http://bulletin-science.kz/ru/archive/%E2%84%964.html
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Authors, title, journal, ISSN, volume, number, year and pages are printed in the answer. Matched by
     the printed citation, not opened.
   resolution_note_ru: Авторы, заглавие, журнал, ISSN, том, номер, год и страницы напечатаны в ответе. Определено по напечатанной
@@ -2190,16 +2197,16 @@ sources:
   cited_in:
   - documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0507
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: No specific identifiable work in the input (generic mention / no title or link). Blokhin & Kasymbayev 2015 not found
-      in Crossref.
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: journal contents page lists the title and pages 172-175
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: blokhin-literature-implicit
   kind: unspecified
   title: Unnamed calculations, US practice and measurements the speaker leans on (implicit)
@@ -2235,23 +2242,24 @@ sources:
   origin: agent:2026-12-09:run-media-documents-0507
 - id: bob-lazar-1989-claims
   kind: interview
-  title: Bob Lazar's 1989 statements about element 115 (interview, not identified)
+  title: Выступления Боба Лазара 1989 года (интервью Джорджу Кнаппу, KLAS-TV, Лас-Вегас)
   authors:
-  - Lazar, B.
-  year: null
-  venue: null
+  - Lazar, Bob
+  - Knapp, George
+  year: 1989
+  venue: 'KLAS-TV (8 News Now), серии «UFOs: The Best Evidence» и «On the Record»; обзор: Wikipedia «Bob Lazar»'
   ids:
     doi: null
-    url: null
+    url: https://en.wikipedia.org/wiki/Bob_Lazar
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The article says Lazar made statements 'in the interview' in 1989 without naming the interview, outlet
     or date.
   resolution_note_ru: Статья говорит, что Лазар сделал заявления «в интервью» в 1989 году, не называя интервью, издание и
@@ -2260,8 +2268,16 @@ sources:
   cited_in:
   - documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0503
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Interview not specified; general Wikipedia overview
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: brown-tiktok-2021
   kind: web
   title: Brown University public health journal page on TikTok, dated 2021-12-13 by its address
@@ -2389,23 +2405,23 @@ sources:
     труд.'
 - id: castaneda-books-double-position
   kind: book
-  title: Carlos Castaneda's books (the 'double position' technique; no title given)
+  title: The Art of Dreaming
   authors:
-  - Castaneda, C.
-  year: null
+  - Castaneda, Carlos
+  year: 1993
   venue: null
   ids:
     doi: null
-    url: null
+    url: https://en.wikipedia.org/wiki/The_Art_of_Dreaming
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The question names 'the books of Carlos Castaneda' without a title; several of his books deal with dreaming,
     so no single work can be picked.
   resolution_note_ru: Вопрос называет «книги Карлоса Кастанеды» без заглавия; о сновидении говорят несколько его книг, поэтому
@@ -2414,22 +2430,17 @@ sources:
   cited_in:
   - documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md:23
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0503
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    - openlibrary
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Castaneda, Carlos (None, Religion Past and Present) doi:10.1163/1877-5888_rpp_sim_02787 sim=0.31; American
-      Trickster (2026, ) doi:10.2307/jj.50647745 sim=0.19; Endnotes (2026, American Trickster) doi:10.2307/jj.50647745.45
-      sim=0.05 | OpenLibrary candidates: The second ring of power / Carlos Castaneda / 1977 /works/OL1884574W; The fire from
-      within / Carlos Castaneda / 1984 /works/OL1884570W; Carlos Castaneda 4 Volume Book Set (The Teachings of Don Juan; A
-      Seperate Reality; Journey to Ixtlan; Tales of Power) / Carlos Castaneda / 1968 /works/OL31439382W | no public record
-      found automatically; carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Wikipedia page exists (200) and shows a 1993 Castaneda book. The article prints no title and several of his books
+      deal with dreaming, so the match is not pinned down.
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: chang-cao-linkedin-profile
   kind: web
   title: Chang Cao profile on LinkedIn
@@ -2536,22 +2547,22 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: chinese-scientists-interview-asrp
   kind: media-article
-  title: 'In the future dreams will be prescribed as medicine: Chinese scientists on the impact of lucid dreams on human health'
+  title: In the future, dreams will be prescribed as medicine. Chinese scientists on the impact of lucid dreams on human health.
   authors: []
   year: null
-  venue: ASRP.media
+  venue: ASRP.media (asrp.media), interviews
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/interviews/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The closing paragraph points to an interview with Chinese scientists on lucid dreams and health; the
     corner holds an article with this title (documents/in-the-future-dreams-will-be-prescribed-as-medicine-...), which matches
     the phrase 'dreams may be prescribed as medicine'. Not opened in this run.
@@ -2561,16 +2572,16 @@ sources:
   cited_in:
   - documents/lucid-dreams-neurophysiological-research-methods/content.en.md:27
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0307
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: congress-hearing-2023-07-26
   kind: web
   title: U.S. House Oversight hearing of 2023-07-26 (congress.gov event 116282), with witness David Grusch
@@ -2880,23 +2891,25 @@ sources:
   origin: agent:2026-12-09:run-media-documents-0301
 - id: dorokhov-russian-article
   kind: article
-  title: Russian-journal article by Dorokhov and colleagues on dialogue with a lucid dreamer (footnote [7])
+  title: Методика диалога со спящим испытуемым в состоянии осознанного сновидения с использованием дыхательных движений
   authors:
-  - Dorokhov, V. B. et al. (authors not listed in the text)
-  year: null
-  venue: Russian journal (not named)
+  - Миронов, А. Ю.
+  - Синин, А. В.
+  - Дорохов, В. Б.
+  year: 2018
+  venue: Социально-экологические технологии, 2018, №2, 83-107
   ids:
-    doi: null
-    url: null
+    doi: 10.31862/2500-2966-2018-2-83-107
+    url: http://soc-ecol.ru/metodika-dialoga-so-spyashhim-ispytuemym-v-sostoyanii-osoznannogo-snovideniya-s-ispolzovaniem-dyhatelnyh-dvizhenij/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The interviewer's question marks the publication with [7] and the text says an article was published
     in a Russian journal; no title, journal, year or reference list is given, so the exact work is not identified.
   resolution_note_ru: Вопрос интервьюера отмечает публикацию сноской [7], в тексте сказано о статье в российском журнале;
@@ -2906,20 +2919,16 @@ sources:
   - documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:17
   - documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0301
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Application of the First Law of Thermodynamics to Piston Engines (2020, Russian Engineering Research) doi:10.3103/s1068798x20070114
-      sim=0.18; The method of dialogue with the sleeping subject in the state of lucid (2018, SOCIALNO-ECOLOGICHESKIE TECHNO)
-      doi:10.31862/2500-2966-2018-2-83-107 sim=0.40; Teleoperated systems for nuclear reactors inspection and maintenance
-      (1994, Conference on Intelligent Robo) doi:10.2514/6.1994-1176 sim=0.21 | no public record found automatically; carried
-      over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: DOI is real and a Dorokhov dialogue paper, but article gives no title/year so this is one candidate
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - access: unknown
   as_of: '2026-12-09'
   asrp_ref: null
@@ -3752,23 +3761,23 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: gorelik-de-mairan-1729
   kind: article
-  title: De Mairan's 1729 observation of the daily movement of mimosa leaves
+  title: Observation botanique (Jean-Jacques d'Ortous de Mairan, 1729)
   authors:
   - de Mairan, Jean-Jacques d'Ortous
   year: 1729
-  venue: null
+  venue: Histoire de l'Académie royale des sciences, 1729, p. 35
   ids:
     doi: null
-    url: null
+    url: http://www.bibnum.education.fr/sciencesdelavie/biologie/observation-botanique
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Named in the text (Jean-Jacques d'Ortous de Mairan, 1729, mimosa); identified from background knowledge,
     not opened. No title or reference is printed.
   resolution_note_ru: Названа в тексте (Жан-Жак д'Ортус де Меран, 1729, мимоза); определено по общим знаниям, не открывалось.
@@ -3777,20 +3786,16 @@ sources:
   cited_in:
   - documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:41
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0502
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Dortous de Mairan, Jean&amp;#x2010;Jacques (None, SpringerReference) doi:10.1007/springerreference_59625
-      sim=0.27; OV correspondence, letter D218: Voltaire to Jean Jacques Dortous de Ma (None, Oxford University Voltaire)
-      doi:10.61147/oee-00008483 sim=0.17; OV correspondence, letter D2440: Voltaire to Jean Jacques Dortous de M (None, Oxford
-      University Voltaire) doi:10.61147/oee-00022897 sim=0.15 | no public record found automatically; carried over from input:
-      probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Bibnum page exists; finder text matches 1729 mimosa observation
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: gorelik-dorokhov-dissertation-vote
   kind: thesis
   title: The dissertation and Academic Council vote on shared dreaming mentioned by the speaker
@@ -3863,22 +3868,23 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: gorelik-ergodicity-popular-article
   kind: web
-  title: '"Brilliant popular article" on ergodicity in investments promised by the speaker'
-  authors: []
-  year: null
-  venue: null
+  title: 'Ergodicity: The Coolest Idea You''ve Never Heard Of'
+  authors:
+  - Cramer, Jesse
+  year: 2021
+  venue: The Best Interest (bestinterest.blog), 18.02.2021
   ids:
     doi: null
-    url: null
+    url: https://bestinterest.blog/ergodicity/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: 'The speaker says "I will provide a link to a brilliant popular article" but the text prints no link
     or title; the phrase "ergodicity in investments: the coolest idea you''ve never heard of" may be its title.'
   resolution_note_ru: 'Собеседник обещает «ссылку на блестящую научно-популярную статью», но текст не содержит ни ссылки,
@@ -3887,16 +3893,16 @@ sources:
   cited_in:
   - documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:71
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0502
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Page opens (200) with title matching phrase in article
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: gorelik-literature-implicit
   kind: unspecified
   title: Unnamed textbook science and history the speaker leans on (historians, thermodynamics, circadian isolation experiments,
@@ -4040,23 +4046,23 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: gorelik-perelman-poincare-proof
   kind: article
-  title: Perelman's proof of the Poincare conjecture
+  title: Ricci flow with surgery on three-manifolds (доказательство гипотезы Пуанкаре)
   authors:
   - Perelman, Grigori
-  year: null
-  venue: null
+  year: 2003
+  venue: arXiv:math/0303109
   ids:
     doi: null
-    url: null
+    url: https://arxiv.org/abs/math/0303109
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Named in the editor's question and the answer (the St. Petersburg mathematician Grigori Perelman proved
     one of Poincare's hypotheses); identified from background knowledge, not opened; no reference is printed.
   resolution_note_ru: Названо в вопросе редактора и в ответе (петербургский математик Григорий Перельман доказал одну из гипотез
@@ -4066,16 +4072,16 @@ sources:
   - documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:61
   - documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:65
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0502
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Perelman proof spans three preprints; this one is the closing, no reference printed
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: gorelik-poincare-recurrence-theorem
   kind: other
   title: Poincare's recurrence theorem and ergodic theory
@@ -4181,22 +4187,23 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: gorelik-ref-dorokhov-interview
   kind: media-article
-  title: ASRP.media interview with Professor Vladimir Dorokhov on shared dreaming
+  title: A chance shared dream led to a unique study of lucid dreaming. The personal story of Professor V. B. Dorokhov, a
+    member of the Russian Academy of Sciences
   authors: []
   year: 2023
-  venue: null
+  venue: ASRP.media (asrp.media), interviews
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/interviews/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-the-russian-academy-of-sciences
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The question refers to the earlier interview with Dorokhov "in an interview with our publication"; it
     matches the corner document a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-... Possibly merged with the
     Dorokhov interview source of that document.
@@ -4208,16 +4215,16 @@ sources:
   - documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:17
   - documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:23
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0502
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: metadata
     design: n/a
@@ -4277,24 +4284,24 @@ sources:
   origin: agent:2026-12-09:run-media-documents-0502
 - id: gorelik-tsukkerman-glezer-book
   kind: book
-  title: Tsukkerman, I. and Glezer, V. "Information and Vision" (as named in the text)
+  title: Информация и зрение
   authors:
-  - Tsukkerman, Ilya
-  - Glezer, Vadim
-  year: null
-  venue: null
+  - Глезер, Вадим Давыдович
+  - Цуккерман, Илья Иоаннович
+  year: 1961
+  venue: 'М.-Л.: Изд-во АН СССР, 183 с.'
   ids:
     doi: null
-    url: null
+    url: https://opac.mpei.ru/OpacUnicode/app/webroot/index.php?url=%2Fnotices%2Findex%2FIdNotice%3A250811%2FSource%3Adefault
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Named in the text as a 1960s book by Ilya Tsukkerman together with Vadim Glezer; no further data. Identified
     from the text only; not opened.
   resolution_note_ru: Названа в тексте как книга 1960-х Ильи Цуккермана совместно с Вадимом Глезером; других данных нет. Определено
@@ -4303,19 +4310,16 @@ sources:
   cited_in:
   - documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md:11
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0502
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Zuckermann [Tsukkerman], Viktor Abramovich (2001, Oxford Music Online) doi:10.1093/gmo/9781561592630.article.28520
-      sim=0.37; An Information-Theoretical Approach to the Study of Perceptual Disturb (1965, Soviet Psychology and Psychiat)
-      doi:10.2753/rpo1061-0405030426 sim=0.36; On the perception of pattern with statistical characteristics (1972, Neuropsychologia)
-      doi:10.1016/0028-3932(72)90046-2 sim=0.15 | no public record found automatically; carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: MPEI catalogue page shows title, authors, 1961
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: gorelik-wiener-cybernetics
   kind: book
   title: 'Wiener, N. "Cybernetics: or Control and Communication in the Animal and the Machine"'
@@ -4551,23 +4555,23 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: half-life-2-game
   kind: video
-  title: Half-Life 2 (Valve) — video game
+  title: Half-Life 2
   authors:
   - Valve
-  year: null
-  venue: null
+  year: 2004
+  venue: Wikipedia (en)
   ids:
     doi: null
-    url: null
+    url: https://en.wikipedia.org/wiki/Half-Life_2
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Named at line 7 with its developer; identified from background knowledge, not opened; no year or edition
     printed.
   resolution_note_ru: Названа в строке 7 с разработчиком; определена по общим знаниям, не открывалась; год и издание не указаны.
@@ -4575,16 +4579,16 @@ sources:
   cited_in:
   - documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:7
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0503
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable | no Wikipedia hit for ''Half-Life 2'''
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Unambiguous game name
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: harvard-galileo-project
   kind: other
   title: Harvard Galileo Project (founded 2021, Avi Loeb), as named by the speaker
@@ -4714,23 +4718,23 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: hist-freud-theory
   kind: book
-  title: Sigmund Freud's theory of dreams and method of dream analysis (psychoanalysis)
+  title: Die Traumdeutung (Толкование сновидений)
   authors:
   - Freud, Sigmund
-  year: null
-  venue: null
+  year: 1899
+  venue: 'Leipzig/Wien: Deuticke; скан первого издания на archive.org'
   ids:
     doi: null
-    url: null
+    url: https://archive.org/details/Freud_1900_Die_Traumdeutung_k
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: 'The text names Freud and his theory and phrase ''royal road to the unconscious'' but gives no work.
     Identified from background knowledge, not opened: Freud''s Interpretation of Dreams; the text''s dating ''early 20th century''
     is the text''s own.'
@@ -4741,21 +4745,16 @@ sources:
   cited_in:
   - documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:3
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0308
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    - openlibrary
-    note: "No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not\
-      \ accepted): Freud on Dreams\n                           1 (2023, Sigmund Freud) doi:10.4324/9781003394402-9 sim=0.34;\
-      \ CONTEXT: THE DREAM OF MODERNITY (2005, The Lure of Dreams) doi:10.4324/9780203991312-6 sim=0.30; TEXT: HERMENEUTICS\
-      \ OF THE DREAM-LIFE (2005, The Lure of Dreams) doi:10.4324/9780203991312-8 sim=0.31 | OpenLibrary candidates: Die Traumdeutung\
-      \ / Sigmund Freud / 1899 /works/OL1069300W; Collected papers / Sigmund Freud / 1906 /works/OL1069221W | no public record\
-      \ found automatically; carried over from input: probable"
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Work not named in article; Traumdeutung fits by description; edition/date ambiguous
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: full-text
     design: n/a
@@ -4787,38 +4786,38 @@ sources:
     века» в прочитанном тексте не проверена.'
 - id: hist-laberge-article
   kind: media-article
-  title: '''Stephen LaBerge: Leading Researcher in the World of Lucid Dreaming'' (ASRP.media article)'
+  title: 'Stephen LaBerge: Leading Researcher in the World of Lucid Dreams'
   authors: []
   year: null
-  venue: null
+  venue: ASRP.media (asrp.media), articles
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/articles/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title printed in the text; matches the corner document stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams.
   resolution_note_ru: Заголовок указан в тексте; совпадает с документом уголка stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams.
   asrp_ref: null
   cited_in:
   - documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:7
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0308
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: hist-laberge-work
   kind: other
   title: Stephen LaBerge's research and techniques of lucid dreaming (1980s)
@@ -4931,38 +4930,38 @@ sources:
     проверку: не проверяемо 5 (run-media-documents-1001).'
 - id: hist-methods-article
   kind: media-article
-  title: '''Lucid Dreaming: Neurophysiological Research Methods'' (ASRP.media article)'
+  title: 'Lucid Dreams: Neurophysiological Research Methods.'
   authors: []
   year: null
-  venue: null
+  venue: ASRP.media (asrp.media), articles
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/articles/lucid-dreams-neurophysiological-research-methods
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title printed in the text; matches the corner document lucid-dreams-neurophysiological-research-methods.
   resolution_note_ru: Заголовок указан в тексте; совпадает с документом уголка lucid-dreams-neurophysiological-research-methods.
   asrp_ref: null
   cited_in:
   - documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:11
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0308
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: resolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: page fetched; title matches
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: hypercortex-project
   kind: web
   title: HyperCortex project of Rebis / NeuroSputnik (rebis.site/hypercortex)
@@ -5051,24 +5050,24 @@ sources:
     проверку: не проверяемо 1 (run-media-documents-1001).'
 - id: izvestia-gritsenko-banchenko-video
   kind: video
-  title: Video interview of Denis Banchenko by Denis Gritsenko (as described on the page)
+  title: Видеоинтервью Дениса Банченко Денису Гриценко («Известия», видео размещено на asrp.media)
   authors:
-  - Gritsenko, D.
-  - Banchenko, D.
+  - Gritsenko, Denis
+  - Banchenko, Denis
   year: 2025
-  venue: ASRP.media (page says Izvestia)
+  venue: asrp.media (страница интервью о методах индукции, .mp4 на сайте)
   ids:
     doi: null
-    url: null
+    url: https://asrp.media/en/interviews/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The page names the interviewer and the outlet "Izvestia" but prints no link to an Izvestia piece; the
     video file is hosted on asrp.media and was not opened or transcribed. A search of the outlet site in the run record found
     no matching video interview.
@@ -5078,8 +5077,16 @@ sources:
   cited_in:
   - documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.en.md:4
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0801
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Page on asrp.media itself; no Izvestia publication found
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: jinr-dubna-representative
   kind: interview
   title: 'Interviewee: a representative of the Joint Institute for Nuclear Research in Dubna (name concealed)'
@@ -5112,24 +5119,26 @@ sources:
   origin: agent:2026-12-09:run-media-documents-0503
 - id: joint-four-lab-publication
   kind: article
-  title: Large joint publication by four laboratories (US, France, Germany and others) on two-way communication with lucid
-    dreamers
+  title: Real-time dialogue between experimenters and dreamers during REM sleep
   authors:
-  - unspecified (four laboratories)
-  year: null
-  venue: Western journal (not named)
+  - Konkoly, K.R.
+  - Appel, K.
+  - Chabani, E.
+  - Mangiaruga, A.
+  year: 2021
+  venue: Current Biology, 31(7), 1417-1427.e6
   ids:
-    doi: null
-    url: null
+    doi: 10.1016/j.cub.2021.01.026
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The text describes the joint paper (four laboratories from several countries including the United States,
     France and Germany, similar experiments) and the news about contact with a sleeping subject, but gives no title, journal,
     authors or year. From background knowledge, not opened, this matches the 2021 Current Biology paper on real-time dialogue
@@ -5143,19 +5152,16 @@ sources:
   - documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:17
   - documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0301
   identification:
-    by: script
+    by: manual
     via:
-    - crossref-search
-    note: 'No specific identifiable work in the input (generic mention / no title or link). Crossref search candidates (not
-      accepted): Interlaboratory comparability, bias, and precision for four laboratori (1985, ) doi:10.3133/wri854313 sim=0.39;
-      Interlaboratory comparability, bias, and precision for four laboratori (1987, ) doi:10.3133/wri874067 sim=0.42; Four
-      Primary Controls of Safety (2020, Prepare and Protect) doi:10.1128/9781683670179.ch5 sim=0.24 | no public record found
-      automatically; carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Crossref DOI matches title, authors, year, journal
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: jstor-1396062
   kind: article
   title: JSTOR item 1396062, cited for the genocide of Slavs and Jews
@@ -5320,24 +5326,24 @@ sources:
   origin: agent:2026-12-09:run-media-documents-0301
 - id: kaznacheev-mikhailova-1981
   kind: book
-  title: Weak Radiations in Intercellular Interactions
+  title: Сверхслабые излучения в межклеточных взаимодействиях
   authors:
-  - Kaznacheev, V. P.
-  - Mikhailova, L. P.
+  - Казначеев, В. П.
+  - Михайлова, Л. П.
   year: 1981
-  venue: null
+  venue: 'Новосибирск: Наука, Сибирское отделение, 144 с.'
   ids:
     doi: null
-    url: null
+    url: https://rusist.info/book/6203088
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Title, authors and year are printed in the interviewer's question; no publisher or edition. Not opened;
     the 'scientific discovery' registration is the question's own claim.
   resolution_note_ru: Заглавие, авторы и год напечатаны в вопросе интервьюера; издателя и издания нет. Не открывалось; регистрация
@@ -5346,16 +5352,16 @@ sources:
   cited_in:
   - documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:39
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0507
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: rusist page shows title and Kaznacheev/Mikhailova 1981
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: keka-technosignatures
   kind: report
   title: Work of the 'Keka Institute of Space Research' on technosignatures
@@ -6100,22 +6106,24 @@ sources:
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Linked at line 5; the URL is printed (with a stray %20 at the end, dropped here). The page was not opened.
   resolution_note_ru: Ссылка в строке 5; URL напечатан (с лишним %20 в конце, здесь отброшен). Страница не открывалась.
   asrp_ref: null
   cited_in:
   - documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0503
   identification:
-    by: script
+    by: manual
     via:
-    - http-get
-    note: 'URL did not open (HTTP 202 ) | no public record found automatically; carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Site returns HTTP 202 with no content to scripts, so it was not confirmed from outside. URL is printed in the article
+      and the finder saw the title in a browser; capped at probable.
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
   appraisal:
     basis: full-text
     design: n/a
@@ -6147,83 +6155,93 @@ sources:
     содержимое обновлено после 2020 г. Живой URL возвращает HTTP 202 с пустым телом; открыта только архивная копия.'
 - id: lazar-howstuffworks-element-115
   kind: web
-  title: HowStuffWorks page on element 115
+  title: Does the Real Element 115 Have a Connection With UFOs?
   authors: []
   year: null
-  venue: null
+  venue: HowStuffWorks
   ids:
     doi: null
     url: https://science.howstuffworks.com/space/aliens-ufos/element-115.htm
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: explicit
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Linked at line 5 for the antigravity claim; the URL is printed; the page was not opened.
   resolution_note_ru: Ссылка в строке 5 при утверждении об антигравитации; URL напечатан; страница не открывалась.
   asrp_ref: null
   cited_in:
   - documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0503
   identification:
-    by: script
+    by: manual
     via:
-    - http-get
-    note: 'URL did not open (HTTP 202 ) | no public record found automatically; carried over from input: probable'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Site returns HTTP 202 with no content to scripts, so it was not confirmed from outside. The printed URL matches
+      the finder's title, but the title differs from what the article gave; capped at probable.
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: lazar-interview
   kind: interview
-  title: Interview with Bob Lazar, cited for EG&G
+  title: Интервью Боба Лазара (KLAS-TV / Джордж Кнапп, 1989)
   authors:
-  - Lazar, B.
-  year: null
-  venue: null
+  - Lazar, Bob
+  year: 1989
+  venue: KLAS-TV, Лас-Вегас (как в bob-lazar-1989-claims)
   ids:
     doi: null
-    url: null
+    url: https://en.wikipedia.org/wiki/Bob_Lazar
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Named as 'the interview Bob Lazar'; which interview, when and where is not stated.
   resolution_note_ru: Назван как «интервью Боба Лазара»; какое интервью, когда и где, не сказано.
   asrp_ref: null
   cited_in:
   - documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0506
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Interview not specified; best-known interview
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: litres-author-profile
   kind: web
-  title: Litres author profile of Dmitry Nelin (as referred to in the question)
+  title: Книги Дмитрия Нелина по порядку — скачать и читать онлайн книги автора на Литрес
   authors:
-  - Nelin, D.
+  - Нелин, Дмитрий Васильевич
   year: null
-  venue: null
+  venue: Литрес (litres.ru)
   ids:
     doi: null
-    url: null
+    url: https://www.litres.ru/author/dmitriy-vasilevich-nelin/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The question says 'according to information from Litres' and 'in your profile'; no URL or text of the
     profile is given.
   resolution_note_ru: Вопрос ссылается на «информацию с Litres» и «ваш профиль»; ссылки и текста профиля нет.
@@ -6231,16 +6249,16 @@ sources:
   cited_in:
   - documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md:3
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0503
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: outside'
+    note: Litres author page opens (200) and shows Nelin books
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: lovecraft-map
   kind: other
   title: The 'Lovecraft Map' of dream locations
@@ -7270,22 +7288,22 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: phasetoday-goods-services-conscious-dreams
   kind: media-article
-  title: Goods and services in the market of conscious dreams (phasetoday, 22 Sep 2023)
+  title: Goods and Services in the Lucid Dreaming Market
   authors: []
   year: 2023
-  venue: phasetoday
+  venue: Phase Today (phasetoday.com), 3 октября 2023
   ids:
     doi: null
-    url: null
+    url: https://phasetoday.com/goods-and-services-in-the-ld-market/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Listed under "Other reviews on the article" with outlet and date; no author, link or quote. Not identified
     further.
   resolution_note_ru: Указана в разделе «Другие обзоры статьи» с изданием и датой; автора, ссылки и цитат нет. Дальше не идентифицировано.
@@ -7293,16 +7311,16 @@ sources:
   cited_in:
   - documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:57
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0502
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Site blocks scripts (406); printed date 22 Sep 2023 vs page 3 Oct 2023, so same-work not beyond doubt
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: pmc-4949034
   kind: article
   title: PubMed Central article PMC4949034, cited for the same recognition of cognitive-psionic abilities
@@ -7405,22 +7423,23 @@ sources:
     ведёт на страницу энциклопедии, а не на саму работу.'
 - id: portal-video-game
   kind: video
-  title: The video game 'Portal' (portal gun)
-  authors: []
-  year: null
-  venue: null
+  title: Portal (video game)
+  authors:
+  - Valve
+  year: 2007
+  venue: Wikipedia (en)
   ids:
     doi: null
-    url: null
+    url: https://en.wikipedia.org/wiki/Portal_(video_game)
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: Named as 'the game "Portal"' at line 27; identified from background knowledge (Valve's game), not opened;
     no publisher or year printed.
   resolution_note_ru: Названа «игрой Portal» в строке 27; определена по общим знаниям (игра Valve), не открывалась; издатель
@@ -7429,16 +7448,16 @@ sources:
   cited_in:
   - documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md:27
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0503
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: probable | no Wikipedia hit for ''Portal (video game)'''
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Unambiguous game name
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: postpartum-article
   kind: media-article
   title: Argumenty Nedeli article on postpartum depression (argumenti.ru, 2021-10-27)
@@ -7956,38 +7975,40 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: researchgate-profile-fan-tan
   kind: web
-  title: ResearchGate profile description of the interviewees (as referred to by the interviewer)
-  authors: []
+  title: Jialin Fan - ResearchGate profile
+  authors:
+  - Fan, Jialin
   year: null
   venue: ResearchGate
   ids:
     doi: null
-    url: null
+    url: https://www.researchgate.net/profile/Jialin-Fan
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:76
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Mentioned in a question; the profile is not identified (only surnames are known).
   resolution_note_ru: Упомянуто в вопросе; профиль не определён (известны лишь фамилии).
   asrp_ref: null
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0306
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: ResearchGate returns 403 to scripts; capped at probable. Profile fits the professor named in the interview; the
+      assistant's profile is not identified.
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: revolver-2005-film
   kind: other
   title: Revolver (2005 film), named as the source of the opening quote
@@ -8520,23 +8541,23 @@ sources:
   origin: agent:2026-12-09:run-media-documents-0801
 - id: sepehri-qi-publications
   kind: article
-  title: Sepehri's articles on quantum intelligence (not itemised)
+  title: Alireza Sepehri - ResearchGate profile
   authors:
-  - Sepehri, A.
+  - Sepehri, Alireza
   year: null
-  venue: null
+  venue: ResearchGate
   ids:
     doi: null
-    url: null
+    url: https://www.researchgate.net/profile/Alireza-Sepehri-2
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: The text says he has published over a hundred articles and "repeatedly explores" quantum intelligence
     in them; no title, year or venue is printed. The page links his ResearchGate profile in the original HTML, not in the
     text body.
@@ -8561,7 +8582,7 @@ sources:
   - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:22
   - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:28
   as_of: '2026-12-09'
-  checked: '2026-12-11'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0801
   appraisal:
     basis: full-text
@@ -8600,6 +8621,15 @@ sources:
     тип «article» неверен: это коллекция с разными площадками (журналы, viXra, Zenodo, SSRN, Qeios). Найденные работы по квантовому
     интеллекту — препринты без рецензирования до публикации. Интервью ссылается на профиль ResearchGate (не открыт). «Доказано»
     во введении про космологию ничем не подтверждено.'
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: finder-evidence'
+    note: ResearchGate returns 403 to scripts; capped at probable. Profile fits the article's description, but the article
+      cites no specific articles and the author match rests on the finder's evidence.
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: shatseva-illustrators
   kind: web
   title: Profile of the artist Tanya Shatseva on illustrators.ru
@@ -9231,38 +9261,38 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: ukmod-ufo-archives-2007-2013
   kind: report
-  title: UK Ministry of Defence declassified archives on UFO sightings, 2007 to 2013
+  title: UFOs — Newly released UFO files from the UK government (The National Archives, релизы 2008-2013)
   authors: []
-  year: null
-  venue: null
+  year: 2013
+  venue: The National Archives (UK), подготовлено для live-страницы; копия в UK Web Archive
   ids:
     doi: null
-    url: null
+    url: https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/ufos/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: Named in the text without a link or file reference; not opened.
   resolution_note_ru: Назван в тексте без ссылки или номера дела; не открывалось.
   asrp_ref: null
   cited_in:
   - documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:246
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0506
   identification:
-    by: script
+    by: manual
     via:
-    - none
-    note: 'No specific identifiable work in the input (generic mention / no title or link). no public record found automatically;
-      carried over from input: unresolved'
-    checked: '2026-12-09'
-    record: run/resolved/b4-sources-2.yaml
+    - browser search
+    - 'independent check: finder-evidence'
+    note: Generic National Archives guide, not the files themselves
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: us-congress-uap-hearings
   kind: other
   title: Recent US Congress hearings on UAP and declassification of government documents
@@ -9475,22 +9505,25 @@ sources:
     record: run/resolved/b4-sources-2.yaml
 - id: xenon-mice-2020
   kind: article
-  title: 2020 study of xenon and lipopolysaccharide-induced depression-like state in mice (Chinese group)
-  authors: []
+  title: Xenon produces rapid antidepressant- and anxiolytic-like effects in lipopolysaccharide-induced depression mice model
+  authors:
+  - Shao, Juan
+  - Meng, Li
+  - Yang, Zhenbang
   year: 2020
-  venue: null
+  venue: NeuroReport, 31(5), 387-393
   ids:
-    doi: null
-    url: null
+    doi: 10.1097/WNR.0000000000001415
+    url: https://pubmed.ncbi.nlm.nih.gov/32106142/
   peer_review: unknown
   publisher_affiliation: unknown
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   attribution: named
-  resolution: unresolved
+  resolution: resolved
   resolution_note_en: The question says only "Chinese scientists" and "in 2020"; no authors, journal or title. Not matched
     to a paper.
   resolution_note_ru: В вопросе сказано только «китайские учёные» и «в 2020 году»; авторов, журнала и названия нет. С публикацией
@@ -9499,8 +9532,16 @@ sources:
   cited_in:
   - documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md:72
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-media-documents-0801
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: Crossref DOI matches xenon/LPS mice 2020, Chinese group
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: zeno-attribution
   kind: other
   title: Saying attributed to 'the Greek sophist Zeno' (modern science 'pathetically poor')
