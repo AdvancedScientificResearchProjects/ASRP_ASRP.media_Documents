@@ -1,0 +1,165 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-1001
+date: '2026-12-12'
+corner: media-documents
+step: sources
+models:
+  reader: subagent under SCIENTIFIC_LITERATURE_SCOUT contract (model not recorded)
+  verifier: subagent under EVIDENCE_REVIEWER contract (model not recorded)
+  integrator: claude-opus-5-5 (DATA_PROVENANCE_SPECIALIST contract), script integrate.py
+prompt_version: knowledge-source-reading/1.2
+inputs:
+- path: run/deep/batches/src-22.json
+  sha256: 91e4ddb00534adccc5d8fd62ceadbfa5db9820220474e1c7180af15925aa03b0
+- path: run/deep/readings/src-22.yaml
+  sha256: 725fbd0dfbe22aa69011348569d31fff67fa8d8bdf69688c721b60b73a4631ae
+- path: run/deep/verify/src-22.yaml
+  sha256: b95646f9fcd1076f5e2b313dbb06dde7822b62ca47f133b99487639ac29e933e
+- path: run/deep/batches/src-23.json
+  sha256: f5f6966df76bf44e47e5669264c1d1c886ad4c218d444c7cab357d0a06e1c7d7
+- path: run/deep/readings/src-23.yaml
+  sha256: eab2bebd6c65bcc84193abb338a6370b7d82c839831824992733094ccbe997f9
+- path: run/deep/verify/src-23.yaml
+  sha256: 7844115f1be4ac744c2831b8a1491afe51a88ed657cb8f630953767da4da09b4
+- path: run/deep/batches/src-24.json
+  sha256: 69e1ff231e1afa036311919e70a1e91792b6e10ef8641facde4e6eea936b4826
+- path: run/deep/readings/src-24.yaml
+  sha256: f042afa8098a3a02de434a1740a63755d5c1ac5dc69608bba760f271dc14305e
+- path: run/deep/verify/src-24.yaml
+  sha256: ff8e1a993994233953fa4b6091672c6181321dcf8ede9e732275a08cff92c225
+- path: run/deep/batches/src-25.json
+  sha256: f4f9621dead26a90d66fad3b1f54a7c9119457b251cd83466aa11c63cf7c1f2a
+- path: run/deep/readings/src-25.yaml
+  sha256: 4f0df58b047a33d75beb41f108822128d5ad4538f8c0449019b897c2d995c318
+- path: run/deep/verify/src-25.yaml
+  sha256: 960438efc67941900c21753284e2876359faecc411fbf723b35028c9ce6e22e8
+- path: run/deep/batches/src-26.json
+  sha256: a592b5645f2a4b04c346925f639292d63a6f0044a04e24c3971560b4e456281f
+- path: run/deep/readings/src-26.yaml
+  sha256: 8f1997bcd2220a851ab134ea7c2507a51049bb681ad41142461fd0d72ddd30c4
+- path: run/deep/verify/src-26.yaml
+  sha256: 5052dc5a6a549b55c0b02e1b5adb75c8f4cdf8677b21c404c20afe80d69d64b0
+- path: run/deep/integrate/media/curated.yaml
+  sha256: e010e922120562a5ce44eca65beb17513068469f0ca6d62eb3f3691070217f5c
+- path: run/deep/integrate/media/integrate.py
+  sha256: b592e2b0674dccee1940617ce7401b9efa1dde5bcc56f87e849d6aed621f4514
+- path: run/deep/integrate/media/load.py
+  sha256: ab08c20db612795fcf2643ff6ef6b9f7a76f38b4d7ff56fc3fa2f0287ddececc
+- path: run/deep/integrate/media/resolve.py
+  sha256: 6cd39fbf1cd70dd3e61f4faeef2934fb0dbb45b7834af30dc383fdbf6011a83c
+outputs:
+- path: knowledge/sources.yaml
+  sha256: dd6441a7484893b415411bf7e391543aa258d3a8e9a2734a5ec196b30e0b8085
+- path: knowledge/hub.md
+  sha256: 4e8632906201b21de44c1c656de8e5b6cdf8d96ec3131e3695bd911d0e27c87a
+- path: knowledge/findings/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke.yaml
+  sha256: 44594f7cecf40ae2a80d7312c9a6932eb2cfa3e239341b51a55f52388fa99e61
+- path: knowledge/findings/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid.yaml
+  sha256: 81bfe0973c5e9caa64e9ecb6ac415a0e57d8f5587e269742559af24a569dbe08
+- path: knowledge/findings/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models.yaml
+  sha256: b7e5a9cc45b4fc79280b470e00125ebc308bc5e9709aeb78c10467f005b369f9
+- path: knowledge/findings/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea.yaml
+  sha256: c05c9fc58127ce65e67bc3b4b19319d3e985ae292738c84fa23ca080b3e14b8b
+- path: knowledge/findings/dreams-in-ancient-greek-philosophy-aristotles-perspective.yaml
+  sha256: 2e5d17af940e113d30214e377277ec20bf789a683a1e4c313c077d77d06e6b26
+- path: knowledge/findings/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e.yaml
+  sha256: 1b35e4a53d388ce2333b545f2bfe8431ca994ad54c92755156e3a4c417afb66f
+- path: knowledge/findings/gadgets-for-lucid-dreaming-new-horizons-of-consciousness.yaml
+  sha256: 65428661ce7bfb912cec7ffb43864fed218ecfd75e5d27a299daff6672a368bb
+- path: knowledge/findings/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science.yaml
+  sha256: 64c156cce9dc5d6be7340de1a8ea495a360cf569e230afd92173026b6cfcd1b0
+- path: knowledge/findings/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health.yaml
+  sha256: 4b9a47407037fcce7c807c6dfffc808c6624936c96d1bf314d08a73505848149
+- path: knowledge/findings/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research.yaml
+  sha256: 7b3812907dcdbad5432d5e9f64e2d58cd3066fb479fa6286e779c260c70297bd
+- path: knowledge/findings/kvantovyy-intellekt-life-before-birth-and-life-after-death.yaml
+  sha256: 3525a0e2edc6cad8d6a7f624df466b04d1ec0f06e9d27a9909a2e78aff14abfe
+- path: knowledge/findings/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations.yaml
+  sha256: de830f6edef165e0a12545d1ec05b69991ee2b8ff335aae769323d84b8f511a5
+- path: knowledge/findings/lucid-dreams-neurophysiological-research-methods.yaml
+  sha256: cd2eb8798e1d18e6c58514daa4bd615bcada15c2ac578c4d3422fb8490ac58d1
+- path: knowledge/findings/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko.yaml
+  sha256: a6ba4b88786655b034125ff3f376c95bddf1d3f34469d1269953303ab01347f9
+- path: knowledge/findings/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams.yaml
+  sha256: fa7c3e1cb820c303f8fae7be25d6f396407e41519f43da30939ebb18152f7f1f
+- path: knowledge/findings/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams.yaml
+  sha256: 8c4e968a4d49e095eca01360417ae91c599c299558f5942a5e4adeb637938317
+- path: knowledge/findings/stress-kills-how-to-bring-the-brain-back-to-normal-life.yaml
+  sha256: 6cce08b9a413d25044565a86a2d9e40570821b089c109719210a7ce97ae9b556
+- path: knowledge/findings/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health.yaml
+  sha256: d6a36d488ed1645544267d824169141e3511cf3c24c97d855cb61f13a01236d3
+- path: knowledge/findings/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science.yaml
+  sha256: c6afb02c9c1b14d9c4fb22b9b97a51727f807b7ae556c5f85cfc65ddcd2d7b18
+- path: knowledge/findings/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help.yaml
+  sha256: a21861118e66e0ce77572a020d30f678b9f7dcdf4e979701e3e7a052ac75b549
+- path: knowledge/findings/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc.yaml
+  sha256: 27e4f3086442125457523a6eb377c6f1df0ac6780ef9a2015627902c9e733941
+- path: knowledge/findings/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla.yaml
+  sha256: 47d41ff660691a6cbde301b668fb3339961e7c3de2fb512e93ab5b1c205f6794
+- path: knowledge/findings/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming.yaml
+  sha256: 54a92db7ee36086dd0549131e21327c1321509d65ad0546a1b5bed73b71f5164
+- path: knowledge/findings/you-have-match.yaml
+  sha256: 7226d2ac9db110f9f771a17300cfbaebab3fe0b085528c24b41d987178169c0f
+counts:
+  sources_read: 47
+  access:
+    metadata-only: 8
+    full-text: 11
+    not-found: 20
+    abstract-only: 8
+  attributions: 192
+  passed: 175
+  failed_open: 17
+  verdicts_passed:
+    supported: 18
+    partly: 50
+    not-in-text-read: 5
+    contradicted: 3
+    not-checkable: 99
+  claim_check_findings_added: 76
+  findings_scope_marked: 201
+  appraisals_rebased: 18
+  citation_fidelity:
+    misreported: 5
+    overstated: 12
+    matches: 1
+  unplaced: 2
+  texts_stored: 0
+notes: 'Readings dated 2026-12-11 (batches src-22..src-26, corner media); reader and verifier are different subagents, the
+  verifier re-opened sources and defaulted to reject. Only attributions the verifier passed are recorded; no passed attribution
+  carried a corrected verdict. Statuses: every new claim-check is stated, study-text, E0, tier raw; no finding status was
+  raised (K13). Quotes are short excerpts (max 40 words); no third-party text is stored. Metadata changes applied only where
+  the verifier re-opened the same record. OPEN (verifier failed, not recorded as results): src-22 alhazen-book-of-experiments
+  [f-haytham-book-first-described, f-haytham-alias-kitab-al-manazir]: reading said partly; verifier failed it (proposed: partly
+  (quote to be replaced by ''A seven volume work on optics, Kitab al-Manazir'')) | src-22 banch-budanova-participant-article
+  [f-banch-alg-participants-experience]: reading said not-checkable; verifier failed it (proposed: partly (single personal
+  account, consistent with combining the course with daily life; anecdote, not confirmation)) | src-22 banshenko-literature-implicit
+  [f-dark-prospective-memory-40]: reading said not-checkable; verifier failed it (proposed: partly) | src-23 element-115-synthesis-literature-implicit
+  [f-dub-2010-synthesis]: reading said partly; verifier failed it (proposed: supported) | src-23 erlacher-literature-implicit
+  [f-erlacher-japan-fewer]: reading said not-checkable; verifier failed it (proposed: supported (probable match; comparison
+  group ''other countries'')) | src-24 laberge-mild-technique [f-laberge-methods-effective-widespread]: reading said not-checkable;
+  verifier failed it (proposed: partly (review: promising, not verified reliably; not MILD-specific)) | src-25 lueth-2021-nightmares-phone
+  [f-schredl-lueth-key-clinical-work]: reading said supported; verifier failed it (proposed: partly) | src-25 mej-market-banchenko
+  [f-mkt-asset-valuation-costs-revenues]: reading said supported; verifier failed it (proposed: partly) | src-25 mild-technique
+  [f-lifehacks-mild-method]: reading said not-checkable; verifier failed it (proposed: partly) | src-26 stress-literature-implicit
+  [f-stress-sleep-cycles-five-phases]: reading said not-checkable; verifier failed it (proposed: not-in-text-read) | src-26
+  stress-literature-implicit [f-stress-sleep-cycles-five-phases]: reading said not-checkable; verifier failed it (proposed:
+  not-in-text-read) | src-26 stress-literature-implicit [f-stress-sleep-phases-1-2]: reading said not-checkable; verifier
+  failed it (proposed: not-in-text-read) | src-26 stress-literature-implicit [f-stress-sleep-phases-1-2]: reading said not-checkable;
+  verifier failed it (proposed: not-in-text-read) | src-26 stress-literature-implicit [f-stress-sleep-phases-3-4]: reading
+  said not-checkable; verifier failed it (proposed: not-in-text-read) | src-26 stress-literature-implicit [f-stress-sleep-phases-3-4]:
+  reading said not-checkable; verifier failed it (proposed: partly) | src-26 stress-literature-implicit [f-stress-sleep-function-open]:
+  reading said not-checkable; verifier failed it (proposed: not-in-text-read) | src-26 stress-literature-implicit [f-stress-sleep-function-open]:
+  reading said not-checkable; verifier failed it (proposed: not-in-text-read). NOT APPLIED (suggested by the reading, not
+  confirmed by the verifier): alhazen-book-of-experiments: say in the title that ''Book of Experiments'' is not an established
+  title of Kitab al-Manazir (Book of Optics). | castaneda-art-of-dreaming: year 1993, publisher HarperCollins (Open Library
+  record). | birezka-project: the stored URL now shows a different product page; the described project is absent. | hist-freud-theory:
+  year 1899/1900 (Die Traumdeutung), Brill translation 1913. | laberge-mild-technique and mild-technique: near-duplicate records;
+  the stored URL is an encyclopedia page. | lueth-2021-nightmares-phone: Crossref English title ''Conquering nightmares on
+  the phone: one-session counseling using imagery rehearsal therapy''. | popper-falsifiability: kind book (Logik der Forschung
+  1935 / The Logic of Scientific Discovery 1959); URL is an encyclopedia page. | sepehri-qi-publications: kind is a collection
+  of mixed venues, mostly preprints, not one article. | rempel-saveliev-dna-resonance-articles: kind is a collection (website
+  list), not one article. | gr-method-research: add the ASRP-affiliated 2024 paper (doi 10.58372/2835-6276.1206) as a second
+  source.. UNPLACED (no finding could be matched; not-checkable): src-22 asrp-media-induction-article: content.en.md:28, :44
+  (diet and methods mentioned by questioner) (not-checkable) | src-23 gr-method-research: stress-kills..., line 39 ("examples
+  from our practice") (not-checkable).'

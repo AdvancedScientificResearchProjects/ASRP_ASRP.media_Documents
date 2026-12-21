@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.2
+run_id: run-media-documents-0801
+date: '2026-12-09'
+corner: media-documents
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: documents/kvantovyy-intellekt-life-before-birth-and-life-after-death
+  sha256: null
+- path: documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations
+  sha256: null
+outputs:
+- path: knowledge/findings/kvantovyy-intellekt-life-before-birth-and-life-after-death.yaml
+  sha256: null
+- path: knowledge/findings/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations.yaml
+  sha256: null
+counts:
+  findings: 44
+notes: Writer run; the model is not recorded in `origin`.

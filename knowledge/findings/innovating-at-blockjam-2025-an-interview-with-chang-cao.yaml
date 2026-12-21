@@ -1,0 +1,809 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+findings:
+- id: f-chang-event-intro
+  claim_en: The ASRP.media host says the interview was recorded at the THETA EuroCon (European Theta Network Conference and
+    Hackathon 2025) in Berlin.
+  claim_ru: Ведущий ASRP.media говорит, что интервью записано на THETA EuroCon (Европейская конференция сети Theta и хакатон
+    2025) в Берлине.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3
+    quote: European Theta Network Conference & Hackathon 2025 in Berlin.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-chang-host-role
+  claim_en: The host, Mykhailo Kapustin, introduces himself as CTO and co-founder of Advanced Scientific Research projects.
+  claim_ru: Ведущий Михаил Капустин представляется как CTO и сооснователь Advanced Scientific Research projects.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3
+    quote: I'm a CTO and co-founder of Advanced Scientific Research projects.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-chang-guest-role
+  claim_en: The host introduces Chang Cao as one of the organizers of the event and co-founder of the Theta Network Conference.
+  claim_ru: Ведущий представляет Чанг Цао как одного из организаторов мероприятия и сооснователя конференции Theta Network.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3
+    quote: here we meet with one of organizers of this event, co-founder of Theta Network Conference,
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-chang-five-days
+  claim_en: Chang Cao says that BlockJam differs from other hackathons first of all by lasting five days instead of two or
+    three.
+  claim_ru: Чанг Цао говорит, что BlockJam отличается от других хакатонов прежде всего тем, что длится пять дней вместо двух-трёх.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:7
+    quote: it's five days instead of just like two or three days.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-time-to-prepare
+  claim_en: Chang Cao says that the longer time lets teams think through the project idea, the problem and the intended solution,
+    and prepare the pitch.
+  claim_ru: Чанг Цао говорит, что более долгий срок даёт командам время обдумать идею проекта, проблему и предполагаемое решение
+    и подготовить питч.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:7
+    quote: people or the teams have much, much longer time in order to really think about their project idea
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-conference-after
+  claim_en: Chang Cao says that after the hackathon two more days of a conference are organized, bringing together hackathon
+    participants and people from the wider crypto and Theta ecosystems.
+  claim_ru: Чанг Цао говорит, что после хакатона проходят ещё два дня конференции, где собираются участники хакатона и люди
+    из всей крипто-экосистемы и экосистемы Theta.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:7
+    quote: after our hackathon, we also organize like the two days of another conference
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-partnerships
+  claim_en: Chang Cao says that partnerships are built and people get to know each other at the conference days.
+  claim_ru: Чанг Цао говорит, что на днях конференции выстраиваются партнёрства и люди знакомятся.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:7
+    quote: this is where partnerships are built and also people really get to know each other.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-real-problems
+  claim_en: Chang Cao says that the key benefit for participants is working on real-life problems rather than artificial ones.
+  claim_ru: Чанг Цао говорит, что главная польза для участников в работе над реальными задачами, а не искусственными.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:15
+    quote: the key benefit is that you're literally working on real life problems and not some artificial problem
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-network-leverage
+  claim_en: Chang Cao says that without a network even a person with great ideas or the ability to build software lacks impact
+    and leverage, so building a network with key people in the crypto or AI space is among the most important factors.
+  claim_ru: Чанг Цао говорит, что без сети контактов даже человек с отличными идеями или умением создавать программы не имеет
+    влияния и рычага, поэтому сеть среди ключевых людей крипто- и ИИ-сферы одна из важнейших.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:15
+    quote: you don't have this same impact and leverage if you don't have the network.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-events-give-network
+  claim_en: Chang Cao says that BlockJam and THETA EuroCon provide a very good network to everyone who comes to both events.
+  claim_ru: Чанг Цао говорит, что BlockJam и THETA EuroCon дают очень хорошую сеть контактов всем, кто приходит на оба мероприятия.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:15
+    quote: provides a really, really good network to the people, to all the people who come to both events.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-nft-platform
+  claim_en: Chang Cao says that a co-founder had a really big NFT platform back in 2021.
+  claim_ru: Чанг Цао говорит, что у одного из сооснователей в 2021 году была очень большая NFT-платформа.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:23
+    quote: he had like a really big NFT platform back in 2021.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-upside-potential
+  claim_en: Chang Cao says that the founders saw upside potential and a big business opportunity in the Theta ecosystem, coming
+    from heavy business backgrounds.
+  claim_ru: Чанг Цао говорит, что основатели увидели в экосистеме Theta потенциал роста и большую бизнес-возможность, имея
+    сильный бизнес-опыт.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:23
+    quote: we saw the high or like the upside potential of this whole business case.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-why-event
+  claim_en: Chang Cao says that the founders chose to organise an event to share and spread their vision of the whole Theta
+    ecosystem.
+  claim_ru: Чанг Цао говорит, что основатели решили организовать мероприятие, чтобы показать и распространить своё видение
+    всей экосистемы Theta.
+  type: personal-account
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: case
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:23
+    quote: one of those things that you can do is like to make an organized event.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-prague-first
+  claim_en: Chang Cao says that the first Theta Hackathon took place last year in Prague and that this year the organisers
+    want to make everything bigger.
+  claim_ru: Чанг Цао говорит, что первый Theta Hackathon прошёл в прошлом году в Праге, а в этом году организаторы хотят сделать
+    всё масштабнее.
+  type: observation
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:23
+    quote: We saw the last year in Prague with the first Theta Hackathon and this year we want to make everything bigger
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-need-users
+  claim_en: Chang Cao says that every crypto and AI project needs people who use its ecosystem and infrastructure, which is
+    a reason for the hackathon.
+  claim_ru: Чанг Цао говорит, что каждому крипто- и ИИ-проекту нужны люди, которые используют его экосистему и инфраструктуру,
+    и это одна из причин хакатона.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:23
+    quote: in every crypto and in AI project, you need people who use your ecosystem
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-more-eyeballs
+  claim_en: Chang Cao says he hopes that, if the event grows, more attention will come to the whole Theta ecosystem.
+  claim_ru: 'Чанг Цао говорит, что надеется: если мероприятие вырастет, к экосистеме Theta придёт больше внимания.'
+  type: hypothesis
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:23
+    quote: hopefully in the future or if this event is getting bigger we're getting more eyeballs on the whole ecosystem.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-no-edge-cloud-plans
+  claim_en: Asked about future plans for the conference and the Edge Cloud platform, the speaker does not describe any plans
+    for Edge Cloud; he answers with the reasons for founding the conference and a hope for growth.
+  claim_ru: На вопрос о будущих планах конференции и платформы Edge Cloud собеседник не описывает планов по Edge Cloud; он
+    отвечает причинами основания конференции и надеждой на рост.
+  type: observation
+  polarity: negative
+  scope_en: Reading of the question and answer in one interview.
+  scope_ru: Прочтение вопроса и ответа в одном интервью.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:19
+    quote: what are the future plans for developing of
+    relation: supports
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:23
+    quote: hopefully in the future or if this event is getting bigger
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker
+- id: f-chang-closing-thanks
+  claim_en: The host closes by thanking the guest and calling his answers insightful information.
+  claim_ru: Ведущий завершает благодарностью гостю и называет его ответы содержательной информацией.
+  type: opinion
+  polarity: null
+  scope_en: One statement in an ASRP.media piece; no data or reference shown.
+  scope_ru: Одно утверждение в материале ASRP.media; данных и ссылок нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: expert-opinion
+  voice: editor
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:27
+    quote: We appreciate your answers.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+- id: f-chang-wording-inconsistent
+  claim_en: The speaker names the length as five days and later as five or six days; the second figure seems to include the
+    conference days he describes.
+  claim_ru: Собеседник называет длительность пять дней, а позже пять-шесть дней; вторая цифра, по-видимому, включает дни конференции,
+    которые он описывает.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Two figures in one answer; the text does not say they conflict.
+  scope_ru: Две цифры в одном ответе; текст не говорит, что они противоречат.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  voice: speaker
+  evidence:
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:7
+    quote: it's five days instead of just like two or three days.
+    relation: supports
+  - source: self
+    locator: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:7
+    quote: after five, six days here
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: Claim adds an inference ('the second figure seems to include the conference days') that no quote states; 5 days
+      plus 2 conference days would also not give 6. Not shown as a real inconsistency.
+  external: 'no'
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  speaker: chang-cao-speaker

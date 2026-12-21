@@ -1,0 +1,78 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-innovating-at-blockjam-2025-interview-chang-cao
+  path: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao
+  title_en: 'Innovating at BlockJam 2025: An Interview with Chang Cao'
+  title_ru: 'Инновации на BlockJam 2025: интервью с Чанг Цао'
+  genre: interview
+  topic: blockjam-2025
+  author_en: null
+  series:
+    id: blockjam-2025-interviews
+    part: 1
+    of: 2
+  thesis_en: Chang Cao, a co-organizer of THETA EuroCon, says that BlockJam stands out by its five-day length, real-life tasks
+    and the networking it offers, and that the organisers founded the event to spread their vision of the Theta ecosystem
+    and bring users to it.
+  thesis_ru: Чанг Цао, один из организаторов THETA EuroCon, говорит, что BlockJam выделяется пятидневной длительностью, реальными
+    задачами и возможностями для знакомств, а организаторы основали мероприятие, чтобы распространить видение экосистемы Theta
+    и привлечь пользователей.
+  rests_on:
+  - finding: f-chang-five-days
+    relation: supports
+  - finding: f-chang-real-problems
+    relation: supports
+  - finding: f-chang-network-leverage
+    relation: supports
+  - finding: f-chang-why-event
+    relation: supports
+  - finding: f-chang-need-users
+    relation: supports
+  - finding: f-chang-no-edge-cloud-plans
+    relation: qualifies
+  source_base_en: An interview in which every substantive statement is the guest's own opinion or account; the host's questions
+    and framing carry the editor's voice. Nothing is cited and no data, numbers beyond dates, or documents are shown. Only
+    LinkedIn pages are linked, none opened.
+  source_base_ru: Интервью, где все содержательные утверждения это мнения или рассказ самого гостя; вопросы и рамка ведущего
+    это голос редактора. Ничего не цитируется, данных и документов нет, кроме дат. Даны лишь ссылки на страницы LinkedIn,
+    ни одна не открывалась.
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo
+    relation: part_of_series
+    note_en: Second interview of the same event with another co-founder; the host asks the same three questions.
+    note_ru: Второе интервью с того же мероприятия с другим сооснователем; ведущий задаёт те же три вопроса.
+    evidence: thematic
+  - document: documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo
+    relation: related
+    note_en: 'Both interviews speak about the first Theta Hackathon: here it was last year in Prague, there this year''s hackathon
+      is called the very first. They may mean different events; this is not a confirmed contradiction.'
+    note_ru: 'В обоих интервью речь о первом Theta Hackathon: здесь он прошёл в прошлом году в Праге, там нынешний хакатон
+      назван самым первым. Возможно, речь о разных событиях; противоречие не подтверждено.'
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'product: THETA EuroCon / BlockJam Hackathon (third-party event)'
+    relation: mentions
+    note_en: Event of a non-ASRP organiser covered by ASRP.media.
+    note_ru: Мероприятие стороннего организатора, освещаемое ASRP.media.
+  - target: 'product: Theta Edge Cloud (third party)'
+    relation: mentions
+    note_en: Named in the question; the speaker does not discuss it.
+    note_ru: Названа в вопросе; собеседник её не обсуждает.
+  open_questions_en:
+  - Was the first Theta Hackathon in Prague last year, as the guest says, or is this year's hackathon the first, as the other
+    guest says?
+  - The guest names a co-founder by first name only (Emre); who is meant is not stated in the piece.
+  open_questions_ru:
+  - Прошёл ли первый Theta Hackathon в Праге в прошлом году, как говорит гость, или нынешний хакатон первый, как говорит другой
+    гость?
+  - Гость называет сооснователя только по имени (Emre); кто это, в материале не сказано.
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0505
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0605x
+    verified_at: '2026-12-09'

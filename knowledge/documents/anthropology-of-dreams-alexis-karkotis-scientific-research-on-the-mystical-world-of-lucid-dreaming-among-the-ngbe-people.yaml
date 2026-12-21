@@ -1,0 +1,88 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-anthropology-of-dreams-alexis-karkotis-ngobe-people
+  path: documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people
+  title_en: 'Anthropology of Dreams: Alexis Karkotis'' scientific research on the mystical world of lucid dreaming among the
+    Ngöbe people in Panama.'
+  title_ru: 'Антропология снов: научное исследование Алексиса Каркотиса о мистическом мире осознанных сновидений у народа
+    нгобе в Панаме.'
+  genre: interview
+  topic: lucid-dreaming
+  thesis_en: 'Alexis Karkotis says, from 18 months of fieldwork, that dreams are socially central to the Ngobe-Bugle of Panama:
+    they are discussed each morning, shape the next day''s activities, sit in one dimension with spirits, and are tied to
+    a segmented sleep pattern unlike the Western 8-hour block.'
+  thesis_ru: 'Алексис Каркотис говорит, по итогам 18 месяцев полевой работы, что сны занимают центральное место в жизни нгобе-бугле
+    Панамы: их обсуждают каждое утро, они определяют занятия следующего дня, существуют в одном измерении с духами и связаны
+    с сегментированным сном, непохожим на западный 8-часовой блок.'
+  rests_on:
+  - finding: f-karkotis-morning-greeting
+    relation: supports
+  - finding: f-karkotis-nightmare-no-activity
+    relation: supports
+  - finding: f-karkotis-bag-weaving
+    relation: supports
+  - finding: f-karkotis-blurred-ontology
+    relation: supports
+  - finding: f-karkotis-segmented-sleep
+    relation: supports
+  - finding: f-karkotis-animists-spirits
+    relation: supports
+  - finding: f-karkotis-18-months
+    relation: supports
+  - finding: f-karkotis-avoid-western-centrism
+    relation: supports
+  - finding: f-karkotis-vivid-dream-elders
+    relation: supports
+  author_en: 'Tatiana Burilova (author of the material); translation and editing: Mykhailo Kapustin'
+  series: null
+  source_base_en: A first-person interview with an anthropologist. Almost all statements are personal accounts of his own
+    fieldwork in Panama (own-text, speaker voice), unsupported by field data, counts or recordings. One work is named by author
+    and year only (Viveiros de Castro, 1998); the participant-observation method and the cross-cultural generalisations (a
+    pattern 'around the world', segmented sleep among 'many indigenous peoples') lean on a tradition or unnamed literature.
+    The title promises lucid dreaming among the Ngobe, but the answers describe dreams, nightmares and sleep rhythm, not lucid
+    dreaming.
+  source_base_ru: Интервью от первого лица с антропологом. Почти все утверждения это личные свидетельства о его полевой работе
+    в Панаме (own-text, голос говорящего) без полевых данных, чисел и записей. Одна работа названа только автором и годом
+    (Вивейруш де Кастру, 1998); метод включённого наблюдения и межкультурные обобщения (закономерность «по всему миру», сегментированный
+    сон у «многих коренных народов») опираются на традицию или неназванную литературу. Заголовок обещает осознанные сны у
+    нгобе, но ответы описывают сны, кошмары и режим сна, а не осознанные сны.
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help
+    relation: related
+    note_en: Both are interviews on how dreams are understood; Schredl treats dreams as a subjective experience of the working
+      brain while Karkotis describes a cultural view of dreams; thematic only.
+    note_ru: Оба интервью о том, как понимают сны; Шредль видит сны как субъективный опыт работающего мозга, Каркотис описывает
+      культурный взгляд на сны; связь тематическая.
+    evidence: thematic
+  links_research: []
+  links_other_hubs:
+  - target: 'person: Tatiana Burilova (author of the material); Mykhailo Kapustin (translation and editing)'
+    relation: mentions
+    note_en: Credit line at the end of the article; ASRP.media staff.
+    note_ru: Строка авторства в конце статьи; сотрудники ASRP.media.
+  - target: 'organization: Advanced Scientific Research Projects & Association of Sleep Research Projects'
+    relation: mentions
+    note_en: The interviewer names ASRP as a sleep-research group interested in the topic (line 31).
+    note_ru: Интервьюер называет ASRP исследовательской группой по сну, интересующейся этой темой (строка 31).
+  open_questions_en:
+  - Identify the Viveiros de Castro 1998 work the interviewee names (title and venue are not in the text).
+  - The title speaks of lucid dreaming among the Ngobe; no answer describes it. Check the RU text and other parts of the original
+    interview.
+  - The spellings Alexis / Aleksis and kiga / chakare / kigi differ; check against the RU text and the source.
+  - Population and territory figures are the interviewee's estimates with no source; check against a census or published ethnography.
+  open_questions_ru:
+  - Установить работу Вивейруша де Кастру 1998 года, которую называет интервьюируемый (название и издание в тексте не указаны).
+  - Заголовок говорит об осознанных снах у нгобе, но ни один ответ их не описывает. Сверить с русским текстом и другими частями
+    исходного интервью.
+  - Написания Alexis / Aleksis и kiga / chakare / kigi различаются; сверить с русским текстом и источником.
+  - Численность населения и размер территории это оценки интервьюируемого без источника; сверить с переписью или опубликованной
+    этнографией.
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-media-documents-0301

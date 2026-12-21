@@ -1,0 +1,86 @@
+standard: asrp-knowledge/1.2
+corner: media-documents
+document:
+  id: d-aristotle-dreams-perspective
+  path: documents/dreams-in-ancient-greek-philosophy-aristotles-perspective
+  title_en: 'Dreams in Ancient Greek Philosophy: Aristotle''s Perspective'
+  title_ru: 'Сновидения в древнегреческой философии: взгляд Аристотеля'
+  genre: explainer
+  topic: history-and-philosophy
+  thesis_en: 'Aristotle studied sleep and dreams: he described sleep physiology, classified dreams into four kinds, discussed
+    a state of aware dreaming, and held that some dreams can predict the future.'
+  thesis_ru: 'Аристотель изучал сон и сновидения: описал физиологию сна, разделил сны на четыре вида, обсуждал состояние осознанного
+    сновидения и считал, что некоторые сны могут предсказывать будущее.'
+  rests_on:
+  - finding: f-arist-classification-four-types
+    relation: supports
+  - finding: f-arist-sleep-physiology-analysis
+    relation: supports
+  - finding: f-arist-enypnion-awareness-control
+    relation: supports
+  - finding: f-arist-prophetic-dreams
+    relation: supports
+  - finding: f-arist-predictive-dreams-convey-info
+    relation: supports
+  source_base_en: 'A summary of Aristotle''s views on sleep and dreams. It leans on Aristotle throughout but cites no passage,
+    edition or translation; the two named works (''On Dreams'', ''On Predictions in Dreams'') are identified only from background
+    knowledge. The sleep-physiology paragraph names no work at all, and the ''enypnion'' reading is the article''s own. The
+    only explicit cross-reference is to another ASRP.media article. Credits as printed: author Anna Budanova; translation
+    and editing Mykhailo Kapustin.'
+  source_base_ru: 'Изложение взглядов Аристотеля на сон и сновидения. Статья всё время опирается на Аристотеля, но не приводит
+    ни места, ни издания, ни перевода; два названных труда («О сновидениях», «О предсказаниях во сне») определены только по
+    общим знаниям. Абзац о физиологии сна не называет труда вовсе, а прочтение «enypnion» — собственное статьи. Единственная
+    явная перекрёстная ссылка — на другую статью ASRP.media. Авторство по тексту: Анна Буданова; перевод и редактура: Михаил
+    Капустин.'
+  author_en: Anna Budanova
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  links_internal:
+  - document: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea
+    relation: cites
+    note_en: Names it by title for modern dream-interpretation methods.
+    note_ru: Называет её по заглавию как источник о современных методах толкования снов.
+    evidence: content.en.md:26
+  - document: documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science
+    relation: related
+    note_en: Historical survey of dream research; no textual link.
+    note_ru: Исторический обзор исследований снов; текстовой связи нет.
+    evidence: thematic
+  - document: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science
+    relation: related
+    note_en: Same topic (history and philosophy of dreams); no textual link.
+    note_ru: Та же тема (история и философия снов); текстовой связи нет.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-dreams-forecast-events-unproven
+    relation: same_topic
+    strength: thematic
+    finding: f-arist-predictive-dreams-convey-info
+    note_en: The article retells Aristotle's view that predictive dreams can convey information about future events; the hub
+      claim concerns ASRP's own dream-forecasting. Same subject only; the article cites no study.
+    note_ru: Статья пересказывает взгляд Аристотеля, что предсказательные сны могут нести информацию о будущем; claim хаба
+      касается собственных ASRP-прогнозов по снам. Только общая тема; статья не ссылается на исследования.
+  links_other_hubs: []
+  open_questions_en:
+  - 'Identify the passages: the article names no work for sleep physiology (lines 1-3) and only titles for the dream works;
+    check each statement against the text of Aristotle (e.g. the Parva Naturalia).'
+  - Line 28 gives the Greek title Περὶ τῶν ἐνυπνίων for 'On Predictions in Dreams', which is normally the title of 'On Dreams';
+    check the titles and whether the second work is the one on prophecy in sleep.
+  - 'Check the reading of ''enypnion'' as a state of controllable or lucid dreaming (lines 16 and 20): in Greek it ordinarily
+    means an ordinary dream; the article may attribute a later idea to Aristotle.'
+  - Line 3 attributes 'processes in the brain' to Aristotle; check, as Aristotle placed sensation and sleep in the heart.
+  open_questions_ru:
+  - 'Найти места в тексте: для физиологии сна труд не назван (строки 1-3), для работ о снах даны лишь заглавия; сверить каждое
+    утверждение с текстом Аристотеля (например, Parva Naturalia).'
+  - Строка 28 даёт греческое заглавие Περὶ τῶν ἐνυπνίων для «О предсказаниях во сне», хотя так обычно называется «О сновидениях»;
+    проверить заглавия и то, что второй труд — о предсказании во сне.
+  - 'Проверить прочтение «enypnion» как состояния управляемого или осознанного сна (строки 16 и 20): по-гречески слово обычно
+    означает обычный сон; статья может приписывать Аристотелю более позднюю идею.'
+  - Строка 3 приписывает Аристотелю «процессы в мозге»; проверить, так как Аристотель связывал ощущение и сон с сердцем.
+  origin: agent:2026-12-09:run-media-documents-0503
+  verification:
+    semantic: pass
+    verified_by: agent:sonnet:run-media-documents-0603x
+    verified_at: '2026-12-09'
+  as_of: '2026-12-09'
