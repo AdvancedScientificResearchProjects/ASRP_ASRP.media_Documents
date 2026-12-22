@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 330" width="1180" height="330" role="img" aria-labelledby="t d">
 <title id="t">One document folder</title>
-<desc id="d">A folder documents/&lt;slug&gt;/ with five parts: README.md summary card, content.en.md English body, content.ru.md Russian body, index.md both languages in one page, metadata.yaml source traceability, and images/&lt;name&gt;/metadata.yaml image records. Counts: 29 cards, 29 English bodies, 29 Russian bodies, 29 index pages, 36 image records.</desc>
+<desc id="d">A folder documents/&lt;slug&gt;/ with five parts: README.md summary card, content.en.md English body, content.ru.md Russian body, index.md both languages in one page, metadata.yaml source traceability, and images/&lt;name&gt;/metadata.yaml image records. Counts: 30 cards, 29 English bodies, 29 Russian bodies, 29 index pages, 36 image records.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1180' height='330' rx='18' fill='url(#bg)'/>
 
@@ -10,7 +10,7 @@
 <rect x='24' y='105' width='200' height='110' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
 <text x='124.0' y='147.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>README.md</text>
 <text x='124.0' y='167.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>summary card</text>
-<text x='124.0' y='188.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='middle' font-weight='800'>29 files</text>
+<text x='124.0' y='188.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='middle' font-weight='800'>30 files</text>
 <rect x='244' y='105' width='200' height='110' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
 <text x='344.0' y='147.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>content.en.md</text>
 <text x='344.0' y='167.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>English body</text>

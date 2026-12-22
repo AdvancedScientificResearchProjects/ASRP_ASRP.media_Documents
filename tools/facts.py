@@ -39,7 +39,11 @@ def pre_files():
 
 def facts():
     F = {}
-    slugs = sorted(d for d in os.listdir(os.path.join(ROOT, "documents")) if os.path.isdir(os.path.join(ROOT, "documents", d)))
+    # Count the current public versions of paths in the migration recorded at TAG. Later additions use
+    # a different layout and are outside that historical inventory.
+    pf = pre_files()
+    slugs = sorted({p.split("/")[1] for p in pf
+                    if p.startswith("documents/") and p.count("/") >= 2})
     F["docs"] = len(slugs)
     types, status, topics, free = {}, {}, {}, 0
     en = ru = both = 0
@@ -49,8 +53,8 @@ def facts():
         status[scalar(m, "source_status")] = status.get(scalar(m, "source_status"), 0) + 1
         topics[scalar(m, "topic_slug")] = topics.get(scalar(m, "topic_slug"), 0) + 1
         free += scalar(m, "free") == "true"
-        has_en = os.path.exists(os.path.join(ROOT, "documents", s, "content.en.md"))
-        has_ru = os.path.exists(os.path.join(ROOT, "documents", s, "content.ru.md"))
+        has_en = ("documents/%s/content.en.md" % s) in pf
+        has_ru = ("documents/%s/content.ru.md" % s) in pf
         en += has_en
         ru += has_ru
         both += has_en and has_ru
@@ -60,18 +64,18 @@ def facts():
     F["topics"] = len(topics)
     F["free_true"] = free
     F["en_bodies"], F["ru_bodies"], F["both_langs"] = en, ru, both
-    F["index_md"] = len(glob.glob(os.path.join(ROOT, "documents", "*", "index.md")))
-    F["doc_readmes"] = len(glob.glob(os.path.join(ROOT, "documents", "*", "README.md")))
-    F["image_meta"] = len(glob.glob(os.path.join(ROOT, "documents", "*", "images", "*", "metadata.yaml")))
-    F["image_no_binary"] = sum("binary_in_export: false" in open(p, encoding="utf-8").read()
-                               for p in glob.glob(os.path.join(ROOT, "documents", "*", "images", "*", "metadata.yaml")))
-    F["topic_pages"] = len([f for f in os.listdir(os.path.join(ROOT, "topics")) if f.endswith(".md") and f != "README.md"])
+    F["index_md"] = sum(f.endswith("/index.md") and f.startswith("documents/") for f in pf)
+    F["doc_readmes"] = sum(f.endswith("/README.md") and f.startswith("documents/") for f in pf)
+    images = [f for f in pf if f.startswith("documents/") and "/images/" in f and f.endswith("/metadata.yaml")]
+    F["image_meta"] = len(images)
+    F["image_no_binary"] = sum("binary_in_export: false" in read(f) for f in images)
+    F["topic_pages"] = sum(f.startswith("topics/") and f.endswith(".md") and f != "topics/README.md" for f in pf)
     words = {"en": 0, "ru": 0}
     for lang in words:
-        for p in glob.glob(os.path.join(ROOT, "documents", "*", "content.%s.md" % lang)):
-            words[lang] += len(open(p, encoding="utf-8").read().split())
+        for path in pf:
+            if path.startswith("documents/") and path.endswith("/content.%s.md" % lang):
+                words[lang] += len(read(path).split())
     F["words_en"], F["words_ru"] = words["en"], words["ru"]
-    pf = pre_files()
     F["files_pre"] = len(pf)
     F["md_pre"] = sum(f.endswith(".md") for f in pf)
     F["yaml_pre"] = sum(f.endswith(".yaml") for f in pf)
