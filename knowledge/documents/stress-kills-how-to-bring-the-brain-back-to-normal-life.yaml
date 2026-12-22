@@ -28,10 +28,6 @@ document:
     relation: supports
   - finding: f-stress-fifteen-years-effective
     relation: supports
-  - finding: f-stress-ex1-st-petersburg
-    relation: supports
-  - finding: f-stress-ex3-tomsk-clinical-death
-    relation: supports
   - finding: f-stress-own-version-individual-frequencies
     relation: supports
   - finding: f-stress-entrainment-range

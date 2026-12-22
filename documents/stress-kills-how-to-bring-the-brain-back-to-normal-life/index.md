@@ -38,39 +38,39 @@ What results are usually achieved when applying your technique? Can you provide 
 >
 > *But, as a scientist and doctor, I want to remind you that the brain of a person and humanity determines much in the life of society. The brain is a collection of centers that are the alpha and omega in managing the mental and personal activity of a person. It must be in an optimal functional mode, which provides the owner with all its astronomical capabilities.*
 >
-> *The use of alpha stimulation improves brain function at a physiological level. The potential increases, thinking stereotypes are eliminated. This method of correction does not cause addiction. On the contrary, the longer you perform stimulation with alpha rhythms, the more stable the effect. For example, if after work or intense activities you need to quickly restore your strength, you can listen to neurotraining and already after 30-40 minutes regain vigor, good mood, and increased brain performance, as the balance of the “excitement-inhibition” rhythms is restored.*
->
-> *I will give examples from our practice:*
->
-> ***Example No. 1 (St. Petersburg)***
->
-> *In St. Petersburg, there lives a family that was involved in a serious car accident. At the time of the accident, they had an 11-month-old child who suffered more than others. He was taken to intensive care, recovered for a long time, and left the hospital with a diagnosis of “mental development delay” (MDD). The child came to our Center at the age of 11. During all this time, the parents consulted various specialists.*
->
-> *The little one attended a correctional school, he had a very poor memory: he had to learn poems for several days, it was impossible to engage in sports as he could not reproduce the sequence of movements.*
->
-> *The recovery course in our Center took four months: every month we recorded a new neurotrack, and after this time, global changes occurred. Now the child remembers the poem in seven minutes with two repetitions (it used to take four days). He started doing sports, reading books, and moreover - writing music! The progress was very significant.*
->
-> ***Example No. 2 (Tomsk)***
->
-> *A 5.5-year-old child. In the womb, he suffered from toxic substances, alcohol, and drugs. The child was brought to the appointment by his grandmother. Developmental delay, mental development delay (MDD), candidate for a correctional school with a complex type. In the first six months of recovery at our Center, there were no changes. By the age of seven, the child went to a regular school with fully restored functions and became the best student in the class. They did not contact us again. Now he is a student at an arts college, plays two musical instruments. We have a confirmed positive result.*
->
-> ***Example No. 3 (Tomsk)***
->
-> *A 6-year-old girl experienced clinical death in her first year of life. The result - lack of contact with the environment, low energy, practically zero adaptation. She was taken to various councils, but there was no result. After four days of listening to the neurotrack, the girl spoke. Her first phrase was “I have a pom-pom on my hat.” Her father fell to his knees before her! After two months, we fully restored her.*
->
-> ***Example No. 4 (Republic of Khakassia)***
->
-> *Here is another practically incredible case - a boy with a diagnosis of “autism” began to do mental arithmetic in four languages after listening to the neurotrack. Moreover, no one taught him this, the ability opened up suddenly.*
->
-> ***Example No. 5 (Kemerovo)***
->
-> *A boy from a foster family with aggressive behavior, hyperactive, unable to sit still for even three minutes. After a month of listening to the neurotrack, the child's psyche normalized, and the boy happily went to kindergarten, began to compose poetry.*
->
-> ***Example No. 6 (Moscow)***
->
-> *One of the most difficult cases. A boy with a diagnosis of “autism”. He received neurocorrection every month for a long time. As a result, the child adapts well to the surrounding space, takes responsibility for his younger brother in the store, on the street. He stopped expressing emotions by screaming, understands addressed speech, studies musical notation, sings well, and is interested in swimming. For about a year, he has been recording a preventive neurotrack.*
->
-> *In conclusion, I will say that our method allows to neutralize all electrical “breakdowns” with the help of neurophysiological wifi.*
+> **Editorial note.** This public version discusses stress in general terms and omits an individual account. The material does not establish treatment efficacy or predict recovery.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### **ASRP.media:**
 
@@ -354,39 +354,39 @@ Translation and editing: [***Mykhailo Kapustin***](https://www.linkedin.com/in/m
 >
 > *Но, как ученый и врач хочу напомнить, что мозг человека и человечества много определяет в жизни общества. Мозг - это совокупность центров, являющихся альфой и омегой в управлении психической и личностной активностью человека. Он должен находиться в оптимальном функциональном режиме, который представляет в распоряжение хозяина все свои астрономические возможности.*
 >
-> *Применение альфа-стимуляции улучшает работу мозга на физиологическом уровне. Повышается потенциал, устраняются стереотипы мышления. Этот способ коррекции не вызывает привыкания. Напротив, чем дольше вы производите стимуляцию альфа-ритмами, тем стабильнее эффект. Например, если после работы или интенсивных занятий необходимо быстро восстановить свои силы, вы можете послушать нейротренинг и уже через 30-40 минут вернуть бодрость, хорошее настроение и повышенную работоспособность головного мозга, так как баланс ритмов “возбуждения-торможения” восстанавливается.*
->
-> *Приведу примеры из нашей практики:*
->
-> ***Пример №1 (г. Санкт-Петербург)***
->
-> *В Санкт-Петербурге живет семья, которая попала в тяжелую автомобильную аварию. В момент аварии с ними был 11-месячный ребенок, который пострадал больше других. Он попал в реанимацию, долго восстанавливался и вышел из больницы с диагнозом “задержка психического развития” (ЗПР). К нам в Центр ребенок попал в 11 лет. В течение всего этого времени родители обращались к разным специалистам.*
->
-> *Малыш посещал коррекционную школу, у него была очень плохая память: приходилось учить стихи по нескольку дней, было невозможно заниматься спортом, поскольку он не мог воспроизвести последовательность движений.*
->
-> *Курс восстановления в нашем Центре занял четыре месяца: каждый месяц мы записывали новый нейротрек, и по прошествии этого времени произошли глобальные изменения. Теперь стихотворение ребенок запоминает за семь минут в два повторения (было четыре дня). Начал заниматься спортом, читать книги и более того - писать музыку! Прогресс произошел очень значительный.*
->
-> ***Пример №2 (г. Томск)***
->
-> *Ребенок 5,5 лет. В утробе матери страдал от токсических веществ, алкоголя и наркотиков. Малыша на приём привела бабушка. Отставание в развитии, задержка психического развития (ЗПР), кандидат на коррекционную школу со сложным типом. Первые полгода восстановления в нашем Центре у него не было никаких изменений. К семи годам ребенок пошел в обычную школу с полностью восстановленными функциями и стал лучшим учеником в классе. Больше они к нам не обращались. Сейчас он - студент колледжа искусств, играет на двух музыкальных инструментах. Мы имеем закрепленный положительный результат.*
->
-> ***Пример №3 (г. Томск)***
->
-> *Девочка 6 лет перенесла клиническую смерть в первый год жизни. Результат - отсутствие контакта с окружающей средой, низкая энергетика, практически нулевая адаптация. Её водили по всевозможным консилиумам, но результата не было. Через четыре дня прослушивания нейротрека малышка заговорила. Первая ее фраза была “У меня на шапке помпон”. Отец упал перед ней на колени! Через два месяца мы её полностью восстановили.*
->
-> ***Пример №4 (Республика Хакасия)***
->
-> *Вот ещё практически невероятное - мальчик с диагнозом “аутизм” после прослушивания нейротрека начал вести устный счёт на четырех языках. Причём его никто этому не учил, способность открылась внезапно.*
->
-> ***Пример №5 (г. Кемерово)***
->
-> *Мальчик из приёмной семьи с агрессивным поведением, гиперактивный, не способный усидеть на месте даже трёх минут. После месяца прослушивания нейротрека психика ребенка нормализовалась, мальчик с удовольствием пошёл в детский сад, начал сочинять стихи.*
->
-> ***Пример №6 (г. Москва)***
->
-> *Один из самых сложных случаев. Мальчик с диагнозом “аутизм”. Получали нейрокоррекцию каждый месяц длительное время. В результате малыш хорошо адаптируется в окружающем пространстве, берет ответственность за младшего брата в магазине, на улице. Перестал выражать эмоции криком, понимает обращённую речь, изучает нотную грамоту, хорошо поёт, увлекается плаванием. Около года записывает профилактический нейротрек.*
->
-> *Подводя итоги, скажу, что наш метод позволяет нивелировать все электрические “поломки” с помощью нейрофизиологического вайфая.*
+> **Примечание редакции.** Публикуем общее обсуждение стресса без индивидуальной истории. Этот материал не устанавливает эффективность лечения и не позволяет прогнозировать восстановление.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### **ASRP.media:**
 

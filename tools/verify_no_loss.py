@@ -21,8 +21,8 @@ Checks (H = hard, fails the run; S = soft, listed for human review)
     H6 every heading anchor of OLD exists as a legacy <a id> in README.md
     H7 no broken relative link / fragment in any tracked Markdown file
     H8 no file deleted relative to the tag
-    H9 no existing content file changed relative to the tag (only README.md / README.ru.md are rewritten,
-       everything else is added: guide/, tools/, tests/, archive/); so the only OLD text is the archived README
+    H9 tagged content stays unchanged except the README and the three pinned A05 redactions.
+    H10 SHA-256 checks every tagged file except README.md against the tag or approved public text.
     S1 every proper name of OLD is present in NEW
     S2 sentence level: word-trigram coverage of every OLD text segment in the same-language
        corpus (threshold 0.8)
@@ -46,6 +46,16 @@ from inventory import inventory, github_slug, MDLINK_RE  # noqa: E402
 ARCHIVE = "archive/README_2026-11-19_pre-showcase.md"
 TAG = "pre-showcase-2026-11"
 THRESHOLD = 0.8
+# A05: require the exact public versions. Restoration of the old passage must fail.
+PUBLIC_REDACTIONS = {
+    "documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/index.md":
+        "8c5a8ec0eda5c7555f541b08f491c73389c9125bc7520aa10b892f79efbbbece",
+    "documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md":
+        "1a06fef1d06ed9fdece417d7fb8c30af789179cde37cef9bfec1e18c0144eae3",
+    "documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.ru.md":
+        "91d16670787c04a5ee3ab2e0ad0e393aa765791c7d573ebda46e89bfb9e0d3d6",
+}
+
 WAIVERS = "tools/waivers.json"
 EXTRA_PAIRS = []  # no other page was split into language twins in this repository
 WORD_RE = re.compile(r"[^\W_]+", re.UNICODE)
@@ -214,15 +224,17 @@ def main():
             continue
         if path in ("README.md", "README.ru.md"):
             continue
+        if status == "M" and path in PUBLIC_REDACTIONS:
+            continue  # H10 checks the exact replacement bytes below.
         touched.append(ln)
     res["hard"]["H9_content_files_changed"] = touched
 
-    # H10 byte-identity: every file of the base tag (except README.md) has the same sha256 in the working tree
+    # H10 byte-identity against the tag or an explicit public replacement.
     bad = []
     for path in subprocess.run(["git", "ls-tree", "-r", "--name-only", TAG], capture_output=True, text=True).stdout.split("\n"):
         if not path or path == "README.md":
             continue
-        want = hashlib.sha256(subprocess.run(["git", "show", "%s:%s" % (TAG, path)], capture_output=True).stdout).hexdigest()
+        want = PUBLIC_REDACTIONS.get(path) or hashlib.sha256(subprocess.run(["git", "show", "%s:%s" % (TAG, path)], capture_output=True).stdout).hexdigest()
         try:
             got = hashlib.sha256(open(path, "rb").read()).hexdigest()
         except OSError:
