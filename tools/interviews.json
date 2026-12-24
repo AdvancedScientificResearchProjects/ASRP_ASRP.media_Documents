@@ -1,0 +1,1581 @@
+{
+ "topics": [
+  {
+   "id": "lab",
+   "en": "Lucid-dream research: methods and limits",
+   "ru": "Исследования осознанных снов: методы и ограничения"
+  },
+  {
+   "id": "induction",
+   "en": "Inducing lucid dreams",
+   "ru": "Индукция осознанных снов"
+  },
+  {
+   "id": "uses",
+   "en": "What lucid dreams or altered states could be used for",
+   "ru": "Для чего применяют сны и состояния"
+  },
+  {
+   "id": "nature",
+   "en": "The nature of sleep and dreams",
+   "ru": "Природа сна и сновидений"
+  },
+  {
+   "id": "culture",
+   "en": "Dreams and culture",
+   "ru": "Сны и культура"
+  },
+  {
+   "id": "science",
+   "en": "Science, its state and plans",
+   "ru": "Наука: состояние и планы"
+  },
+  {
+   "id": "mind",
+   "en": "States of consciousness and their transfer",
+   "ru": "Состояния сознания и их передача"
+  },
+  {
+   "id": "tech",
+   "en": "Neurointerfaces, art, hiring",
+   "ru": "Нейроинтерфейсы, искусство, найм"
+  },
+  {
+   "id": "bio",
+   "en": "DNA and electromagnetic fields",
+   "ru": "ДНК и электромагнитные поля"
+  },
+  {
+   "id": "physics",
+   "en": "Physics, pyramids, UFO reports",
+   "ru": "Физика, пирамиды, сообщения о НЛО"
+  },
+  {
+   "id": "elements",
+   "en": "Superheavy elements",
+   "ru": "Сверхтяжёлые элементы"
+  },
+  {
+   "id": "web3",
+   "en": "BlockJam 2025 hackathon",
+   "ru": "Хакатон BlockJam 2025"
+  }
+ ],
+ "speakers": {
+  "dorokhov": {
+   "name_en": "Vladimir Dorokhov",
+   "name_ru": "Владимир Дорохов",
+   "doc": "a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t",
+   "role_en": [
+    {
+     "text": "Professor V. B. Dorokhov",
+     "file": "index.md",
+     "line": 1
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "профессора РАН В. Б. Дорохова",
+     "file": "index.md",
+     "line": 1
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2023-04-18"
+  },
+  "karkotis": {
+   "name_en": "Alexis Karkotis",
+   "name_ru": "Алексис Каркотис",
+   "doc": "anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people",
+   "role_en": [
+    {
+     "text": "doctoral dissertation in social anthropology at the University of Bristol",
+     "file": "content.en.md",
+     "line": 1
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "докторскую диссертацию по социальной антропологии в Бристольском университете",
+     "file": "content.ru.md",
+     "line": 1
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2023-03-27"
+  },
+  "schredl": {
+   "name_en": "Michael Schredl",
+   "name_ru": "Михаэль Шредль",
+   "doc": "this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help",
+   "role_en": [
+    {
+     "text": "Professor Michael Schredl",
+     "file": "index.md",
+     "line": 1
+    },
+    {
+     "text": "As a psychologist",
+     "file": "content.en.md",
+     "line": 7
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "Профессор Михаэль Шредль",
+     "file": "index.md",
+     "line": 1
+    },
+    {
+     "text": "Как психолог",
+     "file": "content.ru.md",
+     "line": 7
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2023-03-10"
+  },
+  "gorelik": {
+   "name_en": "Samuil Gorelik",
+   "name_ru": "Самуил Горелик",
+   "doc": "cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models",
+   "role_en": [
+    {
+     "text": "Professor Samuel Gorelik",
+     "file": "index.md",
+     "line": 1
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "Профессор Самуил Горелик",
+     "file": "index.md",
+     "line": 1
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2023-05-25"
+  },
+  "blokhin": {
+   "name_en": "Ilya Blokhin",
+   "name_ru": "Илья Блохин",
+   "doc": "this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc",
+   "role_en": [
+    {
+     "text": "I have been studying the effects of weak electromagnetic fields on human sleep since 2015",
+     "file": "content.en.md",
+     "line": 43
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "Я занимаюсь исследованием воздействия слабых электромагнитных полей на сон человека с 2015 года",
+     "file": "content.ru.md",
+     "line": 43
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2023-04-26"
+  },
+  "erlacher": {
+   "name_en": "Daniel Erlacher",
+   "name_ru": "Даниэль Эрлахер",
+   "doc": "training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla",
+   "role_en": [
+    {
+     "text": "Professor Dr. Daniel Erlacher",
+     "file": "index.md",
+     "line": 1
+    },
+    {
+     "text": "I am a scientist in the field of sports",
+     "file": "content.en.md",
+     "line": 91
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "профессора доктора Даниэля Эрлахера",
+     "file": "index.md",
+     "line": 1
+    },
+    {
+     "text": "я ученый в области спорта",
+     "file": "content.ru.md",
+     "line": 91
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2023-11-06"
+  },
+  "raduga": {
+   "name_en": "Mikhail Raduga",
+   "name_ru": "Михаил Радуга",
+   "doc": "connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid",
+   "role_en": [
+    {
+     "text": "private research on phase states",
+     "file": "index.md",
+     "line": 1
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "частных исследованиях фазных состояний",
+     "file": "index.md",
+     "line": 1
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2023-03-10"
+  },
+  "fantan": {
+   "name_en": "Professors Fan and Tan (answer jointly)",
+   "name_ru": "Профессоры Фан и Тан (отвечают вместе)",
+   "doc": "in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health",
+   "role_en": [
+    {
+     "text": "Chinese scientists",
+     "file": "index.md",
+     "line": 1
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "Китайские учёные",
+     "file": "index.md",
+     "line": 1
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2023-06-01"
+  },
+  "budanova": {
+   "name_en": "Anna Budanova",
+   "name_ru": "Анна Буданова",
+   "doc": "its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research",
+   "role_en": [],
+   "role_ru": [],
+   "tie_en": "participant of research guided by Denis Banchenko",
+   "tie_ru": "участница исследования под руководством Дениса Банченко",
+   "record_date": "2023-05-28"
+  },
+  "saveliev": {
+   "name_en": "Ivan Saveliev",
+   "name_ru": "Иван Савельев",
+   "doc": "path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams",
+   "role_en": [
+    {
+     "text": "the scientist Ivan Saveliev",
+     "file": "content.en.md",
+     "line": 1
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "ученого Ивана Савельева",
+     "file": "content.ru.md",
+     "line": 1
+    }
+   ],
+   "tie_en": "self-described scientific assistant to Denis Banchenko and ASRP",
+   "tie_ru": "называет себя помощником по науке Дениса Банченко и компании АSRP",
+   "record_date": "2025-08-05"
+  },
+  "grivtsova": {
+   "name_en": "Irina Grivtsova",
+   "name_ru": "Ирина Гривцова",
+   "doc": "stress-kills-how-to-bring-the-brain-back-to-normal-life",
+   "role_en": [
+    {
+     "text": "as a scientist and doctor",
+     "file": "content.en.md",
+     "line": 35
+    },
+    {
+     "text": "Director of the MIC \"CF\" \"Strategy\"",
+     "file": "content.en.md",
+     "line": 310
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "как ученый и врач",
+     "file": "content.ru.md",
+     "line": 35
+    },
+    {
+     "text": "Директор МИЦ",
+     "file": "content.ru.md",
+     "line": 310
+    }
+   ],
+   "tie_en": "joint study with Banchenko’s group, as Banchenko says",
+   "tie_ru": "совместное исследование с группой Банченко (по словам Банченко)",
+   "record_date": "2024-12-16"
+  },
+  "banchenko": {
+   "name_en": "Denis Banchenko",
+   "name_ru": "Денис Банченко",
+   "doc": "you-have-match",
+   "role_en": [
+    {
+     "text": "researcher, author, and specialist in the fields of metapsychology and neuropsychology",
+     "file": "content.en.md",
+     "line": 1
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "исследователь, автор и специалист в области метапсихологии и нейропсихологии",
+     "file": "content.ru.md",
+     "line": 1
+    }
+   ],
+   "tie_en": "ASRP; one of the founders of the ASRP.art project",
+   "tie_ru": "ASRP; один из основателей проекта ASRP.art",
+   "record_date": "2024-09-29"
+  },
+  "ovsyannikova": {
+   "name_en": "Valeria Ovsyannikova",
+   "name_ru": "Валерия Овсянникова",
+   "doc": "asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas",
+   "role_en": [
+    {
+     "text": "Chief Biomedical Engineer",
+     "file": "content.en.md",
+     "line": 7
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "Chief Biomedical Engineer",
+     "file": "content.ru.md",
+     "line": 7
+    }
+   ],
+   "tie_en": "co-founder of the ASRP research group (as the text says)",
+   "tie_ru": "соучредитель исследовательской группы ASRP (по тексту)",
+   "record_date": "2024-12-16"
+  },
+  "bernadotte": {
+   "name_en": "Alexandra Bernadotte",
+   "name_ru": "Александра Бернадотт",
+   "doc": "you-have-match",
+   "role_en": [
+    {
+     "text": "founder of NeuroSputnik and Rebis, Alexandra Bernadotte",
+     "file": "content.en.md",
+     "line": 35
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "фаундером компаний Нейроспутник и Ребис Александрой Бернадотт",
+     "file": "content.ru.md",
+     "line": 35
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2024-09-29"
+  },
+  "pavlov": {
+   "name_en": "Dmitry Pavlov",
+   "name_ru": "Дмитрий Павлов",
+   "doc": "hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space",
+   "role_en": [
+    {
+     "text": "Candidate of Technical Sciences, Director of the Research Institute of Hypercomplex Systems in Geometry and Physics",
+     "file": "content.en.md",
+     "line": 3
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "Кандидат технических наук, директор Научно-исследовательского института гиперкомплексных систем в геометрии и физике",
+     "file": "content.ru.md",
+     "line": 3
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2025-03-10"
+  },
+  "jinr": {
+   "name_en": "Representative of JINR, Dubna (not named)",
+   "name_ru": "Представитель ОИЯИ, Дубна (имя не названо)",
+   "doc": "dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e",
+   "role_en": [
+    {
+     "text": "a representative of the \"Joint Institute for Nuclear Research\" in Dubna",
+     "file": "content.en.md",
+     "line": 1
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "представителем \"Объединённого института ядерных исследований\" в Дубне",
+     "file": "content.ru.md",
+     "line": 1
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2025-10-30"
+  },
+  "cao": {
+   "name_en": "Chang Cao",
+   "name_ru": "Чан Као",
+   "doc": "innovating-at-blockjam-2025-an-interview-with-chang-cao",
+   "role_en": [
+    {
+     "text": "co-founder of Theta Network Conference",
+     "file": "content.en.md",
+     "line": 3
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "соучредителем конференции Theta Network",
+     "file": "content.ru.md",
+     "line": 3
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2025-09-10"
+  },
+  "piazolo": {
+   "name_en": "Siamon Piazolo",
+   "name_ru": "Саймон Пиазоло",
+   "doc": "innovating-at-blockjam-2025-an-interview-with-siamon-piazolo",
+   "role_en": [
+    {
+     "text": "one of the co-founders and organizers of the Theta Euro Conference",
+     "file": "content.en.md",
+     "line": 3
+    }
+   ],
+   "role_ru": [
+    {
+     "text": "одним из соучредителей и организаторов конференции Theta Euro",
+     "file": "content.ru.md",
+     "line": 3
+    }
+   ],
+   "tie_en": "not stated",
+   "tie_ru": "не названа",
+   "record_date": "2025-09-24"
+  }
+ },
+ "statements": [
+  {
+   "speaker": "dorokhov",
+   "topic": "lab",
+   "doc": "a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t",
+   "finding": "f-dorokhov-shared-dream-observed",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Ясно было, что им снится общий сон, связанный с этой работой. Я это видел собственными глазами и понял, что во сне они с друг-другом фактически разговаривают",
+   "en": "It was clear that they were having a shared dream related to this work. I saw it with my own eyes and realized that they were actually talking to each other in their dream",
+   "line_ru": 7,
+   "line_en": 7,
+   "claims": [
+    "c-shared-dreams-reported-but-not-accepted"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "dorokhov",
+   "topic": "lab",
+   "doc": "a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t",
+   "finding": "f-dorokhov-enter-dream-influence",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "При диалоге со спящим можно внедриться в сновидение и получать ответы от сновидца, воздействовать на него.",
+   "en": "With dialogue with a sleeping person, one can enter the dream and receive responses from the dreamer, even influence them.",
+   "line_ru": 35,
+   "line_en": 35,
+   "claims": [
+    "c-communication-from-the-dream-makes-study-objective"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "dorokhov",
+   "topic": "lab",
+   "doc": "a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t",
+   "finding": "f-dorokhov-dream-reports-subjective",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "сложность исследования сновидения состоит в том, что все это субъективные рассказы",
+   "en": "The complexity of dream research lies in the fact that it relies on subjective accounts.",
+   "line_ru": 35,
+   "line_en": 35,
+   "claims": [
+    "c-dream-reports-are-subjective"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "dorokhov",
+   "topic": "lab",
+   "doc": "a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t",
+   "finding": "f-dorokhov-single-participant",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "По результатам, полученным на одном человеке, но с большим количеством экспериментов, мы написали статью и опубликовали ее в российском журнале.",
+   "en": "Based on the results obtained from this single participant across numerous experiments, we wrote and published an article in a Russian journal.",
+   "line_ru": 21,
+   "line_en": 21,
+   "claims": [
+    "c-accessible-to-anyone-vs-hard-and-rare",
+    "c-communication-from-the-dream-makes-study-objective"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "gorelik",
+   "topic": "science",
+   "doc": "cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models",
+   "finding": "f-gor-math-fundamental-language",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "На мой взгляд, математика — это основной язык для описания явлений.",
+   "en": "In my opinion, mathematics is the fundamental language for describing phenomena.",
+   "line_ru": 11,
+   "line_en": 11,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "gorelik",
+   "topic": "lab",
+   "doc": "cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models",
+   "finding": "f-gor-shared-dreams-not-understood",
+   "confidence": "doubt",
+   "health": 0,
+   "ru": "Я не очень понимаю, насколько совместные сны имеют место быть именно такими, как описывается в опубликованных В. Б. Дороховым интервью, и других источниках.",
+   "en": "I don't quite understand how shared dreams can be exactly as described in V. B. Dorokhov's interviews and other sources.",
+   "line_ru": 23,
+   "line_en": 23,
+   "claims": [
+    "c-shared-dreams-reported-but-not-accepted",
+    "c-guests-decline-the-questions-premises"
+   ],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "gorelik",
+   "topic": "nature",
+   "doc": "cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models",
+   "finding": "f-gor-light-main-signal",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Свет — наиболее эффективный сигнал, поддерживающий суточные ритмы.",
+   "en": "Light is the most effective signal that supports circadian rhythms.",
+   "line_ru": 43,
+   "line_en": 43,
+   "claims": [],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "karkotis",
+   "topic": "culture",
+   "doc": "anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people",
+   "finding": "f-karkotis-morning-greeting",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Утреннее приветствие нгобе звучит так: \"Mo boko ninio?\", что переводится как \"Что тебе снилось прошлой ночью?\".",
+   "en": "The morning greeting in Ngobe sounds like \"Mo boko ninio?\", which translates to \"What did you dream last night?\".",
+   "line_ru": 35,
+   "line_en": 35,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "karkotis",
+   "topic": "culture",
+   "doc": "anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people",
+   "finding": "f-karkotis-vivid-dream-elders",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Если человек видит яркий символический сон, который будит его в середине, этот человек может разбудить всю семью старейшин, они сядут вокруг костра и будут пить какао, чтобы поговорить об этом",
+   "en": "If a person has a vivid symbolic dream that wakes them up in the middle of the night, they may wake up all the elders of the family, who will gather around the fire and drink cocoa to discuss it.",
+   "line_ru": 35,
+   "line_en": 35,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "karkotis",
+   "topic": "nature",
+   "doc": "anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people",
+   "finding": "f-karkotis-segmented-sleep",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Они разбивают свой день на множество сегментов сна и бодрствования.",
+   "en": "They divide their day into multiple segments of sleep and wakefulness.",
+   "line_ru": 46,
+   "line_en": 46,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "schredl",
+   "topic": "nature",
+   "doc": "this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help",
+   "finding": "f-schredl-dream-definition",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Я определяю сны как субъективный опыт, возникающий во время сна.",
+   "en": "I define dreams as a subjective experience that occurs during sleep.",
+   "line_ru": 7,
+   "line_en": 7,
+   "claims": [
+    "c-dream-reports-are-subjective"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "schredl",
+   "topic": "nature",
+   "doc": "this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help",
+   "finding": "f-schredl-not-separate-reality",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "Как психолог, я не думаю, что это отдельная реальность. Но мы не должны забывать, что это реальный опыт",
+   "en": "As a psychologist, I don't think it's a separate reality. But we must not forget that it is a real experience",
+   "line_ru": 7,
+   "line_en": 7,
+   "claims": [
+    "c-what-a-dream-is-differs"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "schredl",
+   "topic": "induction",
+   "doc": "this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help",
+   "finding": "f-schredl-substances-food-inconclusive",
+   "confidence": "doubt",
+   "health": 1,
+   "ru": "пока научные данные о влиянии веществ и видов пищи на люцидные сновидения неоднозначны, поэтому с моей стороны никаких рекомендаций нет",
+   "en": "scientific data on the influence of substances and types of food on lucid dreaming is inconclusive, so I have no recommendations in that regard.",
+   "line_ru": 15,
+   "line_en": 15,
+   "claims": [
+    "c-guests-decline-the-questions-premises",
+    "c-health-claims-without-evidence"
+   ],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "schredl",
+   "topic": "uses",
+   "doc": "this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help",
+   "finding": "f-schredl-nightmare-methods-effective",
+   "confidence": "opinion",
+   "health": 1,
+   "ru": "Мы разработали очень эффективные методы борьбы с плохими снами и кошмарами, которые, вероятно, положительно влияют на бодрствование",
+   "en": "We have developed very effective methods to combat bad dreams and nightmares, which likely have a positive impact on wakefulness.",
+   "line_ru": 25,
+   "line_en": 25,
+   "claims": [
+    "c-clinical-use-nightmares-and-ptsd"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "blokhin",
+   "topic": "science",
+   "doc": "this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc",
+   "finding": "f-blokhin-ar-publications-growth",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Ежегодный прирост числа научных публикаций об осознанных сновидениях превышает 5%",
+   "en": "The annual growth in the number of scientific publications on lucid dreaming exceeds 5%.",
+   "line_ru": 7,
+   "line_en": 7,
+   "claims": [],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "blokhin",
+   "topic": "lab",
+   "doc": "this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc",
+   "finding": "f-blokhin-ar-experiments-costly",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "трудность и дороговизна постановки экспериментов",
+   "en": "the difficulty and cost of conducting experiments",
+   "line_ru": 9,
+   "line_en": 9,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "blokhin",
+   "topic": "lab",
+   "doc": "this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc",
+   "finding": "f-blokhin-ar-reports-not-scientific-data",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Отчёты сновидцев о том, что они видели во сне, нельзя считать научными данными и строить на них научные теории. Они просто не проходят критерий Поппера о фальсификации данных.",
+   "en": "Reports from dreamers about what they saw in their dreams cannot be considered scientific data and used to build scientific theories. They simply do not meet Popper's criterion for falsification of data.",
+   "line_ru": 33,
+   "line_en": 33,
+   "claims": [
+    "c-dream-reports-are-subjective"
+   ],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "blokhin",
+   "topic": "bio",
+   "doc": "this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc",
+   "finding": "f-blokhin-ar-geomagnetic-influence-hypothesis",
+   "confidence": "assume",
+   "health": 0,
+   "ru": "Именно эта работа легла в основу гипотезы о том, что с помощью электромагнитных полей геомагнитного происхождения можно влиять на сон и сновидения человека",
+   "en": "This work formed the basis of the hypothesis that it is possible to influence sleep and dreams in humans using electromagnetic fields of geomagnetic origin",
+   "line_ru": 43,
+   "line_en": 43,
+   "claims": [
+    "c-electromagnetic-route-to-sleep-and-dreams"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "blokhin",
+   "topic": "science",
+   "doc": "this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc",
+   "finding": "f-blokhin-ar-dream-answers-future",
+   "confidence": "assume",
+   "health": 0,
+   "ru": "Я думаю, что сновидение даст ответы на многие вопросы: жизни и смерти, происхождения человека",
+   "en": "I think that a dream will provide answers to many questions: about life and death, the origin of man",
+   "line_ru": 87,
+   "line_en": 87,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "erlacher",
+   "topic": "uses",
+   "doc": "training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla",
+   "finding": "f-erlacher-finger-tapping",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "для простых движений, таких как постукивание пальцами, вы действительно можете использовать состояние осознанного сновидения для повышения эффективности моторного обучения",
+   "en": "for simple movements, such as finger tapping, you can indeed use lucid dreaming to enhance motor learning efficiency.",
+   "line_ru": 17,
+   "line_en": 17,
+   "claims": [
+    "c-lucid-rehearsal-improves-skills"
+   ],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "erlacher",
+   "topic": "uses",
+   "doc": "training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla",
+   "finding": "f-erlacher-same-mechanisms-language",
+   "confidence": "assume",
+   "health": 0,
+   "ru": "Я не психолог или специалист в этой области. Но, базово те же механизмы должны работать и для изучения более семантического и повествовательного материала",
+   "en": "I am not a psychologist or an expert in this field. But fundamentally, the same mechanisms should work for studying more semantic and narrative material",
+   "line_ru": 25,
+   "line_en": 25,
+   "claims": [
+    "c-lucid-rehearsal-improves-skills"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "erlacher",
+   "topic": "culture",
+   "doc": "training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla",
+   "finding": "f-erlacher-japan-fewer",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "ожидали, что в азиатских культурах может быть больше осознанных снов, потому что они в основном традиционные и более внутренне ориентированы на государство. Но оказалось, что это не так, по крайней мере, по результатам нашего анкетного исследования. Но, возможно, трудно сказать",
+   "en": "expected that there might be more lucid dreams in Asian cultures because they are mostly traditional and more inwardly oriented towards the state. But it turned out not to be the case, at least according to the results of our survey. But it's hard to say",
+   "line_ru": 45,
+   "line_en": 45,
+   "claims": [],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "erlacher",
+   "topic": "induction",
+   "doc": "training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla",
+   "finding": "f-erlacher-no-100pct",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "ни один из этих стимулов не дает 100-процентной гарантии наступления осознанных сновидений",
+   "en": "none of these stimuli provide a 100% guarantee of lucid dreaming.",
+   "line_ru": 55,
+   "line_en": 55,
+   "claims": [
+    "c-reality-checks-carry-over-into-dreams",
+    "c-accessible-to-anyone-vs-hard-and-rare",
+    "c-induction-devices-promised-vs-not-reliable"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "erlacher",
+   "topic": "induction",
+   "doc": "training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla",
+   "finding": "f-erlacher-vibration-project",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "мы используем тактильную стимуляцию в виде легкой вибрации на вашей руке. И мы пытаемся использовать эти датчики, чтобы вызвать осознанные сны.",
+   "en": "We use tactile stimulation in the form of gentle vibration on your hand and try to use these sensors to induce lucid dreams",
+   "line_ru": 83,
+   "line_en": 83,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "erlacher",
+   "topic": "induction",
+   "doc": "training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla",
+   "finding": "f-erlacher-vr-easier",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "У нас до сих пор нет простого способа получить доступ к осознанным сновидениям. В VR это гораздо проще.",
+   "en": "We still don't have an easy way to access lucid dreaming. In VR, it's much easier.",
+   "line_ru": 101,
+   "line_en": 101,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "erlacher",
+   "topic": "uses",
+   "doc": "training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla",
+   "finding": "f-erlacher-uses-survey",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "мы спрашивали Сновидцев для чего они обычно используют состояние осознанного сновидения. И первое исследование было исследованием с открытым вопросом, и оказалось, что в 80% случаев они используют его, чтобы развлечься",
+   "en": "we asked Lucid Dreamers what they usually use the state of lucid dreaming for. And the first study was an open-ended study, and it turned out that in 80% of cases they use it for entertainment",
+   "line_ru": 91,
+   "line_en": 91,
+   "claims": [
+    "c-clinical-use-nightmares-and-ptsd"
+   ],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "raduga",
+   "topic": "science",
+   "doc": "connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid",
+   "finding": "f-rad-boom-twice-papers",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "в моей сфере происходит настоящий бум. В прошлом году вышло почти в два раза больше научных работ, чем годом ранее.",
+   "en": "there is a real boom in my field. Last year, almost twice as many scientific papers were published compared to the previous year.",
+   "line_ru": 16,
+   "line_en": 16,
+   "claims": [
+    "c-studies-show-without-naming-the-study"
+   ],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "raduga",
+   "topic": "science",
+   "doc": "connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid",
+   "finding": "f-rad-works-accepted-awaiting-publication",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "большинство этих работ уже либо приняты в международных научных журналах и ожидают публикации, либо находятся на стадии ревизии и правок",
+   "en": "most of these works have either been accepted in international scientific journals and are awaiting publication, or are in the stage of review and revisions.",
+   "line_ru": 48,
+   "line_en": 48,
+   "claims": [
+    "c-results-announced-not-shown"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "raduga",
+   "topic": "science",
+   "doc": "connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid",
+   "finding": "f-rad-2023-joint-work-us-brazil",
+   "confidence": "plan",
+   "health": 0,
+   "ru": "У нас в 2023 году готовится совместная работа с американскими и бразильскими университетами.",
+   "en": "In 2023, we are preparing for joint work with American and Brazilian universities.",
+   "line_ru": 32,
+   "line_en": 32,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "fantan",
+   "topic": "lab",
+   "doc": "in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health",
+   "finding": "f-fantan-no-lab-induction",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Нам еще не удалось вызвать осознанные сновидения в лабораторных условиях.",
+   "en": "We have not yet been able to induce lucid dreaming in laboratory conditions.",
+   "line_ru": 62,
+   "line_en": 62,
+   "claims": [
+    "c-accessible-to-anyone-vs-hard-and-rare",
+    "c-algorithm-articles-stronger-than-study"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "fantan",
+   "topic": "induction",
+   "doc": "in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health",
+   "finding": "f-fantan-combine-four-sections",
+   "confidence": "assume",
+   "health": 0,
+   "ru": "комбинация методов из всех четырех разделов классификационной системы, скорее всего, будет наиболее эффективной",
+   "en": "we believe that a combination of methods from all four sections of the classification system is likely to be the most effective",
+   "line_ru": 62,
+   "line_en": 62,
+   "claims": [],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "fantan",
+   "topic": "lab",
+   "doc": "in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health",
+   "finding": "f-fantan-sample-size-limit",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "самая большая проблема, с которой мы сталкиваемся, — это трудности с вызовом осознанных сновидений и поддержанием осознанности, что ограничивает размер нашей выборки",
+   "en": "the biggest challenge we face is the difficulty in inducing lucid dreams and maintaining lucidity, which limits the size of our sample",
+   "line_ru": 88,
+   "line_en": 88,
+   "claims": [
+    "c-accessible-to-anyone-vs-hard-and-rare"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "fantan",
+   "topic": "uses",
+   "doc": "in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health",
+   "finding": "f-fantan-purposeful-ld-memory",
+   "confidence": "assume",
+   "health": 0,
+   "ru": "если осознанные сновидения вызываются с определенной целью, например, для повторения теста, мы считаем, что они могут быть мощным инструментом для улучшения памяти",
+   "en": "if lucid dreams are induced with a specific purpose, such as for test rehearsal, we believe they can be a powerful tool for improving memory",
+   "line_ru": 72,
+   "line_en": 72,
+   "claims": [
+    "c-lucid-rehearsal-improves-skills"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "saveliev",
+   "topic": "bio",
+   "doc": "path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams",
+   "finding": "f-saveliev-dna-understood-7-11-percent",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "нами понято примерно в лучшем случае 7-11%. То есть, грубо говоря, мы не знаем 89-90% текста",
+   "en": "of which we understand about 7-11% at best. That is, roughly speaking, we do not know 89-90% of the text",
+   "line_ru": 85,
+   "line_en": 85,
+   "claims": [],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "saveliev",
+   "topic": "bio",
+   "doc": "path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams",
+   "finding": "f-saveliev-dna-resonance-possible",
+   "confidence": "assume",
+   "health": 0,
+   "ru": "моя работа с Максимом Мякишевым-Ремпелем и мои взгляды, они говорят о том, что в ДНК возможны резонансные явления",
+   "en": "my work with Maxim Myakyshev-Rempel and my views suggest that resonant phenomena are possible in DNA",
+   "line_ru": 91,
+   "line_en": 91,
+   "claims": [
+    "c-electromagnetic-route-to-sleep-and-dreams"
+   ],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "saveliev",
+   "topic": "nature",
+   "doc": "path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams",
+   "finding": "f-saveliev-body-does-not-sleep",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "с точки зрения биофизики, с точки зрения биологии, тело не спит. Тело производит сны и видит сны",
+   "en": "from the point of view of biophysics, from the point of view of biology, the body does not sleep. The body produces dreams and sees dreams",
+   "line_ru": 115,
+   "line_en": 115,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "saveliev",
+   "topic": "bio",
+   "doc": "path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams",
+   "finding": "f-saveliev-check-dream-quality-on-dna",
+   "confidence": "doubt",
+   "health": 0,
+   "ru": "первым очевидным шагом, и мы говорили об этом с Денисом Юрьевичем Банченко, является попытка проверить, как, скажем так, качество сновидений, степень их осознанности, еще какие-то факторы влияют на функционирование ДНК. А это крайне сложно сделать, это, скажем так, технически практически нереально.",
+   "en": "the first obvious step, and we talked about this with Denis Yurievich Banshchenko, is to try to check how, so to speak, the quality of dreams, the degree of their awareness, and some other factors affect the functioning of DNA. And this is extremely difficult to do; it is, so to speak, technically almost impossible.",
+   "line_ru": 167,
+   "line_en": 167,
+   "claims": [],
+   "record_status": "proven",
+   "more": [
+    "f-saveliev-dna-dream-test-technically-infeasible"
+   ]
+  },
+  {
+   "speaker": "saveliev",
+   "topic": "science",
+   "doc": "path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams",
+   "finding": "f-saveliev-modern-science-bureaucratic",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "появление западных вот этих вот метрик, там рейтинги цитируемости, индексы Хирша и так далее, вот это все, оно совершенно бюрократическая система, абсолютно мертвая, абсолютно жесткая вертикальная иерархия",
+   "en": "the emergence of these Western metrics, citation ratings, Hirsch indices, and so on, all of this is a completely bureaucratic system, absolutely dead, absolutely rigid vertical hierarchy",
+   "line_ru": 39,
+   "line_en": 39,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "budanova",
+   "topic": "induction",
+   "doc": "its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research",
+   "finding": "f-anna-reality-check-transfer",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Когда, в реальной жизни, мы приобретаем привычку анализировать окружающий мир, делать проверки на реальность, она постепенно переносится во сны",
+   "en": "Developing the habit of analyzing the surrounding world, performing reality checks, gradually transfers to our dreams",
+   "line_ru": 15,
+   "line_en": 15,
+   "claims": [
+    "c-reality-checks-carry-over-into-dreams"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "budanova",
+   "topic": "induction",
+   "doc": "its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research",
+   "finding": "f-anna-barrier-hard",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Но барьер осознания себя во сне переступить было довольно сложно.",
+   "en": "crossing the barrier of self-awareness in a dream was quite challenging.",
+   "line_ru": 15,
+   "line_en": 15,
+   "claims": [
+    "c-reality-checks-carry-over-into-dreams",
+    "c-accessible-to-anyone-vs-hard-and-rare"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "grivtsova",
+   "topic": "uses",
+   "doc": "stress-kills-how-to-bring-the-brain-back-to-normal-life",
+   "finding": "f-stress-method-binaural-stress",
+   "confidence": "opinion",
+   "health": 1,
+   "ru": "предложен альтернативный метод восстановления от любого вида стресса способом реабилитации эмоционально-аффективных нарушений человека с применением бинауральных ритмов",
+   "en": "propose an alternative method of recovery from any type of stress through the rehabilitation of emotional-affective disorders in humans using binaural rhythms",
+   "line_ru": 17,
+   "line_en": 17,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "grivtsova",
+   "topic": "science",
+   "doc": "stress-kills-how-to-bring-the-brain-back-to-normal-life",
+   "finding": "f-stress-plan-popularisation",
+   "confidence": "plan",
+   "health": 0,
+   "ru": "Наш основной план на будущее - научная популяризация этого направления",
+   "en": "Our main plan for the future is the scientific popularization of this direction.",
+   "line_ru": 158,
+   "line_en": 158,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "grivtsova",
+   "topic": "uses",
+   "doc": "stress-kills-how-to-bring-the-brain-back-to-normal-life",
+   "finding": "f-stress-negative-emotions-chain",
+   "confidence": "opinion",
+   "health": 1,
+   "ru": "отрицательные эмоции запускают ряд отрицательных изменений в теле",
+   "en": "negative emotions trigger a series of negative changes in the body",
+   "line_ru": 182,
+   "line_en": 182,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "banchenko",
+   "topic": "mind",
+   "doc": "you-have-match",
+   "finding": "f-match-attention-capitalization",
+   "confidence": "assume",
+   "health": 0,
+   "ru": "Внимание общества сместится на изучение и управление сознанием, особенно его особыми состояниями.",
+   "en": "Society's attention will shift to the study and management of consciousness, especially its special states.",
+   "line_ru": 5,
+   "line_en": 5,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "banchenko",
+   "topic": "mind",
+   "doc": "you-have-match",
+   "finding": "f-match-transfer-open",
+   "confidence": "doubt",
+   "health": 0,
+   "ru": "вопрос передачи этих состояний от одного человека к другому пока остается открытым",
+   "en": "the question of transferring these states from one person to another remains open.",
+   "line_ru": 11,
+   "line_en": 11,
+   "claims": [
+    "c-states-of-consciousness-recordable-and-tradable"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "bernadotte",
+   "topic": "mind",
+   "doc": "you-have-match",
+   "finding": "f-match-sync-without-empathy",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "для синхронизации с группой людей эмпатия не всегда необходима",
+   "en": "for synchronization with a group of people, empathy is not always necessary.",
+   "line_ru": 39,
+   "line_en": 39,
+   "claims": [],
+   "record_status": "stated"
+  },
+  {
+   "speaker": "bernadotte",
+   "topic": "tech",
+   "doc": "you-have-match",
+   "finding": "f-match-hr-test-learnable-cheating",
+   "confidence": "doubt",
+   "health": 0,
+   "ru": "тестирование теряет спонтанность и возникает момент читинга — кандидаты могут научиться правильным реакциям",
+   "en": "testing loses spontaneity and a moment of cheating arises — candidates can learn the correct reactions.",
+   "line_ru": 65,
+   "line_en": 65,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "bernadotte",
+   "topic": "tech",
+   "doc": "you-have-match",
+   "finding": "f-match-hr-full-labeling-conditions",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "для создания верифицируемой и фальсифицируемой информации о человеке необходима максимально полная разметка",
+   "en": "to create verifiable and falsifiable information about a person, the most complete labeling is necessary",
+   "line_ru": 69,
+   "line_en": 69,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "bernadotte",
+   "topic": "tech",
+   "doc": "you-have-match",
+   "finding": "f-match-hr-automation-expert-opinions",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "Автоматизация возможна, но это всё же относится к категории экспертных заключений.",
+   "en": "Automation is possible, but it still falls into the category of expert opinions.",
+   "line_ru": 79,
+   "line_en": 79,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "bernadotte",
+   "topic": "tech",
+   "doc": "you-have-match",
+   "finding": "f-match-synesthesia-neurointerface",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "С помощью нашего нейроинтерфейса мы можем вызвать новые чувства, например, синестезию — способность видеть звук в цвете или ощущать одно чувство через другое. Это экстра чувствование, и оно у нас возникло случайно",
+   "en": "With our neurointerface, we can invoke new sensations, for example, synesthesia — the ability to see sound in color or to feel one sensation through another. This is extra sensing, and it arose in us by chance",
+   "line_ru": 155,
+   "line_en": 155,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "banchenko",
+   "topic": "mind",
+   "doc": "asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas",
+   "finding": "f-art-state-over-technical-skill",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "Вы можете сделать несколько клякс, но при этом сможете запечатлеть в них состояние сознания",
+   "en": "You can make a few splashes, but at the same time you can capture in them a state of consciousness",
+   "line_ru": 131,
+   "line_en": 131,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "ovsyannikova",
+   "topic": "tech",
+   "doc": "asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas",
+   "finding": "f-art-record-viewer-brain-activity",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Мы фиксируем мозговую активность зрителей, чтобы анализировать их эмоциональные и когнитивные реакции на мои работы.",
+   "en": "We record the brain activity of viewers to analyze their emotional and cognitive reactions to my works.",
+   "line_ru": 75,
+   "line_en": 75,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "ovsyannikova",
+   "topic": "tech",
+   "doc": "asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas",
+   "finding": "f-art-biometrics-key-metrics",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Биометрические данные, получаемые с помощью портативных ЭЭГ-устройств и нейроинтерфейсов, становятся ключевыми метриками",
+   "en": "Biometric data obtained using portable EEG devices and neurointerfaces become key metrics",
+   "line_ru": 141,
+   "line_en": 141,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "ovsyannikova",
+   "topic": "mind",
+   "doc": "asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas",
+   "finding": "f-art-entanglement-analogy-state",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "Этот процесс напоминает эффект квантовой запутанности",
+   "en": "This process resembles the effect of quantum entanglement",
+   "line_ru": 75,
+   "line_en": 75,
+   "claims": [
+    "c-states-of-consciousness-recordable-and-tradable"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "pavlov",
+   "topic": "physics",
+   "doc": "hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space",
+   "finding": "f-pavlov-fourth-degree-geometry",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "У нас геометрия в четвёртых степенях.",
+   "en": "We have geometry in fourth degrees.",
+   "line_ru": 15,
+   "line_en": 15,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "pavlov",
+   "topic": "physics",
+   "doc": "hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space",
+   "finding": "f-pavlov-pyramid-section",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Разрез этой четырёхмерной пирамиды дает нам пирамиды, которые один в один повторяют пирамиды Египта.",
+   "en": "The cut of this four-dimensional pyramid gives us pyramids that exactly repeat the pyramids of Egypt.",
+   "line_ru": 27,
+   "line_en": 27,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "pavlov",
+   "topic": "physics",
+   "doc": "hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space",
+   "finding": "f-pavlov-ufo-skeptic",
+   "confidence": "doubt",
+   "health": 0,
+   "ru": "Я крайне недоверчиво отношусь к любым сообщениям в отношении наблюдений аппаратов высокоразвитой цивилизации. Хотя сам же говорю, что эта цивилизация в прошлом оказывала воздействие на наших предков.",
+   "en": "I am extremely skeptical about any messages regarding observations of devices from a highly developed civilization. Although I myself say that this civilization influenced our ancestors in the past.",
+   "line_ru": 61,
+   "line_en": 61,
+   "claims": [
+    "c-official-science-blocks-topics",
+    "c-advanced-ancient-civilizations-hedged-vs-asserted",
+    "c-guests-decline-the-questions-premises"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "pavlov",
+   "topic": "physics",
+   "doc": "hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space",
+   "finding": "f-pavlov-toy-model-limit",
+   "confidence": "doubt",
+   "health": 0,
+   "ru": "То, что мы пытаемся сделать, это пока только подступы, мы не создали такую же полноценную теорию",
+   "en": "What we are trying to do is only the approaches, we have not created a full-fledged theory like that.",
+   "line_ru": 99,
+   "line_en": 99,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "pavlov",
+   "topic": "physics",
+   "doc": "hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space",
+   "finding": "f-pavlov-dark-matter-none",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Поэтому вывод - тёмной материи нет.",
+   "en": "the conclusion is that dark matter does not exist.",
+   "line_ru": 125,
+   "line_en": 125,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "pavlov",
+   "topic": "physics",
+   "doc": "hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space",
+   "finding": "f-pavlov-few-experiments",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Вот те эксперименты и наблюдения, которые мы уже на сегодня имеем, их можно по пальцам одной руки пересчитать, но они все-таки есть",
+   "en": "Here are the experiments and observations that we already have today, they can be counted on one hand, but they do exist",
+   "line_ru": 161,
+   "line_en": 161,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "pavlov",
+   "topic": "physics",
+   "doc": "hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space",
+   "finding": "f-pavlov-pyramids-ruins",
+   "confidence": "assume",
+   "health": 0,
+   "ru": "я допускаю, что пирамиды в Египте - это остатки, осколки, развалины тех устройств",
+   "en": "I assume that the pyramids in Egypt are remnants, fragments, ruins of those devices",
+   "line_ru": 193,
+   "line_en": 193,
+   "claims": [
+    "c-advanced-ancient-civilizations-hedged-vs-asserted"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "jinr",
+   "topic": "elements",
+   "doc": "dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e",
+   "finding": "f-dub-elements-114-118-dubna",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Элементы с 114-го по 118-й были открыты именно здесь",
+   "en": "Elements from the 114th to the 118th were discovered right here",
+   "line_ru": 65,
+   "line_en": 65,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "jinr",
+   "topic": "elements",
+   "doc": "dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e",
+   "finding": "f-dub-isotope-lifetime",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Самые долгоживущие из известных изотопов существуют около секунды, даже немного меньше.",
+   "en": "The longest-lived of the known isotopes exist for about a second, even a little less.",
+   "line_ru": 41,
+   "line_en": 41,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "jinr",
+   "topic": "elements",
+   "doc": "dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e",
+   "finding": "f-dub-no-practical-application",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "практического применения у самих сверхтяжёлых элементов не будет",
+   "en": "there will be no practical application for the superheavy elements themselves.",
+   "line_ru": 75,
+   "line_en": 75,
+   "claims": [
+    "c-official-science-blocks-topics",
+    "c-lazar-element-115-shared-frame"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "jinr",
+   "topic": "elements",
+   "doc": "dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e",
+   "finding": "f-dub-not-in-nature-now",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "Элементы тяжелее урана живут недолго, поэтому в земных условиях их уже нет.",
+   "en": "Elements heavier than uranium do not live long, so they are no longer present under Earth's conditions.",
+   "line_ru": 83,
+   "line_en": 83,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "jinr",
+   "topic": "elements",
+   "doc": "dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e",
+   "finding": "f-dub-side-technologies",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "наша лаборатория — единственная в России, где можно тестировать радиационную стойкость электроники для нужд Роскосмоса",
+   "en": "our laboratory is the only one in Russia where radiation resistance of electronics can be tested for Roscosmos needs.",
+   "line_ru": 124,
+   "line_en": 124,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "jinr",
+   "topic": "elements",
+   "doc": "dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e",
+   "finding": "f-dub-russia-best",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "В физике сверхтяжёлых элементов мы не просто среди лучших — мы лучшие.",
+   "en": "In the physics of superheavy elements, we are not just among the best — we are the best.",
+   "line_ru": 160,
+   "line_en": 160,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "cao",
+   "topic": "web3",
+   "doc": "innovating-at-blockjam-2025-an-interview-with-chang-cao",
+   "finding": "f-chang-five-days",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "это пять дней вместо всего лишь двух или трех дней",
+   "en": "it's five days instead of just like two or three days.",
+   "line_ru": 7,
+   "line_en": 7,
+   "claims": [
+    "c-blockjam-pair-same-pitch"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "cao",
+   "topic": "web3",
+   "doc": "innovating-at-blockjam-2025-an-interview-with-chang-cao",
+   "finding": "f-chang-real-problems",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "ключевая выгода в том, что вы буквально работаете над реальными проблемами, а не над какой-то искусственной проблемой",
+   "en": "the key benefit is that you're literally working on real life problems and not some artificial problem",
+   "line_ru": 15,
+   "line_en": 15,
+   "claims": [
+    "c-blockjam-pair-same-pitch"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "cao",
+   "topic": "web3",
+   "doc": "innovating-at-blockjam-2025-an-interview-with-chang-cao",
+   "finding": "f-chang-partnerships",
+   "confidence": "opinion",
+   "health": 0,
+   "ru": "здесь строятся партнерства, и люди действительно знакомятся друг с другом",
+   "en": "this is where partnerships are built and also people really get to know each other.",
+   "line_ru": 7,
+   "line_en": 7,
+   "claims": [],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "piazolo",
+   "topic": "web3",
+   "doc": "innovating-at-blockjam-2025-an-interview-with-siamon-piazolo",
+   "finding": "f-siamon-five-days",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "вместо 24- или 48-часового хакатона это мероприятие длится 5 дней",
+   "en": "instead of a 24- or 48-hour hackathon, this is a 5-day event.",
+   "line_ru": 7,
+   "line_en": 7,
+   "claims": [
+    "c-blockjam-pair-same-pitch"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "piazolo",
+   "topic": "web3",
+   "doc": "innovating-at-blockjam-2025-an-interview-with-siamon-piazolo",
+   "finding": "f-siamon-incubator-after",
+   "confidence": "assert_",
+   "health": 0,
+   "ru": "у нас также есть программа инкубатора, предназначенная для того, чтобы помочь превратить проекты в реальные стартапы",
+   "en": "we also have an incubator program designed to help turn projects into actual startups",
+   "line_ru": 7,
+   "line_en": 7,
+   "claims": [
+    "c-blockjam-pair-same-pitch"
+   ],
+   "record_status": "proven"
+  },
+  {
+   "speaker": "piazolo",
+   "topic": "web3",
+   "doc": "innovating-at-blockjam-2025-an-interview-with-siamon-piazolo",
+   "finding": "f-siamon-double-participants",
+   "confidence": "plan",
+   "health": 0,
+   "ru": "наша амбиция на следующий год — удвоить количество участников",
+   "en": "our ambition for next year is to double the number of participants.",
+   "line_ru": 23,
+   "line_en": 23,
+   "claims": [],
+   "record_status": "proven"
+  }
+ ]
+}

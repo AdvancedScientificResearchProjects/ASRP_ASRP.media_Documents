@@ -13,5 +13,6 @@ This guide describes a **catalog of 29 migrated media documents**. It is not a s
 | <img src="assets/icons/ecosystem.svg" width="28" alt=""> | [ECOSYSTEM.md](ECOSYSTEM.md) | related repositories, patent application numbers, contacts |
 | <img src="assets/icons/open.svg" width="28" alt=""> | [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | inconsistencies and gaps found while reading |
 | <img src="assets/icons/figures.svg" width="28" alt=""> | [FIGURES.md](FIGURES.md) | every figure of the repository and of this guide |
+| 💬 | [INTERVIEWS.md](INTERVIEWS.md) | who says what in the interviews, by topic, with quotes and lines |
 
 Every page has a Russian twin (`NAME.ru.md`). Numbers on these pages are computed from the repository by `tools/facts.py`; the generated diagrams come from `tools/build_visuals.py`; `tools/verify_no_loss.py` checks that nothing of the previous README or of any content file was lost.

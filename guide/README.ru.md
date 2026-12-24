@@ -13,5 +13,6 @@
 | <img src="assets/icons/ecosystem.svg" width="28" alt=""> | [ECOSYSTEM.ru.md](ECOSYSTEM.ru.md) | связанные репозитории, номера патентных заявок, контакты |
 | <img src="assets/icons/open.svg" width="28" alt=""> | [OPEN-QUESTIONS.ru.md](OPEN-QUESTIONS.ru.md) | несостыковки и пробелы, найденные при чтении |
 | <img src="assets/icons/figures.svg" width="28" alt=""> | [FIGURES.ru.md](FIGURES.ru.md) | все иллюстрации репозитория и руководства |
+| 💬 | [INTERVIEWS.ru.md](INTERVIEWS.ru.md) | кто что говорит в интервью: по темам, с цитатами и строками |
 
 У каждой страницы есть английская пара (`NAME.md`). Числа на страницах посчитаны по репозиторию скриптом `tools/facts.py`; диаграммы строит `tools/build_visuals.py`; `tools/verify_no_loss.py` проверяет, что ничего из прежнего README и ни один файл содержимого не потеряны.
