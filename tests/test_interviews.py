@@ -39,7 +39,8 @@ class InterviewsTest(unittest.TestCase):
         claims = "\n".join(lines("knowledge", "claims.yaml"))
         for r in DATA["statements"]:
             findings = "\n".join(lines("knowledge", "findings", r["doc"] + ".yaml"))
-            self.assertRegex(findings, r"(?m)^(?:- |  )id: %s$" % re.escape(r["finding"]))
+            for f in [r["finding"]] + r.get("more", []):
+                self.assertRegex(findings, r"(?m)^(?:- |  )id: %s$" % re.escape(f))
             for c in r["claims"]:
                 self.assertRegex(claims, r"(?m)^(?:- |  )id: %s$" % re.escape(c))
 
