@@ -1,6 +1,6 @@
 #### [**ASRP.media**](http://ASRP.media)**:**
 
-> Hello everyone from at the [THETA EuroCon](https://www.linkedin.com/company/theta-eurocon/) European Theta Network Conference & Hackathon 2025 in Berlin. My name is Mykhailo Kapustin, I'm a CTO and co-founder of Advanced Scientific Research projects. And here we meet with one of organizers of this event, co-founder of Theta Network Conference, [**Chang Cao**](https://www.linkedin.com/in/changcao/). And he kindly will answer all of our questions. Nice to meet you. And the first question, let's talk about Hackathon. What do you think makes BlockJam Hackathon stand out from other events and what should participants take away from it?
+> Hello everyone from at the [THETA EuroCon](https://www.linkedin.com/company/theta-eurocon/) European Theta Network Conference & Hackathon 2025 in Berlin.<!-- /claim:f-chang-event-intro --> <!-- claim:f-chang-host-role -->My name is Mykhailo Kapustin, I'm a CTO and co-founder of Advanced Scientific Research projects.<!-- /claim:f-chang-host-role --> And here we meet with one of organizers of this event, co-founder of Theta Network Conference, [**Chang Cao**](https://www.linkedin.com/in/changcao/). And he kindly will answer all of our questions. Nice to meet you. And the first question, let's talk about Hackathon. What do you think makes BlockJam Hackathon stand out from other events and what should participants take away from it?
 
 #### [**Chang Cao**](https://www.linkedin.com/in/changcao/)**:**
 

@@ -24,7 +24,7 @@ An important part of the article is devoted to the review of lucid dreaming, its
 
 ## Market analysis "Rynok Banchenko"
 
-The article provides an analysis of the market related to "Banchenko Market", including the sales of medicines, devices, herbal remedies, and related products.
+The article provides an analysis of the market related to "Banchenko Market", including the sales of medicines, devices, herbal remedies, and related products.<!-- /claim:f-mkt-market-analysis-products -->
 
 ## The potential of herbal teas and supplements.
 
@@ -44,13 +44,13 @@ The article explores the impact of healthy eating and genetics-based diets on th
 
 ## Business models based on NFTs
 
-Concluding the article, four business models based on NFT are presented: NFT creation, NFT marketplace, companies offering their own NFTs, and computer games with NFT sales.
+Concluding the article, four business models based on NFT are presented: NFT creation, NFT marketplace, companies offering their own NFTs, and computer games with NFT sales.<!-- /claim:f-mkt-four-nft-models -->
 
-In conclusion, it is important to emphasize the significant potential of blockchain technology for the 'Banchenko Market' and academic research in the field of lucid dreaming.
+In conclusion, it is important to emphasize the significant potential of blockchain technology for the 'Banchenko Market' and academic research in the field of lucid dreaming.<!-- /claim:f-mkt-conclusion-blockchain-potential -->
 
 ### Sources:
 
-- FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES: "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS), Moscow Economic Journal. (DOI: 10.55186/2413046X\_2023\_8\_8\_414).[Link to the article.](https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/)
+- FUNDING RESEARCH IN FUNDAMENTAL SCIENCE BASED ON BLOCKCHAIN TECHNOLOGIES: "MARKET-BANCHENKO" (MARKET OF LUCID DREAMS AND OTHER TRANSCENDENTAL STATES OF CONSCIOUSNESS), Moscow Economic Journal. (DOI: 10.55186/2413046X\_2023\_8\_8\_414).<!-- /claim:s-mkt-source-paper -->[Link to the article.](https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/)
 
 ### Other reviews on the article:
 

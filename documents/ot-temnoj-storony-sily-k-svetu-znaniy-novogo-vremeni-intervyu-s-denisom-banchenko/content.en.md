@@ -277,7 +277,7 @@ What is your project [ASRP.art](http://ASRP.art) and why do you believe it contr
 
 ### Denis Banshenko:
 
-> The project [ASRP.art](http://ASRP.art) forms a systemic platform for integrating earthly civilization into the interstellar economy through the objectification of the cognitive value of works of art. This paves the way for legal partial access to the extraterrestrial trading system. You see, to connect different planets into a single information network and even more so to create a financial network based on it, let's say Bitcoin or its analog should be available on Mars just like on Earth, or some digital dollar or ruble, and so on.
+> The project [ASRP.art](http://ASRP.art) forms a systemic platform for integrating earthly civilization into the interstellar economy through the objectification of the cognitive value of works of art. This paves the way for legal partial access to the extraterrestrial trading system.<!-- /claim:f-dark-asrp-art-platform --> You see, to connect different planets into a single information network and even more so to create a financial network based on it, let's say Bitcoin or its analog should be available on Mars just like on Earth, or some digital dollar or ruble, and so on.
 >
 > It seems that quantum communication lines will not be enough for us, and we will have to use hyperbolic fields. Most likely, since these fields exist objectively, highly developed civilizations have already built data exchange and financial systems based on them, with their own encryption protocols, and our task seems to be to develop our own analogs and integrate our systems with the VC systems.
 >
