@@ -55,10 +55,11 @@ document:
       что описывает Дорохов; связь тематическая.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-c7eb598a69f2
     relation: same_topic
-    finding: f-dorokhov-dream-reports-subjective
     strength: unknown
+    finding: f-dorokhov-dream-reports-subjective
   links_other_hubs:
   - target: 'person: Tatiana Burilova (author of the material); Mykhailo Kapustin (translation and editing)'
     relation: mentions

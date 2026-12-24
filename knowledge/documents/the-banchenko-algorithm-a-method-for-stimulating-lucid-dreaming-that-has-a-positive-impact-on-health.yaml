@@ -71,10 +71,11 @@ document:
     note_ru: Та статья указывает эту как место, где описаны исследования Банченко.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-aed9f3ed09a3
     relation: same_topic
-    finding: f-banch-alg-quick-prep-no-inclination
     strength: unknown
+    finding: f-banch-alg-quick-prep-no-inclination
   links_other_hubs:
   - target: 'person: Denis Banchenko (author of the algorithm, named in the title); Lev Konstantinovich Shishkin (co-developer);
       Anna Budanova (author); Mykhailo Kapustin (translation and editing)'

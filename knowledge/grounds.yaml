@@ -1,0 +1,1651 @@
+# What the statements of this hub rest on, beyond what its records can say themselves (ADR-0018 of ASRP_All_Memory,
+# standard 1.4). A link whose only origin is the same text is circular and is not written (D15).
+standard: asrp-knowledge/1.4
+corner: media-documents
+enforce: warn
+marks:
+- id: f-art-algorithm-leading-method
+  at: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md
+  sha:
+    en: h1:ae75e2004eb8189396044118b94f3af6552da18b07be4a67d1cdc4fb4ed273e1
+    ru: h1:31eedd5a8096297db6f8ac2402bddaf7f13fabb439d38f6065618467294d7dc5
+- id: f-art-asrp-exchange-trade-page
+  at: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md
+  sha:
+    en: h1:85c5bbe630dbe7f777564746eccc03cd010fef6e5f5eee39ddbd9de56acaed46
+    ru: h1:1d8f77974bccbcdcff719308bb2c1995555613dd8062102503a94c89281dbd7d
+- id: f-art-patent-application-327274
+  at: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md
+  sha:
+    en: h1:44a1eed2aa988632cc04796a067a93808c2050eab97e1fe7c759605105de4115
+    ru: h1:fc4facf10f9aabbf7f4f28817fbeae8c9b2e8a803d7ef412de8f4eb46a5cb592
+- id: f-art-preprint-gms-gfs-banchenko-market
+  at: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md
+  sha:
+    en: h1:b35e1a4135e977959a59e03401359be488d1885a05624a4004375563d798c457
+    ru: h1:62fe81dde4b32d09798b30d09d256c034f6d9cb3d5dba970c176e5b73d9ba5a1
+- id: f-art-russian-gallery-first-mention
+  at: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md
+  sha:
+    en: h1:93887b3f136f06532c561c6e656ae31c00991c0cfe1d2419ac51961e6a3b0617
+    ru: h1:712cf1a1d43e3d3e3a34664c36d389032a1497d1b18537e9d232f62a63622298
+- id: f-art-transfer-states-direction
+  at: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md
+  sha:
+    en: h1:3f23a5f51b88e3ccc2152d4de3833b8f8f77d34c56bd0aef2cbadbf6b8f1b170
+    ru: h1:48a4a1079fe8bf80a0e7e087c9a8966d691d853f66584eabf770858ad8d862e4
+- id: f-art-vascular-supply-studied
+  at: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md
+  sha:
+    en: h1:0cbc7ccee3ef19c3088f895ee36307b98698dd1af84307be1f4217c2f4a07849
+    ru: h1:42a54d4da220e5bef2cad92113a50bf382f21dfe2ab36b1909a8dbffa5447f1c
+- id: f-mkt-conclusion-blockchain-potential
+  at: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md
+  sha:
+    en: h1:589a8945f3032dde507b7a38ba64368ea8a925cdcbef7ab0aa70b045b43785e9
+    ru: h1:3a1f10dd2cf747cc8573d802fc3b48db99e599c6d8782ae04a16000dcff5d017
+- id: f-mkt-four-nft-models
+  at: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md
+  sha:
+    en: h1:a6c67c6627b741e91c96801458f5abf4fdfe44f055d28a7f3f23f0b9b5df4416
+    ru: h1:a5b694c984041b0cac94f668ba24c6eab5c8f1135e20aed06465240ce66f0846
+- id: f-mkt-market-analysis-products
+  at: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md
+  sha:
+    en: h1:85811c40922e7912c4e01f95b119ad88812b8cc1e41b1dda678aefbdc2fd3c57
+    ru: h1:07a99be1afe771c9d79fe4a9a37d0d2991363192ef64650d1aad79f1971092e5
+- id: f-dict-advice-function-not-yet
+  at: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md
+  sha:
+    en: h1:71af796728b3bd348f18c25d3fdf89896fb8a737275a499a61cc4c0ac0c83306
+    ru: h1:a19ccab37437e80a6bb02c69f272d8bd8bdbf6ee9c0d934461a288762023fa0d
+- id: f-dict-model-trained-in-study
+  at: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md
+  sha:
+    en: h1:d00743b1fde72da2bebe75efac79881d6fde63c572a0a35910e2dd154b01454c
+    ru: h1:d0f71b76c136bc28df51299afa0ae5680ab2cba2dbe0ad9d242d8576f82bb022
+- id: f-dict-study-published-brain-nerves
+  at: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md
+  sha:
+    en: h1:2216050f1a14d8b226b1d97ff3fae82272420ef7c628f15d04d5229697e9861f
+    ru: h1:6c6997314eab2a68836a6d4854d0baa48b3abb8f1c494f4e85b00bd45f004a95
+- id: f-dict-telegram-bot-kapustin-model
+  at: documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md
+  sha:
+    en: h1:a64a8e54675cac3ceafa1c9f334a343b2e7b526732c54f62752741a3a2380fd0
+    ru: h1:b71bfe2c3daddd8da95934dabc80b3fc5911b3378ceb3508f0ed1ce0293ab4ce
+- id: f-dub-2010-synthesis
+  at: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md
+  sha:
+    en: h1:c2ba49aca1818e6a71b3c26ee8e2b2e82dab53e15c4216557566148c90a05e2f
+    ru: h1:fd8cd372e704e6f87f1b43c370e01538576cfd68ec8cbcf5adf431805b78a222
+- id: f-dub-factory-first-experiment
+  at: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md
+  sha:
+    en: h1:a8f23d217a5e1b9ce5010dcf32f1a6c91812f41f3fdfaaa44625118505f41790
+    ru: h1:dcc881798aa1b2682e8fa00c0d42d13597bf96792b6804c212e8d8e0474abd76
+- id: f-dub-lazar-1989-claim
+  at: documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md
+  sha:
+    en: h1:24d41806ae7c3b2319b9bdb6ad68deffbf0ca061d464d1b6d11db806161bba7e
+    ru: h1:db560c87c44a7c86687e5b83b4df5e7e8985c675b1a6ca12c3844ded2ce184fe
+- id: f-pavlov-ed-asrp-dream-article
+  at: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md
+  sha:
+    en: h1:97c70a6e1ea25caa1ab77ba139f61c23b278194ad176a602c21f2abea29fdd0e
+    ru: h1:32a1f37b93d51d85b6ecee8804643b583ce764da98b24e24a727a9ceb8dac532
+- id: f-pavlov-ed-brain-sand-lenses
+  at: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md
+  sha:
+    en: h1:3b97e74f0d02804c92783566791c7e30c56f01ade48cf0e6e306b71d38400d3f
+    ru: h1:1d243cbb9204c37f2feca66da0d4c63090979cebeae6d1e0600452cdd3fd49ff
+- id: f-pavlov-ed-pyramids-premise
+  at: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md
+  sha:
+    en: h1:c99d639c700ae2e7dc5df751a18c4da76b1319a7eb0d95f6f26f8cdffdf9d581
+    ru: h1:f3e1ba8dacd85cc062942c47e0647b62cab997e1f328f4da148fe43dc7caa8cd
+- id: f-pavlov-remote-construction
+  at: documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md
+  sha:
+    en: h1:19f575e97a6edeb2f5b12dcec941307d862a9e93baba0d11320a500e6641ee29
+    ru: h1:f88fdf95f65ad7531ddc3c9e91432ac847c2e7b896ede9f2e20c342bcd060630
+- id: f-haytham-alias-kitab-al-manazir
+  at: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md
+  sha:
+    en: h1:64904b4ec4fbfc477e3b6d5ab1965529742fbdab0c04c11d075f62eae1cfe8e4
+    ru: h1:1a22d13e25206a10e3a607880f5ea28d06a5596358dc7bf85052425093238c7c
+- id: f-haytham-first-scientific-description
+  at: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md
+  sha:
+    en: h1:cc98ec7c47989b231dc5d3f6c6c3907e60f243bcfe8949ae2af2693d5681ba40
+    ru: h1:f36a1c65429588ae23fc1de0f22dedb19bd8cc904c61628e7504d739f91033db
+- id: f-haytham-own-lucid-dream-described
+  at: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md
+  sha:
+    en: h1:83a8a44124e19404f001d8943309376585a2141060d44f9fcbd4fb0cba2a025d
+    ru: h1:5d915906d8c80c2396da888c0820ec56c685333217587dcc585f06cdc1cb90bb
+- id: f-haytham-starting-point-for-research
+  at: documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md
+  sha:
+    en: h1:2e01c05e32a18bed25383d90e392daea586733e528e224880a2b46af5cca62aa
+    ru: h1:04951975e5af38c3e2638a8007d34b18d3a9306b0296e1b2a8deed9acc1cf7be
+- id: f-fantan-final-phase-practices
+  at: documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md
+  sha:
+    en: h1:49ba14c62b4fb353b333a4bc4f5f27558e8741da33635b9303655d50e764c7fa
+    ru: h1:38713ad0bb083adb68d973a226ea3d41660c315ac1b4b6472a5963943be85e19
+- id: f-chang-event-intro
+  at: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md
+  sha:
+    en: h1:632e7464190d26f09ed3173e66c306022a34c3e8d8583b82e60fe7eaba5078ed
+    ru: h1:ed7a246c1fade9484816d904b03c909d2295ba44be2d30c23a2713684cc2f5ab
+- id: f-chang-host-role
+  at: documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md
+  sha:
+    en: h1:72d3e1a1fb0a34ca6d5d9ac360e73b53222100e4e644fa6df2dab9b2eaf6b305
+    ru: h1:86ed29f722750aa1492b3a0b61f20e6b36121019bd7a4353df7c425ef8c269f3
+- id: f-anna-dreams-more-vivid
+  at: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md
+  sha:
+    en: h1:7cfff3072151131b211460b6d271f9e79b9b4af7ed6cfc4184f05f01cf013965
+    ru: h1:96e6938d9133d2d27fb3a9083f43cadfea4f74bf31ffa032fba97cc31a1d6ca0
+- id: f-anna-enrolled-2022
+  at: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md
+  sha:
+    en: h1:51693f1f063f456d214f2bb62a27a8bfd86d23e0e3efe731487fcb1a6d3e4407
+    ru: h1:79b125c4a315c8ffe6560a1edc3257c1a8393cf4eded95056c4d4441ca8f1852
+- id: f-anna-two-months-techniques
+  at: documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md
+  sha:
+    en: h1:ebd498b1564a10402c0f84a9d0326cd3bc9ee21b54ac0254abee3d779f6fa85e
+    ru: h1:bfbe8a76e3e171d61ba4a65fd1a9da3c2378b789e267cf2914348818f291e3c9
+- id: f-dark-asrp-art-platform
+  at: documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md
+  sha:
+    en: h1:a08116b00cb47b845c8052a5c98e519d70832d69cb65b720d223cfb6ac3ad8b5
+    ru: h1:802a7116c69862ce076411f712b19de099242b8a472fad27a41be0fdb76288aa
+- id: f-saveliev-banchenko-first-dream-article
+  at: documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/content.en.md
+  sha:
+    en: h1:92a764fc7dfb7ca7eb02ebda5d6081fc529d3b5799681ab3ac77b0a2fc48dd9d
+    ru: h1:350adb385ce13780149f11aa3e772f1680f9c619f55db39117c4e3d6adfe6dd6
+- id: f-stress-banchenko-includes-grivtsova-method
+  at: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md
+  sha:
+    en: h1:dd2a2fd2313b1e839a8cd33a2726ee3f6585c517ace9273ddb3562e70f665607
+    ru: h1:0f9981fb4bd9bfef99280557d35fa4b2010ff3186cd7ab14ee653ce702f9f0eb
+- id: f-stress-fifteen-years-effective
+  at: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md
+  sha:
+    en: h1:7d06cdb540a55dc69e1b8234a02e5f3b05bb7ed5c388fe2440dbb99af0dd0976
+    ru: h1:8ca5279e60602d2d363e7af56fd189b07c1ba969751481dfc478a9fa7df54643
+- id: f-stress-highly-effective-no-contraindications
+  at: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md
+  sha:
+    en: h1:ba79c7cf1791803e928b6d53423926a660cbcf3972a0371fc203452a18cb7a9f
+    ru: h1:b2f6f870a62f847d6fafd90b8bb66f3396170c5a2250de589d6d3ca78e475a10
+- id: f-stress-own-version-individual-frequencies
+  at: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md
+  sha:
+    en: h1:7885594a09f91b318aced6be5a1d9fe6446615fbf86f0a8dd93cf7c9f27662a8
+    ru: h1:b535ca3cb2897366993d0b52f1d22c99e1fbf70e1b35aeecd5058cb5f6aa0f45
+- id: f-stress-pre-eeg-and-no-contraindications
+  at: documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md
+  sha:
+    en: h1:d94d5afe169bf5b239d38914fb398ca4e6a161e48093bb3fa650e046ac9a169e
+    ru: h1:f555a4a9783f6e1a218aea60399c7da7428bb49dc856aa0aa3b459d877055f74
+- id: f-banch-alg-effect-duration-depth
+  at: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md
+  sha:
+    en: h1:939fff9a66ef435a89ff30972c866de9836b5bb141887ffd89469e769fdb4c4f
+    ru: h1:bce2e064d91e8d0bc56f6d08171c97444fe074d935f822921055e3418b5cec1d
+- id: f-banch-alg-expands-research
+  at: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md
+  sha:
+    en: h1:d74f409c57db453b10ff0fb3f184c39bae2e79ce09815e93b5d5d608675323fb
+    ru: h1:56a27f36b1123a5a98188f986b3c6eba712846303bad0a74c7841edd5fd6b8db
+- id: f-banch-alg-health-benefits
+  at: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md
+  sha:
+    en: h1:33c854418212efaf8d315d0036fdf1f29b332117b885ad49c29b546343e18a4a
+    ru: h1:81f00b8ef17da6752105f8c6b9b05d8b790dfb6904b25010b7f16e49bb2fb7ff
+- id: f-banch-alg-quick-prep-no-inclination
+  at: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md
+  sha:
+    en: h1:4968370afd0d56e3b5085a59d2962efd98d60d1c6b1bb49c0cd708e18effe601
+    ru: h1:78a03809d98f8f70e7afa61862ee6563b9f2cb84517d022ebc99dc0588760e4d
+- id: f-banch-alg-unique-approach
+  at: documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md
+  sha:
+    en: h1:b862da9ffa47ddb9c294896562f8e46ae911d520601a67cf3c122ea76527207f
+    ru: h1:f63e69d77bd6876d687fa190a2182d5fece07db0b1814556b761b6e5b1951926
+- id: f-schredl-realtime-dialogue-method
+  at: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md
+  sha:
+    en: h1:0ed74b26059a0a7cbc4f6e294f141db8d6918aa89d27a41d5c098b6fd6456eef
+    ru: h1:56874078b2e4c22a6f4b8caf2529a95859c8b8b1e7188d048d7ba74cd4112aa5
+- id: f-schredl-realtime-dialogue-significance
+  at: documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md
+  sha:
+    en: h1:fb7ba278f595802adb1f682bd727d8cecaa9b1c01e14ea51a2e1d688a4b6783b
+    ru: h1:4f719232e3a9fca210042c0c96b98c9542a055f9de78c37c027535dabcd5a1c1
+- id: f-blokhin-ar-dream-cell-model
+  at: documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md
+  sha:
+    en: h1:e591e26264aa9cc6078c244bcbd185c796a2074f871684398dca1b67ec43e6d2
+    ru: h1:0e94b816ccee6d137433c8854bdf8315a0fd389189e8726e57c3aa7999ea7ae5
+- id: f-match-gfs-built-on-data
+  at: documents/you-have-match/content.en.md
+  sha:
+    en: h1:e0046af2bb0b31cf2c4dc083ce40bdfefb85c7a1d9e31469d80c5492093cc173
+    ru: h1:5d61521e02a010a3fce6b02b47057b91379cb7661dc8622891129a4eaa41546c
+- id: f-match-gms-sale-of-states
+  at: documents/you-have-match/content.en.md
+  sha:
+    en: h1:e214fefc5d1b2854d5f35deb7e3edb790825613ccbc149ebe21eed525476c7c4
+    ru: h1:437196994f5f6542f54d557f38a7d34d4f40a629b4120fea0b9137d4fddbe40b
+- id: f-match-hypercortex-neurogenesis
+  at: documents/you-have-match/content.en.md
+  sha:
+    en: h1:fe53c355d1714317ef0ab70f335184fec8f1e101b1c6ecd8c16f4b7d716d92ab
+    ru: h1:f976a44bd9cae268f5bd0fc75d520afdea318e1d1e94e3e524ba621da87a0c4e
+- id: f-match-love-to-mothers
+  at: documents/you-have-match/content.en.md
+  sha:
+    en: h1:8a8243afbecc05ff032f7448dfdcc5f22b4975b44fc3241f198092204dca2c6a
+    ru: h1:ccff43d008b685f0fea151c3e2bd0f500eb90c239b5fba052a75360d357a114b
+- id: f-match-states-market-article
+  at: documents/you-have-match/content.en.md
+  sha:
+    en: h1:5d704f2f05f750573a313b01c18f3907bd120673a0559f1c6225e9d60cc85f28
+    ru: h1:a4ba1940e263c98156c4621664d6f308b111ed6ceffeca0cf03b46bf69ab3e61
+- id: f-match-stress-method-eeg-alpha
+  at: documents/you-have-match/content.en.md
+  sha:
+    en: h1:805444a52a189c81b2db1246331351d1cd6d08412ccac9a14eb1b9c6680a364d
+    ru: h1:8f6513462405db3d8f9f6c8754e3d58087ba57e3948eb65e153cc856461de1d0
+- id: f-match-stress-method-relaxation
+  at: documents/you-have-match/content.en.md
+  sha:
+    en: h1:b7d316ee891e373e67f02908ccbfb51973d4e352d0615e5c8f3ba3d3fc9c354a
+    ru: h1:6a3f2a47a48cba56373612dd363ca06eda6890ab07329c299a09f4614cff2959
+- id: f-match-sync-sleep-research
+  at: documents/you-have-match/content.en.md
+  sha:
+    en: h1:7ccc6ce06d9de99e3ac4d6bf9889aaf37de9e13c2f11f576b3421ac917f1285c
+    ru: h1:0316cabfa71d5e6d4bf511d8608ff472c5e84456eb4e563f9114854a95f75d72
+- id: f-match-tomsk-joint-study
+  at: documents/you-have-match/content.en.md
+  sha:
+    en: h1:89f3caf6ef27ad4ff7fbf90839176bae108c574bbac8b418a904545ac7e7ba8c
+    ru: h1:bf7795b5cbd65e263c42436dca3e1ecd268ea124d26429240a1c86046d62e102
+statements:
+- id: s-art-project-launch
+  at: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:portfolio.site-status-labels-nine
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:53773b2e6e07c11a1ed5cec4fd259c7b881f0c427cbf29c8586e84ba0aea31b8
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: ASRP.art is an active ASRP programme.'
+- id: s-mkt-source-paper
+  at: documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.published-2023-08
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+edges:
+- id: c-algorithm-articles-stronger-than-study
+  grounds:
+  - rel: qualifies
+    target: closed
+    key: g-13536f00f371
+  - rel: qualifies
+    target: closed
+    key: g-c63f756b66c6
+- id: c-arcanum12th-presented-as-research-product
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-press.kc-dream-ai-model-accuracy-claimed
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:9d4dc6f803b3b43a3ff8dfed1c1d8a0e2e9951115cbb4a6ee14dfddaf5ac1fea
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: no accuracy figure; code, data, hold-out unpublished.'
+  - rel: qualifies
+    target: closed
+    key: g-de4d1bc2ea17
+  - rel: qualifies
+    target: closed
+    key: g-17f1b7e4e781
+- id: c-asrp-art-framing-escalates-over-time
+  grounds:
+  - rel: qualifies
+    target: closed
+    key: g-08db6bd06a27
+- id: c-banchenko-algorithm-presented-as-working-method
+  grounds:
+  - rel: relies_on
+    target: memory:pub-lucid-dreaming-induction.sample-and-dropout
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:e8cb5a7bb1280787a296a100a39b9e7265bd6c9f6f57aedf7cb4c6537e372901
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: 18 volunteers, 11 dropouts; not self-report.'
+  - rel: qualifies
+    target: closed
+    key: g-15a4481f0e58
+  - rel: qualifies
+    target: closed
+    key: g-fa5b06994147
+- id: c-banchenko-market-name-two-meanings
+  grounds:
+  - rel: relies_on
+    target: closed
+    key: g-c8a6e140483f
+- id: c-competing-firsts-in-lucid-dream-history
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:47083e7fdc8429f1ad7aff08c4c96782aa7b1b70f3ea2713c5d768dbe833f0e9
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: Al-Hazen as one of the first describers.'
+- id: c-dream-reports-are-subjective
+  grounds:
+  - rel: relies_on
+    target: closed
+    key: g-d33136f6eb34
+- id: c-dream-sync-retold-as-aim-not-result
+  grounds:
+  - rel: relies_on
+    target: memory:banchenko-dream-research.k-lucid-not-raised
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:b6bca8db282c714de21f9332e17c0b7b6d019be57cc448adc056710bed2a4fed
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: 62 to 48.'
+  - rel: relies_on
+    target: memory:banchenko-dream-research.k-content-change
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:a86270f68f9dc09f7f1eb6fcf820dea7323c92fa1b92ec3ddbc995da687dcfde
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: 21 to 55.'
+  - rel: announces
+    target: closed
+    key: g-95ffc8086869
+  - rel: qualifies
+    target: closed
+    key: g-2a1f76afef69
+  - rel: qualifies
+    target: closed
+    key: g-5caa9a421c6b
+- id: c-electromagnetic-route-to-sleep-and-dreams
+  grounds:
+  - rel: qualifies
+    target: closed
+    key: g-94b935ab7767
+- id: c-gfs-gms-dataflow-asserted
+  grounds:
+  - rel: relies_on
+    target: closed
+    key: g-ce9d58001a7c
+- id: c-grivtsova-method-retold-without-limits
+  grounds:
+  - rel: announces
+    target: closed
+    key: g-978749231042
+  - rel: qualifies
+    target: closed
+    key: g-7642f0ea26f5
+- id: c-hyperbolic-fields-from-one-author
+  grounds:
+  - rel: contradicts
+    target: closed
+    key: g-ef6c53219580
+- id: c-patent-mentions-unverified
+  grounds:
+  - rel: relies_on
+    target: closed
+    key: g-7c339e8f3011
+  - rel: qualifies
+    target: closed
+    key: g-46fa30ff6dd6
+- id: c-predictive-dreams-recur-without-accuracy
+  grounds:
+  - rel: qualifies
+    target: closed
+    key: g-68dddace9de0
+  - rel: qualifies
+    target: closed
+    key: g-c8f6f1484900
+- id: c-state-markets-described-as-existing-and-as-planned
+  grounds:
+  - rel: qualifies
+    target: closed
+    key: g-4485992e9a10
+  - rel: contradicts
+    target: closed
+    key: g-789ddc599573
+- id: c-states-of-consciousness-recordable-and-tradable
+  grounds:
+  - rel: derived_from
+    target: closed
+    key: g-d66d4ce1cf85
+  - rel: contradicts
+    target: closed
+    key: g-78e1fbb9e630
+  - rel: qualifies
+    target: closed
+    key: g-08f3f4dce7a3
+- id: c-sync-brain-rhythms-stronger-than-pilot
+  grounds:
+  - rel: contradicts
+    target: closed
+    key: g-a074cf57d4f7
+- id: d-ibn-al-haytham-book-of-experiments-lucid-dreams
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:47083e7fdc8429f1ad7aff08c4c96782aa7b1b70f3ea2713c5d768dbe833f0e9
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea
+  grounds:
+  - rel: qualifies
+    target: memory:public-claims.algorithm-health-title-2023
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:902403e13ca6d07c4c91d4fb757ac6b45bbafd0891ea806bf985edc9a2f84357
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: algorithm benefits health.'
+- id: f-anna-dreams-more-vivid
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-ninety-percent-better-sleep
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:ebfa593232c8f79cd8c4a5737b01e1913c5bd8eb9c714561a672394ba9b4b1ba
+        ru: h1:1076a8d022cad4dcc3ff8528d2bd14a5199aa64bae768d2881aef3752fb00a10
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: more vivid dreams; not narrative or longer.'
+- id: f-anna-enrolled-2022
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-sample-18-volunteers
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:052d80d9fd9815e0f908ad33a73bf9b1a3f5d21e0ad251145222406544743dfd
+        ru: h1:bec028f5426ed310f45f4f12419741726149f5ef88c8cab2179a6868b7b30d3a
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: study with volunteers; not the course or signing date.'
+- id: f-anna-two-months-techniques
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.sample-and-dropout
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:e8cb5a7bb1280787a296a100a39b9e7265bd6c9f6f57aedf7cb4c6537e372901
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: a 68-day course; not daily team practice.'
+- id: f-art-algorithm-leading-method
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-conclusion-high-efficiency-subjective
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:bfc11384e785033b6f82dfb95b731a51b535c9c034e539cd0e874144a33c375e
+        ru: h1:cd05b085aaa83a78f20c8cd4dbc950b1f00fee16f63b6469ebeacacf2b6043d7
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: authors call the method highly efficient; not ''leading''. The text states more than the target.'
+- id: f-art-asrp-exchange-trade-page
+  grounds:
+  - rel: qualifies
+    target: research-hub:f-p4-gms-gfs-dream-exchange-not-yet-operating
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:4baa4a45bcde838c3fa3c78bc0b2af5b340c46828a41fa1c2c4cbee189410072
+        ru: h1:7f8628d5e74f29a43f49779abf3cb2e006ebecee21e872b7008da9580ce0734c
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+    note_en: The whitepaper says the exchange is still being formed.
+- id: f-art-patent-application-327274
+  grounds:
+  - rel: announces
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: Target lists 2025/0592.1, named only in the RU text; 327274 (2024/0998.1) is not listed. Application, not a
+      grant.
+  - rel: qualifies
+    target: memory:kazpatent.no-grant-documented
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+- id: f-art-preprint-gms-gfs-banchenko-market
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the journal version; the preprint-to-article link is unverified.'
+- id: f-art-russian-gallery-first-mention
+  grounds:
+  - rel: announces
+    target: memory:asrp-art.printed-mention-2024
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:f908320392b6d79e1864f88f1726c60ea7a8466e5c5e5da953af1b17e85311c5
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-art-transfer-states-direction
+  grounds:
+  - rel: announces
+    target: research-hub:f-p4-gms-gfs-transfer-scheme
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:1de9e1742ad31b6c0c28e59b0afad48ec4f5a526e32d597de0cc9768d0a053af
+        ru: h1:0b55a2e633d87ec2fa8e7404e110e0a446d639c496def811dfea18005d8cbd3f
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: transfer of states between subjects as concept.'
+- id: f-art-vascular-supply-studied
+  grounds:
+  - rel: qualifies
+    target: research-hub:f-p2-lucid-stress-lucid-hypothesis-v-left-hand-dream-recall
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:08f98c765b195ba82ec7abfcdd0256c13b709131456857095124a8bc11a6525c
+        ru: h1:90ce0086bccfaf491826470991a9e977e8345d3ba15e311713e6eaf7ed7edade
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: The paper has only a hypothesis on brain blood flow, no vascular measurement.
+- id: f-banch-alg-effect-duration-depth
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-conclusion-negative-imagery-acetylcholine
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:bfcd8bd2aedac3b263fdde54fe0ec0547bf135462c8e524172c2389b93b86f6c
+        ru: h1:9246d10c3d66e5dc100b6e844dfd07dae0a77ea34ab520655031fac7dabd0210
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: one algorithm practice increases lucid-dream depth. The text states more than the target.'
+- id: f-banch-alg-expands-research
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-conclusion-prepare-subjects-for-equipment
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:00bc3e02e097471c41a3a0c233f5c3f8db5b66cff547a7f88d9530983f082e30
+        ru: h1:e243b175c43e332f038c2787ca1615df074fefdb2543058eeea2bd77c6bf0a1a
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: algorithm prepares subjects for research equipment work. The text states more than the target.'
+- id: f-banch-alg-health-benefits
+  grounds:
+  - rel: qualifies
+    target: memory:public-claims.algorithm-health-title-2023
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:902403e13ca6d07c4c91d4fb757ac6b45bbafd0891ea806bf985edc9a2f84357
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-banch-alg-quick-prep-no-inclination
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-rapid-preparation-no-training-claim
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:4e5b5ee186fcce2252b082b21e1bebc65f15d393ee8e5304b608e3dfdb2deb25
+        ru: h1:6c6be3fa62a2553be19e658332c766edd03239387f42219f400c0f1eba95fb19
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-banch-alg-unique-approach
+  grounds:
+  - rel: qualifies
+    target: memory:public-claims.algorithm-health-title-2023
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:902403e13ca6d07c4c91d4fb757ac6b45bbafd0891ea806bf985edc9a2f84357
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-blokhin-ar-dream-cell-model
+  grounds:
+  - rel: cites
+    target: research-hub:f-p1-dream-sync-nft-dreaming-cell-concept
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:f0f0ae87d80615a93ef9f82d3d6402d17768e195ddba5f5917c08a7499479b1a
+        ru: h1:10cd628c1bb2be628ddad3c4943289d545e90aedd5666262a764cf36e83c10cd
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+- id: f-chang-event-intro
+  grounds:
+  - rel: cites
+    target: memory:theta-hackathon-berlin.gfs-presented-2025-09-11
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:c1fe2a60ff38ead8af8c7c3f5db18429449d7da2b28418185b30149d59b689dc
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: ASRP at Theta EuroCon Berlin 2025.'
+- id: f-chang-host-role
+  grounds:
+  - rel: relies_on
+    target: memory:mykhailo-kapustin.role-cto
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:0bf14fa7b3d562d9b1a5e00acc7f3e79f3e85c525eea8dc46f9fdaabde8f3a72
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-dark-asrp-art-platform
+  grounds:
+  - rel: announces
+    target: memory:portfolio.site-status-labels-nine
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:53773b2e6e07c11a1ed5cec4fd259c7b881f0c427cbf29c8586e84ba0aea31b8
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: ASRP.art project exists; no economy claim. The text states more than the target.'
+- id: f-dark-dream-sync-memes
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-definition-meme-tag-meme
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:99acb88f6ce02321370552f912f31957eb1bbd2bbbfeef53aa9efb9857f0e659
+        ru: h1:5d4f13e9139c387d9993ae9171fb6c4e53090eaaedfda690829155afbbc1f0f9
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: meme use for group synchronisation; not brain rhythms. The text states more than the target.'
+- id: f-dark-galileo-project
+  grounds:
+  - rel: contradicts
+    target: memory:asrp-media-banchenko-uap-interview-2025.public-events-cited
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:56ee4e322ac71740ed181f551a01389e09a91a7c5f1bedfee9cb32c47479f2ef
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: contradicts NASA support only.'
+- id: f-dark-own-memes
+  grounds:
+  - rel: qualifies
+    target: research-hub:f-p1-dream-sync-nft-intervention-protocol
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:5eb8f7d1f5f342a2778bc6945318f0c3062ec384d99b6916cc5347c4311b2821
+        ru: h1:ecd120d6b432526533207f5932ac8f721587014ef917f896d423141e6cf9c5d3
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: protocol used an existing series and discussion.'
+- id: f-dict-advice-function-not-yet
+  grounds:
+  - rel: cites
+    target: memory:arcanum12th-bot.origin-2023-media
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:df8047143a1f687f6f43876217da3b3a174199446085ddd0757b065f298b3a17
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+- id: f-dict-model-trained-in-study
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-sample-18-volunteers
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:052d80d9fd9815e0f908ad33a73bf9b1a3f5d21e0ad251145222406544743dfd
+        ru: h1:bec028f5426ed310f45f4f12419741726149f5ef88c8cab2179a6868b7b30d3a
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: a Banchenko Algorithm study exists, not the software model. The text states more than the target.'
+- id: f-dict-study-published-brain-nerves
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-2023-lucid-wave.prestigious-journal-wording
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:e0e8e9476d217eafefe4290b2afbfea23474fefec852e97cf031cfaab6b0a34b
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.published-2023
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:2e7ddbb4b60844da5b6e776cbf5defcfcd9e635095a1d2df2d8db4de6e19dd8c
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the paper was published; year 2022 or 2023 is open.'
+- id: f-dict-telegram-bot-kapustin-model
+  grounds:
+  - rel: announces
+    target: memory:arcanum12th-bot.origin-2023-media
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:df8047143a1f687f6f43876217da3b3a174199446085ddd0757b065f298b3a17
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: Arcanum12th Telegram bot linked to Kapustin, not the model.'
+- id: f-dub-2010-synthesis
+  grounds:
+  - rel: contradicts
+    target: memory:asrp-media-dubna-interview-2025.intro-errors
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:1e4ff731100f682db42c036384af50be83103c0dc0af5e67db968d74c08d6764
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+  - rel: contradicts
+    target: memory:bob-lazar.author-confirmation-argument
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:f95bd6cf6085b8e659287608df4b726faac22f6b2f22e57ee37b435ccc40234c
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: year 2003 versus 2010.'
+- id: f-dub-element-115-date-conflict
+  grounds:
+  - rel: qualifies
+    target: memory:public-claims.dubna-115-in-2010
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:abf575274083c5493dc1c92c5b2002a9fea0016ad83fd562e218198211930a14
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+    note_en: The 2010 date is refuted; the interviewee's early 2000s stands.
+- id: f-dub-factory-first-experiment
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-dubna-interview-2025.seventy-atoms-figure
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:dcd56737a947973b91fbbddefe93430af0f733d0ca638b90f05a061bdddfeb53
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: atom count; 40 days unchecked.'
+- id: f-dub-lazar-1989-claim
+  grounds:
+  - rel: cites
+    target: memory:bob-lazar.1989-interview
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:ae7d3cf7c9151ba7fec9e50c463af58cc8faea29857021b09783bf5ae85d0c1f
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+  - rel: qualifies
+    target: memory:bob-lazar.stable-115-claim
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:5c5a0fffe7c4b600b9c1a22437d979bee32085df852b45eb8df69e7538b3f838
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+    note_en: No stable isotope of element 115 has been observed.
+- id: f-dub-lazar-1989-claim-srccheck-2
+  grounds:
+  - rel: cites
+    target: memory:bob-lazar.stable-115-claim
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:5c5a0fffe7c4b600b9c1a22437d979bee32085df852b45eb8df69e7538b3f838
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-fantan-final-phase-practices
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.sample-and-dropout
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:e8cb5a7bb1280787a296a100a39b9e7265bd6c9f6f57aedf7cb4c6537e372901
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: a two-month induction study, not First Gates progress.'
+- id: f-haytham-alias-kitab-al-manazir
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:47083e7fdc8429f1ad7aff08c4c96782aa7b1b70f3ea2713c5d768dbe833f0e9
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: alias and lucid-dreaming section.'
+- id: f-haytham-dream-control-fly-teleport
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:47083e7fdc8429f1ad7aff08c4c96782aa7b1b70f3ea2713c5d768dbe833f0e9
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-haytham-first-scientific-description
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:47083e7fdc8429f1ad7aff08c4c96782aa7b1b70f3ea2713c5d768dbe833f0e9
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-haytham-own-lucid-dream-described
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:47083e7fdc8429f1ad7aff08c4c96782aa7b1b70f3ea2713c5d768dbe833f0e9
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-haytham-starting-point-for-research
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:47083e7fdc8429f1ad7aff08c4c96782aa7b1b70f3ea2713c5d768dbe833f0e9
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: the account the influence rests on.'
+- id: f-induct-developed-method-izvestia
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-lucid-hypothesis-xii-algorithm-induces-ld
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:5e4cdc439c9ac25ff63de2461d73c7990e5d1cfad393e073a644245716e1e3cb
+        ru: h1:0871a6ea3046dc26087f4b8bd82a87f3824a4fa9e78816d0c180a53f7e319350
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the induction method exists; not the interview.'
+- id: f-match-gfs-built-on-data
+  grounds:
+  - rel: announces
+    target: research-hub:f-p3-forecasting-gfs-module-designed
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:763b5a3265d0723cca11af893d7bc6dd551fb834fc3934f0fc08878ba90f5815
+        ru: h1:c079aff379033c47a0605899cf20dafade4bf59512efb5b4d7915582ab60c178
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: a GFS module was designed. The text states more than the target.'
+- id: f-match-gfs-tooltip-predicts
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-tech.site-gfs-two-descriptions
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:56d7094d954c50d3587711f3033cbc6cfed20e5cc155535b4e6f081b3d6aa3a7
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-match-gms-sale-of-states
+  grounds:
+  - rel: qualifies
+    target: research-hub:f-p4-gms-gfs-dream-exchange-not-yet-operating
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:4baa4a45bcde838c3fa3c78bc0b2af5b340c46828a41fa1c2c4cbee189410072
+        ru: h1:7f8628d5e74f29a43f49779abf3cb2e006ebecee21e872b7008da9580ce0734c
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-match-hypercortex-neurogenesis
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media-you-have-match-interview-2024.risky-health
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:9dc653b74bc574e25339b2e50e3151998a68e5be939263b64a225b726db35d76
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-match-love-to-mothers
+  grounds:
+  - rel: qualifies
+    target: memory:public-claims.love-state-postpartum-2024
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:6f06a28281ccad3683dad7665ed6d83651238581e7ceff6b32268e2faefc3f38
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+  - rel: qualifies
+    target: memory:asrp-media-you-have-match-interview-2024.risky-health
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:9dc653b74bc574e25339b2e50e3151998a68e5be939263b64a225b726db35d76
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-match-states-market-article
+  grounds:
+  - rel: announces
+    target: research-hub:f-p4-gms-gfs-token-value-criteria
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:a2e08742ebc2c04710883306877fb37bd237cad535deb204cd7b95513e6894e8
+        ru: h1:c28c8b82f7f7359320e7da05e7f4ee90a809b43b8b0136f14f86d11fd93df68b
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: uniqueness as one value criterion for state tokens. The text states more than the target.'
+- id: f-match-stress-method-relaxation
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-griv-effect-normalised-after-one-month
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:533204394a96908ab4661d08b3811ea373e369124c21f72934f335101bcdb75f
+        ru: h1:9f1db6ab95e4627cc59ca90ccb0a56c128cb9c9740f6e3901475319060ed324e
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: indicators normalised after one month; not relaxation or hemisphere harmonisation. The text states
+      more than the target.'
+- id: f-match-sync-sleep-research
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-intervention-protocol
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:5eb8f7d1f5f342a2778bc6945318f0c3062ec384d99b6916cc5347c4311b2821
+        ru: h1:ecd120d6b432526533207f5932ac8f721587014ef917f896d423141e6cf9c5d3
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: synchronisation by watching a series and discussing it. The text states more than the target.'
+- id: f-match-tomsk-joint-study
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-griv-method-eeg-to-audio
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:f6d293ca43bf8c5c7f1eeccc9d4383919d028fa3dbc246735c7712c6fc8702af
+        ru: h1:921f0c871df818ab0a0712994f73e5bb2681f21ae9af4f3c33457116b8098090
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: EEG-based audio method for stress correction.'
+- id: f-mkt-blockchain-modernises-decentralised-srccheck
+  grounds:
+  - rel: cites
+    target: research-hub:f-p1-dream-sync-nft-nft-topic-business-model
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:97398f7590236ed45c3b00b9043fbbd645c872410a577c817daa4590b104b037
+        ru: h1:9aad48b7c4fe84a71445c44ebf28e9c9f4a669fbee2d33d2429b43a47103c928
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: paper concerns a blockchain business model.'
+- id: f-mkt-conclusion-blockchain-potential
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-nft-topic-business-model
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:97398f7590236ed45c3b00b9043fbbd645c872410a577c817daa4590b104b037
+        ru: h1:9aad48b7c4fe84a71445c44ebf28e9c9f4a669fbee2d33d2429b43a47103c928
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the paper''s topic; not ''significant potential''. The text states more than the target.'
+- id: f-mkt-four-nft-models
+  grounds:
+  - rel: announces
+    target: research-hub:f-p1-dream-sync-nft-nft-four-models
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:d9c23c6cdb7ceb7f059c5f97db4086b04a277c1acb9cdb0b2271d50f84c02b94
+        ru: h1:d93dee398046e65a99d879cdc950a38ba9aef2be54f986791f7474c999f4b367
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-mkt-four-nft-models-srccheck
+  grounds:
+  - rel: cites
+    target: research-hub:f-p1-dream-sync-nft-nft-four-models
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:d9c23c6cdb7ceb7f059c5f97db4086b04a277c1acb9cdb0b2271d50f84c02b94
+        ru: h1:d93dee398046e65a99d879cdc950a38ba9aef2be54f986791f7474c999f4b367
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+- id: f-mkt-market-analysis-products
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: devices and herbal products; medicines are not in the target.'
+  - rel: announces
+    target: memory:banchenko-market.definition
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:e4ff79b52a2bea9e6387f30023c95701daba2309750be36f670375890f9bd106
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: existence of the Banchenko Market concept.'
+- id: f-mkt-market-analysis-products-srccheck
+  grounds:
+  - rel: cites
+    target: research-hub:f-p1-dream-sync-nft-nft-topic-business-model
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:97398f7590236ed45c3b00b9043fbbd645c872410a577c817daa4590b104b037
+        ru: h1:9aad48b7c4fe84a71445c44ebf28e9c9f4a669fbee2d33d2429b43a47103c928
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the paper concerns a Banchenko Market.'
+  - rel: cites
+    target: memory:banchenko-market.definition
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:e4ff79b52a2bea9e6387f30023c95701daba2309750be36f670375890f9bd106
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-mkt-nft-new-funding-way-srccheck
+  grounds:
+  - rel: cites
+    target: research-hub:f-p1-dream-sync-nft-nft-topic-business-model
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:97398f7590236ed45c3b00b9043fbbd645c872410a577c817daa4590b104b037
+        ru: h1:9aad48b7c4fe84a71445c44ebf28e9c9f4a669fbee2d33d2429b43a47103c928
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: holds
+- id: f-pavlov-brain-sand-unknown
+  grounds:
+  - rel: cites
+    target: research-hub:f-p3-forecasting-hyp-corpora-arenacea
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:2ff5e37236590bea2ae5003d70381e72e3a28660cc5f568b0dc206dd662bf80d
+        ru: h1:e994001b660e9abfd5d72d3551663dc976f3105bd7ee4c58768d27c7d6bccbf5
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-pavlov-ed-asrp-dream-article
+  grounds:
+  - rel: announces
+    target: research-hub:f-p3-forecasting-purpose-hypothetical-asrp-basis
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:fd94b28f3e89ad4592c4614c9174c1a494d8b2908edabf9f493bd9f3bfadb9ec
+        ru: h1:8138db24045992bb5c27be841f617d9d54e2970674685cfb757c8a7fb6a82c4c
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the study''s purpose, possibility of predicting events.'
+- id: f-pavlov-ed-brain-sand-lenses
+  grounds:
+  - rel: announces
+    target: research-hub:f-p3-forecasting-hyp-corpora-arenacea
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:2ff5e37236590bea2ae5003d70381e72e3a28660cc5f568b0dc206dd662bf80d
+        ru: h1:e994001b660e9abfd5d72d3551663dc976f3105bd7ee4c58768d27c7d6bccbf5
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+- id: f-pavlov-ed-pyramids-premise
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media.giza-risky
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:fcedf8fff4fee54dad0e6c5e6664a3b5890056a0b6455bf7713f47077156cbbf
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: pyramids as lenses.'
+- id: f-pavlov-new-interaction
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media.giza-risky
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:fcedf8fff4fee54dad0e6c5e6664a3b5890056a0b6455bf7713f47077156cbbf
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: new hyperbolic interaction replacing dark matter.'
+- id: f-pavlov-pyramid-device-probability
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media.giza-risky
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:fcedf8fff4fee54dad0e6c5e6664a3b5890056a0b6455bf7713f47077156cbbf
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: pyramids as an engineered device or lens.'
+- id: f-pavlov-remote-construction
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-media.giza-risky
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:fcedf8fff4fee54dad0e6c5e6664a3b5890056a0b6455bf7713f47077156cbbf
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: remote construction of pyramids.'
+- id: f-saveliev-banchenko-first-dream-article
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: The text does not name the article; the identification is ours.
+- id: f-saveliev-dreams-correlate-with-reality
+  grounds:
+  - rel: cites
+    target: research-hub:f-p3-forecasting-discussion-correlation-demonstrated
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:30df866fb4366c12bc50674526c3ff7f4f1dfc182cb2db7cc31e0b9dde32c049
+        ru: h1:7118fe9d836c40ea2e4b2029a0a667090be7ed14bf9f61e8a68675a926edfc9b
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+    note_en: Study unnamed; the paper's own table shows no p < 0.05.
+- id: f-schredl-realtime-dialogue-method
+  grounds:
+  - rel: relies_on
+    target: memory:ref-konkoly-2021-dream-dialogue.finding
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:4317e97fe2a699ad2c682ff480da83a50761a4fdd81b398a84f3c1c5f4eba642
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: two-way communication and real-time answers in lucid dreaming.'
+- id: f-schredl-realtime-dialogue-method-srccheck
+  grounds:
+  - rel: cites
+    target: memory:ref-konkoly-2021-dream-dialogue.finding
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:4317e97fe2a699ad2c682ff480da83a50761a4fdd81b398a84f3c1c5f4eba642
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+- id: f-schredl-realtime-dialogue-significance
+  grounds:
+  - rel: relies_on
+    target: memory:ref-konkoly-2021-dream-dialogue.finding
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:4317e97fe2a699ad2c682ff480da83a50761a4fdd81b398a84f3c1c5f4eba642
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: two-way communication with lucid dreamers was achieved.'
+- id: f-schredl-realtime-dialogue-significance-srccheck
+  grounds:
+  - rel: cites
+    target: memory:ref-konkoly-2021-dream-dialogue.finding
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:4317e97fe2a699ad2c682ff480da83a50761a4fdd81b398a84f3c1c5f4eba642
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+- id: f-stress-banchenko-includes-grivtsova-method
+  grounds:
+  - rel: cites
+    target: research-hub:f-p2-lucid-stress-griv-stress-correction-precedes-lucid-dream-research
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:affcb044545e9cd717e3c211873a6a47cb4adbfbe840d87c2bf24fae50f9333f
+        ru: h1:2a608ff428130feb0dd7a08bdcb053bb77a92b3b23e0ebe647d1e4272d69b7a5
+    checked:
+      by: agent:evidence_reviewer:role-review
+      at: 2026-12-24
+      verdict: proposed
+- id: f-stress-beta-dominance-alpha-deficit
+  grounds:
+  - rel: contradicts
+    target: memory:asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:4d14f88cf80571ac5e26d12a6777bbfc50d83c1308b53844296613a205ac9645
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: 20 Hz clause only.'
+- id: f-stress-effective-any-addiction
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-griv-universality-of-method
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:380f26b0841fa4b4bb649d0ea70754d40cee030497afb6b7975be957cf5c258a
+        ru: h1:9a7b0d08ab4a1ca5226a53914651bb48c062bef3503be1944b323920e1c9672b
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: broad applicability; not addiction or listed effects. The text states more than the target.'
+- id: f-stress-fifteen-years-effective
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-griv-clinical-improvement-one-month
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:efc9e577392aa8af24121baa4dc89b660dbab54a7fc530ac1d527f19551004d7
+        ru: h1:05def164d211f18747f828f93b87e36d446da6601fc4338c48a90c3884fc7819
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: improved well-being, reduced anxiety and stress effects. The text states more than the target.'
+- id: f-stress-highly-effective-no-contraindications
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-griv-no-contraindications
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:95e558cec56bbb4f1a16e21d5d46c0f66b67e2ca1f4ec8bf4e73fc5201bca90b
+        ru: h1:2d3fbce7078d8838b9923d71597492f624f9bb195e77b9f040e9ea628a1c9b57
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: no contraindications. The text states more than the target.'
+- id: f-stress-method-binaural-stress
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-griv-method-eeg-to-audio
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:f6d293ca43bf8c5c7f1eeccc9d4383919d028fa3dbc246735c7712c6fc8702af
+        ru: h1:921f0c871df818ab0a0712994f73e5bb2681f21ae9af4f3c33457116b8098090
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: audio-based alpha method; not any stress or binaural. The text states more than the target.'
+- id: f-stress-own-version-individual-frequencies
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-griv-neurosensory-alpha-frontal
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:74422816cbdc8bc716c546e73d3e992d4b5c2ab847c928d5cd031cca4c270c96
+        ru: h1:7ae4f19aff67763e598b2ceec2b726296cd34f87fd01dd8dcd9e73669ce3bcd8
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: EEG-individualised alpha stimulation through hearing.'
+- id: f-stress-pre-eeg-and-no-contraindications
+  grounds:
+  - rel: announces
+    target: research-hub:f-p2-lucid-stress-griv-no-contraindications
+    pin:
+      commit: 174f337b6d0cfb4dafca005b93bde502bccb320c
+      sha:
+        en: h1:95e558cec56bbb4f1a16e21d5d46c0f66b67e2ca1f4ec8bf4e73fc5201bca90b
+        ru: h1:2d3fbce7078d8838b9923d71597492f624f9bb195e77b9f040e9ea628a1c9b57
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: no contraindications with other rehabilitation methods.'
+- id: f-stress-sleep-phases-1-2
+  grounds:
+  - rel: contradicts
+    target: memory:asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
+    pin:
+      commit: a21cd431a53f27cead62553c2c298e3d79be16ed
+      sha:
+        en: h1:4d14f88cf80571ac5e26d12a6777bbfc50d83c1308b53844296613a205ac9645
+        ru: null
+    checked:
+      by: agent:evidence_reviewer:second-reading
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: phase 2 spindle description only.'
+retired: []

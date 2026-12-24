@@ -70,14 +70,16 @@ document:
     note_ru: Написана тем же названным автором, Анной Будановой, и связывает осознанные сны с NFT; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-28064cbefa23
     relation: qualifies
+    strength: unknown
     finding: f-anna-editor-algorithm-framing
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-e58cd319c2d1
     relation: same_topic
-    finding: f-anna-first-ld
     strength: unknown
+    finding: f-anna-first-ld
   links_other_hubs:
   - target: 'course: Art of Lucid Dreaming'
     relation: mentions

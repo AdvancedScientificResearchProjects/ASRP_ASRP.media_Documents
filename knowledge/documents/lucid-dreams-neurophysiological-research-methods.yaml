@@ -48,10 +48,11 @@ document:
     note_ru: Тот же уголок и та же тема (исследования осознанных снов); текстовой связи ни в одну сторону не найдено.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-b24a196b9531
     relation: same_topic
-    finding: f-neurophys-state-determined-by-activity
     strength: unknown
+    finding: f-neurophys-state-determined-by-activity
   links_other_hubs:
   - target: 'media-article: In the future dreams will be prescribed as medicine (ASRP.media)'
     relation: cites

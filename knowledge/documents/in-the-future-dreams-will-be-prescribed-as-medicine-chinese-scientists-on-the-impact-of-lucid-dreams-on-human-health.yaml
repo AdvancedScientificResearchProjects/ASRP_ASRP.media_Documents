@@ -60,10 +60,11 @@ document:
       кандидат, но текст её не называет.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-e7f267104eff
     relation: same_topic
-    finding: f-fantan-no-lab-induction
     strength: unknown
+    finding: f-fantan-no-lab-induction
   links_other_hubs:
   - target: 'media: ASRP.media article on induction methods and diet (not identified)'
     relation: cites

@@ -78,50 +78,61 @@ document:
       этот материал её не называет.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-fd189d2b5bbc
     relation: same_topic
+    strength: unknown
     finding: f-match-intentions-predictable
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-4a6a1ad049cc
     relation: qualifies
+    strength: unknown
     finding: f-match-gfs-tooltip-predicts
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-e2303c52bb2e
     relation: disputed_by
+    strength: unknown
     finding: f-match-gms-sale-of-states
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-1dd6cc0a1df1
     relation: same_topic
+    strength: unknown
     finding: f-match-states-market-article
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-b3d15f93a3a9
     relation: qualifies
+    strength: unknown
     finding: f-match-gfs-built-on-data
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-baf57bc1dd6f
     relation: explains
+    strength: unknown
     finding: f-match-stress-method-eeg-alpha
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-14cac590b8f4
     relation: qualifies
+    strength: unknown
     finding: f-match-stress-method-relaxation
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-1f87690c5d16
     relation: explains
-    finding: f-match-sync-sleep-research
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
+    finding: f-match-sync-sleep-research
+  - target: closed
+    key: g-0355463aca6d
     relation: qualifies
+    strength: unknown
     finding: f-match-sync-sleep-research
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-732962dae0b9
     relation: same_topic
+    strength: unknown
     finding: f-match-states-recordable
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-0015640b509e
     relation: same_topic
-    finding: f-match-lucid-flight-states-recorded
     strength: unknown
+    finding: f-match-lucid-flight-states-recorded
   links_other_hubs:
   - target: 'product: bIIrёzka (Rebis)'
     relation: mentions

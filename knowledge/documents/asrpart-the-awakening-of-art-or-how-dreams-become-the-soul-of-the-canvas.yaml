@@ -83,46 +83,56 @@ document:
     note_ru: Тоже называет GFS и GMS ASRP и работу с нейроинтерфейсами; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: axionetic-art:(closed ASRP materials)
+  - target: closed
+    key: g-68e5763cfa94
     relation: hypothesis_source
+    strength: unknown
     finding: f-art-technology-basis-transfer
-    strength: unknown
-  - target: axionetic-art:(closed ASRP materials)
+  - target: closed
+    key: g-84fdfd3e7b1b
     relation: disputed_by
+    strength: unknown
     finding: f-art-entanglement-analogy-state
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-d5bee7a3a94c
     relation: same_topic
+    strength: unknown
     finding: null
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-771d9302d40e
     relation: same_topic
+    strength: unknown
     finding: f-art-preprint-gms-gfs-banchenko-market
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-85fed1fc9037
     relation: qualifies
+    strength: unknown
     finding: f-art-patent-application-327274
-    strength: unknown
-  - target: gms:(closed ASRP materials)
+  - target: closed
+    key: g-c8cd213a145f
     relation: qualifies
+    strength: unknown
     finding: f-art-patent-application-327274
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-cc1bcbde00fb
     relation: qualifies
+    strength: unknown
     finding: f-art-patent-application-327274
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-9aea62a8f7b4
     relation: qualifies
+    strength: unknown
     finding: f-art-neurointerface-fixes-changes
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-6d205b5978ed
     relation: qualifies
+    strength: unknown
     finding: f-art-algorithm-leading-method
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-4307c29c775d
     relation: same_topic
-    finding: f-art-transfer-states-direction
     strength: unknown
+    finding: f-art-transfer-states-direction
   links_other_hubs:
   - target: 'course: Lucid Dreams: The First Transcendental Gates (Arcanum12th)'
     relation: promotes
@@ -173,7 +183,7 @@ document:
     semantic: pending
     verified_by: null
     verified_at: null
-    notes: '[assemble] privacy sweep 2026-12-09: links_research to research-hub:(closed ASRP materials): finding cleared;
+    notes: '[assemble] privacy sweep 2026-12-09: links_research to closed: finding cleared;
       open question dropped (removed content: personal data / funding / legal-entity).'
   as_of: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0501

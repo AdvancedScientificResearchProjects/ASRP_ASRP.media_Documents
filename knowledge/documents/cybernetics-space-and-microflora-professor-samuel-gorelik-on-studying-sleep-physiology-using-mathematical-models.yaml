@@ -66,14 +66,16 @@ document:
     note_ru: Тот же интервьюер ASRP.media (Марина Куцина) и та же серия; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-290828100054
     relation: same_topic
+    strength: unknown
     finding: f-gor-em-resonance-cellular
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-2b82d17b0759
     relation: same_topic
-    finding: f-gor-stance-test-hypothesis-first
     strength: unknown
+    finding: f-gor-stance-test-hypothesis-first
   links_other_hubs:
   - target: 'media: interview with Professor V. B. Dorokhov on shared dreaming (ASRP.media)'
     relation: cites

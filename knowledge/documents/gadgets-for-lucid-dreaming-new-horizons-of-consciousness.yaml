@@ -59,18 +59,21 @@ document:
     note_ru: Интервью о VR и индукции осознанных снов, та же тема, что класс VR здесь; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-df158f1bbc46
     relation: explains
+    strength: unknown
     finding: f-gadgets-bot-based-on-banchenko
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-6b2c9654a36b
     relation: same_topic
+    strength: unknown
     finding: f-gadgets-bot-functions
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-8442cc8e8801
     relation: same_topic
-    finding: f-gadgets-eeg-headbands
     strength: unknown
+    finding: f-gadgets-eeg-headbands
   links_other_hubs:
   - target: 'product: Arcanum12thBot (Telegram bot)'
     relation: promotes

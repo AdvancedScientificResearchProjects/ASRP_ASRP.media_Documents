@@ -51,10 +51,11 @@ document:
     note_ru: Другой материал ASRP.media о методах вызывания осознанных снов; текстуальной связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-c472b8aa453c
     relation: same_topic
-    finding: f-lifehacks-reality-check-carryover
     strength: unknown
+    finding: f-lifehacks-reality-check-carryover
   links_other_hubs:
   - target: 'channel: Arcanum12th'
     relation: promotes

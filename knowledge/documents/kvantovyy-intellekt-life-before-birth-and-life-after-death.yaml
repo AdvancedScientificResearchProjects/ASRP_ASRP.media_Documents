@@ -52,7 +52,8 @@ document:
       между биологическими объектами; общее здесь имя, а не аргумент.
     evidence: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:23
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-aa11ee642744
     relation: same_topic
     strength: unknown
   links_other_hubs:

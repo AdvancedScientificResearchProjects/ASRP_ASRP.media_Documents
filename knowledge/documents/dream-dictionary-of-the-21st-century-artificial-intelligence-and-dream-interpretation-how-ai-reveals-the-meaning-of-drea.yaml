@@ -52,18 +52,21 @@ document:
     note_ru: Та статья ссылается на эту по названию и излагает тот же Алгоритм Банченко; эта статья её не называет.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-722311b9d99a
     relation: same_topic
-    finding: f-dict-model-trained-in-study
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
-    relation: qualifies
     finding: f-dict-model-trained-in-study
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-c2c16d05dbdf
     relation: qualifies
+    strength: unknown
+    finding: f-dict-model-trained-in-study
+  - target: closed
+    key: g-03b6445f56ef
+    relation: qualifies
+    strength: unknown
     finding: f-dict-telegram-bot-kapustin-model
-    strength: unknown
   links_other_hubs:
   - target: 'product: Arcanum12th Telegram bot'
     relation: promotes
