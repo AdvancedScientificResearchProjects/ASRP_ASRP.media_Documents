@@ -931,9 +931,10 @@ edges:
         en: h1:abf575274083c5493dc1c92c5b2002a9fea0016ad83fd562e218198211930a14
         ru: null
     checked:
-      by: agent:evidence_reviewer:role-review
+      by: agent:pilot
       at: 2026-12-24
       verdict: holds
+      accepts: ge-000005
     note_en: The 2010 date is refuted; the interviewee's early 2000s stands.
 - id: f-dub-factory-first-experiment
   grounds:
@@ -970,9 +971,10 @@ edges:
         en: h1:5c5a0fffe7c4b600b9c1a22437d979bee32085df852b45eb8df69e7538b3f838
         ru: null
     checked:
-      by: agent:evidence_reviewer:role-review
+      by: agent:pilot
       at: 2026-12-24
       verdict: holds
+      accepts: ge-000003
     note_en: No stable isotope of element 115 has been observed.
 - id: f-dub-lazar-1989-claim-srccheck-2
   grounds:
