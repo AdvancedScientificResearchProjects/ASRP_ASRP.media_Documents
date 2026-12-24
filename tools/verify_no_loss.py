@@ -21,7 +21,7 @@ Checks (H = hard, fails the run; S = soft, listed for human review)
     H6 every heading anchor of OLD exists as a legacy <a id> in README.md
     H7 no broken relative link / fragment in any tracked Markdown file
     H8 no file deleted relative to the tag
-    H9 tagged content stays unchanged except the README and the three pinned A05 redactions.
+    H9 tagged content stays unchanged except the README, the three pinned A05 redactions and invisible claim marks.
     H10 SHA-256 checks every tagged file except README.md against the tag or approved public text.
     S1 every proper name of OLD is present in NEW
     S2 sentence level: word-trigram coverage of every OLD text segment in the same-language
@@ -63,6 +63,28 @@ WORD_RE = re.compile(r"[^\W_]+", re.UNICODE)
 
 def read(p):
     return open(p, encoding="utf-8").read()
+
+
+# Invisible claim marks (ADR-0018 of ASRP_All_Memory) are the only addition allowed in a published text: the bytes
+# without them must be the tagged bytes.
+CLAIM_MARK = re.compile(rb"<!-- /?claim:([a-z0-9-]+(?:,[a-z0-9-]+)*) -->")
+CODE = re.compile(rb"(?ms)^```.*?^```|`[^`\n]+`")
+
+
+def strip_marks(data, grounds):
+    """Text without its claim marks. A mark that knowledge/grounds.yaml does not declare, or one inside code (it would be
+    visible there), stays, so the comparison fails."""
+    declared = set(re.findall(rb"(?m)^- id: (\S+)$", grounds.split(b"\nedges:")[0]))
+    if any(CLAIM_MARK.search(c) for c in CODE.findall(data)):
+        return data
+    return CLAIM_MARK.sub(lambda m: b"" if set(m.group(1).split(b",")) <= declared else m.group(), data)
+
+
+def without_marks(path):
+    data = open(path, "rb").read()
+    if not re.fullmatch(r"documents/[^/]+/content\.(en|ru)\.md", path) or not os.path.exists("knowledge/grounds.yaml"):
+        return data
+    return strip_marks(data, open("knowledge/grounds.yaml", "rb").read())
 
 
 NMARK = re.compile(r"<!--/?n(?::\w+)?-->")
@@ -226,6 +248,9 @@ def main():
             continue
         if status == "M" and path in PUBLIC_REDACTIONS:
             continue  # H10 checks the exact replacement bytes below.
+        if status == "M" and without_marks(path) == subprocess.run(["git", "show", "%s:%s" % (TAG, path)],
+                                                                   capture_output=True).stdout:
+            continue  # only claim marks were added
         touched.append(ln)
     res["hard"]["H9_content_files_changed"] = touched
 
@@ -236,7 +261,7 @@ def main():
             continue
         want = PUBLIC_REDACTIONS.get(path) or hashlib.sha256(subprocess.run(["git", "show", "%s:%s" % (TAG, path)], capture_output=True).stdout).hexdigest()
         try:
-            got = hashlib.sha256(open(path, "rb").read()).hexdigest()
+            got = hashlib.sha256(without_marks(path)).hexdigest()
         except OSError:
             got = "missing"
         if got != want:
