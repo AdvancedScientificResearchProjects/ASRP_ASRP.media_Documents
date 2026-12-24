@@ -204,6 +204,14 @@ Full page: [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md)
 
 Seven open questions are listed in [guide/OPEN-QUESTIONS.md](guide/OPEN-QUESTIONS.md) (classification vs visibility, meaning of `todo`, missing exports and more).
 
+<!-- asrp:hubs-and-memory -->
+## ASRP: hubs and memory
+
+- [ASRP shared memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory): facts with their source and status; for AI agents, [`llms.txt`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/llms.txt)
+- [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of studies and publications
+- [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): patent applications (not granted patents)
+- How to cite: [`CITATION.cff`](CITATION.cff)
+
 <!-- legacy-anchors --><a name="disclaimer--отказ-от-ответственности"></a><a name="english-1"></a><a name="русский-1"></a>
 ## Disclaimer
 
