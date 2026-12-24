@@ -204,6 +204,14 @@ asrp.media-documents/
 
 Семь открытых вопросов перечислены в [guide/OPEN-QUESTIONS.ru.md](guide/OPEN-QUESTIONS.ru.md) (классификация и видимость, значение `todo`, отсутствующие файлы экспорта и другое).
 
+<!-- asrp:hubs-and-memory -->
+## ASRP: хабы и память
+
+- [Общая память ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.ru.md): факты с источником и статусом; для ИИ-агентов — [`llms.txt`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/llms.txt)
+- [Научный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md): реестр исследований и публикаций
+- [Патентный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/README.ru.md): патентные заявки (патенты по ним не выданы)
+- Как цитировать: [`CITATION.cff`](CITATION.cff)
+
 <!-- legacy-anchors --><a name="disclaimer--отказ-от-ответственности"></a><a name="english-1"></a><a name="русский-1"></a>
 ## Отказ от ответственности
 
