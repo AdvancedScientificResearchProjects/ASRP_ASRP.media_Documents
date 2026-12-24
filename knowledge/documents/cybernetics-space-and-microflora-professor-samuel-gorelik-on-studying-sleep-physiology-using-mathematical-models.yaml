@@ -66,23 +66,14 @@ document:
     note_ru: Тот же интервьюер ASRP.media (Марина Куцина) и та же серия; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-gor-em-resonance-cellular
-    note_en: The speaker says electromagnetic waves affect sleep through resonant effects at the cellular level; the hub records
-      that the electromagnetic channel proposed for dream synchronisation is a hypothesis no study tests.
-    note_ru: Собеседник говорит, что электромагнитные волны влияют на сон через резонансные эффекты на клеточном уровне; хаб
-      фиксирует, что электромагнитный канал, предлагаемый для синхронизации снов, это гипотеза, которую не проверяет ни одно
-      исследование.
-  - target: research-hub:c-dream-sync-changes-dream-content
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-gor-stance-test-hypothesis-first
-    note_en: The speaker comments on shared-dreaming claims and asks for tests before conclusions; the hub claim reports an
-      8-person pilot of group synchronisation and group-featuring dreams. Same topic, no direct bearing.
-    note_ru: Собеседник комментирует утверждения о совместных снах и просит проверок до выводов; утверждение хаба описывает
-      пилот на 8 людях о групповой синхронизации и снах с участием группы. Одна тема, прямой связи нет.
+    strength: unknown
   links_other_hubs:
   - target: 'media: interview with Professor V. B. Dorokhov on shared dreaming (ASRP.media)'
     relation: cites

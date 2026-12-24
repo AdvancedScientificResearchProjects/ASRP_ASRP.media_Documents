@@ -71,16 +71,10 @@ document:
     note_ru: Та статья указывает эту как место, где описаны исследования Банченко.
     evidence: thematic
   links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-banch-alg-quick-prep-no-inclination
-    note_en: The article states a similar universal-applicability claim for the algorithm; the hub claim records that the
-      report behind it rests on 18 volunteers, 11 of whom dropped out, with self-reported success. The article does not name
-      that report or its numbers.
-    note_ru: Статья повторяет то же утверждение об универсальной применимости алгоритма; утверждение хаба фиксирует, что отчёт
-      за ним опирается на 18 добровольцев, 11 из которых выбыли, с успехом по самоотчёту. Статья этот отчёт и его цифры не
-      называет.
+    strength: unknown
   links_other_hubs:
   - target: 'person: Denis Banchenko (author of the algorithm, named in the title); Lev Konstantinovich Shishkin (co-developer);
       Anna Budanova (author); Mykhailo Kapustin (translation and editing)'

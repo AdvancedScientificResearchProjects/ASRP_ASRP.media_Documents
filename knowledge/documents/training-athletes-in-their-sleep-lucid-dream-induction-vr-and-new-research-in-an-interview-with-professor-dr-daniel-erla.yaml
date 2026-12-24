@@ -76,14 +76,10 @@ document:
     note_ru: Оба говорят, что частота осознанных снов зависит от практики, например проверок реальности.
     evidence: thematic
   links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
-    note_en: The hub claim says an ASRP algorithm induces lucid dreams with high probability; the interviewee says that no
-      cue-based method guarantees lucid dreaming. Different methods, same topic; the interviewee does not discuss the algorithm.
-    note_ru: Утверждение хаба говорит, что алгоритм ASRP с высокой вероятностью вызывает осознанные сны; интервьюируемый говорит,
-      что ни один метод на сигналах не гарантирует осознанный сон. Разные методы, одна тема; алгоритм интервьюируемый не обсуждает.
     finding: f-erlacher-no-100pct
+    strength: unknown
   links_other_hubs: []
   open_questions_en:
   - Line 35 begins with the stray words 'You have a piece of text that needs translations. For instance:' and says 'ethics'

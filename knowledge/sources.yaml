@@ -1527,7 +1527,7 @@ sources:
     lucid-dream induction method from the research hub, not opened here.
   resolution_note_ru: Названа в вопросе редактора как методика, чьим практикам следовали; определена как метод ASRP индукции
     осознанных снов по данным хаба исследований, не открывалась.
-  asrp_ref: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  asrp_ref: research-hub
   cited_in:
   - documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:11
   as_of: '2026-12-09'
@@ -1634,7 +1634,7 @@ sources:
     ASRP lucid-dreaming programme behind the Banchenko algorithm, but the text names no paper or course.
   resolution_note_ru: Собеседники называют исследование и его руководителя, а также практики «Первых Врат»; вероятно, это
     программа осознанных снов ASRP, стоящая за алгоритмом Банченко, но статья не называет ни работы, ни курса.
-  asrp_ref: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  asrp_ref: research-hub
   as_of: '2026-12-09'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0306
@@ -4502,7 +4502,7 @@ sources:
     claim on the Grivtsova alpha method.
   resolution_note_ru: Ссылка и название в подсказке напечатаны в тексте; страница здесь не открывалась. Соответствует утверждению
     хаба о методе Гривцовой.
-  asrp_ref: research-hub:c-grivtsova-alpha-method-weak-design
+  asrp_ref: research-hub
   cited_in:
   - documents/you-have-match/content.en.md:9
   - documents/you-have-match/content.en.md:11
@@ -8824,7 +8824,7 @@ sources:
   resolution_note_ru: Текст связывает алгоритм со страницей cyclowiki, во всплывающей подсказке которой он описан как метод
     индукции осознанных снов в REM-фазе, развиваемый двадцать лет. Алгоритм собственный для ASRP и описан в статье уголка
     «Алгоритм Банченко»; страница не открывалась.
-  asrp_ref: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  asrp_ref: research-hub
   cited_in:
   - documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:292
   - documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:294

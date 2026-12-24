@@ -55,15 +55,10 @@ document:
       что описывает Дорохов; связь тематическая.
     evidence: thematic
   links_research:
-  - target: research-hub:c-lucid-dreams-judged-without-eeg
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-dorokhov-dream-reports-subjective
-    note_en: Dorokhov argues that dialogue with sleepers is a way past subjective after-waking reports; the hub claim says
-      ASRP studies judge lucid dreams by self-report. Same measurement question, not the same work.
-    note_ru: Дорохов утверждает, что диалог со спящими позволяет уйти от субъективных отчётов после пробуждения; заявление
-      хаба говорит, что в исследованиях ASRP осознанность определяют по самоотчёту. Один и тот же вопрос измерения, но не
-      та же работа.
+    strength: unknown
   links_other_hubs:
   - target: 'person: Tatiana Burilova (author of the material); Mykhailo Kapustin (translation and editing)'
     relation: mentions

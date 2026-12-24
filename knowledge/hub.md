@@ -112,69 +112,75 @@ What everything hangs on: the speaker's own word (`own-text` 711 of 1109 finding
 ## 4. Bridges to research
 Мосты к исследованиям
 
+> Links to closed research claims and findings are shown as `<corner>:(closed ASRP materials)` (owner, 2026-12-24). Their
+> 27 member slots, strength and notes are kept in the closed module; member and strength counts of earlier links are as
+> recorded before that date.
+> Связи с закрытыми утверждениями и находками показаны как `<уголок>:(closed ASRP materials)` (владелец, 2026-12-24).
+> Их места в `members` (27), сила и заметки хранятся в закрытом модуле; счётчики силы — на момент до этой даты.
+
 From the document records: 61 links_research in 22 documents; relations same_topic 43, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 41, direct 20. Rows are ordered by publication date.
 
 | Date | Document | Research id | Relation | Strength |
 |---|---|---|---|---|
-| 2023-04-18 | `a-chance-shared-dream-led-to-a-unique-` | `research-hub:c-lucid-dreams-judged-without-eeg` | same_topic | thematic |
-| 2023-04-26 | `this-is-augmented-reality-ilya-blokhin` | `research-hub:c-em-schumann-mechanism-is-hypothesis` | same_topic | thematic |
-| 2023-04-26 | `this-is-augmented-reality-ilya-blokhin` | `research-hub:c-lucid-dreams-judged-without-eeg` | same_topic | thematic |
-| 2023-05-18 | `exiting-the-sandbox-nelin` | `research-hub:c-lucid-dreams-judged-without-eeg` | same_topic | thematic |
-| 2023-05-25 | `gorelik-cybernetics-space-microflora` | `research-hub:c-em-schumann-mechanism-is-hypothesis` | same_topic | thematic |
-| 2023-05-25 | `gorelik-cybernetics-space-microflora` | `research-hub:c-dream-sync-changes-dream-content` | same_topic | thematic |
-| 2023-05-28 | `its-as-if-you-become-a-superhuman-anna` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | qualifies | direct |
-| 2023-05-28 | `its-as-if-you-become-a-superhuman-anna` | `research-hub:c-lucid-dreams-judged-without-eeg` | same_topic | thematic |
-| 2023-06-01 | `dreams-prescribed-as-medicine-chinese-` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | thematic |
-| 2023-09-11 | `dream-dictionary-21st-century-ai` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | direct |
-| 2023-09-11 | `dream-dictionary-21st-century-ai` | `research-hub:c-ai-dream-matching-unpublished` | qualifies | direct |
-| 2023-09-11 | `dream-dictionary-21st-century-ai` | `research-hub:c-kapustin-matching-algorithm-unverifiable` | qualifies | direct |
-| 2023-09-14 | `lucid-dreams-neurophysiological-resear` | `research-hub:c-lucid-dreams-judged-without-eeg` | same_topic | thematic |
-| 2023-09-15 | `the-banchenko-algorithm-a-method-for-s` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | thematic |
-| 2023-09-17 | `aristotle-dreams-perspective` | `research-hub:c-dreams-forecast-events-unproven` | same_topic | thematic |
-| 2023-09-20 | `gadgets-for-lucid-dreaming-new-horizon` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | explains | direct |
-| 2023-09-20 | `gadgets-for-lucid-dreaming-new-horizon` | `research-hub:c-ai-dream-matching-unpublished` | same_topic | thematic |
-| 2023-09-20 | `gadgets-for-lucid-dreaming-new-horizon` | `research-hub:c-lucid-dreams-judged-without-eeg` | same_topic | thematic |
-| 2023-09-27 | `stephen-laberge-leading-researcher` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | thematic |
-| 2023-10-04 | `blockchain-nfts-and-science-banchenko-` | `research-hub:c-dream-market-not-deployed` | same_topic | thematic |
-| 2023-10-04 | `blockchain-nfts-and-science-banchenko-` | `research-hub:c-asrp-names-reused-for-different-things` | same_topic | direct |
-| 2023-10-04 | `blockchain-nfts-and-science-banchenko-` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | direct |
-| 2023-10-09 | `want-to-control-your-dreams-6-life-hac` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | thematic |
-| 2023-11-06 | `training-athletes-in-their-sleep-erlac` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | thematic |
-| 2024-10-06 | `you-have-match` | `research-hub:c-dreams-forecast-events-unproven` | same_topic | thematic |
-| 2024-10-06 | `you-have-match` | `research-hub:c-gfs-no-forecast-accuracy-shown` | qualifies | direct |
-| 2024-10-06 | `you-have-match` | `research-hub:c-gms-design-only-no-code` | disputed_by | direct |
-| 2024-10-06 | `you-have-match` | `research-hub:c-dream-market-not-deployed` | same_topic | thematic |
-| 2024-10-06 | `you-have-match` | `research-hub:c-ecosystem-dataflows-asserted-not-documented` | qualifies | direct |
-| 2024-10-06 | `you-have-match` | `research-hub:c-alpha-eeg-audio-normalises-stress` | explains | direct |
-| 2024-10-06 | `you-have-match` | `research-hub:c-grivtsova-alpha-method-weak-design` | qualifies | direct |
-| 2024-10-06 | `you-have-match` | `research-hub:c-dream-sync-changes-dream-content` | explains | direct |
-| 2024-10-06 | `you-have-match` | `research-hub:c-sync-pilot-measured-no-brain-signal` | qualifies | thematic |
-| 2024-10-06 | `you-have-match` | `research-hub:c-eeg-states-of-consciousness-measurable` | same_topic | thematic |
-| 2024-10-06 | `you-have-match` | `research-hub:c-lucid-dreams-judged-without-eeg` | same_topic | thematic |
-| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `axionetic-art:t-main` | hypothesis_source | thematic |
-| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `axionetic-art:p-6` | disputed_by | thematic |
-| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:c-dream-market-not-deployed` | same_topic | thematic |
-| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:c-gms-gfs-single-shared-whitepaper` | same_topic | direct |
-| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:c-ecosystem-patents-applications-not-granted` | qualifies | direct |
-| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `gms:f-p2-ecosystem-asrp-art-patent-number-mismatch` | qualifies | direct |
-| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:c-patent-application-is-not-validation` | qualifies | direct |
-| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:c-eeg-states-of-consciousness-measurable` | qualifies | thematic |
-| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | qualifies | direct |
-| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:c-percipient-and-psi-style-reports-unestablished` | same_topic | thematic |
-| 2024-12-26 | `stress-kills-how-to-bring-the-brain-ba` | `research-hub:c-stress-correction-prerequisite-for-lucid-dreaming` | same_topic | thematic |
-| 2024-12-26 | `stress-kills-how-to-bring-the-brain-ba` | `research-hub:c-alpha-eeg-audio-normalises-stress` | same_topic | thematic |
-| 2024-12-26 | `stress-kills-how-to-bring-the-brain-ba` | `research-hub:c-grivtsova-alpha-method-weak-design` | same_topic | thematic |
-| 2024-12-26 | `stress-kills-how-to-bring-the-brain-ba` | `research-hub:c-banchenko-algorithm-induces-lucid-dreams` | same_topic | direct |
-| 2025-03-12 | `hyperbolic-fields-and-pyramids-of-giza` | `research-hub:c-dreams-forecast-events-unproven` | same_topic | thematic |
-| 2025-03-12 | `hyperbolic-fields-and-pyramids-of-giza` | `global-forecasting-system:t-main` | same_topic | thematic |
-| 2025-03-12 | `hyperbolic-fields-and-pyramids-of-giza` | `research-hub:c-hyperbolic-field-theory-supports-biological-effect` | same_topic | thematic |
-| 2025-07-09 | `path-of-knowledge-biophysics-of-neuron` | `banchenko-dream-research:t-main` | same_topic | thematic |
+| 2023-04-18 | `a-chance-shared-dream-led-to-a-unique-` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-04-26 | `this-is-augmented-reality-ilya-blokhin` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-04-26 | `this-is-augmented-reality-ilya-blokhin` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-05-18 | `exiting-the-sandbox-nelin` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-05-25 | `gorelik-cybernetics-space-microflora` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-05-25 | `gorelik-cybernetics-space-microflora` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-05-28 | `its-as-if-you-become-a-superhuman-anna` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2023-05-28 | `its-as-if-you-become-a-superhuman-anna` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-06-01 | `dreams-prescribed-as-medicine-chinese-` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-09-11 | `dream-dictionary-21st-century-ai` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-09-11 | `dream-dictionary-21st-century-ai` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2023-09-11 | `dream-dictionary-21st-century-ai` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2023-09-14 | `lucid-dreams-neurophysiological-resear` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-09-15 | `the-banchenko-algorithm-a-method-for-s` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-09-17 | `aristotle-dreams-perspective` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-09-20 | `gadgets-for-lucid-dreaming-new-horizon` | `research-hub:(closed ASRP materials)` | explains | — |
+| 2023-09-20 | `gadgets-for-lucid-dreaming-new-horizon` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-09-20 | `gadgets-for-lucid-dreaming-new-horizon` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-09-27 | `stephen-laberge-leading-researcher` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-10-04 | `blockchain-nfts-and-science-banchenko-` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-10-04 | `blockchain-nfts-and-science-banchenko-` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-10-04 | `blockchain-nfts-and-science-banchenko-` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-10-09 | `want-to-control-your-dreams-6-life-hac` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2023-11-06 | `training-athletes-in-their-sleep-erlac` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | disputed_by | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | explains | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | explains | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-10-06 | `you-have-match` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `axionetic-art:(closed ASRP materials)` | hypothesis_source | — |
+| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `axionetic-art:(closed ASRP materials)` | disputed_by | — |
+| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `gms:(closed ASRP materials)` | qualifies | — |
+| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:(closed ASRP materials)` | qualifies | — |
+| 2024-12-18 | `asrpart-awakening-of-art-dreams-soul-o` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-12-26 | `stress-kills-how-to-bring-the-brain-ba` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-12-26 | `stress-kills-how-to-bring-the-brain-ba` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-12-26 | `stress-kills-how-to-bring-the-brain-ba` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2024-12-26 | `stress-kills-how-to-bring-the-brain-ba` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2025-03-12 | `hyperbolic-fields-and-pyramids-of-giza` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2025-03-12 | `hyperbolic-fields-and-pyramids-of-giza` | `global-forecasting-system:(closed ASRP materials)` | same_topic | — |
+| 2025-03-12 | `hyperbolic-fields-and-pyramids-of-giza` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2025-07-09 | `path-of-knowledge-biophysics-of-neuron` | `banchenko-dream-research:(closed ASRP materials)` | same_topic | — |
 | 2025-07-09 | `path-of-knowledge-biophysics-of-neuron` | `research-hub:f-p1-dream-sync-nft-dna-holographic-plate` | same_topic | thematic |
-| 2025-07-09 | `path-of-knowledge-biophysics-of-neuron` | `research-hub:c-dreams-forecast-events-unproven` | same_topic | thematic |
-| 2025-08-10 | `ot-temnoj-storony-sily-banchenko-inter` | `research-hub:c-dream-sync-changes-dream-content` | same_topic | direct |
+| 2025-07-09 | `path-of-knowledge-biophysics-of-neuron` | `research-hub:(closed ASRP materials)` | same_topic | — |
+| 2025-08-10 | `ot-temnoj-storony-sily-banchenko-inter` | `research-hub:(closed ASRP materials)` | same_topic | — |
 | 2025-08-10 | `ot-temnoj-storony-sily-banchenko-inter` | `uap-reverse-engineering:t-main` | same_topic | thematic |
-| 2025-08-10 | `ot-temnoj-storony-sily-banchenko-inter` | `axionetic-art:t-main` | same_topic | thematic |
-| 2025-08-10 | `ot-temnoj-storony-sily-banchenko-inter` | `research-hub:c-hyperbolic-field-theory-supports-biological-effect` | same_topic | thematic |
+| 2025-08-10 | `ot-temnoj-storony-sily-banchenko-inter` | `axionetic-art:(closed ASRP materials)` | same_topic | — |
+| 2025-08-10 | `ot-temnoj-storony-sily-banchenko-inter` | `research-hub:(closed ASRP materials)` | same_topic | — |
 | 2025-12-09 | `dubna-element-115-jinr-interview` | `uap-reverse-engineering:p-archives-record-not-validate` | same_topic | thematic |
 | 2025-12-09 | `dubna-element-115-jinr-interview` | `uap-reverse-engineering:f-dubna-element115-refs-no-antigravity-observed` | same_topic | thematic |
 
@@ -237,7 +243,7 @@ See `c-asrp-self-presentation-shifts-over-time` (open: the shift is confounded b
 
 - `c-same-answer-under-two-speakers`: two published interviews carry the same answer under different speakers (finding `f-fantan-answer-duplicates-budanova`). Which speaker the text belongs to is an editorial question.
 - `c-patent-mentions-unverified`: patent wording (application KZ 327274; 'patented' without number; a HyperCortex patent without number). Patents go through owner/proposals before any outside use.
-- `c-hyperbolic-fields-from-one-author` marks a research-hub claim (`research-hub:c-hyperbolic-field-theory-supports-biological-effect`) as `undermines` from the media side; the research corner may want to record that its media echo is the theory's author.
+- `c-hyperbolic-fields-from-one-author` marks a research-hub claim (`research-hub:(closed ASRP materials)`) as `undermines` from the media side; the research corner may want to record that its media echo is the theory's author.
 - `c-grivtsova-method-attribution-drifts` and `c-algorithm-content-drifts-across-documents`: who made which method is stated differently in different pieces; only the owner can say which version is right.
 - Verifier pass 2026-12-09 (agent:sonnet:run-media-documents-0702): 29 claims pass and stay `stated`, 17 are open. Passing claims still need the owner's yes before any outside use (`external` is not set on claims).
 - Repeated writer errors to guard against: counts of documents that include a document only mentioning the topic; 'recurring idea' for statements that differ in what they say; 'drift' or 'shift over time' that is only difference of emphasis or genre; a universal ('everything', 'only', 'most') no finding measures; support links to research whose thesis is about something else.

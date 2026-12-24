@@ -74,40 +74,22 @@ document:
     note_ru: 'Тот же круг тем: нейрофизиологические методы изучения сна и сновидений; текстовой связи нет.'
     evidence: thematic
   links_research:
-  - target: research-hub:c-stress-correction-prerequisite-for-lucid-dreaming
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-stress-stress-hinders-lucid-awareness
-    note_en: 'The interviewee states the same premise: tension hinders lucid-dream awareness, so stress management comes first.
-      The hub claim records it as a premise of ASRP papers; neither shows data.'
-    note_ru: 'Собеседница выдвигает ту же посылку: напряжение мешает осознанности во сне, поэтому сначала управление стрессом.
-      Утверждение хаба фиксирует её как посылку работ ASRP; данных нет ни там, ни здесь.'
-  - target: research-hub:c-alpha-eeg-audio-normalises-stress
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-stress-fifteen-years-effective
-    note_en: The hub claim records that audio generated from a patient's own EEG normalises stress, as reported by Grivtsova
-      in an ASRP-published paper; the interview states the effectiveness without data and without naming that paper.
-    note_ru: Утверждение хаба фиксирует, что звук, сгенерированный по ЭЭГ пациента, нормализует стресс, по сообщению Гривцовой
-      в статье, опубликованной ASRP; интервью утверждает эффективность без данных и не называет эту статью.
-  - target: research-hub:c-grivtsova-alpha-method-weak-design
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-stress-highly-effective-no-contraindications
-    note_en: The hub claim says the method rests on one single-centre uncontrolled study of 25 mixed patients and that its
-      paper asks for larger studies; the interview presents the method as highly effective with no contraindications and states
-      no such limit.
-    note_ru: Утверждение хаба говорит, что метод опирается на одно одноцентровое неконтролируемое исследование 25 смешанных
-      пациентов и что в самой статье просят более крупных исследований; интервью подаёт метод как высокоэффективный без противопоказаний
-      и такого ограничения не называет.
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: direct
     finding: f-stress-banchenko-includes-grivtsova-method
-    note_en: The interview names the Banchenko algorithm as a lucid-dream method that includes Grivtsova's methodology; the
-      hub claim records that the algorithm's effect rests on a small self-reported volunteer group.
-    note_ru: Интервью называет Алгоритм Банченко методом осознанных снов, включающим методику Гривцовой; утверждение хаба
-      фиксирует, что эффект алгоритма опирается на малую группу добровольцев с самоотчётом.
+    strength: unknown
   links_other_hubs:
   - target: 'person: Irina Grivtsova (interviewee, director of a neuro-training centre); Sergey Khanin and Oksana Golovina
       (authors); Mykhailo Kapustin (translation and editing)'

@@ -70,20 +70,14 @@ document:
     note_ru: Написана тем же названным автором, Анной Будановой, и связывает осознанные сны с NFT; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: f-anna-editor-algorithm-framing
-    note_en: The editor names the Banchenko Algorithm; the participant reports vivid dreams and one first lucid dream but
-      says crossing into awareness was hard. The hub claim reports 18 volunteers, 11 dropouts, 7 completers, success by self-report.
-    note_ru: 'Редактор называет Алгоритм Банченко; участница сообщает о ярких снах и одном первом осознанном сне, но говорит,
-      что осознанность давалась трудно. Утверждение хаба: 18 добровольцев, 11 выбыли, 7 завершили, успех по самоотчёту.'
-  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-anna-first-ld
-    note_en: Lucidity here rests on the participant's own report of realising she dreams, without recording.
-    note_ru: Осознанность здесь опирается на рассказ участницы о том, что она поняла, что спит, без записи.
+    strength: unknown
   links_other_hubs:
   - target: 'course: Art of Lucid Dreaming'
     relation: mentions

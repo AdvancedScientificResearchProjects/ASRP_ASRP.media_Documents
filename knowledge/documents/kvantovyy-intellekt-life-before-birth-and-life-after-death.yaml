@@ -52,15 +52,9 @@ document:
       между биологическими объектами; общее здесь имя, а не аргумент.
     evidence: documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:23
   links_research:
-  - target: research-hub:c-dream-forecasting-mechanism-hypotheses-untested
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
-    note_en: 'The shared ASRP whitepaper also offers a quantum-intelligence mechanism (white hole before life, black hole
-      after death) which the research hub records as untested; this interview states the same picture in its originator''s
-      words. Weakest link: same topic, not the same text.'
-    note_ru: 'Общий белый документ ASRP тоже предлагает механизм квантового интеллекта (белая дыра до жизни, чёрная дыра после
-      смерти), который исследовательский хаб отмечает как непроверенный; это интервью излагает ту же картину словами её автора.
-      Слабейшая связь: та же тема, не тот же текст.'
+    strength: unknown
   links_other_hubs:
   - target: 'person: Alireza Sepehri (researcher, ResearchGate profile linked on the page)'
     relation: mentions

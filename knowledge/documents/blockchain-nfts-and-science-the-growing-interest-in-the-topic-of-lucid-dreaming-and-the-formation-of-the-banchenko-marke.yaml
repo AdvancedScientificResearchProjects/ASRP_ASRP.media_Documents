@@ -55,27 +55,17 @@ document:
     note_ru: Этот материал называет Алгоритм Банченко среди обсуждаемых технологий; та статья излагает сам алгоритм.
     evidence: content.en.md:23
   links_research:
-  - target: research-hub:c-dream-market-not-deployed
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
-    note_en: The piece treats a "Banchenko Market" as a field with real sales; the hub claim says the dream and consciousness-state
-      market is a concept, not an operating market.
-    note_ru: Материал подаёт «Рынок Банченко» как область с реальными продажами; утверждение хаба говорит, что рынок снов
-      и состояний сознания это концепция, а не работающий рынок.
-  - target: research-hub:c-asrp-names-reused-for-different-things
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: direct
     finding: f-mkt-market-analysis-products
-    note_en: The hub records that "Banchenko-Market" names an NFT research-funding model here and a consciousness-state marketplace
-      elsewhere; this piece names it as both a goods market and an NFT funding idea.
-    note_ru: Хаб фиксирует, что «Banchenko-Market» означает здесь модель NFT-финансирования исследований, а в других местах
-      рынок состояний сознания; этот материал называет его и рынком товаров, и идеей NFT-финансирования.
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: direct
     finding: f-mkt-banchenko-algorithm-discussed
-    note_en: The piece only names the Banchenko Algorithm as a discussed technology; it reports no induction result.
-    note_ru: Материал лишь называет Алгоритм Банченко среди обсуждаемых технологий; результата индукции не приводит.
+    strength: unknown
   links_other_hubs:
   - target: 'article: Moscow Economic Journal 8-2023, DOI 10.55186/2413046X_2023_8_8_414'
     relation: cites

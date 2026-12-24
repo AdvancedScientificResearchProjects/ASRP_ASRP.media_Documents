@@ -59,30 +59,18 @@ document:
     note_ru: Интервью о VR и индукции осознанных снов, та же тема, что класс VR здесь; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  - target: research-hub:(closed ASRP materials)
     relation: explains
-    strength: direct
     finding: f-gadgets-bot-based-on-banchenko
-    note_en: The article names the Banchenko Algorithm and its claimed positive health effect; the hub claim records that
-      the algorithm's effect rests on a small self-reported volunteer group.
-    note_ru: Статья называет Алгоритм Банченко и его заявленное влияние на здоровье; утверждение хаба фиксирует, что эффект
-      опирается на малую группу добровольцев с самоотчётом.
-  - target: research-hub:c-ai-dream-matching-unpublished
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-gadgets-bot-functions
-    note_en: The bot is said to find similarities between users' dreams; the hub claim says the matching model's code, data
-      and accuracy are unpublished. The article does not name the model.
-    note_ru: Бот якобы находит сходства между снами пользователей; утверждение хаба говорит, что код, данные и точность модели
-      не опубликованы. Модель в статье не названа.
-  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-gadgets-eeg-headbands
-    note_en: The article says EEG headbands detect REM to trigger lucid dreams; the hub claim says ASRP studies judge lucid
-      dreams by self-report without EEG. Same measurement question, not the same work.
-    note_ru: Статья говорит, что ЭЭГ-повязки определяют REM для вызова осознанных снов; утверждение хаба говорит, что в исследованиях
-      ASRP осознанность оценивается самоотчётом без ЭЭГ. Тот же вопрос измерения, не та же работа.
+    strength: unknown
   links_other_hubs:
   - target: 'product: Arcanum12thBot (Telegram bot)'
     relation: promotes

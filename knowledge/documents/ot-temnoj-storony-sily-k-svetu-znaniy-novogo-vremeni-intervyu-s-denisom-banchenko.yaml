@@ -78,14 +78,10 @@ document:
     note_ru: Оба касаются ASRP.art; в интервью ему отводится финансовая роль.
     evidence: content.en.md:280
   links_research:
-  - target: research-hub:c-dream-sync-changes-dream-content
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: direct
     finding: f-dark-dream-sync-memes
-    note_en: The speaker retells the aim of the ASRP dream-synchronisation article (synchronising brain rhythms by shared
-      memes), not a result. The hub claim reports diary counts in an 8-person pilot and no brain signal.
-    note_ru: Собеседник пересказывает цель статьи ASRP о синхронизации сновидений (синхронизация ритмов мозга общими мемами),
-      а не результат. Утверждение хаба сообщает дневниковые подсчёты в пилоте на 8 человек и не сигнал мозга.
+    strength: unknown
   - target: uap-reverse-engineering:t-main
     relation: same_topic
     strength: thematic
@@ -94,22 +90,14 @@ document:
       interview asserts corporate lines of reverse engineering without evidence.
     note_ru: Оба касаются обратной разработки НЛО; исследование проверяет один объект методами перципиентов и машинного зрения,
       а интервью утверждает корпоративные линии обратной разработки без доказательств.
-  - target: axionetic-art:t-main
+  - target: axionetic-art:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-dark-art-as-currency
-    note_en: Both give artworks an energy-informational or state-carrying property; the study frames it as an unvalidated
-      research hypothesis, the interview as a basis for a currency.
-    note_ru: Оба приписывают произведениям искусства энергоинформационное или несущее состояние свойство; исследование подаёт
-      это как непроверенную гипотезу, интервью как основу валюты.
-  - target: research-hub:c-hyperbolic-field-theory-supports-biological-effect
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-dark-new-theories
-    note_en: The speaker names the theory of hyperbolic fields as an expanding theory; the hub claim concerns the Pavlov-Kokarev
-      theory as a basis for emitter effects.
-    note_ru: Собеседник называет теорию гиперболических полей расширяющей теорией; утверждение хаба касается теории Павлова-Кокарева
-      как основы эффектов излучателя.
+    strength: unknown
   links_other_hubs:
   - target: 'product: ASRP.art'
     relation: promotes

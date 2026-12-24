@@ -48,16 +48,10 @@ document:
     note_ru: Тот же уголок и та же тема (исследования осознанных снов); текстовой связи ни в одну сторону не найдено.
     evidence: thematic
   links_research:
-  - target: research-hub:c-lucid-dreams-judged-without-eeg
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
-    note_en: The article says brain-activity methods can show that a dream is lucid; the hub claim says the ASRP studies judge
-      lucid dreams by self-report without EEG. Same question of how lucidity is established; the article does not cite ASRP
-      work.
-    note_ru: Статья говорит, что методы регистрации активности мозга позволяют определять осознанный сон; claim хаба говорит,
-      что в исследованиях ASRP осознанность оценивают по самоотчёту без ЭЭГ. Тот же вопрос — чем устанавливают осознанность;
-      статья ASRP-работы не цитирует.
     finding: f-neurophys-state-determined-by-activity
+    strength: unknown
   links_other_hubs:
   - target: 'media-article: In the future dreams will be prescribed as medicine (ASRP.media)'
     relation: cites
