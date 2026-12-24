@@ -7,8 +7,8 @@
 | Repository | Direction | Link |
 |---|---|---|
 | **ASRP.media (publication platform)** | Media & SMM articles source | referenced via `source_id` in each `metadata.yaml`; no link |
-| **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **UAP Reverse Engineering Study** | Multi-track UAP research hub | [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
+| **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) |
+| **UAP Reverse Engineering Study** | Multi-track UAP research hub | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) |
 | **ASRP.art** | Art & consciousness | [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
 
 Organization: [github.com/AdvancedScientificResearchProjects](https://github.com/AdvancedScientificResearchProjects).

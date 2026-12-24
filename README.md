@@ -161,8 +161,8 @@ The repository metadata carries `data_classification: INTERNAL`, while the repos
 | Repository | Direction | Link |
 |---|---|---|
 | **ASRP.media (publication platform)** | Media & SMM articles source | _referenced via migrated `source_id` traceability in each `metadata.yaml`_ |
-| **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **UAP Reverse Engineering Study** | Multi-track UAP research hub | [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
+| **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) |
+| **UAP Reverse Engineering Study** | Multi-track UAP research hub | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) |
 | **ASRP.art** | Art & consciousness | [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
 
 ### Patent Portfolio — patent applications as listed by the old README
