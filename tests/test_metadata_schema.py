@@ -40,6 +40,7 @@ class TestMetadataSchema(unittest.TestCase):
 
     def test_raw_exports(self):
         raw = glob.glob(os.path.join(ROOT, "documents", "*", "raw", "document.json"))
+        self.assertTrue(raw)
         for p in raw:
             with self.subTest(p):
                 self.assertIn(json.loads(read(p))["deletedAt"], self.not_deleted)
