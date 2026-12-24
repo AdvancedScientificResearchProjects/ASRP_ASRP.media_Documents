@@ -76,10 +76,11 @@ document:
     note_ru: Оба говорят, что частота осознанных снов зависит от практики, например проверок реальности.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-b7a3cd5386aa
     relation: same_topic
-    finding: f-erlacher-no-100pct
     strength: unknown
+    finding: f-erlacher-no-100pct
   links_other_hubs: []
   open_questions_en:
   - Line 35 begins with the stray words 'You have a piece of text that needs translations. For instance:' and says 'ethics'

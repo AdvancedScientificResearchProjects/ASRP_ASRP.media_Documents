@@ -78,11 +78,13 @@ document:
     note_ru: Оба касаются ASRP.art; в интервью ему отводится финансовая роль.
     evidence: content.en.md:280
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-80265cee8813
     relation: same_topic
-    finding: f-dark-dream-sync-memes
     strength: unknown
+    finding: f-dark-dream-sync-memes
   - target: uap-reverse-engineering:t-main
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:31fb81b9b97474185b5d77bbff0899d3c6991e1ed0acec4953fcf24d042aa943', ru: 'h1:abf6f08d9267e1195e8161d6d7efadf62a3b433080fe53e9e144c1336c9c0989'}}
     relation: same_topic
     strength: thematic
     finding: null
@@ -90,14 +92,16 @@ document:
       interview asserts corporate lines of reverse engineering without evidence.
     note_ru: Оба касаются обратной разработки НЛО; исследование проверяет один объект методами перципиентов и машинного зрения,
       а интервью утверждает корпоративные линии обратной разработки без доказательств.
-  - target: axionetic-art:(closed ASRP materials)
+  - target: closed
+    key: g-ff43dc47fa4f
     relation: same_topic
+    strength: unknown
     finding: f-dark-art-as-currency
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-8aa6632e7662
     relation: same_topic
-    finding: f-dark-new-theories
     strength: unknown
+    finding: f-dark-new-theories
   links_other_hubs:
   - target: 'product: ASRP.art'
     relation: promotes

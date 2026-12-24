@@ -1,4 +1,4 @@
-The Banchenko Algorithm includes specific methods and mechanisms that help increase the duration and depth of lucid dreams. These methods were developed in collaboration with Lev Konstantinovich Shishkin and include the following components:
+The Banchenko Algorithm includes specific methods and mechanisms that help increase the duration and depth of lucid dreams.<!-- /claim:f-banch-alg-effect-duration-depth --> These methods were developed in collaboration with Lev Konstantinovich Shishkin and include the following components:
 
 1. **Special diet.**Proper nutrition plays an important role in achieving lucid dreams. The algorithm offers specific dietary recommendations that promote mental alertness.
 2. **Day Mode**Adhering to a specific daily routine, including sleep and wake times, can help create favorable conditions for lucid dreaming.
@@ -10,11 +10,11 @@ The Banchenko Algorithm includes specific methods and mechanisms that help incre
 
 ## Application of the Banchenko algorithm.
 
-The use of this algorithm allows for expanding the possibilities for scientific research in the field of lucid dreaming. You can learn about the history of scientific research in the field of lucid dreaming in the article 'History of Lucid Dreaming Research: From Ancient Cultures to Modern Science.' It provides quick preparation for both small and large groups of participants, does not require a special inclination towards lucid dreaming, and can be used without prior training.
+The use of this algorithm allows for expanding the possibilities for scientific research in the field of lucid dreaming.<!-- /claim:f-banch-alg-expands-research --> You can learn about the history of scientific research in the field of lucid dreaming in the article 'History of Lucid Dreaming Research: From Ancient Cultures to Modern Science.' <!-- claim:f-banch-alg-quick-prep-no-inclination -->It provides quick preparation for both small and large groups of participants, does not require a special inclination towards lucid dreaming, and can be used without prior training.<!-- /claim:f-banch-alg-quick-prep-no-inclination -->
 
 The personal experience of the study participants confirms the possibility of applying this algorithm without the need to disconnect from everyday responsibilities. (You can learn about the history of one of the participants in the article 'You become like a superhuman with super vision and sensing of the world. Anna Budanova shares her experience of participating in scientific research.') This means that you can integrate the practice of lucid dreaming into your everyday life, increasing mindfulness and balance.
 
-The Banchenko Algorithm is a unique approach to achieving lucid dreams and improving health. Its methods and practices can help you enter the world of lucid dreaming and gain amazing experiences and benefits for your physical and psychological well-being.
+The Banchenko Algorithm is a unique approach to achieving lucid dreams and improving health.<!-- /claim:f-banch-alg-unique-approach --> <!-- claim:f-banch-alg-health-benefits -->Its methods and practices can help you enter the world of lucid dreaming and gain amazing experiences and benefits for your physical and psychological well-being.<!-- /claim:f-banch-alg-health-benefits -->
 
 Author of the material: Anna Budanova.
 

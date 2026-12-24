@@ -88,14 +88,16 @@ document:
       здесь изложено собственное описание концепции Блохиным.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-283135efc384
     relation: same_topic
-    finding: null
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
+    finding: null
+  - target: closed
+    key: g-9f023edbc2f2
     relation: same_topic
-    finding: null
     strength: unknown
+    finding: null
   links_other_hubs:
   - target: 'product: Dream Cube (Sleep Cube) sleep device'
     relation: mentions

@@ -63,11 +63,13 @@ document:
     note_ru: Та же программа исследований снов ASRP; текстовой связи ни в одну сторону нет.
     evidence: thematic
   links_research:
-  - target: banchenko-dream-research:(closed ASRP materials)
+  - target: closed
+    key: g-461c6238895c
     relation: same_topic
-    finding: f-saveliev-banchenko-first-dream-article
     strength: unknown
+    finding: f-saveliev-banchenko-first-dream-article
   - target: research-hub:f-p1-dream-sync-nft-dna-holographic-plate
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:2cb025bf0a0fc98a9d9ed69f040679234ed74a53dabbd484ea0732055a5ae545', ru: 'h1:32e85811c50ffedbd73f05bf7362cbdecc4cef0d9934b761d9361432ad3452db'}}
     relation: same_topic
     strength: thematic
     note_en: Saveliev links DNA, information carriers and a dynamic hologram; a hub finding records an ASRP paper hypothesis
@@ -75,10 +77,11 @@ document:
     note_ru: Савельев связывает ДНК, носители информации и динамическую голограмму; находка хаба фиксирует гипотезу статьи
       ASRP о ДНК как голографической пластине. Находка, а не claim.
     finding: f-saveliev-dynamic-hologram-analogy
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-ae714c18e380
     relation: same_topic
-    finding: f-saveliev-dreams-correlate-with-reality
     strength: unknown
+    finding: f-saveliev-dreams-correlate-with-reality
   links_other_hubs:
   - target: 'organisation: ASRP (Banchenko; Saveliev as scientific assistant)'
     relation: mentions

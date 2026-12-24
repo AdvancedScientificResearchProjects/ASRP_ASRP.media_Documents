@@ -53,10 +53,11 @@ document:
     note_ru: Та же тема (история и философия снов); текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-aebfb63ff404
     relation: same_topic
-    finding: f-arist-predictive-dreams-convey-info
     strength: unknown
+    finding: f-arist-predictive-dreams-convey-info
   links_other_hubs: []
   open_questions_en:
   - 'Identify the passages: the article names no work for sleep physiology (lines 1-3) and only titles for the dream works;

@@ -29,17 +29,18 @@ document:
     relation: cites
     target: 'web: chronos.msu.ru Pavlov seminar page'
   links_research:
-  - finding: f-pavlov-prophetic-dream-open
+  - target: closed
+    key: g-14ef70501161
     relation: same_topic
-    target: research-hub:(closed ASRP materials)
     strength: unknown
-  - finding: null
+    finding: f-pavlov-prophetic-dream-open
+  - target: closed
+    key: g-2145290b28ee
     relation: same_topic
-    target: global-forecasting-system:(closed ASRP materials)
     strength: unknown
-  - finding: null
+  - target: closed
+    key: g-d05e0de29277
     relation: same_topic
-    target: research-hub:(closed ASRP materials)
     strength: unknown
   open_questions_en:
   - Is there any published description (protocol, instruments, numbers) of the quartz-clock impact trials and the laboratory

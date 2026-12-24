@@ -50,7 +50,8 @@ document:
       поэтому связь тематическая.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-f5258336b312
     relation: same_topic
     strength: unknown
   links_other_hubs:

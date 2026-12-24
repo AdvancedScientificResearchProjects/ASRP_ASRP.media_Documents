@@ -55,17 +55,20 @@ document:
     note_ru: Этот материал называет Алгоритм Банченко среди обсуждаемых технологий; та статья излагает сам алгоритм.
     evidence: content.en.md:23
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-2d547590fe1d
     relation: same_topic
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-e012cde433a4
     relation: same_topic
+    strength: unknown
     finding: f-mkt-market-analysis-products
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-439d743446e5
     relation: same_topic
-    finding: f-mkt-banchenko-algorithm-discussed
     strength: unknown
+    finding: f-mkt-banchenko-algorithm-discussed
   links_other_hubs:
   - target: 'article: Moscow Economic Journal 8-2023, DOI 10.55186/2413046X_2023_8_8_414'
     relation: cites

@@ -54,10 +54,11 @@ document:
     note_ru: Обе статьи учат проверкам реальности как практике осознанных снов; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-0982676094ae
     relation: same_topic
-    finding: f-laberge-reality-checks
     strength: unknown
+    finding: f-laberge-reality-checks
   links_other_hubs:
   - target: 'person: Irina Bukach (author as printed); Mykhailo Kapustin (translation and editing)'
     relation: mentions

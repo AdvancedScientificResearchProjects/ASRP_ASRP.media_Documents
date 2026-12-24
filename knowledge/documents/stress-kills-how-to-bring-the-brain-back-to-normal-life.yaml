@@ -74,22 +74,26 @@ document:
     note_ru: 'Тот же круг тем: нейрофизиологические методы изучения сна и сновидений; текстовой связи нет.'
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-09250c7e6676
     relation: same_topic
+    strength: unknown
     finding: f-stress-stress-hinders-lucid-awareness
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-b16527d47abf
     relation: same_topic
+    strength: unknown
     finding: f-stress-fifteen-years-effective
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-385266ec828f
     relation: same_topic
+    strength: unknown
     finding: f-stress-highly-effective-no-contraindications
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-d6487c399fbc
     relation: same_topic
-    finding: f-stress-banchenko-includes-grivtsova-method
     strength: unknown
+    finding: f-stress-banchenko-includes-grivtsova-method
   links_other_hubs:
   - target: 'person: Irina Grivtsova (interviewee, director of a neuro-training centre); Sergey Khanin and Oksana Golovina
       (authors); Mykhailo Kapustin (translation and editing)'
