@@ -7,8 +7,8 @@
 | Репозиторий | Направление | Ссылка |
 |---|---|---|
 | **Платформа публикаций ASRP.media** | Источник медиа- и SMM-статей | ссылка через `source_id` в каждом `metadata.yaml`; прямой ссылки нет |
-| **Сельскохозяйственное исследование (Hyperbolic Field Agricultural Study)** | Рост растений и семян | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Исследование по реверс-инжинирингу НАЯ (UAP Reverse Engineering Study)** | Многотрековый хаб исследований НАЯ | [Просмотр](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
+| **Сельскохозяйственное исследование (Hyperbolic Field Agricultural Study)** | Рост растений и семян | [Просмотр](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) |
+| **Исследование по реверс-инжинирингу НАЯ (UAP Reverse Engineering Study)** | Многотрековый хаб исследований НАЯ | [Просмотр](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) |
 | **ASRP.art** | Искусство и сознание | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
 
 Организация: [github.com/AdvancedScientificResearchProjects](https://github.com/AdvancedScientificResearchProjects).
