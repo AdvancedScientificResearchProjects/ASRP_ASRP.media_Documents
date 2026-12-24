@@ -357,19 +357,15 @@ claims:
     note_ru: Материал ASRP опирается на самоотчёт.
   - finding: media-documents:f-banch-alg-participants-experience
     relation: qualifies
-  - finding: research-hub:c-lucid-dreams-judged-without-eeg
-    relation: same
-    note_en: 'Research hub: ASRP studies judge lucid dreams by self-report without EEG.'
-    note_ru: 'Хаб исследований: исследования ASRP судят об осознанных снах по самоотчёту без ЭЭГ.'
   notes_en: 'kind: recurring-idea | documents (6): d-a-chance-shared-dream-led-to-a-unique-study-of-lucid-dream, d-this-is-augmented-reality-ilya-blokhin,
     d-gorelik-cybernetics-space-microflora, d-this-is-a-real-experience-professor-michael-schredl, d-its-as-if-you-become-a-superhuman-anna-budanova,
     d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea | strength: 4 documents state the limit, 2 ASRP documents
-    rest on reports | counter: f-anna-first-ld, f-banch-alg-participants-experience | links_research: research-hub:c-lucid-dreams-judged-without-eeg
+    rest on reports | counter: f-anna-first-ld, f-banch-alg-participants-experience | links_research: research-hub:(closed ASRP materials)
     (same) | record_status: open | evidence_level: E0 | theme: A'
   notes_ru: 'вид: повторяющаяся идея | документов (6): d-a-chance-shared-dream-led-to-a-unique-study-of-lucid-dream, d-this-is-augmented-reality-ilya-blokhin,
     d-gorelik-cybernetics-space-microflora, d-this-is-a-real-experience-professor-michael-schredl, d-its-as-if-you-become-a-superhuman-anna-budanova,
     d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea | сила: см. notes_en | против: f-anna-first-ld, f-banch-alg-participants-experience
-    | связи с исследованиями: research-hub:c-lucid-dreams-judged-without-eeg (same) | статус записи: open | уровень доказательности:
+    | связи с исследованиями: research-hub:(closed ASRP materials) (same) | статус записи: open | уровень доказательности:
     E0 | тема: A'
   verification:
     semantic: fail
@@ -411,7 +407,7 @@ claims:
     verified_at: '2026-12-09'
     notes: 'Holds for two explainers (neurophysiology methods piece and history piece): the imaging claims rest on ''studies
       show'' with no study named (checked in the text). Removed f-gadgets-eeg-headbands (a device history, not an imaging
-      confirmation of lucid dreams) and research-hub:c-eeg-states-of-consciousness-measurable (about tokenising states, not
+      confirmation of lucid dreams) and research-hub:(closed ASRP materials) (about tokenising states, not
       imaging). Count corrected from three to two.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
@@ -541,23 +537,17 @@ claims:
     note_ru: Назван только в вопросе редактора.
   - finding: media-documents:f-fantan-final-phase-practices
     relation: supports
-  - finding: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: qualifies
-    note_en: 18 volunteers, 11 dropped out, 7 completed, success by self-report.
-    note_ru: 18 добровольцев, 11 выбыли, 7 завершили, успех по самоотчёту.
-  - finding: research-hub:c-lucid-dreams-judged-without-eeg
-    relation: qualifies
   notes_en: 'kind: chain | documents (7): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas,
     d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness, d-dream-dictionary-21st-century-ai, d-stress-kills-how-to-bring-the-brain-back-to-normal-life,
     d-its-as-if-you-become-a-superhuman-anna-budanova, d-dreams-prescribed-as-medicine-chinese-scientists | strength: 6 documents
-    name it, 1 retells the practice; 0 give numbers | counter: none in the corpus | links_research: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    (qualifies); research-hub:c-lucid-dreams-judged-without-eeg (qualifies) | record_status: stated | evidence_level: E0 |
+    name it, 1 retells the practice; 0 give numbers | counter: none in the corpus | links_research: research-hub:(closed ASRP materials)
+    (qualifies); research-hub:(closed ASRP materials) (qualifies) | record_status: stated | evidence_level: E0 |
     theme: B'
   notes_ru: 'вид: цепочка источник→исследование→статья | документов (7): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea,
     d-asrpart-awakening-of-art-dreams-soul-of-the-canvas, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness, d-dream-dictionary-21st-century-ai,
     d-stress-kills-how-to-bring-the-brain-back-to-normal-life, d-its-as-if-you-become-a-superhuman-anna-budanova, d-dreams-prescribed-as-medicine-chinese-scientists
-    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    (qualifies); research-hub:c-lucid-dreams-judged-without-eeg (qualifies) | статус записи: stated | уровень доказательности:
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:(closed ASRP materials)
+    (qualifies); research-hub:(closed ASRP materials) (qualifies) | статус записи: stated | уровень доказательности:
     E0 | тема: B'
   verification:
     semantic: pass
@@ -588,19 +578,15 @@ claims:
     relation: same
   - finding: media-documents:f-fantan-no-lab-induction
     relation: undermines
-  - finding: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    relation: qualifies
-  - finding: research-hub:c-uncontrolled-pilots-cannot-attribute-effect
-    relation: qualifies
   notes_en: 'kind: stronger-than-study | documents (4): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas,
     d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness, d-dreams-prescribed-as-medicine-chinese-scientists | strength:
-    4 documents; the research claim is direct | counter: f-fantan-no-lab-induction | links_research: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    (qualifies); research-hub:c-uncontrolled-pilots-cannot-attribute-effect (qualifies) | record_status: stated | evidence_level:
+    4 documents; the research claim is direct | counter: f-fantan-no-lab-induction | links_research: research-hub:(closed ASRP materials)
+    (qualifies); research-hub:(closed ASRP materials) (qualifies) | record_status: stated | evidence_level:
     E0 | theme: B'
   notes_ru: 'вид: статья сильнее исследования | документов (4): d-the-banchenko-algorithm-a-method-for-stimulating-lucid-drea,
     d-asrpart-awakening-of-art-dreams-soul-of-the-canvas, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness, d-dreams-prescribed-as-medicine-chinese-scientists
-    | сила: см. notes_en | против: f-fantan-no-lab-induction | связи с исследованиями: research-hub:c-banchenko-algorithm-induces-lucid-dreams
-    (qualifies); research-hub:c-uncontrolled-pilots-cannot-attribute-effect (qualifies) | статус записи: stated | уровень
+    | сила: см. notes_en | против: f-fantan-no-lab-induction | связи с исследованиями: research-hub:(closed ASRP materials)
+    (qualifies); research-hub:(closed ASRP materials) (qualifies) | статус записи: stated | уровень
     доказательности: E0 | тема: B'
   verification:
     semantic: pass
@@ -698,17 +684,13 @@ claims:
     relation: explains
   - finding: media-documents:f-dict-advice-function-not-yet
     relation: qualifies
-  - finding: research-hub:c-ai-dream-matching-unpublished
-    relation: qualifies
-  - finding: research-hub:c-kapustin-matching-algorithm-unverifiable
-    relation: qualifies
   notes_en: 'kind: chain | documents (2): d-dream-dictionary-21st-century-ai, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness
-    | strength: 2 documents | counter: f-dict-advice-function-not-yet | links_research: research-hub:c-ai-dream-matching-unpublished
-    (qualifies); research-hub:c-kapustin-matching-algorithm-unverifiable (qualifies) | record_status: stated | evidence_level:
+    | strength: 2 documents | counter: f-dict-advice-function-not-yet | links_research: research-hub:(closed ASRP materials)
+    (qualifies); research-hub:(closed ASRP materials) (qualifies) | record_status: stated | evidence_level:
     E0 | theme: B'
   notes_ru: 'вид: цепочка источник→исследование→статья | документов (2): d-dream-dictionary-21st-century-ai, d-gadgets-for-lucid-dreaming-new-horizons-of-consciousness
-    | сила: см. notes_en | против: f-dict-advice-function-not-yet | связи с исследованиями: research-hub:c-ai-dream-matching-unpublished
-    (qualifies); research-hub:c-kapustin-matching-algorithm-unverifiable (qualifies) | статус записи: stated | уровень доказательности:
+    | сила: см. notes_en | против: f-dict-advice-function-not-yet | связи с исследованиями: research-hub:(closed ASRP materials)
+    (qualifies); research-hub:(closed ASRP materials) (qualifies) | статус записи: stated | уровень доказательности:
     E0 | тема: B'
   verification:
     semantic: pass
@@ -733,19 +715,13 @@ claims:
     relation: explains
   - finding: media-documents:f-match-sync-sleep-research
     relation: explains
-  - finding: research-hub:c-dream-sync-changes-dream-content
-    relation: explains
-  - finding: research-hub:c-dream-sync-lucid-not-raised
-    relation: qualifies
-  - finding: banchenko-dream-research:p-pilot-small-uncontrolled
-    relation: qualifies
   notes_en: 'kind: chain | documents (2): d-ot-temnoj-storony-sily-banchenko-interview, d-you-have-match | strength: 2 documents,
-    direct naming; 0 retell numbers | counter: none in the corpus | links_research: research-hub:c-dream-sync-changes-dream-content
-    (explains); research-hub:c-dream-sync-lucid-not-raised (qualifies); banchenko-dream-research:p-pilot-small-uncontrolled
+    direct naming; 0 retell numbers | counter: none in the corpus | links_research: research-hub:(closed ASRP materials)
+    (explains); research-hub:(closed ASRP materials) (qualifies); banchenko-dream-research:(closed ASRP materials)
     (qualifies) | record_status: stated | evidence_level: E0 | theme: B'
   notes_ru: 'вид: цепочка источник→исследование→статья | документов (2): d-ot-temnoj-storony-sily-banchenko-interview, d-you-have-match
-    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-dream-sync-changes-dream-content
-    (explains); research-hub:c-dream-sync-lucid-not-raised (qualifies); banchenko-dream-research:p-pilot-small-uncontrolled
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:(closed ASRP materials)
+    (explains); research-hub:(closed ASRP materials) (qualifies); banchenko-dream-research:(closed ASRP materials)
     (qualifies) | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
     semantic: pass
@@ -770,13 +746,11 @@ claims:
     relation: explains
   - finding: media-documents:f-match-bir-game-compatibility
     relation: same
-  - finding: research-hub:c-sync-pilot-measured-no-brain-signal
-    relation: undermines
   notes_en: 'kind: stronger-than-study | documents (2): d-ot-temnoj-storony-sily-banchenko-interview, d-you-have-match | strength:
-    2 documents, direct | counter: none in the corpus | links_research: research-hub:c-sync-pilot-measured-no-brain-signal
+    2 documents, direct | counter: none in the corpus | links_research: research-hub:(closed ASRP materials)
     (undermines) | record_status: stated | evidence_level: E0 | theme: B'
   notes_ru: 'вид: статья сильнее исследования | документов (2): d-ot-temnoj-storony-sily-banchenko-interview, d-you-have-match
-    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-sync-pilot-measured-no-brain-signal
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:(closed ASRP materials)
     (undermines) | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
     semantic: pass
@@ -818,22 +792,14 @@ claims:
     note_ru: 'Тот же собеседник, 2024-10: передача остаётся открытой.'
   - finding: media-documents:f-art-large-study-preparing
     relation: qualifies
-  - finding: axionetic-art:t-main
-    relation: hypothesis_source
-  - finding: axionetic-art:p-6
-    relation: undermines
-    note_en: The study reads similarity as correspondence of parameters, not as transfer of a state.
-    note_ru: Исследование читает сходство как соответствие параметров, а не как передачу состояния.
-  - finding: research-hub:c-eeg-states-of-consciousness-measurable
-    relation: qualifies
   notes_en: 'kind: recurring-idea | documents (3): d-you-have-match, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas,
     d-ot-temnoj-storony-sily-banchenko-interview | strength: 3 documents, direct; counter in the same voice | counter: f-match-transfer-open,
-    f-art-large-study-preparing | links_research: axionetic-art:t-main (hypothesis_source); axionetic-art:p-6 (undermines);
-    research-hub:c-eeg-states-of-consciousness-measurable (qualifies) | record_status: stated | evidence_level: E0 | theme:
+    f-art-large-study-preparing | links_research: axionetic-art:(closed ASRP materials) (hypothesis_source); axionetic-art:(closed ASRP materials) (undermines);
+    research-hub:(closed ASRP materials) (qualifies) | record_status: stated | evidence_level: E0 | theme:
     B'
   notes_ru: 'вид: повторяющаяся идея | документов (3): d-you-have-match, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas,
     d-ot-temnoj-storony-sily-banchenko-interview | сила: см. notes_en | против: f-match-transfer-open, f-art-large-study-preparing
-    | связи с исследованиями: axionetic-art:t-main (hypothesis_source); axionetic-art:p-6 (undermines); research-hub:c-eeg-states-of-consciousness-measurable
+    | связи с исследованиями: axionetic-art:(closed ASRP materials) (hypothesis_source); axionetic-art:(closed ASRP materials) (undermines); research-hub:(closed ASRP materials)
     (qualifies) | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
     semantic: pass
@@ -867,13 +833,11 @@ claims:
     relation: same
   - finding: media-documents:f-dark-art-as-currency
     relation: same
-  - finding: axionetic-art:t-main
-    relation: qualifies
   notes_en: 'kind: presentation-over-time | documents (2): d-asrpart-awakening-of-art-dreams-soul-of-the-canvas, d-ot-temnoj-storony-sily-banchenko-interview
-    | strength: 2 documents, 8 months apart, same speaker | counter: none in the corpus | links_research: axionetic-art:t-main
+    | strength: 2 documents, 8 months apart, same speaker | counter: none in the corpus | links_research: axionetic-art:(closed ASRP materials)
     (qualifies) | record_status: stated | evidence_level: E0 | theme: B'
   notes_ru: 'вид: подача во времени | документов (2): d-asrpart-awakening-of-art-dreams-soul-of-the-canvas, d-ot-temnoj-storony-sily-banchenko-interview
-    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: axionetic-art:t-main (qualifies) | статус записи:
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: axionetic-art:(closed ASRP materials) (qualifies) | статус записи:
     stated | уровень доказательности: E0 | тема: B'
   verification:
     semantic: pass
@@ -908,16 +872,12 @@ claims:
     relation: qualifies
     note_en: 'Future tense: the platform will check impact.'
     note_ru: 'Будущее время: платформа будет проверять воздействие.'
-  - finding: research-hub:c-dream-market-not-deployed
-    relation: qualifies
-  - finding: research-hub:c-gms-design-only-no-code
-    relation: undermines
   notes_en: 'kind: tension | documents (3): d-you-have-match, d-blockchain-nfts-and-science-banchenko-market, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas
-    | strength: 3 documents, direct | counter: f-art-price-by-impact-on-consciousness | links_research: research-hub:c-dream-market-not-deployed
-    (qualifies); research-hub:c-gms-design-only-no-code (undermines) | record_status: open | evidence_level: E0 | theme: B'
+    | strength: 3 documents, direct | counter: f-art-price-by-impact-on-consciousness | links_research: research-hub:(closed ASRP materials)
+    (qualifies); research-hub:(closed ASRP materials) (undermines) | record_status: open | evidence_level: E0 | theme: B'
   notes_ru: 'вид: напряжение | документов (3): d-you-have-match, d-blockchain-nfts-and-science-banchenko-market, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas
-    | сила: см. notes_en | против: f-art-price-by-impact-on-consciousness | связи с исследованиями: research-hub:c-dream-market-not-deployed
-    (qualifies); research-hub:c-gms-design-only-no-code (undermines) | статус записи: open | уровень доказательности: E0 |
+    | сила: см. notes_en | против: f-art-price-by-impact-on-consciousness | связи с исследованиями: research-hub:(closed ASRP materials)
+    (qualifies); research-hub:(closed ASRP materials) (undermines) | статус записи: open | уровень доказательности: E0 |
     тема: B'
   verification:
     semantic: fail
@@ -946,20 +906,18 @@ claims:
     relation: same
   - finding: media-documents:f-art-preprint-gms-gfs-banchenko-market
     relation: explains
-  - finding: research-hub:c-asrp-names-reused-for-different-things
-    relation: same
   notes_en: 'kind: drift | documents (2): d-blockchain-nfts-and-science-banchenko-market, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas
-    | strength: 2 documents, direct | counter: none in the corpus | links_research: research-hub:c-asrp-names-reused-for-different-things
+    | strength: 2 documents, direct | counter: none in the corpus | links_research: research-hub:(closed ASRP materials)
     (same) | record_status: stated | evidence_level: E1 | theme: B'
   notes_ru: 'вид: дрейф | документов (2): d-blockchain-nfts-and-science-banchenko-market, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas
-    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-asrp-names-reused-for-different-things
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:(closed ASRP materials)
     (same) | статус записи: stated | уровень доказательности: E1 | тема: B'
   verification:
     semantic: pass
     verified_by: agent:sonnet:run-media-documents-0702
     verified_at: '2026-12-09'
     notes: 'Holds: blockchain summary (market of lucid-dream goods, IP-NFT funding) versus the preprint title in the ASRP.art
-      interview; the research-hub entry c-asrp-names-reused-for-different-things names exactly these two uses. The art interview
+      interview; the research-hub entry research-hub:(closed ASRP materials) names exactly these two uses. The art interview
       does not say what the name means; that reading comes from the research hub.'
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
@@ -987,17 +945,13 @@ claims:
     relation: explains
   - finding: media-documents:f-pavlov-future-paradox
     relation: qualifies
-  - finding: research-hub:c-gfs-no-forecast-accuracy-shown
-    relation: qualifies
-  - finding: research-hub:c-dreams-forecast-events-unproven
-    relation: qualifies
   notes_en: 'kind: recurring-idea | documents (3): d-aristotle-dreams-perspective, d-hyperbolic-fields-and-pyramids-of-giza,
     d-you-have-match | strength: 3 documents; stances range from retold to asserted | counter: f-pavlov-prophetic-dream-open,
-    f-pavlov-future-paradox | links_research: research-hub:c-gfs-no-forecast-accuracy-shown (qualifies); research-hub:c-dreams-forecast-events-unproven
+    f-pavlov-future-paradox | links_research: research-hub:(closed ASRP materials) (qualifies); research-hub:(closed ASRP materials)
     (qualifies) | record_status: stated | evidence_level: E0 | theme: B'
   notes_ru: 'вид: повторяющаяся идея | документов (3): d-aristotle-dreams-perspective, d-hyperbolic-fields-and-pyramids-of-giza,
     d-you-have-match | сила: см. notes_en | против: f-pavlov-prophetic-dream-open, f-pavlov-future-paradox | связи с исследованиями:
-    research-hub:c-gfs-no-forecast-accuracy-shown (qualifies); research-hub:c-dreams-forecast-events-unproven (qualifies)
+    research-hub:(closed ASRP materials) (qualifies); research-hub:(closed ASRP materials) (qualifies)
     | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
     semantic: pass
@@ -1022,19 +976,17 @@ claims:
     relation: explains
   - finding: media-documents:f-art-preprint-gms-gfs-banchenko-market
     relation: explains
-  - finding: research-hub:c-ecosystem-dataflows-asserted-not-documented
-    relation: same
   notes_en: 'kind: chain | documents (2): d-you-have-match, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas | strength:
-    2 documents, direct | counter: none in the corpus | links_research: research-hub:c-ecosystem-dataflows-asserted-not-documented
+    2 documents, direct | counter: none in the corpus | links_research: research-hub:(closed ASRP materials)
     (same) | record_status: stated | evidence_level: E0 | theme: B'
   notes_ru: 'вид: цепочка источник→исследование→статья | документов (2): d-you-have-match, d-asrpart-awakening-of-art-dreams-soul-of-the-canvas
-    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-ecosystem-dataflows-asserted-not-documented
+    | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:(closed ASRP materials)
     (same) | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
     semantic: pass
     verified_by: agent:sonnet:run-media-documents-0702
     verified_at: '2026-12-09'
-    notes: 'Holds after removing research-hub:c-gms-gfs-single-shared-whitepaper: nothing shows that the ResearchGate preprint
+    notes: 'Holds after removing research-hub:(closed ASRP materials): nothing shows that the ResearchGate preprint
       named in the ASRP.art interview is the whitepaper (DOI) the hub means. The chain statements and the one-sided-assertion
       link hold.'
   as_of: '2026-12-09'
@@ -1061,23 +1013,19 @@ claims:
     relation: explains
   - finding: media-documents:f-stress-incons-no-medication-vs-comprehensive
     relation: qualifies
-  - finding: research-hub:c-alpha-eeg-audio-normalises-stress
-    relation: explains
-  - finding: research-hub:c-grivtsova-alpha-method-weak-design
-    relation: qualifies
   notes_en: 'kind: stronger-than-study | documents (2): d-stress-kills-how-to-bring-the-brain-back-to-normal-life, d-you-have-match
     | strength: 2 documents; research claim direct | counter: f-stress-incons-no-medication-vs-comprehensive | links_research:
-    research-hub:c-alpha-eeg-audio-normalises-stress (explains); research-hub:c-grivtsova-alpha-method-weak-design (qualifies)
+    research-hub:(closed ASRP materials) (explains); research-hub:(closed ASRP materials) (qualifies)
     | record_status: stated | evidence_level: E0 | theme: B'
   notes_ru: 'вид: статья сильнее исследования | документов (2): d-stress-kills-how-to-bring-the-brain-back-to-normal-life,
     d-you-have-match | сила: см. notes_en | против: f-stress-incons-no-medication-vs-comprehensive | связи с исследованиями:
-    research-hub:c-alpha-eeg-audio-normalises-stress (explains); research-hub:c-grivtsova-alpha-method-weak-design (qualifies)
+    research-hub:(closed ASRP materials) (explains); research-hub:(closed ASRP materials) (qualifies)
     | статус записи: stated | уровень доказательности: E0 | тема: B'
   verification:
     semantic: pass
     verified_by: agent:sonnet:run-media-documents-0702
     verified_at: '2026-12-09'
-    notes: Holds. Removed research-hub:c-stress-correction-prerequisite-for-lucid-dreaming (about lucid-dream induction, not
+    notes: Holds. Removed research-hub:(closed ASRP materials) (about lucid-dream induction, not
       about how the method is retold). 'Effective' (Grivtsova) and 'contributed to relaxation' (Banchenko) are both without
       data; catalog design facts (single centre, uncontrolled, 25 patients) match.
   as_of: '2026-12-09'
@@ -1132,17 +1080,13 @@ claims:
     relation: same
   - finding: media-documents:f-match-hypercortex-patent-mention
     relation: same
-  - finding: research-hub:c-patent-application-is-not-validation
-    relation: same
-  - finding: research-hub:c-ecosystem-patents-applications-not-granted
-    relation: qualifies
   notes_en: 'kind: gap | documents (3): d-asrpart-awakening-of-art-dreams-soul-of-the-canvas, d-gorelik-cybernetics-space-microflora,
-    d-you-have-match | strength: 3 documents, direct | counter: none in the corpus | links_research: research-hub:c-patent-application-is-not-validation
-    (same); research-hub:c-ecosystem-patents-applications-not-granted (qualifies) | record_status: stated | evidence_level:
+    d-you-have-match | strength: 3 documents, direct | counter: none in the corpus | links_research: research-hub:(closed ASRP materials)
+    (same); research-hub:(closed ASRP materials) (qualifies) | record_status: stated | evidence_level:
     E0 | theme: B'
   notes_ru: 'вид: пробел | документов (3): d-asrpart-awakening-of-art-dreams-soul-of-the-canvas, d-gorelik-cybernetics-space-microflora,
-    d-you-have-match | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:c-patent-application-is-not-validation
-    (same); research-hub:c-ecosystem-patents-applications-not-granted (qualifies) | статус записи: stated | уровень доказательности:
+    d-you-have-match | сила: см. notes_en | против: в корпусе нет | связи с исследованиями: research-hub:(closed ASRP materials)
+    (same); research-hub:(closed ASRP materials) (qualifies) | статус записи: stated | уровень доказательности:
     E0 | тема: B'
   verification:
     semantic: pass
@@ -1316,15 +1260,11 @@ claims:
     relation: same
   - finding: media-documents:f-dark-hyperbolic-currency
     relation: same
-  - finding: research-hub:c-hyperbolic-field-theory-supports-biological-effect
-    relation: undermines
-    note_en: Here the theory's only voice is its author, not an independent source.
-    note_ru: Здесь единственный голос теории — её автор, а не независимый источник.
   notes_en: 'kind: basis | documents (2): d-hyperbolic-fields-and-pyramids-of-giza, d-ot-temnoj-storony-sily-banchenko-interview
-    | strength: 2 documents; single originating source | counter: f-pavlov-lab-data-inconsistency | links_research: research-hub:c-hyperbolic-field-theory-supports-biological-effect
+    | strength: 2 documents; single originating source | counter: f-pavlov-lab-data-inconsistency | links_research: research-hub:(closed ASRP materials)
     (undermines) | record_status: open | evidence_level: E0 | theme: C'
   notes_ru: 'вид: опора | документов (2): d-hyperbolic-fields-and-pyramids-of-giza, d-ot-temnoj-storony-sily-banchenko-interview
-    | сила: см. notes_en | против: f-pavlov-lab-data-inconsistency | связи с исследованиями: research-hub:c-hyperbolic-field-theory-supports-biological-effect
+    | сила: см. notes_en | против: f-pavlov-lab-data-inconsistency | связи с исследованиями: research-hub:(closed ASRP materials)
     (undermines) | статус записи: open | уровень доказательности: E0 | тема: C'
   verification:
     semantic: fail
@@ -1402,15 +1342,13 @@ claims:
     relation: same
   - finding: media-documents:f-blokhin-ar-no-em-telepathy
     relation: undermines
-  - finding: research-hub:c-em-schumann-mechanism-is-hypothesis
-    relation: qualifies
   notes_en: 'kind: recurring-idea | documents (4): d-gorelik-cybernetics-space-microflora, d-this-is-augmented-reality-ilya-blokhin,
     d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams, d-hyperbolic-fields-and-pyramids-of-giza | strength: 4 documents;
-    counter inside one of them | counter: f-blokhin-ar-no-em-telepathy | links_research: research-hub:c-em-schumann-mechanism-is-hypothesis
+    counter inside one of them | counter: f-blokhin-ar-no-em-telepathy | links_research: research-hub:(closed ASRP materials)
     (qualifies) | record_status: open | evidence_level: E0 | theme: C'
   notes_ru: 'вид: повторяющаяся идея | документов (4): d-gorelik-cybernetics-space-microflora, d-this-is-augmented-reality-ilya-blokhin,
     d-path-of-knowledge-biophysics-of-neurons-dna-and-dreams, d-hyperbolic-fields-and-pyramids-of-giza | сила: см. notes_en
-    | против: f-blokhin-ar-no-em-telepathy | связи с исследованиями: research-hub:c-em-schumann-mechanism-is-hypothesis (qualifies)
+    | против: f-blokhin-ar-no-em-telepathy | связи с исследованиями: research-hub:(closed ASRP materials) (qualifies)
     | статус записи: open | уровень доказательности: E0 | тема: C'
   verification:
     semantic: fail

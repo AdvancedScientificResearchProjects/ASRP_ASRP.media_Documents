@@ -50,13 +50,9 @@ document:
       поэтому связь тематическая.
     evidence: thematic
   links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
-    note_en: The hub claim says the Banchenko algorithm induces lucid dreams, reported from 18 volunteers of whom 7 completed,
-      judged by self-report. The caption does not name the algorithm, so only the topic is shared.
-    note_ru: Заявление хаба говорит, что алгоритм Банченко индуцирует осознанные сны, по данным 18 добровольцев, из которых
-      завершили 7, оценка по самоотчёту. Подпись алгоритм не называет, поэтому общая только тема.
+    strength: unknown
   links_other_hubs:
   - target: 'media: Izvestia (outlet named in the description)'
     relation: mentions

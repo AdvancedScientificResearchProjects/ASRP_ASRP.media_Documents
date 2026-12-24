@@ -30,31 +30,17 @@ document:
     target: 'web: chronos.msu.ru Pavlov seminar page'
   links_research:
   - finding: f-pavlov-prophetic-dream-open
-    note_en: Pavlov says a prophetic dream is possible by his equations but that experiments are needed; the hub claim says
-      forecasting from dreams is claimed, not shown. The piece shows no dream data and does not name the claim, so the link
-      is topical only.
-    note_ru: Павлов говорит, что вещий сон возможен по его уравнениям, но нужны эксперименты; утверждение хаба говорит, что
-      прогноз по снам заявлен, но не показан. Данных о снах материал не приводит и утверждение не называет, поэтому связь
-      только тематическая.
     relation: same_topic
-    strength: thematic
-    target: research-hub:c-dreams-forecast-events-unproven
+    target: research-hub:(closed ASRP materials)
+    strength: unknown
   - finding: null
-    note_en: The editors name an ASRP article on the predictive power of dreams as the background of their brain-sand question;
-      no result of it is retold.
-    note_ru: Редакция называет статью ASRP о предсказательной силе снов основой вопроса о мозговом песке; результаты статьи
-      не пересказываются.
     relation: same_topic
-    strength: thematic
-    target: global-forecasting-system:t-main
+    target: global-forecasting-system:(closed ASRP materials)
+    strength: unknown
   - finding: null
-    note_en: The hub claim rests on the Pavlov-Kokarev hyperbolic-field theory as an independent basis; this interview is
-      the theory's author speaking, makes no biological claim, and is not independent of that group.
-    note_ru: Утверждение хаба опирается на теорию гиперболических полей Павлова-Кокарева как на независимую основу; в интервью
-      говорит автор теории, биологических утверждений нет, и оно не независимо от этой группы.
     relation: same_topic
-    strength: thematic
-    target: research-hub:c-hyperbolic-field-theory-supports-biological-effect
+    target: research-hub:(closed ASRP materials)
+    strength: unknown
   open_questions_en:
   - Is there any published description (protocol, instruments, numbers) of the quartz-clock impact trials and the laboratory
     lens experiments?

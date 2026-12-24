@@ -88,25 +88,14 @@ document:
       здесь изложено собственное описание концепции Блохиным.
     evidence: thematic
   links_research:
-  - target: research-hub:c-em-schumann-mechanism-is-hypothesis
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: null
-    note_en: Blokhin's geomagnetic and optical-communication ideas (Schumann resonances, cellular glow) concern the same mechanism
-      the hub claim calls a hypothesis from outside literature; the interview is not an ASRP study that tests it, so only
-      a topic link is kept.
-    note_ru: Идеи Блохина о геомагнитном влиянии и оптической связи (резонансы Шумана, свечение клеток) касаются того же механизма,
-      который утверждение хаба называет гипотезой из внешней литературы; интервью не является исследованием ASRP, проверяющим
-      его, поэтому оставлена только тематическая связь.
-  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: null
-    note_en: Blokhin says dreamers' reports are not scientific data and that laboratory work needs many wires; the hub claim
-      says ASRP studies judge lucid dreams by self-report. Same measurement question, not the same work.
-    note_ru: Блохин говорит, что отчёты сновидцев не являются научными данными и что лабораторная работа требует множества
-      проводов; утверждение хаба говорит, что в исследованиях ASRP осознанные сны определяют по самоотчёту. Тот же вопрос
-      измерения, не та же работа.
+    strength: unknown
   links_other_hubs:
   - target: 'product: Dream Cube (Sleep Cube) sleep device'
     relation: mentions

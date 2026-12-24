@@ -52,30 +52,18 @@ document:
     note_ru: Та статья ссылается на эту по названию и излагает тот же Алгоритм Банченко; эта статья её не называет.
     evidence: thematic
   links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: direct
     finding: f-dict-model-trained-in-study
-    note_en: The article names the Banchenko Algorithm study; it reports no results, so it neither repeats nor tests the hub
-      claim about induction.
-    note_ru: Статья называет исследование Алгоритма Банченко; результатов она не приводит, поэтому не повторяет и не проверяет
-      утверждение хаба об индукции.
-  - target: research-hub:c-ai-dream-matching-unpublished
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: f-dict-model-trained-in-study
-    note_en: The article says the model was developed, trained and tested; the hub claim says its code, training data and
-      hold-out check are unpublished, so the accuracy is not shown.
-    note_ru: Статья говорит, что модель разработана, обучена и проверена; утверждение хаба говорит, что её код, обучающие
-      данные и отложенная проверка не опубликованы, поэтому точность не показана.
-  - target: research-hub:c-kapustin-matching-algorithm-unverifiable
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: f-dict-telegram-bot-kapustin-model
-    note_en: The article says the bot is based on the Kapustin model; the hub claim says the performance of that model cannot
-      be checked.
-    note_ru: Статья говорит, что бот основан на модели Капустина; утверждение хаба говорит, что качество этой модели проверить
-      нельзя.
+    strength: unknown
   links_other_hubs:
   - target: 'product: Arcanum12th Telegram bot'
     relation: promotes

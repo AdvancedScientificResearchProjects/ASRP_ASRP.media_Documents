@@ -83,83 +83,46 @@ document:
     note_ru: Тоже называет GFS и GMS ASRP и работу с нейроинтерфейсами; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: axionetic-art:t-main
+  - target: axionetic-art:(closed ASRP materials)
     relation: hypothesis_source
-    strength: thematic
     finding: f-art-technology-basis-transfer
-    note_en: The piece states that an artwork can transmit the creator's state to the viewer; the study turns this into a
-      hypothesis it calls not validated.
-    note_ru: Материал утверждает, что произведение может передавать зрителю состояние автора; исследование делает из этого
-      гипотезу, которую называет не подтверждённой.
-  - target: axionetic-art:p-6
+    strength: unknown
+  - target: axionetic-art:(closed ASRP materials)
     relation: disputed_by
-    strength: thematic
     finding: f-art-entanglement-analogy-state
-    note_en: The piece says the state of consciousness itself is transmitted between author and viewer; the study reads response
-      similarity only as correspondence of measurable parameters, not as transfer.
-    note_ru: Материал говорит, что между автором и зрителем передаётся само состояние сознания; исследование читает сходство
-      реакций лишь как соответствие измеримых параметров, а не как перенос.
-  - target: research-hub:c-dream-market-not-deployed
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: null
-    note_en: Banshenko describes the NFT platform and certification centre as still to be deployed; the hub claim says the
-      exchange is a concept, not an operating market. Same topic; Ovsyannikova's mention of ASRP.exchange does not state that
-      it operates.
-    note_ru: Баншенко описывает NFT-платформу и центр сертификации как ещё не развёрнутые; утверждение хаба говорит, что биржа
-      это концепция, а не работающий рынок. Одна тема; упоминание ASRP.exchange у Овсянниковой не говорит, что она работает.
-  - target: research-hub:c-gms-gfs-single-shared-whitepaper
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: direct
     finding: f-art-preprint-gms-gfs-banchenko-market
-    note_en: The preprint named here is probably the shared GMS/GFS whitepaper; identified from the title only.
-    note_ru: Названный препринт, вероятно, общий whitepaper GMS/GFS; определено только по названию.
-  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: f-art-patent-application-327274
-    note_en: The piece cites an ASRP.art patent application; the hub claim says every ecosystem patent item is an application,
-      not a granted patent.
-    note_ru: Материал приводит заявку на патент ASRP.art; утверждение хаба говорит, что все патентные позиции экосистемы это
-      заявки, а не выданные патенты.
-  - target: gms:f-p2-ecosystem-asrp-art-patent-number-mismatch
+    strength: unknown
+  - target: gms:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: f-art-patent-application-327274
-    note_en: The research study records that this media piece cites number 327274 of 18.11.2024 and that the number is not
-      tied to another ASRP.art identifier.
-    note_ru: Исследование фиксирует, что этот медиа-материал приводит номер 327274 от 18.11.2024 и что номер не связан с другим
-      идентификатором ASRP.art.
-  - target: research-hub:c-patent-application-is-not-validation
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: f-art-patent-application-327274
-    note_en: The patent application is offered with the project's claims; the hub claim says an application is not scientific
-      validation.
-    note_ru: Заявка на патент приводится рядом с утверждениями проекта; утверждение хаба говорит, что заявка не является научным
-      подтверждением.
-  - target: research-hub:c-eeg-states-of-consciousness-measurable
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: thematic
     finding: f-art-neurointerface-fixes-changes
-    note_en: The piece says neurointerface rhythms objectively measure an artwork's impact on consciousness; the hub claim
-      says the EEG-methods literature says EEG alone does not settle states of consciousness.
-    note_ru: Материал говорит, что ритмы нейроинтерфейса объективно измеряют воздействие произведения на сознание; утверждение
-      хаба говорит, что литература по методам ЭЭГ не считает ЭЭГ одну достаточной для состояний сознания.
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: f-art-algorithm-leading-method
-    note_en: The piece calls the Banchenko algorithm the leading lucid-dream method; the hub claim records it from 18 volunteers
-      (7 completed) judged by self-report.
-    note_ru: Материал называет алгоритм Банченко ведущим методом осознанных снов; утверждение хаба фиксирует его по 18 добровольцам
-      (7 завершили) с оценкой по самоотчёту.
-  - target: research-hub:c-percipient-and-psi-style-reports-unestablished
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-art-transfer-states-direction
-    note_en: Both treat the transfer of a state between people as a hypothesis-generating idea, not an established result.
-    note_ru: Оба рассматривают перенос состояния между людьми как идею для порождения гипотез, а не установленный результат.
+    strength: unknown
   links_other_hubs:
   - target: 'course: Lucid Dreams: The First Transcendental Gates (Arcanum12th)'
     relation: promotes
@@ -210,7 +173,7 @@ document:
     semantic: pending
     verified_by: null
     verified_at: null
-    notes: '[assemble] privacy sweep 2026-12-09: links_research to research-hub:c-dream-market-not-deployed: finding cleared;
+    notes: '[assemble] privacy sweep 2026-12-09: links_research to research-hub:(closed ASRP materials): finding cleared;
       open question dropped (removed content: personal data / funding / legal-entity).'
   as_of: '2026-12-09'
   origin: agent:2026-12-09:run-media-documents-0501

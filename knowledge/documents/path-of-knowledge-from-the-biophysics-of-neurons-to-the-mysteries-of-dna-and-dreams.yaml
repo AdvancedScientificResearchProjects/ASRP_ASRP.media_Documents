@@ -63,14 +63,10 @@ document:
     note_ru: Та же программа исследований снов ASRP; текстовой связи ни в одну сторону нет.
     evidence: thematic
   links_research:
-  - target: banchenko-dream-research:t-main
+  - target: banchenko-dream-research:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
-    note_en: Saveliev says he helped write and design an unnamed ASRP dream article; the hub thesis is the dream-synchronisation
-      pilot. The identity of the article is not confirmed.
-    note_ru: Савельев говорит, что помогал писать и планировать неназванную статью ASRP о снах; тезис хаба — пилот синхронизации
-      снов. Что это именно та статья, не подтверждено.
     finding: f-saveliev-banchenko-first-dream-article
+    strength: unknown
   - target: research-hub:f-p1-dream-sync-nft-dna-holographic-plate
     relation: same_topic
     strength: thematic
@@ -79,16 +75,10 @@ document:
     note_ru: Савельев связывает ДНК, носители информации и динамическую голограмму; находка хаба фиксирует гипотезу статьи
       ASRP о ДНК как голографической пластине. Находка, а не claim.
     finding: f-saveliev-dynamic-hologram-analogy
-  - target: research-hub:c-dreams-forecast-events-unproven
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
-    note_en: Saveliev says studies show dreams correlate very strongly with material reality; the hub claim is about forecasting
-      events from dreams. The interview names no study and does not speak of forecasts, so the link is by topic only (downgraded
-      from qualifies).
-    note_ru: Савельев говорит, что исследования показывают очень сильную корреляцию снов с материальной реальностью; claim
-      хаба — о прогнозе событий по снам. Интервью не называет исследований и о прогнозах не говорит, связь только тематическая
-      (понижена с qualifies).
     finding: f-saveliev-dreams-correlate-with-reality
+    strength: unknown
   links_other_hubs:
   - target: 'organisation: ASRP (Banchenko; Saveliev as scientific assistant)'
     relation: mentions

@@ -60,14 +60,10 @@ document:
       кандидат, но текст её не называет.
     evidence: thematic
   links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
-    note_en: The speakers took part in practices under Banchenko and say lucid dreams were not yet induced in the laboratory;
-      the hub claim says the algorithm induces lucid dreams, judged by self-report.
-    note_ru: Собеседники участвовали в практиках под руководством Банченко и говорят, что осознанные сны в лаборатории пока
-      не вызваны; утверждение хаба — что алгоритм вызывает осознанные сны, оцениваемые по самоотчёту.
     finding: f-fantan-no-lab-induction
+    strength: unknown
   links_other_hubs:
   - target: 'media: ASRP.media article on induction methods and diet (not identified)'
     relation: cites

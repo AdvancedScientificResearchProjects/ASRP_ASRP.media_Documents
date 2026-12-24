@@ -78,90 +78,50 @@ document:
       этот материал её не называет.
     evidence: thematic
   links_research:
-  - target: research-hub:c-dreams-forecast-events-unproven
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-match-intentions-predictable
-    note_en: The piece says employee-dream data predict intentions; the hub claim is about forecasting events and markets
-      from dreams. Same topic (forecasting from dreams), not the same result.
-    note_ru: Материал говорит, что данные снов сотрудников предсказывают намерения; утверждение хаба о прогнозе событий и
-      рынков по снам. Та же тема (прогноз по снам), не тот же результат.
-  - target: research-hub:c-gfs-no-forecast-accuracy-shown
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: f-match-gfs-tooltip-predicts
-    note_en: The article names GFS and says it predicts social and economic events; the hub claim says that no forecast accuracy
-      exists for GFS.
-    note_ru: Статья называет GFS и говорит, что она предсказывает социальные и экономические события; утверждение хаба говорит,
-      что точность прогноза GFS не показана.
-  - target: research-hub:c-gms-design-only-no-code
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: f-match-gms-sale-of-states
-    note_en: The article says GMS allows storage, exchange, purchase and sale of states; the hub claim says GMS exists only
-      as a design with no code or marketplace.
-    note_ru: Статья говорит, что GMS позволяет хранить, обменивать, покупать и продавать состояния; утверждение хаба говорит,
-      что GMS существует только как проект без кода и рынка.
-  - target: research-hub:c-dream-market-not-deployed
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-match-states-market-article
-    note_en: Banshenko previews an article on a market for states of consciousness; the hub claim says such a market is a
-      concept, not operating. The piece does not claim that it operates.
-    note_ru: Баншенко анонсирует статью о рынке состояний сознания; утверждение хаба говорит, что такой рынок это концепция,
-      а не работающая система. Материал не утверждает, что он работает.
-  - target: research-hub:c-ecosystem-dataflows-asserted-not-documented
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: f-match-gfs-built-on-data
-    note_en: The piece says GFS was built from dream data and became part of GMS; the hub claim says such data flows between
-      ASRP parts are asserted from one side only.
-    note_ru: Материал говорит, что GFS построена на данных снов и стала частью GMS; утверждение хаба говорит, что такие потоки
-      данных между частями ASRP заявлены только с одной стороны.
-  - target: research-hub:c-alpha-eeg-audio-normalises-stress
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: explains
-    strength: direct
     finding: f-match-stress-method-eeg-alpha
-    note_en: The article retells the Grivtsova method (EEG alpha converted to binaural sound) that the hub claim records.
-    note_ru: Статья пересказывает метод Гривцовой (альфа-ЭЭГ в бинауральный звук), зафиксированный утверждением хаба.
-  - target: research-hub:c-grivtsova-alpha-method-weak-design
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: f-match-stress-method-relaxation
-    note_en: The article says the method contributed to relaxation with no data; the hub claim says the method rests on one
-      uncontrolled single-centre study.
-    note_ru: Статья говорит, что метод способствовал расслаблению, без данных; утверждение хаба говорит, что метод опирается
-      на одно неконтролируемое исследование.
-  - target: research-hub:c-dream-sync-changes-dream-content
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: explains
-    strength: direct
     finding: f-match-sync-sleep-research
-    note_en: The speaker names the group's dream-synchronisation research through joint actions, films and games; the hub
-      claim records its pilot result.
-    note_ru: Собеседник называет исследование синхронизации снов через совместные действия, фильмы и игры; утверждение хаба
-      фиксирует результат его пилота.
-  - target: research-hub:c-sync-pilot-measured-no-brain-signal
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: thematic
     finding: f-match-sync-sleep-research
-    note_en: The piece uses 'synchronisation' for brain rhythms in bIIrёzka and for joint activities in the dream pilot; the
-      hub claim says the pilot measured no brain signal.
-    note_ru: Материал использует «синхронизацию» и для ритмов мозга в bIIrёzka, и для совместных действий в пилоте; утверждение
-      хаба говорит, что пилот не измерял сигнал мозга.
-  - target: research-hub:c-eeg-states-of-consciousness-measurable
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-match-states-recordable
-    note_en: Both treat special states of consciousness as recordable and transferable.
-    note_ru: Оба рассматривают особые состояния сознания как записываемые и переносимые.
-  - target: research-hub:c-lucid-dreams-judged-without-eeg
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: f-match-lucid-flight-states-recorded
-    note_en: Banshenko proposes recording lucid-dream states with a neurointerface; the hub claim says ASRP studies judge
-      lucid dreams by self-report without EEG.
-    note_ru: Баншенко предлагает записывать состояния осознанного сна нейроинтерфейсом; утверждение хаба говорит, что в исследованиях
-      ASRP осознанность оценивается самоотчётом без ЭЭГ.
+    strength: unknown
   links_other_hubs:
   - target: 'product: bIIrёzka (Rebis)'
     relation: mentions

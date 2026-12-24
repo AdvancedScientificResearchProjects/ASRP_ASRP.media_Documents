@@ -54,14 +54,10 @@ document:
     note_ru: Обе статьи учат проверкам реальности как практике осознанных снов; текстовой связи нет.
     evidence: thematic
   links_research:
-  - target: research-hub:c-banchenko-algorithm-induces-lucid-dreams
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
-    note_en: The hub claim is about a different induction method (the Banchenko algorithm); this article teaches LaBerge's
-      methods, including reality checks, which the algorithm also uses. Same subject only.
-    note_ru: Claim хаба касается другого метода индукции (алгоритма Банченко); эта статья учит методам Лаберджа, включая проверки
-      реальности, которые использует и алгоритм. Только общая тема.
     finding: f-laberge-reality-checks
+    strength: unknown
   links_other_hubs:
   - target: 'person: Irina Bukach (author as printed); Mykhailo Kapustin (translation and editing)'
     relation: mentions
