@@ -84,6 +84,16 @@
    "check": "H4_identifiers_missing",
    "match": "sources/knowledge/media-documents",
    "reason": "Catalog-tooling marker of the old README (a passport line that points to another repository's mount path). It is not content of this hub and is not carried onto the new pages; it stays byte for byte in archive/README_2026-11-19_pre-showcase.md and the same keys remain in metadata.yaml."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "\"https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study\"",
+   "reason": "Not a loss: the repository was renamed on GitHub and the old address redirects (301) to https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study, checked 2026-12-24. README and guide/ECOSYSTEM link to the new address in both languages; the old one stays byte for byte in archive/README_2026-11-19_pre-showcase.md."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "\"https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study\"",
+   "reason": "Not a loss: the repository was renamed on GitHub and the old address redirects (301) to https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study, checked 2026-12-24. README and guide/ECOSYSTEM link to the new address in both languages; the old one stays byte for byte in archive/README_2026-11-19_pre-showcase.md."
   }
  ]
 }
