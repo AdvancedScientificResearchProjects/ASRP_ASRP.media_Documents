@@ -39,5 +39,5 @@ asrp.media-documents/
 ## Reading `metadata.yaml`
 
 - `source_status: todo` or `published` is the platform's status, copied; do not read it as this repository's review state.
-- `deleted_at: '1969-12-31T23:00:00.000Z'` appears in all 29 records; it looks like an empty date written as a Unix epoch value (see [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md)).
+- `deleted_at: '1969-12-31T23:00:00.000Z'` appears in all 29 records; it is a placeholder at Unix epoch zero (written one hour earlier) and means the record is not deleted. The two fields copied from the export are described in [the schema](../schema/document-metadata.schema.json).
 - `non_migrated_languages` lists numeric language ids of source rows that were not migrated.
