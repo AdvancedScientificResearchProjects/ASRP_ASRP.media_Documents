@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "documents/<slug>/metadata.yaml: two fields copied from the platform export",
+  "description": "Describes two fields only. Both are copied from the platform export as they are; the records are not rewritten. This file lives outside documents/, so a new export does not overwrite it. tests/test_metadata_schema.py checks the records against it.",
+  "type": "object",
+  "properties": {
+    "deleted_at": {
+      "description": "Export field deletedAt. A value listed here or null means the record is not deleted: it is Unix epoch zero used as an empty date, not a date of deletion. The export of 2026-06-24 writes it as 1969-12-31T23:00:00.000Z; raw/document.json of the two records added on 2026-12-11 has 1970-01-01T00:00:00.000Z on published, active records. The migration kept non-deleted documents only (README of commit e8fd2ce). Any other value needs a look before publishing.",
+      "enum": ["1969-12-31T23:00:00.000Z", "1970-01-01T00:00:00.000Z", null]
+    },
+    "source_status": {
+      "description": "Export field status, the platform's own value. Not the review state of this repository. The meaning of 'todo' is not established: no platform definition is available here. Values seen in this hub: published, todo. The list is not closed.",
+      "type": "string",
+      "minLength": 1,
+      "examples": ["published", "todo"]
+    }
+  }
+}
