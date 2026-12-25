@@ -191,7 +191,7 @@ And how is the hormonal system connected to the brain?
 
 ### **Irina Grivtsova:**
 
-> *Directly! Our hormonal system is essentially a conductor. Our mood is tied to the work of the limbic hormonal system and depends on any thought. A thought arises - immediately chemical reactions in the body are activated. Depending on the coloring of the thought, neurochemical processes will occur in the body - in the adrenal glands, thyroid gland, pancreas. This is how complex biochemistry is initiated. Melancholics and people like me - with endogenous depression, who have a deficiency of serotonin (and serotonin is the hormone of joy), acutely feel its deficiency. They cannot just persuade themselves, bring some positive arguments, thoughts. The cell does not find this sufficient; it does not change its indicators, and the condition worsens. The hormonal background of a person with depression is constant and leans towards stress hormones.*
+> *Directly! Our hormonal system is essentially a conductor. Our mood is tied to the work of the limbic hormonal system and depends on any thought. A thought arises - immediately chemical reactions in the body are activated. Depending on the coloring of the thought, neurochemical processes will occur in the body - in the adrenal glands, thyroid gland, pancreas. This is how complex biochemistry is initiated. Melancholics and people […] with endogenous depression, who have a deficiency of serotonin (and serotonin is the hormone of joy), acutely feel its deficiency. They cannot just persuade themselves, bring some positive arguments, thoughts. The cell does not find this sufficient; it does not change its indicators, and the condition worsens. The hormonal background of a person with depression is constant and leans towards stress hormones.*
 
 ### **ASRP.media:**
 
@@ -507,7 +507,7 @@ Translation and editing: [***Mykhailo Kapustin***](https://www.linkedin.com/in/m
 
 ### **Ирина Гривцова:**
 
-> *Напрямую! Наша гормональная система - это, по сути, дирижёр. Наше настроение привязано к работе лимбической гормональной системы и зависит от любой мысли. Возникла мысль - сразу же включаются химические реакции в теле. В зависимости от окраски мысли, будут проходить нейрохимические процессы в организме - в надпочечниках, щитовидной железе, поджелудочной железе. Так запускается сложная биохимия. Меланхолики и люди подобные мне - с эндогенной депрессией, у которых недостаток серотонина (а серотонин является гормоном радости), остро испытывают его дефицит. Они не могут просто себя уговорить, привести какие-то доводы позитивные, мысли. Клетке этого недостаточно, она не меняет свои показатели, состояние ухудшается. Гормональный фон человека с депрессией постоянен и в сторону гормонов стресса.*
+> *Напрямую! Наша гормональная система - это, по сути, дирижёр. Наше настроение привязано к работе лимбической гормональной системы и зависит от любой мысли. Возникла мысль - сразу же включаются химические реакции в теле. В зависимости от окраски мысли, будут проходить нейрохимические процессы в организме - в надпочечниках, щитовидной железе, поджелудочной железе. Так запускается сложная биохимия. Меланхолики и люди […] с эндогенной депрессией, у которых недостаток серотонина (а серотонин является гормоном радости), остро испытывают его дефицит. Они не могут просто себя уговорить, привести какие-то доводы позитивные, мысли. Клетке этого недостаточно, она не меняет свои показатели, состояние ухудшается. Гормональный фон человека с депрессией постоянен и в сторону гормонов стресса.*
 
 ### **ASRP.media:**
 

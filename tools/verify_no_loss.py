@@ -49,11 +49,11 @@ THRESHOLD = 0.8
 # A05: require the exact public versions. Restoration of the old passage must fail.
 PUBLIC_REDACTIONS = {
     "documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/index.md":
-        "f8b73c7c57949d36ae153da5695dc40a049155478008f21cf998c505afabaf00",
+        "775bff80174dc67ebef64a35484403339af0b8f0c787759d1d9ac3eeb28dd181",
     "documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md":
-        "b81e0ec85f2f90cab539da5a5dddc85c0b0b9927eb24ac1bca4eb28899f14fa0",
+        "91b7fbc2e7b47488721239102efb0cdf7402efbaf2d17081f149d4b65b1cf81d",
     "documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.ru.md":
-        "91d16670787c04a5ee3ab2e0ad0e393aa765791c7d573ebda46e89bfb9e0d3d6",
+        "dfe23ff4f26a1526b2f0c97832af04b38956955540cdf2a8f3d127d034b06570",
 }
 
 WAIVERS = "tools/waivers.json"
