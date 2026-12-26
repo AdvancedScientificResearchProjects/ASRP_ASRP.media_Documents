@@ -590,9 +590,9 @@ claims:
     доказательности: E0 | тема: B'
   verification:
     semantic: pass
-    verified_by: agent:sonnet:run-media-documents-0702
-    verified_at: '2026-12-09'
-    notes: Holds. Claim wording matches the findings and the catalog entry (18 volunteers, 11 dropped out, 7 completed, self-report);
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
+    notes: Holds; read again after the rewording. Claim wording matches the findings and the catalog entry (18 volunteers, 11 dropped out, 7 completed, self-report);
       Fan and Tan's 'not yet in laboratory conditions' is carried.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
@@ -1310,9 +1310,9 @@ claims:
     (qualifies) | статус записи: stated | уровень доказательности: E1 | тема: C'
   verification:
     semantic: pass
-    verified_by: agent:sonnet:run-media-documents-0702
-    verified_at: '2026-12-09'
-    notes: Holds. The dark-side interview cites the Lazar interview for EG&G programmes; the Dubna note reads a speech shift
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
+    notes: Holds; read again after the rewording. The dark-side interview cites the Lazar interview for EG&G programmes; the Dubna note reads a speech shift
       (pauses, lower intonation) after the Lazar question as indirect evidence, which the claim calls a restrained reply;
       the JINR speaker's statements are carried; the UAP premise matches the catalog.
   as_of: '2026-12-09'

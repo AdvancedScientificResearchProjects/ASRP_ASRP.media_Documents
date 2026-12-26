@@ -93,7 +93,7 @@
 <!-- legacy-anchors --><a name="documents-catalog--каталог-документов"></a>
 ## Каталог документов
 
-Полный каталог всех **29** мигрированных документов — с карточкой-сводкой и полными текстами EN / RU — находится в [`documents/README.md`](documents/README.md). В каталоге указаны название, тип источника (`interview` / `article` / `research`), статус источника (`published` / `todo`), тема, доступные языки и исходный ID. Всего в `documents/` 31 папка: два текста, взятые с живого сайта 2026-12-11, не входят ни в каталог, ни в числа на этой странице ([«Квантовый интеллект»](documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.ru.md), [«Методики индукции осознанных снов»](documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.ru.md)).
+Полный каталог всех **29** мигрированных документов — с карточкой-сводкой и полными текстами EN / RU — находится в [`documents/README.md`](documents/README.md). В каталоге указаны название, тип источника (`interview` / `article` / `research`), статус источника (`published` / `todo`), тема, доступные языки и исходный ID. Всего в `documents/` 31 папка: два текста с живого сайта, добавленные 2026-12-11, не входят ни в каталог, ни в числа на этой странице ([«Квантовый интеллект»](documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.ru.md), [«Методики индукции осознанных снов»](documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.ru.md)).
 
 - **Интервью:** 18 · **Статьи:** 9 · **Исследования:** 2
 - **Опубликовано в источнике (`published`):** 4 · **В работе в источнике (`todo`):** 25
