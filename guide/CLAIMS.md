@@ -10,7 +10,7 @@ The articles are published media texts. This page separates three things and nev
 
 | Fact | Source |
 |---|---|
-| 29 document folders, 9 topics, 18 interviews, 9 articles, 2 research pieces | `metadata.yaml` (`migrated_documents_count: 29`, `topics_count: 9`, `source_type_counts`) |
+| 29 catalogued documents (`documents/` holds 31 folders, two added later), 9 topics, 18 interviews, 9 articles, 2 research pieces | `metadata.yaml` (`migrated_documents_count: 29`, `topics_count: 9`, `source_type_counts`) |
 | English and Russian bodies for every document | `documents/*/content.en.md`, `content.ru.md` |
 | Source id and timestamps per document | `documents/*/metadata.yaml` |
 | No image files, metadata only | `documents/*/images/*/metadata.yaml` (`binary_in_export: false`) |

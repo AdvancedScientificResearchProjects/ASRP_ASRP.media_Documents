@@ -7,11 +7,11 @@ Machine-readable knowledge of this repository under the ASRP knowledge standard 
 | | |
 |---|---|
 | Document records (`documents/`) | 31 |
-| Findings (`findings/`) | 1153 — core 239, raw 914 |
-| Record status | documented 665 · stated 388 · open 100 |
-| Basis | own-text 730 · study-text 423 |
-| Sources (`sources.yaml`) | 235 (from 237 before merging duplicates) — resolved 69 · probable 31 · unresolved 135 |
-| Runs (`runs/`) | extract 16 · semantic 12 |
+| Findings (`findings/`) | 1271 — core 237, raw 1034 |
+| Record status | documented 679 · stated 492 · open 100 |
+| Basis | own-text 744 · study-text 527 |
+| Sources (`sources.yaml`) | 235 (from 237 before merging duplicates) — resolved 94 · probable 50 · unresolved 91 |
+| Runs (`runs/`) | extract 16 · semantic 12 · sources 2 |
 
 `manifest.yaml` holds the counts, the map of merged source ids (`source_aliases`) and documents not extracted.
 Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory (0 errors at assembly).

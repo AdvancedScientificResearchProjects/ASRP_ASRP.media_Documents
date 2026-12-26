@@ -560,13 +560,13 @@ claims:
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-algorithm-articles-stronger-than-study
-  claim_en: 'Where the articles go beyond the study: they say the algorithm works without any inclination or training, is
-    ''the leading method'' and has a positive effect on health, while the report the research hub records lost 11 of 18 volunteers
-    and judged success by self-report, and the ASRP-connected scientists interviewed say they have not yet induced lucid dreams
-    in the laboratory.'
-  claim_ru: 'Где статьи сильнее исследования: они говорят, что алгоритм работает без склонности и подготовки, что он «ведущий
-    метод» и полезен для здоровья, тогда как отчёт, записанный хабом исследований, потерял 11 из 18 добровольцев и судил об
-    успехе по самоотчёту, а опрошенные учёные, связанные с ASRP, говорят, что в лаборатории осознанные сны пока не вызвали.'
+  claim_en: 'ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is ''the leading method'' in its field and has a
+    positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says that no tendency to lucid dreams or special training is needed; it was
+    conducted without EEG, 11 of its 18 volunteers dropped out, and it says that its positive results ''can also be considered subjective''. In a separate ASRP.media
+    interview Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.'
+  claim_ru: 'Тексты ASRP.media говорят, что алгоритм Банченко не требует особой склонности и предварительной подготовки, что он «ведущий метод» в своей области и полезен для здоровья. Исследование алгоритма (Brain
+    and Nerves, 2023) тоже говорит, что склонность к осознанным снам и особая подготовка не нужны; оно проведено без ЭЭГ, 11 из 18 добровольцев выбыли, а о своих положительных результатах в нём сказано, что их
+    «можно также считать субъективными». В отдельном интервью ASRP.media профессора Фан и Тан говорят, что в лабораторных условиях вызвать осознанные сновидения им пока не удалось.'
   members:
   - finding: media-documents:f-banch-alg-quick-prep-no-inclination
     relation: same
@@ -590,9 +590,9 @@ claims:
     доказательности: E0 | тема: B'
   verification:
     semantic: pass
-    verified_by: agent:sonnet:run-media-documents-0702
-    verified_at: '2026-12-09'
-    notes: Holds. Claim wording matches the findings and the catalog entry (18 volunteers, 11 dropped out, 7 completed, self-report);
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
+    notes: Holds; read again after the rewording. Claim wording matches the findings and the catalog entry (18 volunteers, 11 dropped out, 7 completed, self-report);
       Fan and Tan's 'not yet in laboratory conditions' is carried.
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
@@ -1277,15 +1277,15 @@ claims:
   as_of: '2026-12-09'
   origin: agent:opus:run-media-documents-0701
 - id: c-lazar-element-115-shared-frame
-  claim_en: 'Bob Lazar''s element-115 and S-4 story is a shared frame of two 2025 pieces: the Dubna article uses it to frame
-    a JINR interview and reads the speaker''s restrained reply as indirect evidence of classified work, and the Banshenko
-    interview cites Lazar for EG&G''s secret programmes; the JINR speaker himself says superheavy elements exist as single
-    short-lived atoms with no practical use. The UAP research study records such archive tracks as claims recorded, not validated.'
-  claim_ru: 'История Боба Лазара об элементе 115 и S-4 — общая рамка двух материалов 2025 года: статья о Дубне обрамляет ею
-    интервью с представителем ОИЯИ и читает его сдержанный ответ как косвенное свидетельство секретных работ, а интервью Банщенко
-    ссылается на Лазара о секретных программах EG&G; сам собеседник из ОИЯИ говорит, что сверхтяжёлые элементы получают единичными
-    короткоживущими атомами и практического применения нет. Исследование НЛО фиксирует такие архивные линии как записанные,
-    а не подтверждённые утверждения.'
+  claim_en: 'Bob Lazar is cited in two 2025 pieces in different ways: the Dubna article uses his element-115 story to frame a JINR interview and reads the
+    speaker''s restrained reply as indirect evidence of classified work, while the Banchenko interview cites Lazar on EG&G''s secret programmes and does not
+    mention element 115; the JINR speaker himself says superheavy elements are obtained as single atoms that live for fractions of a second and have no
+    practical application. The UAP research study records such archive tracks as claims recorded, not validated.'
+  claim_ru: 'На Боба Лазара ссылаются два материала 2025 года, но по-разному: статья о Дубне обрамляет его историей об элементе 115
+    интервью с представителем ОИЯИ и читает сдержанный ответ собеседника как косвенное свидетельство секретных работ, а интервью
+    Банченко ссылается на Лазара, говоря о секретных программах EG&G, и элемент 115 не упоминает; сам собеседник из ОИЯИ говорит, что
+    сверхтяжёлые элементы получают единичными атомами, которые живут доли секунды, и практического применения у них нет. Исследование
+    НЛО фиксирует такие архивные линии как записанные, а не подтверждённые утверждения.'
   members:
   - finding: media-documents:f-dub-lazar-1989-claim
     relation: same
@@ -1310,9 +1310,9 @@ claims:
     (qualifies) | статус записи: stated | уровень доказательности: E1 | тема: C'
   verification:
     semantic: pass
-    verified_by: agent:sonnet:run-media-documents-0702
-    verified_at: '2026-12-09'
-    notes: Holds. The dark-side interview cites the Lazar interview for EG&G programmes; the Dubna note reads a speech shift
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
+    notes: Holds; read again after the rewording. The dark-side interview cites the Lazar interview for EG&G programmes; the Dubna note reads a speech shift
       (pauses, lower intonation) after the Lazar question as indirect evidence, which the claim calls a restrained reply;
       the JINR speaker's statements are carried; the UAP premise matches the catalog.
   as_of: '2026-12-09'

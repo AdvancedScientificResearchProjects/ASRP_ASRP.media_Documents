@@ -93,7 +93,7 @@ Full page: [guide/TOPICS.md](guide/TOPICS.md)
 <!-- legacy-anchors --><a name="documents-catalog--каталог-документов"></a>
 ## Documents catalog
 
-The complete catalog of all **29** migrated documents — each with a summary card and full EN / RU bodies — lives in [`documents/README.md`](documents/README.md). The catalog lists title, source type (`interview` / `article` / `research`), source status (`published` / `todo`), topic, available languages, and source ID.
+The complete catalog of all **29** migrated documents — each with a summary card and full EN / RU bodies — lives in [`documents/README.md`](documents/README.md). The catalog lists title, source type (`interview` / `article` / `research`), source status (`published` / `todo`), topic, available languages, and source ID. `documents/` holds 31 folders: two texts from the live site, added on 2026-12-11, are not in the catalog and not in the counts on this page ([Quantum Intelligence](documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/content.en.md), [Lucid dreaming induction methods](documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/content.en.md)).
 
 - **Interviews:** 18 · **Articles:** 9 · **Research:** 2
 - **Source status `published`:** 4 · **Source status `todo`:** 25
