@@ -13,7 +13,7 @@
   {
    "id": "uses",
    "en": "What lucid dreams or altered states could be used for",
-   "ru": "Для чего применяют сны и состояния"
+   "ru": "Для чего могли бы применяться осознанные сны и изменённые состояния"
   },
   {
    "id": "nature",
@@ -178,8 +178,8 @@
      "line": 43
     }
    ],
-   "tie_en": "not stated",
-   "tie_ru": "не названа",
+   "tie_en": "co-author of two ASRP papers of 2024 (dream synchronisation; forecasting), where the name is printed Blohin; the first gives “Founder & CEO of Center for Neurotechnology of Sleep and Wakefulness”",
+   "tie_ru": "соавтор двух статей ASRP 2024 года (синхронизация снов; прогнозирование), где имя напечатано как Blohin; в первой указан как “Founder & CEO of Center for Neurotechnology of Sleep and Wakefulness”",
    "record_date": "2023-04-26"
   },
   "erlacher": {
@@ -264,8 +264,8 @@
    "doc": "its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research",
    "role_en": [],
    "role_ru": [],
-   "tie_en": "participant of research guided by Denis Banchenko",
-   "tie_ru": "участница исследования под руководством Дениса Банченко",
+   "tie_en": "participant of research guided by Denis Banchenko; author at ASRP.media; co-author of two ASRP papers of 2024, which print “Co-Founder & CCO” of ASRP",
+   "tie_ru": "участница исследования под руководством Дениса Банченко; автор ASRP.media; соавтор двух статей ASRP 2024 года, где указана как “Co-Founder & CCO” ASRP",
    "record_date": "2023-05-28"
   },
   "saveliev": {
@@ -286,8 +286,8 @@
      "line": 1
     }
    ],
-   "tie_en": "self-described scientific assistant to Denis Banchenko and ASRP",
-   "tie_ru": "называет себя помощником по науке Дениса Банченко и компании АSRP",
+   "tie_en": "co-author of three ASRP papers (2024–2025), spelled Savelev; the 2025 paper prints “CSO” of ASRP, the team page “Chief Scientific Officer”; in the interview calls himself a scientific assistant to Denis Banchenko and ASRP",
+   "tie_ru": "соавтор трёх статей ASRP (2024–2025), в написании Savelev; в статье 2025 года указан как “CSO” ASRP, на странице команды — “Chief Scientific Officer”; в интервью называет себя помощником по науке Дениса Банченко и компании ASRP",
    "record_date": "2025-08-05"
   },
   "grivtsova": {
@@ -318,8 +318,8 @@
      "line": 310
     }
    ],
-   "tie_en": "joint study with Banchenko’s group, as Banchenko says",
-   "tie_ru": "совместное исследование с группой Банченко (по словам Банченко)",
+   "tie_en": "co-author of three ASRP papers (2024–2025), including the one on the speaker’s own method; the forecasting paper prints “Founder & CEO, Stress Relief Center \"Strategy\"”",
+   "tie_ru": "соавтор трёх статей ASRP (2024–2025), в том числе о собственной методике; в статье о прогнозировании указана как “Founder & CEO, Stress Relief Center \"Strategy\"”",
    "record_date": "2024-12-16"
   },
   "banchenko": {
@@ -340,8 +340,8 @@
      "line": 1
     }
    ],
-   "tie_en": "ASRP; one of the founders of the ASRP.art project",
-   "tie_ru": "ASRP; один из основателей проекта ASRP.art",
+   "tie_en": "ASRP; ASRP papers and the team page print “Founder & CEO” of ASRP; one of the founders of the ASRP.art project",
+   "tie_ru": "ASRP; в статьях ASRP и на странице команды указан как “Founder & CEO” ASRP; один из основателей проекта ASRP.art",
    "record_date": "2024-09-29"
   },
   "ovsyannikova": {
@@ -362,8 +362,8 @@
      "line": 7
     }
    ],
-   "tie_en": "co-founder of the ASRP research group (as the text says)",
-   "tie_ru": "соучредитель исследовательской группы ASRP (по тексту)",
+   "tie_en": "“Founder, CBE” on the ASRP team page; co-founder of the ASRP research group in the text of the interview; spelled Ovseannicova there and in papers",
+   "tie_ru": "“Founder, CBE” на странице команды ASRP; в тексте интервью — соучредитель исследовательской группы ASRP; на странице команды и в статьях — Ovseannicova",
    "record_date": "2024-12-16"
   },
   "bernadotte": {
@@ -515,7 +515,7 @@
    "topic": "lab",
    "doc": "a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t",
    "finding": "f-dorokhov-dream-reports-subjective",
-   "confidence": "assert_",
+   "confidence": "opinion",
    "health": 0,
    "ru": "сложность исследования сновидения состоит в том, что все это субъективные рассказы",
    "en": "The complexity of dream research lies in the fact that it relies on subjective accounts.",
@@ -714,7 +714,7 @@
    "topic": "lab",
    "doc": "this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc",
    "finding": "f-blokhin-ar-experiments-costly",
-   "confidence": "assert_",
+   "confidence": "opinion",
    "health": 0,
    "ru": "трудность и дороговизна постановки экспериментов",
    "en": "the difficulty and cost of conducting experiments",
@@ -745,7 +745,7 @@
    "doc": "this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc",
    "finding": "f-blokhin-ar-geomagnetic-influence-hypothesis",
    "confidence": "assume",
-   "health": 0,
+   "health": 1,
    "ru": "Именно эта работа легла в основу гипотезы о том, что с помощью электромагнитных полей геомагнитного происхождения можно влиять на сон и сновидения человека",
    "en": "This work formed the basis of the hypothesis that it is possible to influence sleep and dreams in humans using electromagnetic fields of geomagnetic origin",
    "line_ru": 43,
@@ -783,7 +783,12 @@
    "claims": [
     "c-lucid-rehearsal-improves-skills"
    ],
-   "record_status": "stated"
+   "record_status": "stated",
+   "note_en": "checked against the probable study: supported only in part",
+   "note_ru": "сверено с вероятным исследованием: подтверждено лишь отчасти",
+   "more": [
+    "f-erlacher-finger-tapping-srccheck"
+   ]
   },
   {
    "speaker": "erlacher",
@@ -947,7 +952,7 @@
    "finding": "f-fantan-combine-four-sections",
    "confidence": "assume",
    "health": 0,
-   "ru": "комбинация методов из всех четырех разделов классификационной системы, скорее всего, будет наиболее эффективной",
+   "ru": "мы считаем, что комбинация методов из всех четырех разделов классификационной системы, скорее всего, будет наиболее эффективной",
    "en": "we believe that a combination of methods from all four sections of the classification system is likely to be the most effective",
    "line_ru": 62,
    "line_en": 62,
@@ -1106,7 +1111,9 @@
    "line_ru": 17,
    "line_en": 17,
    "claims": [],
-   "record_status": "proven"
+   "record_status": "proven",
+   "note_en": "editorial note in the text: the material does not establish treatment efficacy",
+   "note_ru": "примечание редакции в тексте: материал не устанавливает эффективность лечения"
   },
   {
    "speaker": "grivtsova",
@@ -1262,7 +1269,9 @@
    "line_ru": 75,
    "line_en": 75,
    "claims": [],
-   "record_status": "proven"
+   "record_status": "proven",
+   "note_en": "no recording or protocol in this repository, see [CLAIMS](CLAIMS.md)",
+   "note_ru": "записей и протокола в репозитории нет, см. [CLAIMS](CLAIMS.ru.md)"
   },
   {
    "speaker": "ovsyannikova",
@@ -1441,7 +1450,9 @@
     "c-official-science-blocks-topics",
     "c-lazar-element-115-shared-frame"
    ],
-   "record_status": "proven"
+   "record_status": "proven",
+   "note_en": "later in the same text, line 115: “practical application is not yet possible”",
+   "note_ru": "дальше в том же тексте, строка 115: «о практическом применении пока что речи быть не может»"
   },
   {
    "speaker": "jinr",
@@ -1529,7 +1540,9 @@
    "line_ru": 7,
    "line_en": 7,
    "claims": [],
-   "record_status": "proven"
+   "record_status": "proven",
+   "note_en": "said of the two-day conference after the hackathon",
+   "note_ru": "сказано о двухдневной конференции после хакатона"
   },
   {
    "speaker": "piazolo",
