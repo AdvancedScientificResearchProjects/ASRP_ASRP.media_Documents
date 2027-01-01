@@ -273,8 +273,12 @@ ICONS = {
 
 
 def main():
+    from editorial import hero
     for lang in ("en", "ru"):
         write("guide/assets/banner/hero-banner.%s.svg" % lang, banner(lang))
+        for mobile in (False, True):
+            variant = "-mobile" if mobile else ""
+            write(f"guide/assets/banner/studio{variant}.{lang}.svg", hero(mobile, lang == "en", F))
         write("guide/assets/diagrams/topics-map.%s.svg" % lang, topics_map(lang))
         write("guide/assets/diagrams/hub-flow.%s.svg" % lang, hub_flow(lang))
         write("guide/assets/diagrams/evidence-layers.%s.svg" % lang, evidence(lang))
