@@ -2,15 +2,11 @@
 
 # ASRP.media interviews and articles
 
-How do athletes practise in their dreams? What can AI extract from a dream journal? The ASRP.media archive brings together conversations with researchers and reporting on science, technology and art.
+What can a team build in a five-day hackathon? How do social networks shape perception? This catalogue collects ASRP.media interviews and articles on science, technology and art. It does not report original study protocols, experimental data or research results.
 
 <a href="guide/TOPICS.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A sound wave travels around a studio microphone. No audio is embedded."></picture></a>
 
-**[Interview at BlockJam 2025](documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md)**
-
-Both records below carry the editorial label `todo`. Their original sources are unconfirmed in this archive.
-
-**[Read the interview with Daniel Erlacher](documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md)** · **[AI and dream interpretation](documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md)**
+**[Interview at BlockJam 2025](documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md)** · **[Denis Banchenko on social media and consciousness](documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md)**
 
 [All topics](guide/TOPICS.md) · [Catalogue](documents/README.md)
 
@@ -95,6 +91,10 @@ The [catalog](documents/README.md) lists 29 editorial records. Each card gives t
 - **Source status `published`:** 4 · **Source status `todo`:** 25
 - **Available translations:** English (EN) and Russian (RU) for every document
 
+Both records below carry the editorial label `todo`. Their original sources are unconfirmed in this archive.
+
+**[Training in lucid dreams](documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md)** · **[AI and dream interpretation](documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md)**
+
 Full page: [guide/TOPICS.md](guide/TOPICS.md)
 
 <!-- legacy-anchors --><a name="structure--структура"></a>
@@ -163,7 +163,7 @@ The repository metadata carries `data_classification: INTERNAL`, while the repos
 
 ### Patent Portfolio — patent applications as listed by the old README
 
-For ASRP.drift, the historical list uses the presumed incoming number KZ 413554. The [application record](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/docs/applications/kz-2026-0347-1.md) gives KZ 2026/0347.1 as the registration number. The correspondence is inferred from the date and title. No single document shows both numbers.
+For ASRP.drift, the historical list uses the presumed incoming number KZ 413554. The [application record](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/docs/applications/kz-2026-0347-1.md) gives KZ 2026/0347.1 as the registration number. The register has no document linking these two numbers.
 
 <details><summary>Original references and historical identifiers</summary>
 

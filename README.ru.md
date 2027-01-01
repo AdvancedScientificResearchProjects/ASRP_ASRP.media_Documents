@@ -2,15 +2,11 @@
 
 # Интервью и статьи ASRP.media
 
-Как спортсмены тренируются во сне? Что искусственный интеллект может извлечь из дневника сновидений? В архиве ASRP.media собраны интервью с исследователями и статьи о науке, технологиях и искусстве.
+Как команды разрабатывают проекты за пять дней хакатона? Как социальные сети влияют на восприятие информации? В архиве ASRP.media собраны интервью и статьи о науке, технологиях и искусстве. Это редакционный каталог. Здесь нет протоколов, экспериментальных данных и результатов собственных исследований.
 
 <a href="guide/TOPICS.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Звуковая волна огибает студийный микрофон. Это иллюстрация, без аудиозаписи."></picture></a>
 
-**[Интервью на BlockJam 2025](documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.ru.md)**
-
-В обеих записях ниже сохранилась редакционная метка `todo`. Первоисточники в архиве не подтверждены.
-
-**[Как тренироваться во сне · беседа с Даниэлем Эрлахером](documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.ru.md)** · **[ИИ и толкование сновидений](documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.ru.md)**
+**[Интервью на BlockJam 2025](documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.ru.md)** · **[Денис Банченко о социальных сетях и сознании](documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.ru.md)**
 
 [Все темы](guide/TOPICS.ru.md) · [Каталог](documents/README.md)
 
@@ -95,6 +91,10 @@
 - **Опубликовано в источнике (`published`):** 4 · **С меткой `todo` в источнике:** 25
 - **Доступные переводы:** английский (EN) и русский (RU) для каждого документа
 
+В обеих записях ниже сохранилась редакционная метка `todo`. Первоисточники в архиве не подтверждены.
+
+**[Тренировки в осознанном сне](documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.ru.md)** · **[ИИ и толкование сновидений](documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.ru.md)**
+
 Полная страница: [guide/TOPICS.ru.md](guide/TOPICS.ru.md)
 
 <!-- legacy-anchors --><a name="structure--структура"></a>
@@ -163,7 +163,7 @@ asrp.media-documents/
 
 ### Патентный портфель — патентные заявки из прежнего README
 
-В историческом списке для ASRP.drift указан предполагаемый входящий номер KZ 413554. В [карточке заявки](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/docs/applications/kz-2026-0347-1.ru.md) указан регистрационный номер KZ 2026/0347.1. Соответствие установлено по дате и названию. Документа с обоими номерами в реестре нет.
+В историческом списке для ASRP.drift указан предполагаемый входящий номер KZ 413554. В [карточке заявки](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/docs/applications/kz-2026-0347-1.ru.md) указан регистрационный номер KZ 2026/0347.1. В реестре нет документа, подтверждающего связь этих номеров.
 
 <details><summary>Исторические обозначения и ссылки из прежней версии</summary>
 
