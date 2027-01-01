@@ -4,7 +4,7 @@
 
 How do athletes practise in their dreams? What can AI extract from a dream journal? The ASRP.media archive brings together conversations with researchers and reporting on science, technology and art.
 
-<a href="guide/TOPICS.md"><picture><source media="(max-width: 600px)" srcset="guide/assets/banner/studio-mobile.en.svg"><img src="guide/assets/banner/studio.en.svg" alt="Editorial archive of ASRP.media. 29 catalogue entries, including 18 interviews, across 9 topics." width="100%"></picture></a>
+<a href="guide/TOPICS.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A sound wave travels around a studio microphone. No audio is embedded."></picture></a>
 
 **[Interview at BlockJam 2025](documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md)**
 
@@ -60,6 +60,8 @@ Full page: [guide/HUB.md](guide/HUB.md)
 The [topics index](guide/TOPICS.md) groups the 29 documents across 9 themes, from lucid dreaming and sleep physiology to BlockJam 2025, Web3, markets, UAP and cosmology. The [documents catalog](documents/README.md) lists the languages, source ID and status of each entry.
 
 <details><summary>Distribution by topic</summary>
+
+Catalogue summary · [SVG](guide/assets/banner/studio.en.svg) · [SVG ↓](guide/assets/banner/studio-mobile.en.svg)
 
 <p align="center"><img src="guide/assets/banner/hero-banner.en.svg" alt="ASRP Media Documents Knowledge Hub: 29 documents, 9 topics, EN and RU bodies" width="100%"></p>
 

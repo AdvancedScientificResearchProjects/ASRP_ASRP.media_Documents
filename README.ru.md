@@ -4,7 +4,7 @@
 
 Как спортсмены тренируются во сне? Что искусственный интеллект может извлечь из дневника сновидений? В архиве ASRP.media собраны интервью с исследователями и статьи о науке, технологиях и искусстве.
 
-<a href="guide/TOPICS.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/assets/banner/studio-mobile.ru.svg"><img src="guide/assets/banner/studio.ru.svg" alt="Редакционный архив ASRP.media. В каталоге 29 материалов по 9 темам, в том числе 18 интервью." width="100%"></picture></a>
+<a href="guide/TOPICS.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Звуковая волна огибает студийный микрофон. Это иллюстрация, без аудиозаписи."></picture></a>
 
 **[Интервью на BlockJam 2025](documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.ru.md)**
 
@@ -60,6 +60,8 @@
 [Индекс тем](guide/TOPICS.ru.md) распределяет 29 документов по 9 практическим темам — от осознанных сновидений и физиологии сна до BlockJam 2025, Web3, рынков, UAP и космологии. В [каталоге документов](documents/README.md) для каждого материала приведены исходный идентификатор, язык и статус.
 
 <details><summary>Распределение материалов по темам</summary>
+
+Сводка каталога · [SVG](guide/assets/banner/studio.ru.svg) · [SVG ↓](guide/assets/banner/studio-mobile.ru.svg)
 
 <p align="center"><img src="guide/assets/banner/hero-banner.ru.svg" alt="Хаб медиа-документов ASRP: 29 документов, 9 тем, тексты EN и RU" width="100%"></p>
 
