@@ -57,6 +57,8 @@ Full page: [guide/HUB.md](guide/HUB.md)
 <!-- legacy-anchors --><a name="documents-by-topic--документы-по-темам"></a>
 ## Documents by topic
 
+The [topics index](guide/TOPICS.md) groups the 29 documents across 9 themes, from lucid dreaming and sleep physiology to BlockJam 2025, Web3, markets, UAP and cosmology. The [documents catalog](documents/README.md) lists the languages, source ID and status of each entry.
+
 <details><summary>Distribution by topic</summary>
 
 <p align="center"><img src="guide/assets/banner/hero-banner.en.svg" alt="ASRP Media Documents Knowledge Hub: 29 documents, 9 topics, EN and RU bodies" width="100%"></p>
@@ -76,8 +78,6 @@ Full page: [guide/HUB.md](guide/HUB.md)
 | Research Methods | 1 | [`topics/research-methods.md`](topics/research-methods.md) |
 | **Total** | **29** | [`topics/README.md`](topics/README.md) |
 
-Open any topic page for the list of articles in that theme, or use the full catalog below for the complete per-document index with source IDs, types, and status.
-
 Full page: [guide/TOPICS.md](guide/TOPICS.md)
 
 <!-- legacy-anchors --><a name="documents-catalog--каталог-документов"></a>
@@ -87,7 +87,7 @@ Full page: [guide/TOPICS.md](guide/TOPICS.md)
 
 The first entry preserves an ASRP.media text. The second is a video listing, with no transcript in the archive. The original interview source remains unverified.
 
-The [catalog](documents/README.md) lists **29** editorial records with their type, source status, topic, available languages and original ID. The two items from the website were added on 11 December 2026 and are counted separately.
+The [catalog](documents/README.md) lists 29 editorial records. Each card gives the title, source type (`interview`, `article`, `research`), source status (`published`, `todo`), topic, available languages and source ID. The `documents/` directory contains 31 folders. Two additional website records were added on 11 December 2026 and are counted separately.
 
 - **Interviews:** 18 · **Articles:** 9 · **Research:** 2
 - **Source status `published`:** 4 · **Source status `todo`:** 25
@@ -189,6 +189,10 @@ Full page: [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md)
 > **Support:** <https://asrp.tech/en/patrons>
 
 <details><summary>Repository information</summary>
+
+The original archive was titled “ASRP MEDIA DOCUMENTS KNOWLEDGE HUB”. It began as a bilingual (EN / RU) navigation hub for 29 migrated ASRP media, SMM, and publication articles across 9 topics. Its original date field reads “Last Updated: July 2026”.
+
+The original edition listed no dedicated URL for investment inquiries. The organisation can be reached at <info@asrp.tech>.
 
 <p align="center">
 <img alt="Documents" src="https://img.shields.io/badge/documents-29-blue"> <img alt="Topics" src="https://img.shields.io/badge/topics-9-informational"> <img alt="Languages" src="https://img.shields.io/badge/languages-EN%20%2B%20RU-brightgreen"> <img alt="Visibility" src="https://img.shields.io/badge/repository-public-lightgrey"> <img alt="Type" src="https://img.shields.io/badge/type-catalog%2C%20not%20a%20study-orange">
