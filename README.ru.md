@@ -4,7 +4,7 @@
 
 Как спортсмены тренируются во сне? Что искусственный интеллект может извлечь из дневника сновидений? В архиве ASRP.media собраны интервью с исследователями и статьи о науке, технологиях и искусстве.
 
-<picture><source media="(max-width: 600px)" srcset="guide/assets/banner/studio-mobile.ru.svg"><img src="guide/assets/banner/studio.ru.svg" alt="Редакционный архив ASRP.media. В каталоге 29 материалов по 9 темам, в том числе 18 интервью." width="100%"></picture>
+<a href="guide/TOPICS.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/assets/banner/studio-mobile.ru.svg"><img src="guide/assets/banner/studio.ru.svg" alt="Редакционный архив ASRP.media. В каталоге 29 материалов по 9 темам, в том числе 18 интервью." width="100%"></picture></a>
 
 **[Интервью на BlockJam 2025](documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.ru.md)**
 

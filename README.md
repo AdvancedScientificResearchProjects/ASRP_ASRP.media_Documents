@@ -4,7 +4,7 @@
 
 How do athletes practise in their dreams? What can AI extract from a dream journal? The ASRP.media archive brings together conversations with researchers and reporting on science, technology and art.
 
-<picture><source media="(max-width: 600px)" srcset="guide/assets/banner/studio-mobile.en.svg"><img src="guide/assets/banner/studio.en.svg" alt="Editorial archive of ASRP.media. 29 catalogue entries, including 18 interviews, across 9 topics." width="100%"></picture>
+<a href="guide/TOPICS.md"><picture><source media="(max-width: 600px)" srcset="guide/assets/banner/studio-mobile.en.svg"><img src="guide/assets/banner/studio.en.svg" alt="Editorial archive of ASRP.media. 29 catalogue entries, including 18 interviews, across 9 topics." width="100%"></picture></a>
 
 **[Interview at BlockJam 2025](documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md)**
 
